@@ -9,7 +9,7 @@ const RAW=window.__SYNC_OVERRIDE||{
 const clean=v=>String(v||"").trim().replace(/[^\x21-\x7E]/g,"");
 const CFG={url:clean(RAW.url).replace(/\/+$/,""),key:clean(RAW.key)};
 const CFG_BAD=(CFG.url||CFG.key)&&(!/^https:\/\/[a-z0-9-]+\.supabase\.co$/i.test(CFG.url)||!(/^eyJ[\w-]+\.[\w-]+\.[\w-]+$/.test(CFG.key)&&CFG.key.length>100||/^sb_publishable_[\w-]{10,}$/.test(CFG.key)));
-const KEYS=["deVocabProg","deMatchBest","deCustomSets","deProg","deCfg","deTutor","deNico","deCourse"];
+const KEYS=["deVocabProg","deMatchBest","deCustomSets","deProg","deCfg","deTutor","deNico","deCourse","deVocMgr","deCourseEdit"];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 

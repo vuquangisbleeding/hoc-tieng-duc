@@ -429,8 +429,10 @@ textarea{font:inherit;font-size:16px;width:100%;padding:12px 14px;border-radius:
 
   <!-- ===== Luyện nói: từ & câu dài ===== -->
   <div id="vTutor" class="hidden"></div>
+  <div id="openMgrRow" class="row hidden"><button class="ibtn" id="openMgr">📅 Quản lý từ theo tháng</button></div>
   <div id="vVocab" class="hidden"></div>
   <div id="vDict" class="hidden"></div>
+  <div id="vMgr" class="hidden"></div>
 
   <div id="vSpeak">
     <div class="seg" id="seg"><button data-v="word" aria-pressed="true">Từ</button><button data-v="sent" aria-pressed="false">Câu dài</button><button data-v="para" aria-pressed="false">📝 Đoạn văn</button></div>
@@ -1282,17 +1284,19 @@ function setView(v){
   $("vVocab").classList.toggle("hidden",v!=="vocab");
   $("vTutor").classList.toggle("hidden",v!=="tutor");
   $("vDict").classList.toggle("hidden",v!=="dict");
-  $("btnList").classList.toggle("hidden",v==="vocab"||v==="tutor"||v==="dict"||v==="para");
+  $("vMgr").classList.toggle("hidden",v!=="mgr");$("openMgrRow").classList.toggle("hidden",v!=="vocab");
+  $("btnList").classList.toggle("hidden",v==="vocab"||v==="tutor"||v==="dict"||v==="para"||v==="mgr");
   if(v==="vocab"&&window.vocabHome&&prevView==="vocab")window.vocabHome();
   if(v==="tutor"&&window.tutorHome&&prevView==="tutor")window.tutorHome();
   if(v==="dict"&&window.DictAPI)window.DictAPI.home(prevView==="dict");
+  if(v==="mgr"&&window.ManageVoc)ManageVoc.open();
   prevView=v;
   $("vSpeak").classList.toggle("hidden",!(v==="word"||v==="sent"||v==="para"));$("vSpeak").classList.toggle("para",v==="para");
   if(v==="para"&&window.ParaApp)ParaApp.home($("vPara"));
   $("vStress").classList.toggle("hidden",v!=="stress");
   $("vIpa").classList.toggle("hidden",v!=="ipa");
   $("listPanel").classList.add("hidden");$("setPanel").classList.add("hidden");
-  $("title").textContent={tutor:"Gia sư tiếng Đức",vocab:"Từ vựng",dict:"Tra từ",word:"Luyện phát âm",sent:"Luyện đọc câu dài",para:"Luyện đọc đoạn văn",stress:"Bài tập trọng âm",ipa:"Bài tập nguyên âm IPA"}[v];
+  $("title").textContent={tutor:"Gia sư tiếng Đức",vocab:"Từ vựng",mgr:"Quản lý từ theo tháng",dict:"Tra từ",word:"Luyện phát âm",sent:"Luyện đọc câu dài",para:"Luyện đọc đoạn văn",stress:"Bài tập trọng âm",ipa:"Bài tập nguyên âm IPA"}[v];
   if(v==="word"||v==="sent"){cat="Tất cả";list=data();idx=0;custom=null;renderCats();renderWord();
     $("customLabel").textContent=v==="sent"?"Tự nhập câu dài":"Tự nhập từ hoặc câu";
     $("custom").placeholder=v==="sent"?"vd: Ich habe heute keine Zeit, weil ich arbeiten muss.":"vd: Ich möchte ein Brötchen"}
@@ -1303,6 +1307,7 @@ function setView(v){
 
 /* ================= SỰ KIỆN ================= */
 $("tabbar").onclick=e=>{const b=e.target.closest("[data-v]");if(b)setView(b.dataset.v)};
+$("openMgr").onclick=()=>setView("mgr");
 $("seg").onclick=e=>{const b=e.target.closest("[data-v]");if(b&&b.dataset.v!==view)setView(b.dataset.v)};
 window.appSpeak=speak;
 window.appSetView=setView;
@@ -1374,9 +1379,11 @@ if(!window.isSecureContext)$("err").textContent="Cần mở qua link https:// th
 <script src="course-data-m2.js?v=3"></script>
 <script src="course-data-m3.js?v=5"></script>
 <script src="course-ipa.js?v=1"></script>
-<script src="course.js?v=16"></script>
+<script src="course-overlay.js?v=1"></script>
+<script src="course.js?v=17"></script>
 <script src="tutor.js?v=26"></script>
 <script src="para.js?v=12"></script>
-<script src="sync.js?v=t3"></script>
+<script src="manage.js?v=2"></script>
+<script src="sync.js?v=t4"></script>
 </body>
 </html>
