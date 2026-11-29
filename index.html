@@ -653,12 +653,12 @@ function useAzTts(){return cfg.tts==="azure"&&cfg.key&&cfg.reg}
 const azCache=new Map();let azAudio=null,azTok=0;
 function stopAzAudio(){azTok++;if(azAudio){try{azAudio.pause()}catch(e){}azAudio=null}}
 function xmlEsc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]))}
-async function azAudioUrl(text,voice,rel){
-  const k=voice+"|"+rel+"|"+text;if(azCache.has(k))return azCache.get(k);
+async function azAudioUrl(text,voice,rel,lang="de-DE"){
+  const k=voice+"|"+rel+"|"+lang+"|"+text;if(azCache.has(k))return azCache.get(k);
   const p=(async()=>{const S=await loadSdk();
     const sc=S.SpeechConfig.fromSubscription(cfg.key,cfg.reg);sc.speechSynthesisOutputFormat=S.SpeechSynthesisOutputFormat.Audio24Khz48KBitRateMonoMp3;
     const syn=new S.SpeechSynthesizer(sc,null);const pct=Math.round((rel-1)*100);
-    const ssml=`<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="de-DE"><voice name="${voice}"><prosody rate="${pct>=0?"+":""}${pct}%">${xmlEsc(text)}</prosody></voice></speak>`;
+    const ssml=`<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="${lang}"><voice name="${voice}"><prosody rate="${pct>=0?"+":""}${pct}%">${xmlEsc(text)}</prosody></voice></speak>`;
     return await new Promise((ok,no)=>{const t=setTimeout(()=>{try{syn.close()}catch(e){}no(new Error("timeout"))},12000);
       syn.speakSsmlAsync(ssml,r=>{clearTimeout(t);try{syn.close()}catch(e){}
         if(r.reason===S.ResultReason.SynthesizingAudioCompleted&&r.audioData&&r.audioData.byteLength)ok(URL.createObjectURL(new Blob([r.audioData],{type:"audio/mpeg"})));
@@ -666,20 +666,23 @@ async function azAudioUrl(text,voice,rel){
         e=>{clearTimeout(t);try{syn.close()}catch(x){}no(new Error(String(e)))})})})();
   azCache.set(k,p);p.catch(()=>azCache.delete(k));return p}
 /* phát một đoạn bằng giọng Azure; trả về Promise kết thúc khi đọc xong */
-async function azPlay(text,voice,rel,tok){
-  const url=await azAudioUrl(text,voice,rel);if(tok!==azTok)return;
+async function azPlay(text,voice,rel,tok,lang="de-DE"){
+  const url=await azAudioUrl(text,voice,rel,lang);if(tok!==azTok)return;
   await new Promise((ok,no)=>{const a=new Audio(url);azAudio=a;a.onended=ok;a.onerror=()=>no(new Error("audio"));
     a.play().catch(no)})}
 window.useAzTts=useAzTts;window.azPlay=azPlay;window.azAudioUrl=azAudioUrl;window.stopAzAudio=stopAzAudio;
 window.azTok=()=>azTok;
-function speak(text,slow){
+const LANG_VOICE={"it-IT":"it-IT-ElsaNeural","en-US":"en-US-JennyNeural"};
+function speak(text,slow,lang="de-DE"){
   stopAzAudio();
-  if(useAzTts()){const tok=azTok,rel=slow?0.65:+cfg.rate||0.85;try{speechSynthesis.cancel()}catch(e){}
-    azPlay(String(text),cfg.voice||"de-DE-KatjaNeural",rel,tok).catch(e=>{console.warn("Azure TTS lỗi, dùng giọng trình duyệt:",e);if(tok===azTok)speakBrowser(text,slow)});return}
-  speakBrowser(text,slow)}
-function speakBrowser(text,slow){
+  if(useAzTts()){const tok=azTok,rel=slow?0.65:+cfg.rate||0.85,voice=lang==="de-DE"?(cfg.voice||"de-DE-KatjaNeural"):LANG_VOICE[lang];try{speechSynthesis.cancel()}catch(e){}
+    azPlay(String(text),voice,rel,tok,lang).catch(e=>{console.warn("Azure TTS lỗi, dùng giọng trình duyệt:",e);if(tok===azTok)speakBrowser(text,slow,lang)});return}
+  speakBrowser(text,slow,lang)}
+function speakBrowser(text,slow,lang="de-DE"){
   if(!("speechSynthesis" in window))return;
-  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang="de-DE";if(deVoice)u.voice=deVoice;
+  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;
+  if(lang==="de-DE"){if(deVoice)u.voice=deVoice}
+  else{const vs=speechSynthesis.getVoices().filter(v=>(v.lang||"").replace("_","-").toLowerCase().startsWith(lang.slice(0,2).toLowerCase()));if(vs[0])u.voice=vs[0]}
   u.rate=slow?0.55:+cfg.rate;speechSynthesis.speak(u);
 }
 
@@ -1018,12 +1021,12 @@ function srCollector(long){
 /* báo cho giao diện biết mic đã thật sự mở (Safari cần ~0,5 s; nói sớm hơn dễ bị mất chữ đầu) */
 function srReady(r,cb){let done=false,t=null;const go=()=>{if(!done){done=true;clearTimeout(t);cb&&cb()}};
   r.onaudiostart=go;r.onstart=()=>{if(!done)t=setTimeout(go,700)};return()=>{done=true;clearTimeout(t)}}
-function engineFree(long,onInterim,onReady){
+function engineFree(long,onInterim,onReady,lang="de-DE"){
   return new Promise((resolve,reject)=>{
     if(!SR){reject(new Error("Trình duyệt này không hỗ trợ nhận diện giọng nói. Dùng Chrome (Android) hoặc Safari (iPhone)."));return}
     let tries=0;
     const run=()=>{
-      const r=new SR();r.lang="de-DE";r.interimResults=true;r.maxAlternatives=long?1:5;r.continuous=long;
+      const r=new SR();r.lang=lang;r.interimResults=true;r.maxAlternatives=long?1:5;r.continuous=long;
       const col=srCollector(long);let aborted=false,err="";
       engineActive={stop:()=>{try{r.stop()}catch(e){}}};
       const unready=srReady(r,onReady);
@@ -1051,8 +1054,8 @@ function mergeAz(got){
 /* ===== Azure: ghi âm của app → (1) nhận dạng tự do, hiện chữ ngay khi nói → (2) sau khi dừng, chấm phát âm trên chính bản ghi =====
    Gói F0 chỉ cho 1 kết nối nhận dạng cùng lúc, nên 2 bước chạy lần lượt. */
 const azPush=S=>S.AudioInputStream.createPushStream(S.AudioStreamFormat.getWaveFormatPCM(16000,16,1));
-function azRecog(S,push,ref,long,ipa=true){
-  const sc=S.SpeechConfig.fromSubscription(cfg.key,cfg.reg);sc.speechRecognitionLanguage="de-DE";sc.outputFormat=S.OutputFormat.Detailed;
+function azRecog(S,push,ref,long,ipa=true,lang="de-DE"){
+  const sc=S.SpeechConfig.fromSubscription(cfg.key,cfg.reg);sc.speechRecognitionLanguage=lang;sc.outputFormat=S.OutputFormat.Detailed;
   if(long)sc.setProperty(S.PropertyId.Speech_SegmentationSilenceTimeoutMs,"1500");
   const rec=new S.SpeechRecognizer(sc,S.AudioConfig.fromStreamInput(push));
   if(ref){const pc=new S.PronunciationAssessmentConfig(ref,S.PronunciationAssessmentGradingSystem.HundredMark,S.PronunciationAssessmentGranularity.Phoneme,true);
@@ -1072,21 +1075,21 @@ function azRun(S,rec,{onInterim,onFirst}={}){
     try{rec.startContinuousRecognitionAsync(()=>{},e=>end(String(e)))}catch(e){end(String(e&&e.message||e))}});
   return{p,kill:()=>end&&end("timeout")}}
 /* chạy nhận dạng trên cả bản ghi (có đệm im lặng hai đầu) */
-async function azOnBuffer(S,pcm,ref,long,ipa=true){
-  const push=azPush(S),rec=azRecog(S,push,ref,long,ipa),run=azRun(S,rec);
+async function azOnBuffer(S,pcm,ref,long,ipa=true,lang="de-DE"){
+  const push=azPush(S),rec=azRecog(S,push,ref,long,ipa,lang),run=azRun(S,rec);
   push.write(new Int16Array(4800).buffer);
   for(let i=0;i<pcm.length;i+=16000)push.write(pcm.slice(i,i+16000).buffer);
   push.write(new Int16Array(8000).buffer);push.close();
   const t=setTimeout(run.kill,15000+pcm.length/16);const r=await run.p;clearTimeout(t);return r}
 const azFatal=e=>/401|403|authenticat|unauthori|forbidden|quota|exceeded|invalid subscription/i.test(String(e||""));
 async function engineAzureRec(target,long,o={}){
-  const S=await loadSdk();
+  const S=await loadSdk();const lang=o.lang||"de-DE";
   const mic=await micOpen();
   const res16=makeRes(mic.rate),pcm=[],push=azPush(S);
   push.write(new Int16Array(4800).buffer);              // 0,3 s im lặng ở đầu giúp Azure bắt được âm đầu tiên
   // câu ngắn: đọc xong một lượt là chấm luôn. Đoạn dài (passage): nghe đến khi bạn bấm dừng hoặc im lặng lâu
   let finals="";const live=t=>o.onInterim&&o.onInterim((finals+" "+(t||"")).trim());
-  const run=azRun(S,azRecog(S,push,null,long),{onInterim:live,onFirst:t=>{finals=(finals+" "+t).trim();if(o.passage)live("");else stop()}});
+  const run=azRun(S,azRecog(S,push,null,long,true,lang),{onInterim:live,onFirst:t=>{finals=(finals+" "+t).trim();if(o.passage)live("");else stop()}});
   let stopped=false,stopRes;const stoppedP=new Promise(r=>stopRes=r);
   const stop=()=>{if(stopped)return;stopped=true;mic.close();push.write(new Int16Array(8000).buffer);try{push.close()}catch(e){}stopRes()};
   run.p.then(r=>{if(r.error&&!stopped)stop()});        // lỗi kết nối/khóa → dừng ghi ngay, khỏi chờ
@@ -1103,11 +1106,11 @@ async function engineAzureRec(target,long,o={}){
   await stoppedP;engineActive=null;o.onProcessing&&o.onProcessing();
   const kt=setTimeout(run.kill,12000);let h=await run.p;clearTimeout(kt);
   const all=cat16(pcm),audio=keepRec(all);
-  if(h.error&&!h.segs.length){if(azFatal(h.error))throw new Error(azErr(h.error));h=await azOnBuffer(S,all,null,long)}
+  if(h.error&&!h.segs.length){if(azFatal(h.error))throw new Error(azErr(h.error));h=await azOnBuffer(S,all,null,long,true,lang)}
   if(h.error&&!h.segs.length)throw new Error(azErr(h.error));
   let p={segs:[],error:null};
-  if(h.segs.length){p=await azOnBuffer(S,all,target,long);   // bước 2: chấm phát âm trên chính bản ghi
-    if(p.error&&!p.segs.length&&!azFatal(p.error))p=await azOnBuffer(S,all,target,long,false)}   // vùng/ngôn ngữ chưa hỗ trợ IPA → chấm lại không IPA
+  if(h.segs.length){p=await azOnBuffer(S,all,target,long,true,lang);   // bước 2: chấm phát âm trên chính bản ghi
+    if(p.error&&!p.segs.length&&!azFatal(p.error))p=await azOnBuffer(S,all,target,long,false,lang)}   // vùng/ngôn ngữ chưa hỗ trợ IPA → chấm lại không IPA
   return{heard:h.segs,pa:p.segs,paError:p.error,audio,spoke,maxL}}
 /* So khớp từ "khoan dung" với cách viết khác nhau: Tschüss = Tschüs, ü = ue, ss = s (chữ đôi), 24 = vierundzwanzig, geht's = geht es */
 function canonW(w){let n=norm(String(w||""));if(/^\d+$/.test(n)&&window.DictCore&&DictCore.numDe)n=norm(DictCore.numDe(+n));
@@ -1188,7 +1191,7 @@ async function appScore(target,opts={}){
   let r;try{r=await freeScore(target,long,opts)}catch(e){fin();throw e}
   r.audio=fin();r.target=target;return r}
 async function freeScore(target,long,opts){
-  const r=await engineFree(long,opts.onInterim,opts.onReady);
+  const r=await engineFree(long,opts.onInterim,opts.onReady,opts.lang||"de-DE");
   if(long){ // câu: chấm theo từng từ
     const tw=norm(target).split(" "),hw=norm(r.heard).split(" ").filter(Boolean);const {ok}=align(tw,hw);const n=ok.filter(Boolean).length;
     const pct=n===tw.length&&hw.length<=tw.length+1?100:Math.min(84,Math.round(100*n/tw.length));
@@ -1373,7 +1376,7 @@ if(!window.isSecureContext)$("err").textContent="Cần mở qua link https:// th
 <script src="course-ipa.js?v=1"></script>
 <script src="course.js?v=16"></script>
 <script src="tutor.js?v=26"></script>
-<script src="para.js?v=11"></script>
+<script src="para.js?v=12"></script>
 <script src="sync.js?v=t3"></script>
 </body>
 </html>
