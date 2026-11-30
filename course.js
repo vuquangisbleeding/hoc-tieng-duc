@@ -21,6 +21,7 @@ const MONTHS=[],WEEKS=[],SESS=[],BY={};
 const COURSE_SET={id:"course-m1",title:"Lộ trình A2",words:[]};
 const CUSTOM=new Map();
 const lqx=(s,i)=>{const g=(s.lg||[])[(s.lqg||[])[i]];return g&&g.d.length?{t:g.t,d:g.d}:{t:s.lt||"",d:s.l}};
+const igx=(s,i)=>{const g=(s.ig||[])[(s.iqg||[])[i]];return g&&g.d.length?{t:g.t,d:g.d}:{t:"Hội thoại mở đầu",d:s.i}};
 const rqx=(s,i)=>{const g=(s.rg||[])[(s.rqg||[])[i]];return g&&g.d.length?{t:g.t,d:g.d}:{t:s.rt||"",d:s.r}};
 (function parse(){
   let s=null,M=null;
@@ -29,7 +30,7 @@ const rqx=(s,i)=>{const g=(s.rg||[])[(s.rqg||[])[i]];return g&&g.d.length?{t:g.t
     if(line.startsWith("#M ")){const [n,t,sum]=sp(line.slice(3));M={n:+n,t,sum,ws:[]};MONTHS.push(M);continue}
     if(line.startsWith("#W ")){const [n,t,out]=sp(line.slice(3));const w={n:+n,t,out,ss:[],m:M?M.n:1};WEEKS.push(w);M&&M.ws.push(w);continue}
     if(line.startsWith("## ")){const m=line.slice(3).match(/^(\S+)\s+(.*)$/);
-      s={id:m[1],title:m[2],wk:+m[1].split(".")[0],kind:"lesson",nico:[],i:[],iq:[],words:[],g:[],gx:[],x:[],l:[],lq:[],lg:[],lqg:[],lds:[],r:[],rq:[],rg:[],rqg:[],t:[],ans:[],w:[]};
+      s={id:m[1],title:m[2],wk:+m[1].split(".")[0],kind:"lesson",nico:[],i:[],iq:[],words:[],g:[],gx:[],x:[],l:[],lq:[],lg:[],lqg:[],ig:[],iqg:[],lds:[],r:[],rq:[],rg:[],rqg:[],t:[],ans:[],w:[]};
       SESS.push(s);BY[s.id]=s;const W=WEEKS.find(w=>w.n===s.wk);W&&W.ss.push(s);s.m=W?W.m:1;continue}
     if(!s)continue;
     const k=line.slice(0,line.indexOf(":")),v=line.slice(line.indexOf(":")+1).trim();
@@ -45,10 +46,12 @@ const rqx=(s,i)=>{const g=(s.rg||[])[(s.rqg||[])[i]];return g&&g.d.length?{t:g.t
         if(!CUSTOM.has(key)){COURSE_SET.words.push(o);CUSTOM.set(key,{s:COURSE_SET,w:o})}break}
       case"g":s.g.push({p:v});break;
       case"gt":case"gtn":{const last=s.g[s.g.length-1];if(last&&last.rows)last.rows.push(sp(v));else s.g.push({rows:[sp(v)],noh:k==="gtn"});break}
-      case"i":case"t":s[k].push(sp(v));break;
+      case"t":s[k].push(sp(v));break;
+      case"ig":s.ig.push({t:v,d:[]});break;
+      case"i":s.i.push(sp(v));if(!s.ig.length)s.ig.push({t:"",d:[]});s.ig[s.ig.length-1].d.push(sp(v));break;
       case"l":s.l.push(sp(v));if(!s.lg.length)s.lg.push({t:s.lt||"",d:[]});s.lg[s.lg.length-1].d.push(sp(v));break;
       case"r":s.r.push(sp(v));if(!s.rg.length)s.rg.push({t:s.rt||"",d:[]});s.rg[s.rg.length-1].d.push(sp(v));break;
-      case"iq":s.iq.push(sp(v));break;
+      case"iq":s.iq.push(sp(v));s.iqg.push(Math.max(0,s.ig.length-1));break;
       case"lq":s.lq.push(sp(v));s.lqg.push(Math.max(0,s.lg.length-1));break;
       case"rq":{const [q,a]=sp(v);s.rq.push([q,a==="R"?"Richtig":"Falsch",a==="R"?"Falsch":"Richtig"]);s.rqg.push(Math.max(0,s.rg.length-1));break}
       case"gx":case"x":s[k].push(v);break;
@@ -186,7 +189,7 @@ function buildLesson(s,st){
       <p class="cgoal">🎯 <b>Hết buổi bạn nói được:</b> ${esc(s.goal)}</p>
       <ol class="cplan">${PARTS.map(p=>`<li>${p[1]} <span class="small">${p[2]}′</span></li>`).join("")}</ol>
       ${s.i.length?`<p class="small">Bắt đầu: nghe đoạn hội thoại ngắn rồi đoán ý — chưa cần hiểu hết.</p>`:""}</div>`,s.i.length?"Nghe hội thoại mở đầu →":"Bắt đầu →")];
-    s.iq.forEach((q,i)=>items.push({type:"listenq",x:{t:"Hội thoại mở đầu",d:s.i},q,first:i===0,title:"Mở đầu"}));return items}
+    s.iq.forEach((q,i)=>items.push({type:"listenq",x:igx(s,i),q,first:i===0,title:"Mở đầu"}));return items}
   if(st==="c_kt"){const r=dueReview(s,10);s._kt=r;if(!r.length)return[];
     return[intro(`<div class="tintro"><div class="big">🔁</div><p>Ôn <b>${r.length} câu</b>: từ đến hạn ôn (sau 1–3–7–14–30 ngày) và câu bạn làm sai ở các buổi trước.</p></div>`,"Bắt đầu ôn"),...r]}
   if(st==="tu"){if(!ws.length)return[];

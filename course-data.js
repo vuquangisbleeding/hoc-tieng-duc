@@ -12,6 +12,7 @@ window.COURSE_M1=`
 goal: Chào và tạm biệt đúng buổi trong ngày.
 nico: 1, 2, 3, 4, 5, 7, 6, 19, 9, 10, 11, 12, 61, 23, 62, 22, 64
 words: Hallo; Guten Morgen; Guten Tag; Guten Abend; Gute Nacht; Tschüss; Auf Wiedersehen; bis bald; ja; nein; danke; vielen Dank; bitte; bitte schön; Entschuldigung; Es tut mir leid.; kein Problem; Gern geschehen!; Wie geht's?; Wie geht es Ihnen?; gut; sehr gut; es geht; nicht so gut; Und dir?; Und Ihnen?; Herr; Frau; Wie heißt du?; heißen; Wie schreibt man das?; buchstabieren; null; eins; zwei; drei; vier; fünf; sechs; sieben; acht; neun; zehn; elf; zwölf; kommen; aus; woher; wie; Vietnam; Deutschland; Österreich; Schweiz; Land; wohnen; sprechen; Stadt; Deutsch; Englisch; Vietnamesisch; ein bisschen; auch; wo; wer; was; oder; nicht; er; sie; das ist; Freund; Freundin; Lehrer; Lehrerin; Student; Studentin; nett; Freut mich.; dreizehn; sechzehn; siebzehn; zwanzig; einundzwanzig; dreißig; hundert; plus; minus; wie viel; alt; jung; Jahr; Wie alt bist du?; sein; wir; ihr; sie (họ); Telefonnummer; Handynummer; E-Mail-Adresse; Punkt; Handy; haben; E-Mail; Adresse; Straße; Hausnummer; Postleitzahl; Wohnort; Vorname; Nachname; Formular; ausfüllen; tausend; Familie; Mutter; Vater; Eltern; Bruder; Schwester; Geschwister; Sohn; Tochter; Kind; verheiratet; ledig; Großmutter; Großvater; Oma; Opa; Onkel; Tante; Baby; Foto; kein; keine; allein; zusammen; Haustier; Hund; Katze; mein; dein; sein (của anh ấy); ihr (của cô ấy); unser; Ihr (của ông/bà); Brüder; Schwestern; Kinder; Großeltern
+ig: Chào hỏi & nguyên âm
 i: Lena | Guten Morgen, Felix! | Chào buổi sáng, Felix!
 i: Felix | Hallo, Lena! Guten Morgen! | Chào Lena! Chào buổi sáng!
 i: Lena | Tschüss, bis bald! | Tạm biệt, hẹn sớm gặp lại!
@@ -67,6 +68,7 @@ t: Felix | Hallo, Lena! Guten Morgen! | Chào Lena! Chào buổi sáng!
 t: Lena | Tschüss, bis bald! | Tạm biệt, hẹn sớm gặp lại!
 t: Felix | Tschüss, Lena! | Tạm biệt Lena!
 w: 8 giờ sáng bạn gặp cô giáo Frau Schmidt. Viết câu chào. | Guten Morgen, Frau Schmidt! | Guten Morgen
+ig: ä ö ü ß, cảm ơn, xin lỗi
 i: Lena | Hier, bitte schön! | Đây, xin mời!
 i: Felix | Danke schön! | Cảm ơn nhiều!
 i: Lena | Bitte schön! | Không có gì!
@@ -126,6 +128,7 @@ t: Lena | Bitte schön! | Không có gì!
 t: Felix | Oh, Entschuldigung! | Ôi, xin lỗi!
 t: Lena | Kein Problem! | Không sao!
 w: Bạn làm đổ cà phê của bạn mình. Viết lời xin lỗi và câu bạn ấy đáp lại. | Entschuldigung! – Kein Problem! | Entschuldigung/tut mir leid, kein Problem
+ig: du hay Sie
 i: Frau Schmidt | Guten Tag, Herr Neumann! Wie geht es Ihnen? | Chào anh Neumann! Anh có khoẻ không?
 i: Felix | Danke, sehr gut. Und Ihnen? | Cảm ơn, rất khoẻ. Còn cô?
 i: Frau Schmidt | Auch gut, danke. | Cũng khoẻ, cảm ơn.
@@ -185,6 +188,7 @@ t: Frau Schmidt | Auf Wiedersehen, Herr Neumann! | Tạm biệt anh Neumann!
 t: Felix | Auf Wiedersehen! | Tạm biệt!
 ans: Wie geht es Ihnen? | Danke, gut. Und Ihnen? | gut, Ihnen | Trả lời lịch sự rồi hỏi lại.
 w: Viết 2 câu hỏi thăm: một câu cho bạn thân Tom, một câu cho cô giáo Frau Schmidt. | Hallo Tom, wie geht's? Guten Tag, Frau Schmidt, wie geht es Ihnen? | geht's/dir, Ihnen
+ig: Đánh vần & số 0–12
 i: Frau Schmidt | Wie heißen Sie? | Anh tên gì?
 i: Felix | Ich heiße Felix. | Tôi tên là Felix.
 i: Frau Schmidt | Wie schreibt man das? | Viết thế nào?
@@ -245,6 +249,7 @@ t: Lena | Ich heiße Lena. | Mình tên Lena.
 t: Felix | Eins, zwei, drei, vier, fünf, sechs! | Một, hai, ba, bốn, năm, sáu!
 t: Lena | Sieben, acht, neun, zehn, elf, zwölf! | Bảy, tám, chín, mười, mười một, mười hai!
 w: Viết tên bạn rồi đánh vần bằng chữ cái (vd: F – E – L – I – X). | Ich heiße Felix. F – E – L – I – X. | heiße
+ig: Tên & quê quán
 i: Lena | Hallo! Ich heiße Lena. Wie heißt du? | Chào! Mình tên Lena. Bạn tên gì?
 i: Felix | Ich heiße Felix. | Mình tên Felix.
 i: Lena | Woher kommst du, Felix? | Felix đến từ đâu?
@@ -304,6 +309,7 @@ t: Felix | Ich komme aus Vietnam. Und du? | Mình đến từ Việt Nam. Còn b
 t: Lena | Ich komme aus Deutschland. | Mình đến từ Đức.
 ans: Woher kommst du? | Ich komme aus Vietnam. | komme, aus
 w: Viết 2 câu: tên của bạn và bạn đến từ đâu. | Ich heiße Felix. Ich komme aus Vietnam. | heiße, komme, aus
+ig: Nơi ở & ngôn ngữ
 i: Tom | Wo wohnst du, Felix? | Felix sống ở đâu?
 i: Felix | Ich wohne in Berlin. | Mình sống ở Berlin.
 i: Tom | Sprichst du Deutsch? | Bạn có nói tiếng Đức không?
@@ -362,6 +368,7 @@ t: Tom | Ich wohne auch in Berlin. Sprichst du Deutsch? | Mình cũng sống ở
 t: Felix | Ja, ein bisschen. Ich spreche Vietnamesisch und Englisch. | Có, một chút. Mình nói tiếng Việt và tiếng Anh.
 ans: Wo wohnen Sie? | Ich wohne in Berlin. | wohne, in
 w: Viết 3 câu: bạn sống ở đâu, nói những thứ tiếng nào. | Ich wohne in Berlin. Ich spreche Vietnamesisch und Englisch. Ich spreche ein bisschen Deutsch. | wohne, in, spreche
+ig: Câu hỏi W & Có/Không
 i: Anna | Wer ist das? | Đó là ai?
 i: Lena | Das ist Felix. | Đó là Felix.
 i: Anna | Kommt er aus China? | Anh ấy đến từ Trung Quốc à?
@@ -427,6 +434,7 @@ t: Felix | Wohnst du in Wien? | Bạn sống ở Wien à?
 t: Anna | Nein, ich wohne in Berlin. | Không, mình sống ở Berlin.
 ans: Wohnst du in Berlin? | Ja, ich wohne in Berlin. / Nein, ich wohne in … | ja/nein, wohne
 w: Viết 3 câu hỏi để làm quen một người bạn (ít nhất 1 câu Có/Không). | Wie heißt du? Woher kommst du? Wohnst du in Berlin? | wie, woher
+ig: Giới thiệu người khác
 i: Felix | Lena, das ist Anna. Sie kommt aus Österreich. | Lena, đây là Anna. Cô ấy đến từ Áo.
 i: Lena | Hallo Anna! Freut mich. | Chào Anna! Rất vui được gặp.
 i: Anna | Hallo! Freut mich auch. | Chào! Mình cũng rất vui.
@@ -486,6 +494,7 @@ t: Felix | Anna kommt aus Österreich. Sie wohnt in Berlin. | Anna đến từ �
 t: Lena | Spricht sie Englisch? | Cô ấy nói tiếng Anh không?
 t: Felix | Ja. Sie ist Lehrerin. Sie ist sehr nett. | Có. Cô ấy là giáo viên. Cô ấy rất dễ mến.
 w: Viết 3 câu giới thiệu một người bạn: tên, quê, nghề. | Das ist Tom. Er kommt aus der Schweiz. Er ist Student. | das ist, kommt/wohnt, ist
+ig: Số 13–100
 i: Lena | Wie viel ist dreizehn plus zwanzig? | Mười ba cộng hai mươi là bao nhiêu?
 i: Felix | Dreizehn plus zwanzig ist dreiunddreißig. | Mười ba cộng hai mươi là ba mươi ba.
 i: Lena | Richtig! Und hundert minus eins? | Đúng! Còn một trăm trừ một?
@@ -552,6 +561,7 @@ t: Felix | Zwölf plus acht ist zwanzig. | Mười hai cộng tám là hai mươ
 t: Lena | Und fünfzig minus sieben? | Còn năm mươi trừ bảy?
 t: Felix | Fünfzig minus sieben ist dreiundvierzig. | Năm mươi trừ bảy là bốn mươi ba.
 w: Viết bằng chữ: 17, 36, 99. | siebzehn, sechsunddreißig, neunundneunzig | siebzehn, sechsunddreißig, neunundneunzig
+ig: Tuổi & động từ sein
 i: Tom | Wie alt bist du, Felix? | Felix bao nhiêu tuổi?
 i: Felix | Ich bin fünfundzwanzig Jahre alt. Und du? | Mình 25 tuổi. Còn bạn?
 i: Tom | Ich bin dreißig. Meine Schwester ist neunzehn. | Mình 30. Em gái mình 19.
@@ -609,6 +619,7 @@ t: Tom | Ich bin dreißig. Wie alt ist Lena? | Mình 30. Lena bao nhiêu tuổi?
 t: Felix | Sie ist neunzehn. Sie ist sehr jung. | Cô ấy 19. Cô ấy rất trẻ.
 ans: Wie alt sind Sie? | Ich bin fünfundzwanzig Jahre alt. | bin
 w: Viết 3 câu về tuổi của bạn và hai người khác. | Ich bin fünfundzwanzig. Lena ist neunzehn. Tom und Anna sind dreißig. | bin, ist, sind
+ig: Điện thoại, email & haben
 i: Lena | Hast du ein Handy? | Bạn có điện thoại di động không?
 i: Felix | Ja. Meine Handynummer ist null eins sieben sechs, drei vier fünf, zwo acht. | Có. Số di động của mình là 0176 345 28.
 i: Lena | Und hast du eine E-Mail-Adresse? | Bạn có địa chỉ email không?
@@ -669,6 +680,7 @@ t: Lena | Wie ist deine Handynummer? | Số di động của bạn là gì?
 t: Felix | Null eins sieben sechs, drei vier fünf, zwo acht. | 0176 345 28.
 t: Lena | Danke! | Cảm ơn!
 w: Viết số điện thoại và email của bạn bằng chữ (vd: null eins sieben sechs …). | Meine Telefonnummer ist null eins sieben sechs, drei vier fünf, zwo acht. Meine E-Mail-Adresse ist felix punkt neumann at web punkt de. | Telefonnummer/Handynummer, E-Mail
+ig: Địa chỉ & tờ khai
 i: Herr Weber | Wie ist Ihre Adresse? | Địa chỉ của anh là gì?
 i: Felix | Ich wohne in der Bergstraße zwölf. | Tôi sống ở số 12 phố Bergstraße.
 i: Herr Weber | Und die Postleitzahl? | Còn mã bưu chính?
@@ -737,6 +749,7 @@ t: Felix | Ich wohne in der Bergstraße zwölf, in Berlin. | Tôi sống ở s�
 t: Herr Weber | Und Ihre Telefonnummer? | Còn số điện thoại?
 t: Felix | Null eins sieben sechs, drei vier fünf, zwo acht. | 0176 345 28.
 w: Điền tờ khai của bạn: Vorname, Nachname, Adresse (mỗi ô một dòng). | Vorname: Felix. Nachname: Neumann. Adresse: Bergstraße 12, 10115 Berlin. | Vorname, Nachname, Adresse/Straße
+ig: Thành viên gia đình
 i: Lena | Hast du Geschwister, Felix? | Felix có anh chị em không?
 i: Felix | Ja, ich habe einen Bruder und eine Schwester. | Có, mình có một anh trai và một em gái.
 i: Lena | Bist du verheiratet? | Bạn đã kết hôn chưa?
@@ -791,6 +804,7 @@ t: Felix | Nein, ich bin ledig. Und du? | Chưa, mình độc thân. Còn bạn?
 t: Lena | Ich bin verheiratet. Ich habe ein Kind. | Mình đã kết hôn. Mình có một con.
 ans: Haben Sie Geschwister? | Ja, ich habe einen Bruder und eine Schwester. | habe
 w: Viết 3 câu về gia đình bạn. | Ich habe einen Bruder. Meine Eltern wohnen in Hanoi. Ich bin ledig. | habe
+ig: der, die, das – ein, eine
 i: Felix | Das ist ein Foto von meiner Familie. | Đây là một tấm ảnh gia đình mình.
 i: Lena | Wer ist der Mann? | Người đàn ông là ai?
 i: Felix | Das ist der Opa. Und die Frau ist die Oma. | Đó là ông. Còn người phụ nữ là bà.
@@ -851,6 +865,7 @@ t: Felix | Das ist der Opa. Er ist achtzig. | Đó là ông. Ông 80 tuổi.
 t: Lena | Und die Frau? | Còn người phụ nữ?
 t: Felix | Das ist die Oma. | Đó là bà.
 w: Viết 3 câu tả một tấm ảnh gia đình (dùng ein/eine và der/die/das). | Das ist ein Foto. Das ist der Opa und das ist die Oma. Das Baby heißt Emma. | das ist, ein
+ig: kein và nicht
 i: Tom | Hast du Kinder, Felix? | Felix có con chưa?
 i: Felix | Nein, ich habe keine Kinder. Ich bin nicht verheiratet. | Chưa, mình không có con. Mình chưa kết hôn.
 i: Tom | Hast du ein Haustier? | Bạn có nuôi thú cưng không?
@@ -913,6 +928,7 @@ t: Felix | Nein, ich bin nicht verheiratet. | Chưa, mình chưa kết hôn.
 t: Tom | Wohnst du allein? | Bạn sống một mình à?
 t: Felix | Nein, ich wohne nicht allein. Ich habe eine Katze. | Không, mình không sống một mình. Mình có một con mèo.
 w: Viết 3 câu phủ định về bạn (dùng kein/keine và nicht). | Ich habe keine Kinder. Ich bin nicht verheiratet. Ich habe kein Haustier. | kein/keine, nicht
+ig: Sở hữu & số nhiều
 i: Lena | Wie heißt deine Schwester? | Em gái bạn tên gì?
 i: Felix | Meine Schwester heißt Lan. Sie ist verheiratet. | Em gái mình tên Lan. Em ấy đã kết hôn.
 i: Lena | Und ihr Mann? | Còn chồng em ấy?
