@@ -107,6 +107,7 @@ x: fill: Tsch___ss! | ü | (tạm biệt)
 x: fill: Das M___dchen | ä | (cô bé)
 x: fill: hei___en | ß | (tên là)
 x: fill: Bitte sch___n! | ö | (không có gì)
+lt: Nhầm người
 l: Anna | Entschuldigung, sind Sie Herr Weber? | Xin lỗi, ông có phải ông Weber không?
 l: Mann | Nein, es tut mir leid. | Không, tôi rất tiếc.
 l: Anna | Oh, Entschuldigung! | Ôi, xin lỗi!
@@ -114,6 +115,8 @@ l: Mann | Kein Problem! | Không sao!
 lq: Người đàn ông có phải ông Weber không? | không | có | không rõ
 lq: Anna nói gì khi nhầm người? | Entschuldigung | Danke | Tschüss
 lq: Người đàn ông đáp lại thế nào? | Kein Problem | Bitte schön | Gute Nacht
+ld: Es tut mir leid.
+rt: Tin nhắn
 r: SMS | Danke für den Kaffee, Lena! Bis bald, Felix | Cảm ơn vì cốc cà phê nhé Lena! Hẹn sớm gặp, Felix
 rq: Felix cảm ơn Lena vì cà phê. | R
 rq: Lena viết tin nhắn này. | F
@@ -161,6 +164,7 @@ x: tr: Chào Lena! Khoẻ không? | Hallo Lena, wie geht's? / Hallo Lena! Wie ge
 x: tr: Cảm ơn, khoẻ. Còn ông? | Danke, gut. Und Ihnen?
 x: tr: Tạm được. | Es geht.
 x: tr: Chào ông Weber! | Guten Tag, Herr Weber! / Hallo, Herr Weber!
+lt: Hai người bạn
 l: Tom | Hallo Lena! Wie geht's? | Chào Lena! Khoẻ không?
 l: Lena | Hallo Tom! Es geht. Und dir? | Chào Tom! Tạm được. Còn cậu?
 l: Tom | Nicht so gut. Ich bin müde. | Không khoẻ lắm. Mình mệt.
@@ -168,6 +172,8 @@ l: Lena | Oh, schade! Bis morgen, Tom! | Ôi, tiếc quá! Mai gặp nhé, Tom!
 lq: Lena khoẻ không? | tạm được | rất khoẻ | không khoẻ
 lq: Tom thế nào? | không khoẻ lắm, mệt | rất khoẻ | tạm được
 lq: Họ nói chuyện kiểu gì? | thân mật (du) | lịch sự (Sie) | không rõ
+ld: Es geht. Und dir?
+rt: Email
 r: E-Mail | Liebe Lena, wie geht es dir? Mir geht es gut. Viele Grüße, Anna | Lena thân mến, bạn khoẻ không? Mình khoẻ. Thân chào, Anna
 rq: Anna viết thư lịch sự với Sie. | F
 rq: Anna khoẻ. | R
@@ -216,6 +222,7 @@ x: nw: 0-12
 x: nw: 0-12
 x: nw: 0-12
 x: nw: 0-12
+lt: Ở quầy lễ tân
 l: Herr Weber | Wie ist Ihr Name, bitte? | Xin cho biết tên chị?
 l: Anna | Anna Wolf. | Anna Wolf.
 l: Herr Weber | Wie schreibt man das? | Viết thế nào ạ?
@@ -225,6 +232,8 @@ l: Anna | Null – eins – sieben – drei – neun. | Không – một – b�
 lq: Họ của Anna là gì? | Wolf | Wulf | Volf
 lq: Số điện thoại bắt đầu bằng? | 017 | 071 | 019
 lq: Số cuối cùng là? | 9 | 5 | 3
+ld: Wie schreibt man das?
+rt: Tờ khai
 r: | Vorname: Hoa | Tên: Hoa
 r: | Familienname: Tran | Họ: Trần
 r: | Telefon: 0176 8312 | Điện thoại: 0176 8312
@@ -275,6 +284,7 @@ x: ord: Ich komme aus Vietnam. | Tôi đến từ Việt Nam.
 x: ord: Woher kommst du? | Bạn đến từ đâu?
 x: ord: Wie heißen Sie? | Ông/bà tên gì?
 x: ord: Ich komme aus der Schweiz. | Tôi đến từ Thụy Sĩ.
+lt: Ngày đầu ở lớp
 l: Frau Schmidt | Guten Tag! Wie heißen Sie? | Chào chị! Chị tên gì?
 l: Anna | Ich heiße Anna Berger. | Tôi tên Anna Berger.
 l: Frau Schmidt | Woher kommen Sie, Frau Berger? | Chị Berger đến từ đâu?
@@ -282,6 +292,8 @@ l: Anna | Ich komme aus Österreich, aus Wien. | Tôi đến từ Áo, từ Wien
 lq: Anna đến từ nước nào? | Áo | Đức | Thụy Sĩ
 lq: Họ của Anna là gì? | Berger | Weber | Schmidt
 lq: Hai người nói chuyện kiểu gì? | lịch sự (Sie) | thân mật (du) | không rõ
+ld: Woher kommen Sie?
+rt: Hồ sơ trên nhóm lớp
 r: | Hallo! Ich heiße Tom. Ich komme aus der Schweiz. Und woher kommst du? | Chào! Mình tên Tom. Mình đến từ Thụy Sĩ. Còn bạn đến từ đâu?
 rq: Tom đến từ Thụy Sĩ. | R
 rq: Tom đến từ Đức. | F
@@ -330,6 +342,7 @@ x: lmc: Ich wohne in Hamburg. | Hamburg | Berlin | Bremen
 x: lmc: Ich wohne in München. | München | Münster | Mannheim
 x: lmc: Anna wohnt in Wien. | Wien | Bern | Köln
 x: lmc: Tom kommt aus Zürich. | Zürich | Berlin | Hanoi
+lt: Hai bạn mới quen
 l: Lena | Hallo Anna! Wo wohnst du? | Chào Anna! Bạn sống ở đâu?
 l: Anna | Ich wohne in Wien. Und du? | Mình sống ở Wien. Còn bạn?
 l: Lena | In Hamburg. Sprichst du Englisch? | Ở Hamburg. Bạn nói tiếng Anh không?
@@ -337,6 +350,8 @@ l: Anna | Ja, ich spreche gut Englisch und auch ein bisschen Spanisch. | Có, m�
 lq: Anna sống ở đâu? | Wien | Hamburg | Berlin
 lq: Lena sống ở đâu? | Hamburg | Wien | München
 lq: Anna nói tiếng Anh thế nào? | giỏi | một chút | không biết
+ld: Ich wohne in Hamburg.
+rt: Giới thiệu của Mai
 r: | Ich heiße Mai. Ich komme aus Vietnam, aus Hanoi. Jetzt wohne ich in München. Ich spreche Vietnamesisch, Englisch und ein bisschen Deutsch. | Tôi tên Mai. Tôi đến từ Việt Nam, từ Hà Nội. Bây giờ tôi sống ở München. Tôi nói tiếng Việt, tiếng Anh và một chút tiếng Đức.
 rq: Mai sống ở Hà Nội. | F
 rq: Mai nói một chút tiếng Đức. | R
@@ -387,6 +402,7 @@ x: lmc: Kommst du aus Deutschland? – Nein, aus Vietnam. | Nein | Ja
 x: lmc: Wohnen Sie in Berlin? – Ja, in Berlin. | Ja | Nein
 x: lmc: Sprichst du Englisch? – Nein, nicht so gut. | Nein | Ja
 x: lmc: Ist das Tom? – Ja, das ist Tom. | Ja | Nein
+lt: Ở sân bay
 l: Herr Weber | Sind Sie Frau Berger? | Chị là chị Berger phải không?
 l: Anna | Ja. Und wer sind Sie? | Vâng. Còn ông là ai?
 l: Herr Weber | Weber, Klaus Weber. Wohnen Sie in Wien? | Weber, Klaus Weber. Chị sống ở Wien à?
@@ -394,6 +410,8 @@ l: Anna | Nein, ich wohne in Salzburg. | Không, tôi sống ở Salzburg.
 lq: Người phụ nữ có phải là chị Berger không? | đúng | không | không rõ
 lq: Anna sống ở Wien phải không? | không, ở Salzburg | đúng | không rõ
 lq: Tên riêng của ông Weber là gì? | Klaus | Tom | Lukas
+ld: Wohnen Sie in Wien?
+rt: Thẻ thông tin
 r: | Wer? – Lena. | Ai? – Lena.
 r: | Woher? – Aus Deutschland. | Từ đâu? – Từ Đức.
 r: | Wo? – In Hamburg. | Ở đâu? – Ở Hamburg.
@@ -448,6 +466,7 @@ x: fill: Hồ sơ: Mai · Vietnam · Lehrerin · Köln → Sie ___ in Köln. | w
 x: tr: Đây là Lena. Cô ấy đến từ Đức. | Das ist Lena. Sie kommt aus Deutschland.
 x: tr: Anh ấy là sinh viên. | Er ist Student.
 x: tr: Rất vui được gặp. | Freut mich.
+lt: Bạn của Tom
 l: Lena | Wer ist das? | Đó là ai?
 l: Tom | Das ist mein Freund Lukas. Er ist Student. | Đó là bạn mình, Lukas. Cậu ấy là sinh viên.
 l: Lena | Woher kommt er? | Cậu ấy đến từ đâu?
@@ -455,6 +474,8 @@ l: Tom | Er kommt aus Deutschland, aber er wohnt in Wien. | Cậu ấy đến t�
 lq: Lukas là ai? | bạn của Tom | thầy giáo | anh trai Lena
 lq: Lukas làm gì? | sinh viên | giáo viên | bác sĩ
 lq: Lukas sống ở đâu? | Wien | Đức | Berlin
+ld: Er ist Student.
+rt: Cô giáo của chúng tôi
 r: | Das ist Frau Schmidt. Sie kommt aus Hamburg. Sie wohnt in Berlin. Sie ist Lehrerin. Sie spricht Deutsch, Englisch und Französisch. Sie ist sehr nett. | Đây là cô Schmidt. Cô đến từ Hamburg. Cô sống ở Berlin. Cô là giáo viên. Cô nói tiếng Đức, tiếng Anh và tiếng Pháp. Cô rất dễ mến.
 rq: Cô Schmidt sống ở Hamburg. | F
 rq: Cô Schmidt là giáo viên. | R
@@ -509,6 +530,7 @@ x: calc: 12+8
 x: calc: 13+20
 x: calc: 50-7
 x: calc: 100-1
+lt: Chơi lô tô
 l: Frau Schmidt | Wir spielen Bingo! Die Zahlen sind: siebzehn, zweiundvierzig, achtundsechzig. | Chúng ta chơi lô tô! Các số là: mười bảy, bốn mươi hai, sáu mươi tám.
 l: Felix | Siebzehn, zweiundvierzig … und? | Mười bảy, bốn mươi hai… và?
 l: Frau Schmidt | Achtundsechzig. Und jetzt: neunzig! | Sáu mươi tám. Và bây giờ: chín mươi!
@@ -516,6 +538,8 @@ l: Felix | Bingo! | Lô tô!
 lq: Số đầu tiên là? | 17 | 70 | 7
 lq: Số thứ hai là? | 42 | 24 | 52
 lq: Số cuối cùng là? | 90 | 19 | 80
+ld: Die Zahlen sind siebzehn und neunzig.
+rt: Thông báo khoá học
 r: | Deutschkurs A1 | Khoá tiếng Đức A1
 r: | Raum: 23 | Phòng: 23
 r: | Personen: 16 | Số người: 16
@@ -565,6 +589,7 @@ x: ty: Hỏi tuổi | bạn thân Tom (du) | Wie alt bist du?
 x: ty: Hỏi tuổi | ông Weber (Sie) | Wie alt sind Sie?
 x: ty: Hỏi tuổi | hai bạn nhỏ (ihr) | Wie alt seid ihr?
 x: tr: Tôi 25 tuổi. | Ich bin 25. / Ich bin fünfundzwanzig. / Ich bin 25 Jahre alt. / Ich bin fünfundzwanzig Jahre alt.
+lt: Ở lớp học
 l: Frau Schmidt | Wie alt sind Sie, Frau Berger? | Chị Berger bao nhiêu tuổi?
 l: Anna | Ich bin achtunddreißig. | Tôi 38 tuổi.
 l: Frau Schmidt | Und Ihre Kinder? | Còn các con chị?
@@ -572,6 +597,8 @@ l: Anna | Sie sind elf und vierzehn. | Chúng 11 và 14 tuổi.
 lq: Anna bao nhiêu tuổi? | 38 | 83 | 28
 lq: Các con của Anna bao nhiêu tuổi? | 11 và 14 | 12 và 14 | 11 và 40
 lq: "Sie sind elf" — "sie" ở đây là ai? | các con (họ) | cô ấy | bà (lịch sự)
+ld: Wie alt sind Sie?
+rt: Nhóm học
 r: | Wir sind eine Lerngruppe. Felix ist fünfundzwanzig, Lena ist neunzehn und Tom ist dreißig. Wir sind Studenten. Und ihr? Wie alt seid ihr? | Chúng tôi là một nhóm học. Felix 25, Lena 19 và Tom 30. Chúng tôi là sinh viên. Còn các bạn? Các bạn bao nhiêu tuổi?
 rq: Lena nhiều tuổi nhất. | F
 rq: Felix 25 tuổi. | R
@@ -619,6 +646,7 @@ x: mc: Danh thiếp: <b>Klaus Weber · Handy: 0171 502398 · k.weber@web.de</b> 
 x: mc: Danh thiếp: <b>Klaus Weber · Handy: 0171 502398 · k.weber@web.de</b> — Số Handy bắt đầu bằng? | 0171 | 0711 | 0117
 x: mc: Danh thiếp: <b>Klaus Weber · Handy: 0171 502398 · k.weber@web.de</b> — Đọc email thế nào? | k Punkt weber at web Punkt de | k weber Punkt web at de | k at weber Punkt web de
 x: mc: "@" trong email đọc là: | at | Punkt | Bindestrich
+lt: Ở văn phòng
 l: Herr Weber | Wie ist Ihre Telefonnummer, Frau Berger? | Số điện thoại của chị là gì, chị Berger?
 l: Anna | Null drei null, vier sechs, zwo neun, eins acht. | 030 46 29 18.
 l: Herr Weber | Und Ihre E-Mail-Adresse? | Còn địa chỉ email?
@@ -626,6 +654,8 @@ l: Anna | anna punkt berger at gmx punkt de. | anna.berger@gmx.de
 lq: Số điện thoại bắt đầu bằng? | 030 | 033 | 003
 lq: Số điện thoại kết thúc bằng? | 18 | 81 | 80
 lq: Email của Anna là? | anna.berger@gmx.de | anna.berger@gmx.com | berger.anna@gmx.de
+ld: Wie ist Ihre Telefonnummer?
+rt: Danh thiếp
 r: | Dr. Klaus Weber | Tiến sĩ Klaus Weber
 r: | Telefon: 089 / 41 27 66 | Điện thoại: 089 / 41 27 66
 r: | Handy: 0171 / 50 23 98 | Di động: 0171 / 50 23 98
@@ -680,6 +710,7 @@ x: say: Ich wohne in der Bergstraße zwölf. | Tôi sống ở số 12 phố Ber
 x: say: Die Postleitzahl ist eins null eins eins fünf. | Mã bưu chính là 10115.
 x: say: Gartenstraße acht, Hamburg. | Số 8 phố Gartenstraße, Hamburg.
 x: nw: 100-999
+lt: Đăng ký ở văn phòng
 l: Sekretärin | Ihr Familienname, bitte? | Xin cho biết họ của chị?
 l: Anna | Berger. B – E – R – G – E – R. | Berger. B – E – R – G – E – R.
 l: Sekretärin | Und Ihr Vorname? | Còn tên?
@@ -689,6 +720,8 @@ l: Anna | Lindenstraße siebenundvierzig, acht null drei drei eins München. | S
 lq: Họ của người phụ nữ là gì? | Berger | Weber | Bergner
 lq: Chị ấy sống ở số nhà mấy? | 47 | 74 | 17
 lq: Chị ấy sống ở thành phố nào? | München | Berlin | Hamburg
+ld: Wie ist Ihre Adresse?
+rt: Tờ khai đăng ký
 r: | Familienname: Tran | Họ: Trần
 r: | Vorname: Hoa | Tên: Hoa
 r: | Straße, Hausnummer: Gartenstraße 8 | Phố, số nhà: Gartenstraße 8
@@ -737,6 +770,7 @@ x: fill: Der Vater und die Mutter sind die ___. | Eltern
 x: fill: Der Sohn und die Tochter sind die ___. | Kinder
 x: fill: Mein Bruder und meine Schwester sind meine ___. | Geschwister
 x: fill: Ich habe einen Mann. Ich bin ___. | verheiratet
+lt: Ảnh gia đình của Anna
 l: Anna | Das ist meine Familie. Das ist mein Mann Lukas. | Đây là gia đình tôi. Đây là chồng tôi, Lukas.
 l: Tom | Und die Kinder? | Còn các con?
 l: Anna | Das ist mein Sohn Max, er ist elf. Und das ist meine Tochter Mia, sie ist vierzehn. | Đây là con trai tôi Max, 11 tuổi. Còn đây là con gái tôi Mia, 14 tuổi.
@@ -744,6 +778,8 @@ l: Tom | Schön! | Đẹp quá!
 lq: Chồng Anna tên gì? | Lukas | Max | Tom
 lq: Con trai Anna bao nhiêu tuổi? | 11 | 14 | 4
 lq: Anna có mấy con? | 2 | 1 | 3
+ld: Das ist meine Familie.
+rt: Gia đình của Hoa
 r: | Ich heiße Hoa. Ich bin verheiratet. Mein Mann heißt Nam. Wir haben zwei Kinder: einen Sohn und eine Tochter. Meine Eltern wohnen in Hanoi. | Tôi tên Hoa. Tôi đã kết hôn. Chồng tôi tên Nam. Chúng tôi có hai con: một trai một gái. Bố mẹ tôi sống ở Hà Nội.
 rq: Hoa độc thân. | F
 rq: Hoa có một con trai và một con gái. | R
@@ -794,6 +830,7 @@ x: lmc: die Tante | die | der | das
 x: lmc: der Opa | der | die | das
 x: lmc: das Mädchen | das | die | der
 x: lmc: das Baby | das | der | die
+lt: Ảnh của Anna
 l: Tom | Ist das ein Foto von deiner Familie? | Đây là ảnh gia đình cậu à?
 l: Anna | Ja. Das ist der Onkel, und das ist die Tante. | Ừ. Đây là chú, còn đây là cô.
 l: Tom | Und das Mädchen? | Còn cô bé?
@@ -801,6 +838,8 @@ l: Anna | Das ist meine Tochter Mia. | Đó là con gái mình, Mia.
 lq: Đó là ảnh gì? | ảnh gia đình Anna | ảnh lớp học | ảnh thành phố
 lq: Cô bé là ai? | con gái Anna | cô của Anna | em gái Tom
 lq: Mạo từ của "Mädchen" là? | das | die | der
+ld: Das ist der Onkel.
+rt: Một tấm ảnh
 r: | Das ist ein Foto. Auf dem Foto sind der Opa, die Oma und ein Baby. Das Baby heißt Emma. Der Opa ist achtzig, die Oma ist sechsundsiebzig. | Đây là một tấm ảnh. Trong ảnh có ông, bà và một em bé. Em bé tên Emma. Ông 80 tuổi, bà 76 tuổi.
 rq: Em bé tên là Emma. | R
 rq: Ông 76 tuổi. | F
@@ -853,6 +892,7 @@ x: mc: Câu nào đúng? | Ich habe keine Kinder. | Ich habe nicht Kinder. | Ich
 x: mc: Câu nào đúng? | Er ist nicht verheiratet. | Er ist kein verheiratet. | Er ist keine verheiratet.
 x: mc: Câu nào đúng? | Das ist keine Katze. | Das ist kein Katze. | Das ist nicht Katze.
 x: mc: Câu nào đúng? | Wir wohnen nicht zusammen. | Wir wohnen kein zusammen. | Wir nicht wohnen zusammen.
+lt: Sống cùng ai?
 l: Lena | Wohnst du allein, Tom? | Tom sống một mình à?
 l: Tom | Nein, ich wohne nicht allein. Ich wohne zusammen mit Lukas. | Không, mình không sống một mình. Mình sống cùng Lukas.
 l: Lena | Habt ihr ein Haustier? | Các cậu có nuôi thú cưng không?
@@ -860,6 +900,8 @@ l: Tom | Nein, wir haben kein Haustier. Lukas mag keine Katzen. | Không, bọn 
 lq: Tom sống một mình phải không? | không, sống với Lukas | đúng | sống với Lena
 lq: Họ có nuôi thú cưng không? | không | có mèo | có chó
 lq: Lukas không thích gì? | mèo | chó | trẻ con
+ld: Ich wohne nicht allein.
+rt: Tin rao
 r: Anzeige | Familie sucht Babysitter. Wir haben zwei Kinder und einen Hund. Wir haben keine Katze. Telefon: 030 41 22 87 | Gia đình tìm người trông trẻ. Chúng tôi có hai con và một con chó. Chúng tôi không nuôi mèo. Điện thoại: 030 41 22 87
 rq: Gia đình có ba con. | F
 rq: Họ có một con chó. | R
@@ -920,6 +962,7 @@ x: mc: Cây gia đình: <b>Hung + Mai → Felix, Nam, Lan · Lan + Tuan → Bao,
 x: mc: Cây gia đình: <b>Hung + Mai → Felix, Nam, Lan · Lan + Tuan → Bao, Vy</b>. Hung và Mai là gì của Felix? | bố mẹ | ông bà | anh chị
 x: mc: Cây gia đình: <b>Hung + Mai → Felix, Nam, Lan · Lan + Tuan → Bao, Vy</b>. Felix có mấy anh chị em? | 2 | 3 | 1
 x: mc: Cây gia đình: <b>Hung + Mai → Felix, Nam, Lan · Lan + Tuan → Bao, Vy</b>. Tuan là "___ Mann" của Lan. | ihr | sein | mein
+lt: Gia đình Anna
 l: Tom | Ist das deine Familie, Anna? | Đây là gia đình cậu à, Anna?
 l: Anna | Ja. Das sind meine Eltern und meine Brüder. | Ừ. Đây là bố mẹ mình và các anh trai mình.
 l: Tom | Wie viele Brüder hast du? | Cậu có mấy anh trai?
@@ -927,6 +970,8 @@ l: Anna | Drei! Und meine Großeltern wohnen auch bei uns. | Ba! Và ông bà m�
 lq: Anna có mấy anh trai? | 3 | 2 | 1
 lq: Ai sống cùng nhà với Anna? | ông bà | cô chú | bạn bè
 lq: "meine Brüder" nghĩa là? | các anh trai của tôi | anh trai của bạn | anh trai của cô ấy
+ld: Das sind meine Eltern.
+rt: Gia đình của Felix
 r: | Mein Name ist Felix. Meine Eltern heißen Hung und Mai. Mein Bruder heißt Nam, er ist Student. Meine Schwester Lan ist verheiratet. Ihr Mann heißt Tuan. Ihre Kinder heißen Bao und Vy. | Tôi tên Felix. Bố mẹ tôi tên Hùng và Mai. Anh trai tôi tên Nam, anh ấy là sinh viên. Em gái tôi Lan đã kết hôn. Chồng em ấy tên Tuấn. Các con em ấy tên Bảo và Vy.
 rq: Bố mẹ Felix tên Hùng và Mai. | R
 rq: Nam đã có vợ. | F

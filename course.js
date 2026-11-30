@@ -20,6 +20,8 @@ const isDe=s=>!VI.test(s)&&/[A-Za-zÄÖÜäöüß]/.test(s)&&!/^\p{Extended_Pict
 const MONTHS=[],WEEKS=[],SESS=[],BY={};
 const COURSE_SET={id:"course-m1",title:"Lộ trình A2",words:[]};
 const CUSTOM=new Map();
+const lqx=(s,i)=>{const g=(s.lg||[])[(s.lqg||[])[i]];return g&&g.d.length?{t:g.t,d:g.d}:{t:s.lt||"",d:s.l}};
+const rqx=(s,i)=>{const g=(s.rg||[])[(s.rqg||[])[i]];return g&&g.d.length?{t:g.t,d:g.d}:{t:s.rt||"",d:s.r}};
 (function parse(){
   let s=null,M=null;
   const sp=v=>v.split(/\s*\|\s*/).map(x=>x.trim());
@@ -27,12 +29,15 @@ const CUSTOM=new Map();
     if(line.startsWith("#M ")){const [n,t,sum]=sp(line.slice(3));M={n:+n,t,sum,ws:[]};MONTHS.push(M);continue}
     if(line.startsWith("#W ")){const [n,t,out]=sp(line.slice(3));const w={n:+n,t,out,ss:[],m:M?M.n:1};WEEKS.push(w);M&&M.ws.push(w);continue}
     if(line.startsWith("## ")){const m=line.slice(3).match(/^(\S+)\s+(.*)$/);
-      s={id:m[1],title:m[2],wk:+m[1].split(".")[0],kind:"lesson",nico:[],i:[],iq:[],words:[],g:[],gx:[],x:[],l:[],lq:[],r:[],rq:[],t:[],ans:[],w:[]};
+      s={id:m[1],title:m[2],wk:+m[1].split(".")[0],kind:"lesson",nico:[],i:[],iq:[],words:[],g:[],gx:[],x:[],l:[],lq:[],lg:[],lqg:[],lds:[],r:[],rq:[],rg:[],rqg:[],t:[],ans:[],w:[]};
       SESS.push(s);BY[s.id]=s;const W=WEEKS.find(w=>w.n===s.wk);W&&W.ss.push(s);s.m=W?W.m:1;continue}
     if(!s)continue;
     const k=line.slice(0,line.indexOf(":")),v=line.slice(line.indexOf(":")+1).trim();
     switch(k){
-      case"goal":case"lt":case"rt":case"ld":case"kind":s[k]=v;break;
+      case"goal":case"kind":s[k]=v;break;
+      case"lt":s.lt=v;s.lg.push({t:v,d:[]});break;
+      case"rt":s.rt=v;s.rg.push({t:v,d:[]});break;
+      case"ld":s.ld=v;s.lds.push(v);break;
       case"parts":s.parts=v.split(",").map(x=>x.trim());break;
       case"nico":s.nico=v.split(",").map(Number).filter(Boolean);break;
       case"words":s.words=v.split(";").map(x=>x.trim()).filter(Boolean);break;
@@ -40,9 +45,12 @@ const CUSTOM=new Map();
         if(!CUSTOM.has(key)){COURSE_SET.words.push(o);CUSTOM.set(key,{s:COURSE_SET,w:o})}break}
       case"g":s.g.push({p:v});break;
       case"gt":case"gtn":{const last=s.g[s.g.length-1];if(last&&last.rows)last.rows.push(sp(v));else s.g.push({rows:[sp(v)],noh:k==="gtn"});break}
-      case"i":case"l":case"r":case"t":s[k].push(sp(v));break;
-      case"iq":case"lq":s[k].push(sp(v));break;
-      case"rq":{const [q,a]=sp(v);s.rq.push([q,a==="R"?"Richtig":"Falsch",a==="R"?"Falsch":"Richtig"]);break}
+      case"i":case"t":s[k].push(sp(v));break;
+      case"l":s.l.push(sp(v));if(!s.lg.length)s.lg.push({t:s.lt||"",d:[]});s.lg[s.lg.length-1].d.push(sp(v));break;
+      case"r":s.r.push(sp(v));if(!s.rg.length)s.rg.push({t:s.rt||"",d:[]});s.rg[s.rg.length-1].d.push(sp(v));break;
+      case"iq":s.iq.push(sp(v));break;
+      case"lq":s.lq.push(sp(v));s.lqg.push(Math.max(0,s.lg.length-1));break;
+      case"rq":{const [q,a]=sp(v);s.rq.push([q,a==="R"?"Richtig":"Falsch",a==="R"?"Falsch":"Richtig"]);s.rqg.push(Math.max(0,s.rg.length-1));break}
       case"gx":case"x":s[k].push(v);break;
       case"ans":case"w":s[k].push(sp(v));break}}
 })();
@@ -159,8 +167,8 @@ function mk(type,P){
 const lines=(s,k)=>s[k].map((l,i)=>({l,src:`${s.id}|${k}|${i}`}));
 function fromSrc(src){const [id,k,i]=src.split("|"),s=BY[id];if(!s)return null;
   if(k==="gx"||k==="x")return exItem(s[k][+i],src);
-  if(k==="lq"){const q=s.lq[+i];return q?{type:"listenq",x:{t:s.lt||"",d:s.l},q,first:true,title:s.lt,src}:null}
-  if(k==="rq"){const q=s.rq[+i];return q?{type:"readq",x:{t:s.rt||"",d:s.r},q,src}:null}
+  if(k==="lq"){const q=s.lq[+i];return q?{type:"listenq",x:lqx(s,+i),q,first:true,title:s.lt,src}:null}
+  if(k==="rq"){const q=s.rq[+i];return q?{type:"readq",x:rqx(s,+i),q,src}:null}
   if(k==="w"){const x=word(i);return x?T().typeWord(x):null}
   return null}
 
@@ -193,9 +201,9 @@ function buildLesson(s,st){
     shuffle(ws.filter(x=>x.w.t==="n"||x.w.t==="phr")).slice(0,2).forEach(x=>{const it=t.typeWord(x);it.src=`_|w|${x.w.w}`;items.push(it)});
     return items.length?[intro(`<div class="tintro"><div class="big">🏋️</div><p><b>${items.length} câu luyện tập</b>, dễ trước khó sau: nghe, trắc nghiệm, điền từ, sắp xếp câu, dịch.</p></div>`,"Bắt đầu"),...items]:[]}
   if(st==="c_nd"){const items=[];
-    s.lq.forEach((q,i)=>items.push({type:"listenq",x:{t:s.lt||"",d:s.l},q,first:i===0,title:s.lt,src:`${s.id}|lq|${i}`}));
-    if(s.ld)items.push({type:"dict",text:s.ld});
-    if(s.r.length){items.push({type:"read",x:{t:s.rt||"",d:s.r}});s.rq.forEach((q,i)=>items.push({type:"readq",x:{t:s.rt||"",d:s.r},q,src:`${s.id}|rq|${i}`}))}
+    s.lq.forEach((q,i)=>items.push({type:"listenq",x:lqx(s,i),q,first:i===0,title:s.lt,src:`${s.id}|lq|${i}`}));
+    (s.lds||[]).forEach(t=>items.push({type:"dict",text:t}));
+    const RG=s.rg.length?s.rg:[{t:s.rt||"",d:s.r}];RG.forEach((g,gi)=>{if(!g.d.length)return;items.push({type:"read",x:{t:g.t,d:g.d}});s.rq.forEach((q,i)=>{if(((s.rqg||[])[i]??0)===gi)items.push({type:"readq",x:{t:g.t,d:g.d},q,src:`${s.id}|rq|${i}`})})});
     return items}
   if(st==="c_nv")return speakWrite(s,true);
   if(st==="c_ck"){const ex=shuffle([...lines(s,"gx"),...lines(s,"x")].filter(o=>!/^say:/.test(o.l))).slice(0,6).map(o=>exItem(o.l,o.src));
@@ -243,7 +251,7 @@ function buildReview(s,st){
     <p class="small">Ôn lại các buổi: ${ss.map(x=>esc(x.title)).join(" · ")}</p></div>`,"Bắt đầu kiểm tra →")];
   if(st==="c_rt"){const own=lines(s,"x").map(o=>exItem(o.l,o.src)).filter(Boolean);
     const ex=shuffle(ss.flatMap(x=>[...lines(x,"gx"),...lines(x,"x")]).filter(o=>!/^say:/.test(o.l))).slice(0,Math.max(0,12-own.length)).map(o=>exItem(o.l,o.src)).filter(Boolean);
-    const lq=shuffle(ss.flatMap(x=>x.lq.map((q,i)=>({type:"listenq",x:{t:x.lt||"",d:x.l},q,first:true,title:x.lt,src:`${x.id}|lq|${i}`})))).slice(0,2);
+    const lq=shuffle(ss.flatMap(x=>x.lq.map((q,i)=>({type:"listenq",x:lqx(x,i),q,first:true,title:x.lt,src:`${x.id}|lq|${i}`})))).slice(0,2);
     const vw=shuffle(ss.flatMap(sessWords)).slice(0,20-own.length-ex.length-lq.length);
     return shuffle([...own,...ex,...lq,...vocabMix(vw,pool)])}
   if(st==="c_nv")return speakWrite(s,false);
@@ -257,11 +265,11 @@ function buildTest(s,st){
   if(st==="c_in")return[intro(`<div class="tintro cin"><div class="small">Tuần ${s.wk} · thứ Sáu · khoảng 60 phút</div><h2 class="tkh">${esc(s.title)}</h2>
     <p class="cgoal">🎯 ${esc(s.goal)}</p><ol class="cplan"><li>👂 Nghe: 10 câu</li><li>📖 Đọc: 10 câu</li><li>🧩 Từ & ngữ pháp: 15 câu</li><li>✍️ Viết: 5 câu</li><li>🗣 Nói 1 phút + viết đoạn 50 từ</li></ol>
     <p class="small">Qua tháng 1 khi 40 câu đạt ≥ 75%, phần nói đạt chuẩn và đoạn viết có đủ tên, tuổi, nơi ở, ít nhất 3 người trong gia đình.</p></div>`,"Bắt đầu →")];
-  if(st==="nghe"){const lq=shuffle(ss.flatMap(x=>x.lq.map((q,i)=>({type:"listenq",x:{t:x.lt||"",d:x.l},q,first:true,title:x.lt,src:`${x.id}|lq|${i}`})))).slice(0,6);
+  if(st==="nghe"){const lq=shuffle(ss.flatMap(x=>x.lq.map((q,i)=>({type:"listenq",x:lqx(x,i),q,first:true,title:x.lt,src:`${x.id}|lq|${i}`})))).slice(0,6);
     const lx=shuffle(ss.flatMap(x=>lines(x,"x").concat(lines(x,"gx"))).filter(o=>/^(lmc|nmc|nl|ph|calc|tmo|tmi|pr):/.test(o.l))).slice(0,N.nghe-8).map(o=>exItem(o.l,o.src));
-    const dc=shuffle(ss.filter(x=>x.ld)).slice(0,2).map(x=>({type:"dict",text:x.ld}));
+    const dc=shuffle(ss.flatMap(x=>x.lds||[])).slice(0,2).map(t=>({type:"dict",text:t}));
     return[...lq,...shuffle([...lx,...dc])]}
-  if(st==="doc")return shuffle(ss.flatMap(x=>x.rq.map((q,i)=>({type:"readq",x:{t:x.rt||"",d:x.r},q,src:`${x.id}|rq|${i}`})))).slice(0,N.doc);
+  if(st==="doc")return shuffle(ss.flatMap(x=>x.rq.map((q,i)=>({type:"readq",x:rqx(x,i),q,src:`${x.id}|rq|${i}`})))).slice(0,N.doc);
   if(st==="c_tn"){const ex=shuffle(ss.flatMap(x=>lines(x,"gx")).filter(o=>/^(fmc|fill|art|mc):/.test(o.l))).slice(0,N.c_tn-7).map(o=>exItem(o.l,o.src));
     return shuffle([...ex,...shuffle(ss.flatMap(sessWords)).slice(0,7).map((x,i)=>{const it=t.mcWord(x,pool,i%2?"vi":"de");it.src=`_|w|${x.w.w}`;return it})])}
   if(st==="viet"){const ex=shuffle(ss.flatMap(x=>lines(x,"x")).filter(o=>/^(tr|ty):/.test(o.l))).slice(0,N.viet-2).map(o=>exItem(o.l,o.src));
@@ -273,11 +281,20 @@ const gateOf=s=>s.kind==="lesson"?{st:["c_ck"],min:80}:s.kind==="review"?{st:["c
 
 /* ---------- Chạy một buổi ---------- */
 let root=null;
+const keyOf=it=>{if(!it)return null;if(it.src)return it.src;if(it.w&&it.w.w)return "w|"+it.w.s+"|"+it.w.w;const q=it.q||it.sent||it.text;return typeof q==="string"&&q?"q|"+it.type+"|"+q.replace(/<[^>]+>/g,"").slice(0,120):null};
+const INTRO=new Set(["intro","card","dict","read"]);
+/* Nhớ câu đã làm đúng (deCourse.s[id].ok). Lần sau vào buổi thì bỏ các câu đó, chỉ đưa câu chưa đúng. */
+function markOk(s,it){const k=keyOf(it);if(!k)return;const cs=C.s[s.id]=C.s[s.id]||{};cs.ok=cs.ok||{};cs.ok[k]=1;saveC()}
+function freshItems(s,items){const ok=(C.s[s.id]&&C.s[s.id].ok)||{};if(!Object.keys(ok).length)return items;
+  const done=it=>!INTRO.has(it.type)&&!!(keyOf(it)&&ok[keyOf(it)]);
+  const noIntro=items.filter(it=>it.type!=="intro");   // đã học rồi thì bỏ màn giới thiệu
+  if(!noIntro.some(it=>!INTRO.has(it.type)&&!done(it)))return noIntro;   // đã đúng hết → làm lại đủ
+  return noIntro.filter(it=>INTRO.has(it.type)||!done(it))}
 function startSess(s,steps,extra={}){
   const meta={title:extra.title||`${s.kind==="lesson"?"Buổi "+s.id:s.title}`,steps:steps||stepsOf(s),sess:s,
-    build:st=>extra.items&&st===extra.only?extra.items:(s.kind==="review"?buildReview:s.kind==="test"||s.kind==="exam"?buildTest:buildLesson)(s,st),
+    build:st=>extra.items&&st===extra.only?extra.items:freshItems(s,(s.kind==="review"?buildReview:s.kind==="test"||s.kind==="exam"?buildTest:buildLesson)(s,st)),
     onStep:(st,p)=>{const cs=C.s[s.id]=C.s[s.id]||{};cs.p=cs.p||{};cs.p[st]=Math.max(cs.p[st]??-1,p??100);cs.t=Date.now();C.last=s.id;saveC()},
-    onFinish:run=>finishSess(s,run,extra),onExit:()=>sessPage(s.id)};
+    onCorrect:it=>markOk(s,it),onFinish:run=>finishSess(s,run,extra),onExit:()=>sessPage(s.id)};
   T().start(meta)}
 function finishSess(s,run,extra){
   const cs=C.s[s.id]=C.s[s.id]||{},gate=gateOf(s);
@@ -349,7 +366,7 @@ function sessPage(id){
       ${ws.length?`<div class="tchips">${ws.map(x=>`<button class="chip" data-lk2="${esc(x.w.w)}">${V().termHtml(x.w)}</button>`).join("")}</div>`:""}
       ${!prevOk?`<p class="small">ℹ️ Buổi trước chưa qua — nên học theo thứ tự, nhưng bạn vẫn có thể học trước.</p>`:""}
       ${c.done?`<p class="cpass">✅ Đã qua buổi</p>`:""}${condHtml(s)}
-      <div class="row"><button class="prim big2" data-c="start" data-id="${s.id}">${c.done?"Học lại cả buổi":c.t?"Học lại từ đầu":"Bắt đầu"} →</button></div></div>
+      <div class="row"><button class="prim big2" data-c="start" data-id="${s.id}">${c.done?"Học lại cả buổi":Object.keys(c.ok||{}).length?"Học tiếp":c.t?"Học lại từ đầu":"Bắt đầu"} →</button>${Object.keys(c.ok||{}).length||c.done?`<button class="ibtn" data-c="restart" data-id="${s.id}">↺ Làm lại từ đầu</button>`:""}</div></div>
     <div class="card"><div class="sgh" style="margin-top:0"><b>Các phần</b><span class="small">bấm để làm riêng từng phần</span></div>
       ${steps.map(st=>{const S=T().STEP[st],b=(c.p||{})[st];return `<button class="tstrow" data-c="only" data-id="${s.id}" data-s="${st}"><span>${S.i} ${S.t}</span><span class="small">${b!=null&&b>=0?"tốt nhất "+b+"%":"chưa làm"}</span></button>`}).join("")}</div>
     ${s.t.length&&window.ParaApp?`<div class="card"><div class="sgh" style="margin-top:0"><b>📝 Luyện riêng đoạn đầu ra</b><span class="small">${s.t.length} câu</span></div><p class="small">Mở đoạn nói của buổi trong Luyện đoạn văn: đọc từng câu, máy tô màu từng từ; đọc cả đoạn hoặc che chữ để nói thuộc.</p><div class="row"><button class="ibtn" data-c="para" data-id="${s.id}">📝 Mở trong Luyện đoạn</button></div></div>`:""}
@@ -373,6 +390,7 @@ function onClick(e){const b=e.target.closest("[data-c]");if(!b||!root||!root.con
   if(a==="speak"){window.appSetCfg&&appSetCfg("nospeak",b.dataset.v);return home()}
   if(a==="sess")return sessPage(b.dataset.id);
   if(a==="start"&&s)return startSess(s);
+  if(a==="restart"&&s){const cs=C.s[s.id];if(cs){cs.ok={};saveC()}return startSess(s)}
   if(a==="only"&&s)return startSess(s,[b.dataset.s]);
   if(a==="retest"&&s){const g=gateOf(s);return startSess(s,g.st)}
   if(a==="resay"&&s)return startSess(s,["c_nv"]);
