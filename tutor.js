@@ -372,6 +372,7 @@ const audioBtns=(say,big)=>`<div class="row"><button class="${big?"prim big2":"i
 function bindAudio(box,say){const p=box.querySelector('[data-t="play"]'),s=box.querySelector('[data-t="slow"]');
   if(p)p.onclick=()=>say.lines?playLines(say.lines,false):speak(say.text,false);if(s)s.onclick=()=>say.lines?playLines(say.lines,true):speak(say.text,true)}
 const kbdHtml=`<div class="kbd">${["ä","ö","ü","ß","Ä","Ö","Ü"].map(c=>`<button type="button" data-ch="${c}">${c}</button>`).join("")}</div>`;
+function autoCheck(ins,ans){if(ins.every((inp,k)=>!ans[k]||inp.value.trim().length>=ans[k].length))document.getElementById("tform").requestSubmit()}
 function bindKbd(box){box.querySelectorAll("[data-ch]").forEach(b=>b.onmousedown=e=>e.preventDefault())}
 function textHtml(x,opts={}){
   const wrap=t=>window.DictAPI?DictAPI.wrap(t):esc(t);
@@ -412,6 +413,7 @@ R.fill=(it,box)=>{
     <form id="tform">${kbdHtml}<div class="row"><button type="button" class="ibtn" data-t="hint">Gợi ý</button><button class="prim">Kiểm tra</button></div></form><div class="small center" id="thint"></div>`;
   bindKbd(box);const ins=[...box.querySelectorAll(".blank")];setTimeout(()=>ins[0]&&ins[0].focus({preventScroll:true}),60);
   ins.forEach(i=>i.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();document.getElementById("tform").requestSubmit()}});
+  ins.forEach(i=>i.oninput=()=>autoCheck(ins,it.ans));
   box.querySelector('[data-t="hint"]').onclick=()=>{document.getElementById("thint").innerHTML="Bắt đầu bằng: "+it.ans.map(a=>`<b>${esc(a.slice(0,1))}…</b>`).join(", ")};
   document.getElementById("tform").onsubmit=e=>{e.preventDefault();if(it.answered)return;let all=true;const msgs=[];
     ins.forEach((inp,i)=>{const r=cmp(inp.value,[it.ans[i]]),ok=r.v==="ok";inp.classList.add(ok?"right":"wrong");if(!ok){all=false;const m=cmpMsg(r);if(m)msgs.push(m)}});
@@ -424,6 +426,7 @@ R.cloze=(it,box)=>{
     <form id="tform">${kbdHtml}<div class="row"><button type="button" class="ibtn" data-t="hint">Chữ cái đầu</button><button class="prim">Kiểm tra</button></div></form><div class="small center" id="thint"></div>`;
   bindKbd(box);const ins=[...box.querySelectorAll(".blank")];setTimeout(()=>ins[0]&&ins[0].focus({preventScroll:true}),60);
   ins.forEach(i=>i.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();document.getElementById("tform").requestSubmit()}});
+  ins.forEach(i=>i.oninput=()=>autoCheck(ins,blanks));
   box.querySelector('[data-t="hint"]').onclick=()=>{document.getElementById("thint").innerHTML="Bắt đầu bằng: "+blanks.map(x=>`<b>${esc(x[0])}…</b> (${x.length})`).join(", ")};
   document.getElementById("tform").onsubmit=e=>{e.preventDefault();if(it.answered)return;let all=true;const msgs=[];
     ins.forEach((inp,i)=>{const r=cmp(inp.value,[blanks[i]]),ok=r.v==="ok";inp.classList.add(ok?"right":"wrong");if(!ok){all=false;msgs.push(`Bạn viết: <b>${esc(inp.value||"(trống)")}</b> ${cmpMsg(r)}`)}});
