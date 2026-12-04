@@ -346,7 +346,7 @@ function bindNext(){const b=document.getElementById("tnext");if(b){b.onclick=nex
 /* ghi kết quả một câu */
 function answer(it,good,fbHtml,opts={}){
   if(it.answered)return;it.answered=true;
-  if(good&&RUN&&RUN.course&&RUN.course.onCorrect)RUN.course.onCorrect(it);
+  if(good!=null&&RUN&&RUN.course&&RUN.course.onAnswer)RUN.course.onAnswer(it,!!good);
   const st=RUN.steps[RUN.si],r=RUN.res[st];
   if(good!==null){r.n++;if(good)r.r++;if(it.w)V.mark(it.w.s,it.w.w,good);if(!good)RUN.wrong.push(it);window.SFX&&(good?SFX.ok():SFX.bad());
     try{(RUN.log[st]=RUN.log[st]||[]).push({good,q:qText(it),ua:opts.direct?strip(opts.toast||""):uaText(),ca:opts.direct?"":caText(it),why:it.why||""})}catch(e){}}

@@ -170,6 +170,7 @@ function mk(type,P){
 const lines=(s,k)=>s[k].map((l,i)=>({l,src:`${s.id}|${k}|${i}`}));
 function fromSrc(src){const [id,k,i]=src.split("|"),s=BY[id];if(!s)return null;
   if(k==="gx"||k==="x")return exItem(s[k][+i],src);
+  if(k==="iq"){const q=s.iq[+i];return q?{type:"listenq",x:igx(s,+i),q,first:false,title:"Mở đầu",src}:null}
   if(k==="lq"){const q=s.lq[+i];return q?{type:"listenq",x:lqx(s,+i),q,first:true,title:s.lt,src}:null}
   if(k==="rq"){const q=s.rq[+i];return q?{type:"readq",x:rqx(s,+i),q,src}:null}
   if(k==="w"){const x=word(i);return x?T().typeWord(x):null}
@@ -189,7 +190,7 @@ function buildLesson(s,st){
       <p class="cgoal">🎯 <b>Hết buổi bạn nói được:</b> ${esc(s.goal)}</p>
       <ol class="cplan">${PARTS.map(p=>`<li>${p[1]} <span class="small">${p[2]}′</span></li>`).join("")}</ol>
       ${s.i.length?`<p class="small">Bắt đầu: nghe đoạn hội thoại ngắn rồi đoán ý — chưa cần hiểu hết.</p>`:""}</div>`,s.i.length?"Nghe hội thoại mở đầu →":"Bắt đầu →")];
-    s.iq.forEach((q,i)=>items.push({type:"listenq",x:igx(s,i),q,first:i===0,title:"Mở đầu"}));return items}
+    s.iq.forEach((q,i)=>items.push({type:"listenq",x:igx(s,i),q,first:i===0,title:"Mở đầu",src:`${s.id}|iq|${i}`}));return items}
   if(st==="c_kt"){const r=dueReview(s,10);s._kt=r;if(!r.length)return[];
     return[intro(`<div class="tintro"><div class="big">🔁</div><p>Ôn <b>${r.length} câu</b>: từ đến hạn ôn (sau 1–3–7–14–30 ngày) và câu bạn làm sai ở các buổi trước.</p></div>`,"Bắt đầu ôn"),...r]}
   if(st==="tu"){if(!ws.length)return[];
@@ -284,10 +285,65 @@ const gateOf=s=>s.kind==="lesson"?{st:["c_ck"],min:80}:s.kind==="review"?{st:["c
 
 /* ---------- Chạy một buổi ---------- */
 let root=null;
-const keyOf=it=>{if(!it)return null;if(it.src)return it.src;if(it.w&&it.w.w)return "w|"+it.w.s+"|"+it.w.w;const q=it.q||it.sent||it.text;return typeof q==="string"&&q?"q|"+it.type+"|"+q.replace(/<[^>]+>/g,"").slice(0,120):null};
+const keyOf=it=>{if(!it)return null;if(it.src)return it.src;
+  if(it.w&&it.w.w&&typeof it.w.w==="object")return "w|"+(it.w.s&&it.w.s.id||"")+"|"+it.w.w.w;   // từ vựng: {s:bộ, w:{w:từ}}
+  const q=it.q||it.sent||it.text;return typeof q==="string"&&q?"q|"+it.type+"|"+q.replace(/<[^>]+>/g,"").slice(0,120):null};
+const stripH=h=>String(h??"").replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim();
+function briefOf(it){
+  if(!it)return null;
+  if(it.w&&it.w.w&&typeof it.w.w==="object")return{q:it.w.w.w,a:it.w.w.m||""};
+  if(it.type==="listenq"||it.type==="readq")return{q:(it.type==="listenq"?"🎧 ":"📖 ")+stripH(it.q[0]),a:stripH(it.q[1])};
+  if(it.type==="fill")return{q:it.sent.replace(/___/g,"____"),a:it.ans.join(" / ")};
+  if(it.type==="mc"&&it.opts){const o=it.opts.find(x=>x.ok);return{q:stripH(it.q)+(it.say&&it.say.text?" 🔊 "+stripH(it.say.text):""),a:o?stripH(o.h):""}}
+  return{q:stripH(it.q||it.sent||it.text||""),a:stripH(it.after||it.ans||"")}}
 const INTRO=new Set(["intro","card","dict","read"]);
 /* Nhớ câu đã làm đúng (deCourse.s[id].ok). Lần sau vào buổi thì bỏ các câu đó, chỉ đưa câu chưa đúng. */
 function markOk(s,it){const k=keyOf(it);if(!k)return;const cs=C.s[s.id]=C.s[s.id]||{};cs.ok=cs.ok||{};cs.ok[k]=1;saveC()}
+/* Ghi lại mọi câu đã trả lời: đúng/sai, đáp án, thuộc phần nào (cs.h); câu đúng cũng vào cs.ok để không hiện lại. */
+function markAns(s,it,good){const k=keyOf(it);if(!k)return;const cs=C.s[s.id]=C.s[s.id]||{};
+  const b=briefOf(it)||{},st=(typeof RUN!=="undefined"&&RUN&&RUN.steps)?RUN.steps[RUN.si]:null;
+  cs.h=cs.h||{};cs.h[k]={r:good?1:0,q:b.q||"",a:b.a||"",st,t:Date.now()};
+  if(good){cs.ok=cs.ok||{};cs.ok[k]=1}
+  saveC()}
+const PART_ORDER=[["c_in","🎬 Mở đầu"],["c_kt","🔁 Kiểm tra bài cũ"],["tu","🆕 Từ mới"],["ngu","🧩 Ngữ pháp"],["c_lt","🏋️ Luyện tập"],["c_nd","👂 Nghe – Đọc"],["c_nv","🗣️ Nói – Viết"],["c_ck","✅ Kiểm tra cuối buổi"]];
+/* Toàn bộ câu hỏi của một phần (không phụ thuộc lần ngẫu nhiên) */
+function poolOf(s,st){
+  const out=[];const push=it=>{if(!it)return;const k=keyOf(it);if(k)out.push({key:k,b:briefOf(it)})};
+  if(st==="c_in")(s.iq||[]).forEach((q,i)=>push({type:"listenq",x:igx(s,i),q,src:`${s.id}|iq|${i}`}));
+  else if(st==="tu")sessWords(s).forEach(x=>push({type:"mcWord",w:x}));
+  else if(st==="ngu")lines(s,"gx").forEach(o=>push(exItem(o.l,o.src)));
+  else if(st==="c_lt")lines(s,"x").forEach(o=>push(exItem(o.l,o.src)));
+  else if(st==="c_nd"){s.lq.forEach((q,i)=>push({type:"listenq",x:lqx(s,i),q,src:`${s.id}|lq|${i}`}));s.rq.forEach((q,i)=>push({type:"readq",x:rqx(s,i),q,src:`${s.id}|rq|${i}`}))}
+  /* c_ck lấy ngẫu nhiên từ bộ câu nên không có danh sách cố định: chỉ hiện các câu đã làm */
+  return out}
+/* Thống kê từng câu của một phần: chưa làm / đúng / sai */
+function partStats(s,st){
+  const cs=C.s[s.id]||{},h=cs.h||{},ok=cs.ok||{},rows=[],seen=new Set();
+  const row=(k,b)=>({key:k,q:(b&&b.q)||"",a:(b&&b.a)||"",status:h[k]?(h[k].r?"ok":"bad"):(ok[k]?"ok":"new")});
+  poolOf(s,st).forEach(e=>{if(seen.has(e.key))return;seen.add(e.key);rows.push(row(e.key,e.b))});
+  Object.keys(h).forEach(k=>{if(seen.has(k)||h[k].st!==st)return;seen.add(k);rows.push(row(k,h[k]))});
+  return rows}
+function openPartModal(s,st){
+  const part=PART_ORDER.find(p=>p[0]===st)||[st,st];const rows=partStats(s,st);
+  const g={bad:[],new:[],ok:[]};rows.forEach(r=>g[r.status].push(r));
+  const sec=(t,arr,cls)=>arr.length?`<h4 class="pm-h ${cls}">${t} (${arr.length})</h4>${arr.map(r=>`<div class="pm-row ${cls}"><div class="pm-q">${esc(r.q)}</div><div class="pm-a">Đáp án: <b>${esc(r.a)}</b></div></div>`).join("")}`:"";
+  if(!document.getElementById("pmcss")){const st2=document.createElement("style");st2.id="pmcss";st2.textContent=`
+    .pm-wrap{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;z-index:9999;padding:16px}
+    .pm-box{background:var(--card,#fff);color:var(--ink,#111);border-radius:16px;max-width:520px;width:100%;max-height:85vh;overflow:auto;padding:16px}
+    .pm-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+    .pm-h{margin:12px 0 6px}.pm-h.bad{color:#c0392b}.pm-h.new{color:#7f8c8d}.pm-h.ok{color:#2e7d32}
+    .pm-row{border-left:4px solid #ccc;padding:6px 10px;margin:0 0 6px}
+    .pm-row.bad{border-color:#c0392b}.pm-row.new{border-color:#95a5a6}.pm-row.ok{border-color:#2e7d32}
+    .pm-q{font-weight:600}.pm-a{font-size:14px;opacity:.85}`;document.head.appendChild(st2)}
+  let m=document.getElementById("pmod");if(!m){m=document.createElement("div");m.id="pmod";m.className="pm-wrap";document.body.appendChild(m)}
+  m.innerHTML=`<div class="pm-box" role="dialog"><div class="pm-top"><b>${part[1]}</b><button class="ibtn mini" data-x="close">✕</button></div>
+    <p class="small">Tổng ${rows.length} câu · ✅ đúng ${g.ok.length} · ❌ sai ${g.bad.length} · ⬜ chưa làm ${g.new.length}</p>
+    ${sec("❌ Làm sai",g.bad,"bad")}${sec("⬜ Chưa làm",g.new,"new")}${sec("✅ Làm đúng",g.ok,"ok")}
+    ${rows.length?"":`<p class="small center">Phần này chưa có câu hỏi để xem.</p>`}
+    <div class="row"><button class="prim" data-x="go">▶ Làm phần này</button></div></div>`;
+  m.onclick=e=>{if(e.target===m||e.target.closest('[data-x="close"]')){m.remove();return}
+    if(e.target.closest('[data-x="go"]')){m.remove();startSess(s,[st])}};
+}
 function freshItems(s,items){const ok=(C.s[s.id]&&C.s[s.id].ok)||{};if(!Object.keys(ok).length)return items;
   const done=it=>!INTRO.has(it.type)&&!!(keyOf(it)&&ok[keyOf(it)]);
   const noIntro=items.filter(it=>it.type!=="intro");   // đã học rồi thì bỏ màn giới thiệu
@@ -297,7 +353,7 @@ function startSess(s,steps,extra={}){
   const meta={title:extra.title||`${s.kind==="lesson"?"Buổi "+s.id:s.title}`,steps:steps||stepsOf(s),sess:s,
     build:st=>extra.items&&st===extra.only?extra.items:freshItems(s,(s.kind==="review"?buildReview:s.kind==="test"||s.kind==="exam"?buildTest:buildLesson)(s,st)),
     onStep:(st,p)=>{const cs=C.s[s.id]=C.s[s.id]||{};cs.p=cs.p||{};cs.p[st]=Math.max(cs.p[st]??-1,p??100);cs.t=Date.now();C.last=s.id;saveC()},
-    onCorrect:it=>markOk(s,it),onFinish:run=>finishSess(s,run,extra),onExit:()=>sessPage(s.id)};
+    onAnswer:(it,good)=>markAns(s,it,good),onFinish:run=>finishSess(s,run,extra),onExit:()=>sessPage(s.id)};
   T().start(meta)}
 function finishSess(s,run,extra){
   const cs=C.s[s.id]=C.s[s.id]||{},gate=gateOf(s);
@@ -371,7 +427,7 @@ function sessPage(id){
       ${c.done?`<p class="cpass">✅ Đã qua buổi</p>`:""}${condHtml(s)}
       <div class="row"><button class="prim big2" data-c="start" data-id="${s.id}">${c.done?"Học lại cả buổi":Object.keys(c.ok||{}).length?"Học tiếp":c.t?"Học lại từ đầu":"Bắt đầu"} →</button>${Object.keys(c.ok||{}).length||c.done?`<button class="ibtn" data-c="restart" data-id="${s.id}">↺ Làm lại từ đầu</button>`:""}</div></div>
     <div class="card"><div class="sgh" style="margin-top:0"><b>Các phần</b><span class="small">bấm để làm riêng từng phần</span></div>
-      ${steps.map(st=>{const S=T().STEP[st],b=(c.p||{})[st];return `<button class="tstrow" data-c="only" data-id="${s.id}" data-s="${st}"><span>${S.i} ${S.t}</span><span class="small">${b!=null&&b>=0?"tốt nhất "+b+"%":"chưa làm"}</span></button>`}).join("")}</div>
+      ${steps.map(st=>{const S=T().STEP[st],b=(c.p||{})[st],rs=partStats(s,st),dn=rs.filter(r=>r.status!=="new").length,rt=rs.filter(r=>r.status==="ok").length,wr=rs.filter(r=>r.status==="bad").length;return `<button class="tstrow" data-c="pmod" data-id="${s.id}" data-s="${st}"><span>${S.i} ${S.t}</span><span class="small">${rs.length?`${dn}/${rs.length} câu · ✅${rt} ❌${wr}`:"không có câu hỏi riêng"}${b!=null&&b>=0?" · tốt nhất "+b+"%":""}</span></button>`}).join("")}</div>
     ${s.t.length&&window.ParaApp?`<div class="card"><div class="sgh" style="margin-top:0"><b>📝 Luyện riêng đoạn đầu ra</b><span class="small">${s.t.length} câu</span></div><p class="small">Mở đoạn nói của buổi trong Luyện đoạn văn: đọc từng câu, máy tô màu từng từ; đọc cả đoạn hoặc che chữ để nói thuộc.</p><div class="row"><button class="ibtn" data-c="para" data-id="${s.id}">📝 Mở trong Luyện đoạn</button></div></div>`:""}
     ${nicoHtml(s,"🎬 Nghe thêm sau buổi học")}
     <div class="row"><button class="ibtn" data-c="sess" data-id="${(SESS[i-1]||s).id}" ${i===0?"disabled":""}>‹ Buổi trước</button><button class="ibtn" data-c="sess" data-id="${(SESS[i+1]||s).id}" ${i===SESS.length-1?"disabled":""}>Buổi sau ›</button></div>`;
@@ -395,6 +451,7 @@ function onClick(e){const b=e.target.closest("[data-c]");if(!b||!root||!root.con
   if(a==="start"&&s)return startSess(s);
   if(a==="restart"&&s){const cs=C.s[s.id];if(cs){cs.ok={};saveC()}return startSess(s)}
   if(a==="only"&&s)return startSess(s,[b.dataset.s]);
+  if(a==="pmod"&&s)return openPartModal(s,b.dataset.s);
   if(a==="retest"&&s){const g=gateOf(s);return startSess(s,g.st)}
   if(a==="resay"&&s)return startSess(s,["c_nv"]);
   if(a==="redo")return redoWrong();
