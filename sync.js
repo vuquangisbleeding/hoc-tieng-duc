@@ -93,7 +93,7 @@ function friendly(e){
 let sb=null,started=false;
 function loadLib(){return window.supabase?Promise.resolve(window.supabase):new Promise((ok,no)=>{const s=document.createElement("script");
   s.src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js";s.onload=()=>ok(window.supabase);s.onerror=()=>no(new Error("Không tải được thư viện đồng bộ (cần mạng)"));document.head.appendChild(s)})}
-const busyUI=()=>!!document.querySelector("#qcard, #flip, .mgrid, .mic.on, .trun");
+const busyUI=()=>!!document.querySelector("#qcard, #flip, .mgrid, .mic.on, .trun, #pmod");   // #pmod: cửa sổ xem phần của buổi học, không được tải lại khi đồng bộ
 
 async function pull(reloadIfChanged){
   if(!user)return;setState("busy");
