@@ -321,8 +321,10 @@ function openPartModal(s,st){
     <p class="small">Tổng ${rows.length} câu · ✅ đúng ${g.ok.length} · ❌ sai ${g.bad.length} · ⬜ chưa làm ${g.new.length}</p>
     ${sec("❌ Làm sai",g.bad,"bad")}${sec("⬜ Chưa làm",g.new,"new")}${sec("✅ Làm đúng",g.ok,"ok")}
     ${rows.length?"":`<p class="small center">Phần này chưa có câu hỏi để xem.</p>`}
-    <div class="row"><button class="prim" data-x="go">▶ Làm phần này</button></div></div>`;
+    <div class="row">${st==="ngu"&&s.g.length?`<button class="ibtn" data-x="theory">📖 Xem lý thuyết</button>`:""}<button class="prim" data-x="go">▶ Làm phần này</button></div></div>`;
   m.onclick=e=>{if(e.target===m||e.target.closest('[data-x="close"]')){m.remove();return}
+    if(e.target.closest('[data-x="theory"]')){m.querySelector(".pm-box").innerHTML=`<div class="pm-top"><b>📖 Lý thuyết · ${esc(s.title)}</b><button class="ibtn mini" data-x="close">✕</button></div><div class="tnote">${gramHtml(s)}</div><div class="row"><button class="ibtn" data-x="back">‹ Danh sách câu</button><button class="prim" data-x="go">▶ Làm phần này</button></div>`;return}
+    if(e.target.closest('[data-x="back"]')){openPartModal(s,st);return}
     if(e.target.closest('[data-x="go"]')){m.remove();startSess(s,[st])}};
 }
 function freshItems(s,items){const ok=(C.s[s.id]&&C.s[s.id].ok)||{};if(!Object.keys(ok).length)return items;
