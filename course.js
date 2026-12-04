@@ -1,6 +1,6 @@
 /* ============ 🎓 Lộ trình 0 → A2 · Tháng 1 ============
    20 buổi (16 buổi học + 3 ôn tuần + kiểm tra tháng) đọc từ course-data.js.
-   Buổi học đi đủ 8 phần: Mở đầu → Kiểm tra bài cũ → Từ mới → Ngữ pháp → Luyện tập → Nghe–Đọc → Nói–Viết → Kiểm tra cuối buổi (≥ 80%).
+   Buổi học đi đủ 6 phần: Mở đầu → Từ mới → Ngữ pháp → Luyện tập → Nghe–Đọc → Nói–Viết. Qua buổi khi phần nói đạt mức trong ⚙.
    Dùng chung bộ chạy bài và các dạng bài của Gia sư (window.TutorAPI). Tiến độ: localStorage "deCourse" (đồng bộ qua sync.js). */
 (function(){
 const TXT0=[window.COURSE_M1,window.COURSE_M2,window.COURSE_M3].filter(Boolean).join("\n");const TXT=window.courseOverlayTxt?window.courseOverlayTxt(TXT0):TXT0;if(!TXT)return;
@@ -182,7 +182,7 @@ function poolW(){const p=monthWords();return p.length>8?p:p.concat((window.VOCAB
 const intro=(html,btn,note)=>({type:"intro",html,btn,note});
 const tableHtml=(rows,noh)=>`<div class="ctab"><table>${rows.map((r,i)=>`<tr>${r.map(c=>i===0&&rows.length>2&&!noh?`<th>${c}</th>`:`<td>${c}</td>`).join("")}</tr>`).join("")}</table></div>`;
 const gramHtml=s=>s.g.map(b=>b.p?`<p>${b.p}</p>`:tableHtml(b.rows,b.noh)).join("");
-const PARTS=[["c_in","🎬 Mở đầu",3],["c_kt","🔁 Kiểm tra bài cũ",5],["tu","🆕 Từ mới",8],["ngu","🧩 Ngữ pháp",8],["c_lt","🏋️ Luyện tập",15],["c_nd","👂 Nghe – Đọc",6],["c_nv","🗣 Nói – Viết",7],["c_ck","✅ Kiểm tra cuối buổi",3]];
+const PARTS=[["c_in","🎬 Mở đầu",3],["tu","🆕 Từ mới",10],["ngu","🧩 Ngữ pháp",10],["c_lt","🏋️ Luyện tập",15],["c_nd","👂 Nghe – Đọc",9],["c_nv","🗣 Nói – Viết",8]];
 
 function buildLesson(s,st){
   const ws=sessWords(s),pool=poolW(),t=T();
@@ -191,8 +191,6 @@ function buildLesson(s,st){
       <ol class="cplan">${PARTS.map(p=>`<li>${p[1]} <span class="small">${p[2]}′</span></li>`).join("")}</ol>
       ${s.i.length?`<p class="small">Bắt đầu: nghe đoạn hội thoại ngắn rồi đoán ý — chưa cần hiểu hết.</p>`:""}</div>`,s.i.length?"Nghe hội thoại mở đầu →":"Bắt đầu →")];
     s.iq.forEach((q,i)=>items.push({type:"listenq",x:igx(s,i),q,first:i===0,title:"Mở đầu",src:`${s.id}|iq|${i}`}));return items}
-  if(st==="c_kt"){const r=dueReview(s,10);s._kt=r;if(!r.length)return[];
-    return[intro(`<div class="tintro"><div class="big">🔁</div><p>Ôn <b>${r.length} câu</b>: từ đến hạn ôn (sau 1–3–7–14–30 ngày) và câu bạn làm sai ở các buổi trước.</p></div>`,"Bắt đầu ôn"),...r]}
   if(st==="tu"){if(!ws.length)return[];
     const items=[intro(`<div class="tintro"><div class="big">🆕</div><p>Buổi này có <b>${ws.length} từ và cụm từ mới</b>. Mỗi thẻ: nghe 🔊, đọc thử 🎤, xem ví dụ. Sau đó nghe và làm nhanh bài kiểm tra.</p><div class="tchips">${ws.map(x=>`<span class="chip">${V().termHtml(x.w)}</span>`).join("")}</div></div>`,"Xem thẻ từ")];
     ws.forEach((x,i)=>items.push({type:"card",w:x,idx:i+1,of:ws.length}));
@@ -210,10 +208,6 @@ function buildLesson(s,st){
     const RG=s.rg.length?s.rg:[{t:s.rt||"",d:s.r}];RG.forEach((g,gi)=>{if(!g.d.length)return;items.push({type:"read",x:{t:g.t,d:g.d}});s.rq.forEach((q,i)=>{if(((s.rqg||[])[i]??0)===gi)items.push({type:"readq",x:{t:g.t,d:g.d},q,src:`${s.id}|rq|${i}`})})});
     return items}
   if(st==="c_nv")return speakWrite(s,true);
-  if(st==="c_ck"){const ex=shuffle([...lines(s,"gx"),...lines(s,"x")].filter(o=>!/^say:/.test(o.l))).slice(0,6).map(o=>exItem(o.l,o.src));
-    const vw=shuffle(ws).slice(0,4);
-    const items=shuffle([...vocabMix(vw,pool),...ex.filter(Boolean)]);
-    return[intro(`<div class="tintro"><div class="big">✅</div><p><b>Kiểm tra cuối buổi: ${items.length} câu.</b> Cần đạt <b>≥ 80%</b> để qua buổi. Câu sai sẽ vào Sổ lỗi sai và quay lại ở phần Kiểm tra bài cũ.</p></div>`,"Làm bài kiểm tra"),...items]}
   return[]}
 function speakWrite(s,shadow){
   const items=[],L=s.t.filter(l=>l[1]);
@@ -235,18 +229,6 @@ function speakWrite(s,shadow){
   if(L.length)items.push({type:"passage",lines:L,label:s.kind==="lesson"?"🎯 Đầu ra của buổi: nói trôi chảy cả đoạn":"🎯 Đầu ra của tuần: nói cả đoạn, cố gắng không nhìn chữ (🇻🇳)",final:true,onResult:rec});
   s.w.forEach(w=>{const wi={type:"write",wq:w};items.push(wi);if(window.ParaApp&&T().R.para)items.push({type:"para",from:wi,text:w[1],label:"🎤 Đọc to đoạn bạn vừa viết",saveTitle:`Buổi ${s.id}: ${s.title} (bài viết)`})});
   return items}
-/* Kiểm tra bài cũ: câu sai còn trong Sổ lỗi sai + từ đến hạn theo lịch 1-3-7-14-30 ngày */
-function dueReview(cur,max){
-  const out=[],P=V().getP(),t=T(),pool=poolW();
-  const wr=(C.wrong||[]).filter(x=>!x.startsWith(cur.id+"|")).slice(-12);
-  shuffle(wr).slice(0,4).forEach(src=>{const it=fromSrc(src);if(it){it.src=src;it.fromBook=1;out.push(it)}});
-  const prev=SESS.filter(s=>s!==cur&&C.s[s.id]&&C.s[s.id].done);
-  const seen=new Set(),cand=[];
-  prev.forEach(s=>{const age=daysSince(C.s[s.id].done);sessWords(s).forEach(x=>{const k=V().keyOf(x.s,x.w);if(seen.has(k))return;seen.add(k);
-    const p=P[k]||{lv:0};const due=[1,3,7,14,30].some(d=>Math.abs(age-d)<=(d>7?1:0));cand.push({x,sc:(due?10:0)+(p.lv<3?5-p.lv:0)+Math.random()})})});
-  cand.sort((a,b)=>b.sc-a.sc);
-  out.push(...vocabMix(cand.slice(0,max-out.length).map(c=>c.x),pool));
-  return out}
 /* Ôn tuần: 20 câu từ cả tuần */
 function buildReview(s,st){
   const ss=weekSess(s.wk),t=T(),pool=poolW();
@@ -281,7 +263,7 @@ function buildTest(s,st){
   if(st==="c_nv")return speakWrite(s,false);
   return[]}
 const stepsOf=s=>s.kind==="review"?["c_in","c_rt","c_nv"]:s.kind==="test"?["c_in","nghe","doc","c_tn","viet","c_nv"]:s.kind==="exam"?["c_in",...(s.parts||["nghe","doc"])]:PARTS.map(p=>p[0]);
-const gateOf=s=>s.kind==="lesson"?{st:["c_ck"],min:80}:s.kind==="review"?{st:["c_rt"],min:75}:s.kind==="exam"?{st:(s.parts||[]).filter(x=>x!=="c_nv"),min:60}:{st:["nghe","doc","c_tn","viet"],min:75};
+const gateOf=s=>s.kind==="lesson"?{st:[],min:0}:s.kind==="review"?{st:["c_rt"],min:75}:s.kind==="exam"?{st:(s.parts||[]).filter(x=>x!=="c_nv"),min:60}:{st:["nghe","doc","c_tn","viet"],min:75};
 
 /* ---------- Chạy một buổi ---------- */
 let root=null;
@@ -305,7 +287,7 @@ function markAns(s,it,good){const k=keyOf(it);if(!k)return;const cs=C.s[s.id]=C.
   cs.h=cs.h||{};cs.h[k]={r:good?1:0,q:b.q||"",a:b.a||"",st,t:Date.now()};
   if(good){cs.ok=cs.ok||{};cs.ok[k]=1}
   saveC()}
-const PART_ORDER=[["c_in","🎬 Mở đầu"],["c_kt","🔁 Kiểm tra bài cũ"],["tu","🆕 Từ mới"],["ngu","🧩 Ngữ pháp"],["c_lt","🏋️ Luyện tập"],["c_nd","👂 Nghe – Đọc"],["c_nv","🗣️ Nói – Viết"],["c_ck","✅ Kiểm tra cuối buổi"]];
+const PART_ORDER=[["c_in","🎬 Mở đầu"],["tu","🆕 Từ mới"],["ngu","🧩 Ngữ pháp"],["c_lt","🏋️ Luyện tập"],["c_nd","👂 Nghe – Đọc"],["c_nv","🗣️ Nói – Viết"]];
 /* Toàn bộ câu hỏi của một phần (không phụ thuộc lần ngẫu nhiên) */
 function poolOf(s,st){
   const out=[];const push=it=>{if(!it)return;const k=keyOf(it);if(k)out.push({key:k,b:briefOf(it)})};
@@ -314,7 +296,6 @@ function poolOf(s,st){
   else if(st==="ngu")lines(s,"gx").forEach(o=>push(exItem(o.l,o.src)));
   else if(st==="c_lt")lines(s,"x").forEach(o=>push(exItem(o.l,o.src)));
   else if(st==="c_nd"){s.lq.forEach((q,i)=>push({type:"listenq",x:lqx(s,i),q,src:`${s.id}|lq|${i}`}));s.rq.forEach((q,i)=>push({type:"readq",x:rqx(s,i),q,src:`${s.id}|rq|${i}`}))}
-  /* c_ck lấy ngẫu nhiên từ bộ câu nên không có danh sách cố định: chỉ hiện các câu đã làm */
   return out}
 /* Thống kê từng câu của một phần: chưa làm / đúng / sai */
 function partStats(s,st){
@@ -360,7 +341,6 @@ function finishSess(s,run,extra){
   // Sổ lỗi sai: thêm câu sai, gỡ câu đã làm đúng lại
   const book=new Set(C.wrong||[]);
   run.wrong.forEach(it=>{if(typeof it.src==="string"&&!it.src.startsWith("_|"))book.add(it.src)});
-  (s._kt||[]).forEach(it=>{if(it.fromBook&&it.answered&&!run.wrong.includes(it))book.delete(it.src)});s._kt=null;
   C.wrong=[...book].slice(-60);
   let r=0,n=0;gate.st.forEach(st=>{const x=run.res[st];if(x){r+=x.r;n+=x.n}});
   const p=n?Math.round(100*r/n):null,gated=gate.st.some(st=>run.res[st]);
@@ -379,15 +359,10 @@ function finishSess(s,run,extra){
       ${cs.flu?`<p class="small">🎯 Nói cả đoạn: tốt nhất ${cs.flu}%${cs.star?" · ⭐ thuộc lòng":""}</p>`:""}</div>
     <div class="card">${rows}</div>
     ${wrongN?`<div class="card"><p>📒 <b>${wrongN} câu sai</b> đã vào Sổ lỗi sai — sẽ quay lại ở phần Kiểm tra bài cũ của buổi sau.</p><div class="row"><button class="ibtn" data-c="redo">🔁 Làm lại ngay ${wrongN} câu sai</button></div></div>`:""}
-    ${nicoHtml(s,"🎬 Nghe thêm 20 phút hôm nay")}
     <div class="row">${pass&&nx?`<button class="prim" data-c="sess" data-id="${nx.id}">Tiếp: ${esc(nx.kind==="lesson"?"Buổi "+nx.id:nx.title)} →</button>`:""}
       ${!testOk?`<button class="prim" data-c="retest" data-id="${s.id}">Làm lại bài kiểm tra</button>`:""}${testOk&&!sayOk?`<button class="prim" data-c="resay" data-id="${s.id}">🗣 Luyện tiếp phần nói</button>`:""}<button class="ibtn" data-c="home">Lộ trình</button></div>`;
   if(newly&&window.SFX)setTimeout(()=>SFX.win(),300);
   finishSess.last={s,wrong:run.wrong.filter(it=>it.src).map(it=>it.src)}}
-function nicoHtml(s,title){const eps=window.NICO?s.nico.filter(n=>NICO.e.some(e=>e.n===n)):s.nico;if(!eps.length||!window.NicoApp)return"";
-  return `<div class="card"><div class="sgh" style="margin-top:0"><b>${title}</b><span class="small">Học với Nico</span></div><div class="row cnico">${eps.map(n=>`<button class="ibtn" data-t="nico" data-n="${n}">🎬 Nico tập ${n}</button>`).join("")}</div>
-    <p class="small">Lần 1 xem không phụ đề · lần 2 bật phụ đề tiếng Đức · lần 3 nói nhại theo từng câu.</p></div>`}
-
 const noSay=()=>!!(T()&&T().noSpeak&&T().noSpeak());
 const sayDone=s=>!s.t.length||noSay()||!!(C.s[s.id]&&C.s[s.id].say&&C.s[s.id].say.all);
 function condHtml(s){const c=C.s[s.id]||{},g=gateOf(s),sy=c.say,tOk=!g.st.length||(c.best??-1)>=g.min,sOk=sayDone(s);
@@ -396,26 +371,25 @@ function condHtml(s){const c=C.s[s.id]||{},g=gateOf(s),sy=c.say,tOk=!g.st.length
 /* ---------- Trang lộ trình & trang buổi ---------- */
 const stOf=s=>{const c=C.s[s.id];return c&&c.done?"done":c&&c.t?"part":""};
 const curSess=()=>SESS.find(s=>!(C.s[s.id]&&C.s[s.id].done))||SESS[SESS.length-1];
-const label=s=>s.kind==="lesson"?`B${s.id.split(".")[1]} · ${s.title}`:s.title;
+const label=s=>s.kind==="lesson"?(/\.0$/.test(s.id)?s.title:`B${s.id.split(".")[1]} · ${s.title}`):s.title;
 function home(){
   const done=SESS.filter(s=>stOf(s)==="done").length,cur=curSess(),book=(C.wrong||[]).length;
   const kitsOn=window.appCfg&&appCfg().kits==="on";
-  root.innerHTML=`<div class="vtop">${kitsOn?`<button class="ibtn" data-t="home" aria-label="Quay lại">‹</button>`:"<span></span>"}<div class="vtitle">🎓 Lộ trình 0 → A2</div><span></span></div>
-    <div class="vhero thero"><div><div class="big">${done}<small>/${SESS.length}</small></div><div class="small">buổi đã qua</div></div>
-      <div class="vhero-r"><span class="small">Tháng ${cur.m} · Tuần ${cur.wk}</span><b>${esc(label(cur))}</b><button class="prim" data-c="sess" data-id="${cur.id}">${C.s[cur.id]?"Học tiếp":"Bắt đầu"} →</button></div></div>
-    ${window.NicoApp?`<div class="card tnico"><div class="sgh" style="margin-top:0"><b>🎬 Học với Nico</b><span class="small">${window.NICO?NICO.e.length+" tập · ":""}Nicos Weg A1</span></div><p class="small">Xem phim theo tập: mẫu câu, từ vựng, luyện nói có chấm điểm.</p><div class="row"><button class="ibtn" data-t="nico">Mở danh sách tập →</button></div></div>`:""}
-    <div class="card cmode"><b>Chế độ học</b><div class="row"><button class="chip" aria-pressed="${!noSay()}" data-c="speak" data-v="">🎤 Có phần nói</button><button class="chip" aria-pressed="${noSay()}" data-c="speak" data-v="on">🔇 Không nói</button></div>
-      <p class="small">${noSay()?"Các bài phải nói được lược đi; buổi học chỉ tính kiểm tra và các phần nghe, đọc, viết.":"Có đủ các bài nói (chấm phát âm). Bật 🔇 khi đang ở nơi không tiện nói."}</p></div>
-    <div class="card"><div class="sgh" style="margin-top:0"><b>📅 Mỗi ngày khoảng 1,5 tiếng</b><span class="small">${book?`📒 Sổ lỗi sai: ${book} câu`:""}</span></div>
-      <div class="cday"><div><b>Thứ Hai – Năm</b><span>55′ buổi học mới · 15′ ôn từ & câu sai · 20′ nghe Nico</span></div><div><b>Thứ Sáu</b><span>60′ buổi ôn tuần / kiểm tra</span></div><div><b>Thứ Bảy</b><span>30′ làm lại Sổ lỗi sai, nói lại đoạn đầu ra</span></div><div><b>Chủ nhật</b><span>15′ ôn nhẹ hoặc nghỉ</span></div></div>
-      <p class="small">Qua buổi khi kiểm tra cuối buổi ≥ 80%; qua tuần khi kiểm tra tuần ≥ 75% và nói được đoạn đầu ra.</p>
-      ${book?`<div class="row"><button class="ibtn" data-c="book">📒 Làm Sổ lỗi sai (${Math.min(book,15)} câu)</button></div>`:""}</div>
+  const sessBtn=s=>{const st=stOf(s);return `<button class="tkit${st==="done"?" done":st==="part"?" part":""}${s===cur?" cur":""}${s.kind!=="lesson"?" rv":""}" data-c="sess" data-id="${s.id}"><span class="tkn">${s.kind==="lesson"?s.id:s.kind==="test"||s.kind==="exam"?"📝":"🔁"}</span><span class="tkt">${esc(s.title)}</span><span class="small">${st==="done"?"✓ "+((C.s[s.id]||{}).best!=null?C.s[s.id].best+"%":"qua"):st==="part"?"đang học":s.kind==="lesson"?sessWords(s).length+" từ":"ôn & kiểm tra"}</span></button>`};
+  root.innerHTML=`<div class="vtop">${kitsOn?`<button class="ibtn" data-t="home" aria-label="Quay lại">‹</button>`:"<span></span>"}<div class="vtitle">🎓 Lộ trình 0 → A2</div>${book?`<button class="ibtn mini" data-c="book">📒 Sổ lỗi sai · ${book}</button>`:"<span></span>"}</div>
+    <section class="win hero"><span class="sticker" aria-hidden="true">😊</span>
+      <div class="wbar"><i></i><i></i><i></i><span>tiến độ</span></div>
+      <div class="wbody">
+        <div class="hstat"><b class="hnum">${done}<small>/${SESS.length}</small></b><span class="small">buổi đã qua</span></div>
+        <span class="pbar"><i style="width:${Math.round(100*done/SESS.length)}%"></i></span>
+        <p class="small">Tháng ${cur.m} · Tuần ${cur.wk}</p>
+        <p class="hnext">${esc(label(cur))}</p>
+        <button class="prim" data-c="sess" data-id="${cur.id}">${C.s[cur.id]?"Học tiếp":"Bắt đầu"} →</button>
+      </div></section>
     ${MONTHS.map(M=>{const ms=M.ws.flatMap(w=>w.ss),nd=ms.filter(s=>stOf(s)==="done").length,nw=new Set(ms.flatMap(sessWords).map(x=>x.w.w)).size;
-      return `<details class="cmonth"${M.n===cur.m?" open":""}><summary><b>Tháng ${M.n} · ${esc(M.t)}</b><span class="small">${nd}/${ms.length} buổi · ${nw} từ</span></summary><p class="small">${esc(M.sum)}</p>
-      ${M.ws.map(w=>{const nd=w.ss.filter(s=>stOf(s)==="done").length;return `<div class="card cweek"><div class="sgh" style="margin-top:0"><b>Tuần ${w.n} · ${esc(w.t)}</b><span class="small">${nd}/${w.ss.length}</span></div>
-      <p class="small">Hết tuần: ${esc(w.out)}</p><div class="tkits">${w.ss.map(s=>{const c=C.s[s.id]||{},st=stOf(s);
-        return `<button class="tkit${st==="done"?" done":st==="part"?" part":""}${s===cur?" cur":""}${s.kind!=="lesson"?" rv":""}" data-c="sess" data-id="${s.id}"><span class="tkn">${s.kind==="lesson"?s.id:s.kind==="test"||s.kind==="exam"?"📝":"🔁"}</span><span class="tkt">${esc(s.title)}</span><span class="small">${st==="done"?"✓ "+(c.best!=null?c.best+"%":""):st==="part"?"đang học":s.kind==="lesson"?sessWords(s).length+" từ":"ôn & kiểm tra"}</span></button>`}).join("")}</div></div>`}).join("")}</details>`}).join("")}
-    <div class="card"><p class="small">Tháng ${MONTHS.length+1}–6 (đến A2) sẽ được thêm sau, theo lộ trình 26 tuần.</p></div>`;
+      return `<details class="cmonth"${M.n===cur.m?" open":""}><summary><b>Tháng ${M.n} · ${esc(M.t)}</b><span class="small">${nd}/${ms.length} buổi · ${nw} từ</span></summary>
+      <p class="small">${esc(M.sum)}</p>
+      ${M.ws.map(w=>{const nd=w.ss.filter(s=>stOf(s)==="done").length;return `<div class="cweek"><div class="wk-h"><b>Tuần ${w.n} · ${esc(w.t)}</b><span class="small">${nd}/${w.ss.length}</span></div><div class="tkits">${w.ss.map(sessBtn).join("")}</div></div>`}).join("")}</details>`}).join("")}`;
   window.scrollTo({top:0})}
 function sessPage(id){
   const s=BY[id];if(!s)return home();const c=C.s[s.id]||{},ws=sessWords(s),steps=stepsOf(s),i=SESS.indexOf(s);
@@ -429,7 +403,6 @@ function sessPage(id){
     <div class="card"><div class="sgh" style="margin-top:0"><b>Các phần</b><span class="small">bấm để làm riêng từng phần</span></div>
       ${steps.map(st=>{const S=T().STEP[st],b=(c.p||{})[st],rs=partStats(s,st),dn=rs.filter(r=>r.status!=="new").length,rt=rs.filter(r=>r.status==="ok").length,wr=rs.filter(r=>r.status==="bad").length;return `<button class="tstrow" data-c="pmod" data-id="${s.id}" data-s="${st}"><span>${S.i} ${S.t}</span><span class="small">${rs.length?`${dn}/${rs.length} câu · ✅${rt} ❌${wr}`:"không có câu hỏi riêng"}${b!=null&&b>=0?" · tốt nhất "+b+"%":""}</span></button>`}).join("")}</div>
     ${s.t.length&&window.ParaApp?`<div class="card"><div class="sgh" style="margin-top:0"><b>📝 Luyện riêng đoạn đầu ra</b><span class="small">${s.t.length} câu</span></div><p class="small">Mở đoạn nói của buổi trong Luyện đoạn văn: đọc từng câu, máy tô màu từng từ; đọc cả đoạn hoặc che chữ để nói thuộc.</p><div class="row"><button class="ibtn" data-c="para" data-id="${s.id}">📝 Mở trong Luyện đoạn</button></div></div>`:""}
-    ${nicoHtml(s,"🎬 Nghe thêm sau buổi học")}
     <div class="row"><button class="ibtn" data-c="sess" data-id="${(SESS[i-1]||s).id}" ${i===0?"disabled":""}>‹ Buổi trước</button><button class="ibtn" data-c="sess" data-id="${(SESS[i+1]||s).id}" ${i===SESS.length-1?"disabled":""}>Buổi sau ›</button></div>`;
   window.scrollTo({top:0})}
 function bookRun(){const src=shuffle(C.wrong||[]).slice(0,15),items=src.map(x=>{const it=fromSrc(x);if(it)it.src=x;return it}).filter(Boolean);
@@ -446,7 +419,6 @@ function redoWrong(){const L=finishSess.last;if(!L||!L.wrong.length)return home(
 function onClick(e){const b=e.target.closest("[data-c]");if(!b||!root||!root.contains(b))return;
   const a=b.dataset.c,s=BY[b.dataset.id];
   if(a==="home")return home();
-  if(a==="speak"){window.appSetCfg&&appSetCfg("nospeak",b.dataset.v);return home()}
   if(a==="sess")return sessPage(b.dataset.id);
   if(a==="start"&&s)return startSess(s);
   if(a==="restart"&&s){const cs=C.s[s.id];if(cs){cs.ok={};saveC()}return startSess(s)}
@@ -462,7 +434,7 @@ window.CourseApp={
   open(r,id){if(root!==r){root=r;r.addEventListener("click",onClick)}id&&BY[id]?sessPage(id):home()},
   card(){const done=SESS.filter(s=>stOf(s)==="done").length,cur=curSess();
     return `<div class="card tcourse"><div class="sgh" style="margin-top:0"><b>🎓 Lộ trình 0 → A2 · Tháng ${cur.m}</b><span class="small">${done}/${SESS.length} buổi</span></div>
-      <p class="small">Mỗi buổi 55 phút đủ 8 phần: mở đầu, ôn bài cũ, từ mới, ngữ pháp, luyện tập, nghe–đọc, nói–viết, kiểm tra cuối buổi.</p>
+      <p class="small">Mỗi buổi khoảng 55 phút: mở đầu, từ mới, ngữ pháp, luyện tập, nghe–đọc, nói–viết.</p>
       <span class="pbar"><i style="width:${Math.round(100*done/SESS.length)}%"></i></span>
       <div class="row"><button class="prim" data-t="course" data-id="${cur.id}">${done?"Học tiếp":"Bắt đầu"}: ${esc(cur.kind==="lesson"?"Buổi "+cur.id:cur.title)} →</button><button class="ibtn" data-t="course">Xem lộ trình</button></div></div>`},
   MONTHS,WEEKS,SESS,BY,word,sessWords,exItem,stepsOf,build:(id,st)=>{const s=BY[id];return(s.kind==="review"?buildReview:s.kind==="test"||s.kind==="exam"?buildTest:buildLesson)(s,st)},

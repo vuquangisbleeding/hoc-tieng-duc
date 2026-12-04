@@ -29,7 +29,7 @@ const SPK_VI={"Frau Schmidt":"cô giáo","Herr Weber":"chủ nhà",Kellner:"ph�
   Beamter:"nhân viên",Beamtin:"nhân viên",Mitarbeiterin:"nhân viên",Sprechstundenhilfe:"lễ tân",Ärztin:"bác sĩ",Rezeption:"lễ tân",Ansage:"thông báo",Anzeige:"quảng cáo",Prospekt:"tờ rơi",
   Aushang:"thông báo",Schild:"biển báo",Einladung:"thiệp mời",Postkarte:"bưu thiếp",SMS:"tin nhắn","E-Mail":"email",Speisekarte:"thực đơn",Tourist:"khách du lịch",Touristin:"khách du lịch",
   Frau:"một phụ nữ",Mann:"một người đàn ông",Rotkäppchen:"cô bé",Wolf:"con sói",Telefon:"điện thoại",Mia:"đồng nghiệp",Formular:"biểu mẫu"};
-const STEP={c_in:{i:"🎬",t:"Mở đầu"},c_kt:{i:"🔁",t:"Kiểm tra bài cũ"},c_lt:{i:"🏋️",t:"Luyện tập"},c_nd:{i:"👂",t:"Nghe – Đọc"},c_nv:{i:"🗣",t:"Nói – Viết"},c_ck:{i:"✅",t:"Kiểm tra cuối buổi"},c_rt:{i:"📝",t:"Kiểm tra tuần"},c_tn:{i:"🧩",t:"Từ & ngữ pháp"},on:{i:"🔁",t:"Ôn bài cũ"},tu:{i:"🆕",t:"Từ mới"},ngu:{i:"🧩",t:"Ngữ pháp"},nghe:{i:"👂",t:"Nghe"},noi:{i:"🗣",t:"Nói"},doc:{i:"📖",t:"Đọc"},viet:{i:"✍️",t:"Viết"}};
+const STEP={c_in:{i:"🎬",t:"Mở đầu"},c_kt:{i:"📒",t:"Sổ lỗi sai"},c_lt:{i:"🏋️",t:"Luyện tập"},c_nd:{i:"👂",t:"Nghe – Đọc"},c_nv:{i:"🗣",t:"Nói – Viết"},c_ck:{i:"✅",t:"Kiểm tra cuối buổi"},c_rt:{i:"📝",t:"Kiểm tra tuần"},c_tn:{i:"🧩",t:"Từ & ngữ pháp"},on:{i:"🔁",t:"Ôn bài cũ"},tu:{i:"🆕",t:"Từ mới"},ngu:{i:"🧩",t:"Ngữ pháp"},nghe:{i:"👂",t:"Nghe"},noi:{i:"🗣",t:"Nói"},doc:{i:"📖",t:"Đọc"},viet:{i:"✍️",t:"Viết"}};
 const SKILL=[["nghe","👂 Nghe"],["noi","🗣 Nói"],["doc","📖 Đọc"],["viet","✍️ Viết"],["tu","🆕 Từ vựng"],["ngu","🧩 Ngữ pháp"]];
 const stepsOf=k=>k.rv===2?["nghe","doc","viet","noi"]:k.rv===1?["tu","ngu","nghe","doc","noi","viet"]:["on","tu","ngu","nghe","noi","doc","viet"];
 
@@ -680,7 +680,7 @@ const TIPS={nghe:"Nghe mỗi hội thoại 2 lần: lần đầu nghe ý chính,
   ngu:"Đọc kỹ ghi chú ngữ pháp, rồi tự đặt 3 câu theo mẫu trước khi làm bài tập."};
 function home(){
   RUN=null;stopPlay();
-  if(window.CourseApp&&window.TutorAPI&&!(window.appCfg&&appCfg().kits==="on")){window.NicoApp&&NicoApp.close();CourseApp.open(root);return}   // mặc định: Lộ trình 0 → A2; 180 kit chỉ hiện khi bật trong ⚙
+  if(window.CourseApp&&window.TutorAPI&&!(window.appCfg&&appCfg().kits==="on")){CourseApp.open(root);return}   // mặc định: Lộ trình 0 → A2; 180 kit chỉ hiện khi bật trong ⚙
   const done=KITS.filter(k=>S.kits[k.n]&&S.kits[k.n].done).length,cur=KITS[(S.cur||1)-1],st=STAGES[cur.s-1],sk=skillAvg(),stk=streak();
   const known=Object.values(sk).filter(v=>v!=null);let weak=null;for(const [s] of SKILL)if(sk[s]!=null&&(weak==null||sk[s]<sk[weak]))weak=s;
   const P=V.getP(),due=allW().filter(x=>{const k=kitOfKey.get(x.s.id+"|"+x.w.w);const p=P[V.keyOf(x.s,x.w)];return k&&S.kits[k]&&p&&p.lv<3}).length;
@@ -692,7 +692,6 @@ function home(){
       ${weak&&known.length&&sk[weak]<85?`<p class="small">Kỹ năng cần luyện thêm: <b>${SKILL.find(s=>s[0]===weak)[1]} (${sk[weak]}%)</b>. ${TIPS[weak]}</p>`:""}
       <div class="row">${due?`<button class="ibtn" data-t="quick">🔁 Ôn nhanh ${Math.min(10,due)} từ cần nhớ</button>`:""}<button class="ibtn" data-t="dict">🔍 Tra từ</button></div></div>
     ${window.CourseApp?CourseApp.card():""}
-    ${window.NicoApp?`<div class="card tnico"><div class="sgh" style="margin-top:0"><b>🎬 Học với Nico</b><span class="small">phim Nicos Weg A1 · ${NicoApp.count} tập</span></div><p class="small">Xem từng tập phim ngắn của DW, học mẫu câu, cách dùng và từ vựng rồi luyện tập ngay.</p><div class="row"><button class="prim" data-t="nico">Mở Học với Nico →</button></div></div>`:""}
     ${known.length?`<div class="card"><div class="sgh" style="margin-top:0"><b>Kỹ năng</b><span class="small">điểm trung bình các kit đã làm</span></div>${SKILL.map(([s,l])=>`<div class="tsum"><span>${l}</span><span class="tmeter"><i style="width:${sk[s]??0}%;background:${sk[s]==null?"var(--line)":sk[s]>=80?"var(--green)":sk[s]>=60?"var(--orange)":"var(--red)"}"></i></span><b>${sk[s]==null?"–":sk[s]+"%"}</b></div>`).join("")}</div>`:""}
     <div class="sgh"><b>Lộ trình 18 chặng</b><span class="small">bấm vào chặng để xem kit</span></div>
     ${STAGES.map(s=>{const ks=KITS.filter(k=>k.s===s.n),nd=ks.filter(k=>S.kits[k.n]&&S.kits[k.n].done).length;
@@ -730,9 +729,8 @@ root.addEventListener("click",e=>{
   const a=t.dataset.t;if(!a)return;
   if(a==="exit"&&RUN&&RUN.course){const c=RUN.course;stopPlay();if(busyMic&&window.appScoreStop)appScoreStop();RUN=null;c.onExit();return}
   if(a==="exit"){const n=RUN&&!RUN.quick?RUN.k.n:null;stopPlay();if(busyMic&&window.appScoreStop)appScoreStop();RUN=null;n?kitPage(n):home();return}
-  if(a==="home"){window.NicoApp&&NicoApp.close();home();return}
-  if(a==="course"){window.NicoApp&&NicoApp.close();window.CourseApp&&CourseApp.open(root,t.dataset.id||"");return}
-  if(a==="nico"){window.NicoApp&&NicoApp.open(root,+t.dataset.n||0);return}
+  if(a==="home"){home();return}
+  if(a==="course"){window.CourseApp&&CourseApp.open(root,t.dataset.id||"");return}
   if(a==="go"){const n=+t.dataset.n;S.kits[n]?resume(n):startKit(n);return}
   if(a==="kit"){kitPage(+t.dataset.n);return}
   if(a==="start"){resume(+t.dataset.n);return}
