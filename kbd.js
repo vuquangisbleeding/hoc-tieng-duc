@@ -1,6 +1,6 @@
 /* Phím tắt khi học bằng bàn phím ngoài (iPad, máy tính).
-   Enter: Tiếp/Kiểm tra (đã có sẵn ở tutor.js) · 1–6: chọn đáp án · Space: nghe · S: nghe chậm
-   H: gợi ý · gõ chữ: đưa con trỏ vào ô trả lời · Esc: đóng cửa sổ · ?: bảng phím tắt */
+   Enter: Tiếp/Kiểm tra (đã có sẵn ở tutor.js) · 1–6: chọn đáp án · S: nghe · Shift+S: nghe chậm
+   Space: nghe (cũng như S) · H: gợi ý · gõ chữ: đưa con trỏ vào ô trả lời · Esc: đóng cửa sổ · ?: bảng phím tắt */
 (function(){
   const isTyping=t=>!!t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable);
   const shown=el=>!!el&&el.offsetParent!==null;
@@ -14,8 +14,8 @@
       <table class="kbdt">
         <tr><td><kbd>Enter</kbd></td><td>Kiểm tra, rồi Tiếp</td></tr>
         <tr><td><kbd>1</kbd>–<kbd>6</kbd></td><td>Chọn đáp án thứ mấy</td></tr>
-        <tr><td><kbd>Space</kbd></td><td>Nghe lại</td></tr>
-        <tr><td><kbd>S</kbd></td><td>Nghe chậm</td></tr>
+        <tr><td><kbd>S</kbd></td><td>Nghe</td></tr>
+        <tr><td><kbd>Shift</kbd>+<kbd>S</kbd></td><td>Nghe chậm</td></tr>
         <tr><td><kbd>H</kbd></td><td>Gợi ý</td></tr>
         <tr><td>Gõ chữ</td><td>Đưa con trỏ vào ô trả lời</td></tr>
         <tr><td><kbd>Esc</kbd></td><td>Đóng cửa sổ</td></tr>
@@ -39,6 +39,7 @@
 
     const q=qbox();
     if(!q||!shown(q))return;
+    const k=e.key.toLowerCase();
     // nút đang được focus (Tab) thì để trình duyệt xử lý Space/Enter như thường
     const onButton=t&&t.tagName==="BUTTON";
 
@@ -47,12 +48,14 @@
       if(b&&!b.disabled){e.preventDefault();b.click()}
       return;
     }
-    if(e.key===" "&&!onButton){
-      const p=q.querySelector('[data-t="play"]');if(p){e.preventDefault();p.click()}
+    const playBtn=()=>q.querySelector('[data-t="pl"],[data-t="play"]');
+    if(e.key===" "||k==="s"){
+      // S hoặc Space: nghe. Shift+S: nghe chậm nếu câu có nút chậm
+      e.preventDefault();
+      const p=e.shiftKey?(q.querySelector('[data-t="sl"],[data-t="slow"]')||playBtn()):playBtn();
+      if(p)p.click();
       return;
     }
-    const k=e.key.toLowerCase();
-    if(k==="s"&&!onButton){const b=q.querySelector('[data-t="slow"]');if(b){e.preventDefault();b.click()}return}
     if(k==="h"&&!onButton){const b=q.querySelector('[data-t="hint"]');if(b){e.preventDefault();b.click()}return}
     // gõ một chữ cái/số khi chưa ở ô nhập: đưa con trỏ vào ô trả lời
     if(/^[\p{L}\p{N}]$/u.test(e.key)&&!onButton){

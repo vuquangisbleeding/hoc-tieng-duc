@@ -591,10 +591,10 @@ R.write=(it,box)=>{
 R.listenq=(it,box)=>{
   const x=it.x,q=it.q,opts=it._opts=shuffleOpts(q.slice(1));
   box.innerHTML=`<p class="qlabel">${it.title?esc(it.title)+" · ":""}Nghe hội thoại rồi trả lời</p>
-    <div class="tplayer"><button class="prim big2" data-t="pl">▶ Nghe</button><button class="ibtn big2" data-t="sl">🐢 Chậm</button></div><div class="small center" id="tnow"></div>
+    <div class="tplayer"><button class="prim big2" data-t="pl">▶ Nghe</button></div><div class="small center" id="tnow"></div>
     <div class="tq2">${esc(q[0])}</div><div class="mcopts">${opts.map((o,i)=>`<button class="mco" data-o="${i}">${esc(o)}</button>`).join("")}</div>`;
   const now=document.getElementById("tnow");const play=slow=>playLines(x.d,slow,i=>{if(now)now.textContent=i<0?"":`🔈 ${i+1}/${x.d.length}`});
-  box.querySelector('[data-t="pl"]').onclick=()=>play(false);box.querySelector('[data-t="sl"]').onclick=()=>play(true);
+  box.querySelector('[data-t="pl"]').onclick=()=>play(false);
   if(it.first)setTimeout(()=>play(false),300);
   box.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{if(it.answered)return;const ok=opts[+b.dataset.o]===q[1];b.classList.add(ok?"right":"wrong");
     if(!ok)box.querySelectorAll("[data-o]").forEach((y,i)=>{if(opts[i]===q[1])y.classList.add("right")});
