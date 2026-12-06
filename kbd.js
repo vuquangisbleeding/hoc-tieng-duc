@@ -12,8 +12,9 @@
     h.innerHTML=`<div class="pm-box" role="dialog" aria-label="Phím tắt">
       <div class="pm-top"><b>⌨️ Phím tắt</b><button class="ibtn mini" id="kbdClose">✕</button></div>
       <table class="kbdt">
-        <tr><td><kbd>Enter</kbd></td><td>Kiểm tra, rồi Tiếp</td></tr>
+        <tr><td><kbd>Enter</kbd></td><td>Chọn đáp án đang có viền, hoặc Kiểm tra rồi Tiếp</td></tr>
         <tr><td><kbd>1</kbd>–<kbd>6</kbd></td><td>Chọn đáp án thứ mấy</td></tr>
+        <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Đưa viền sang đáp án khác</td></tr>
         <tr><td><kbd>S</kbd></td><td>Nghe</td></tr>
         <tr><td><kbd>Shift</kbd>+<kbd>S</kbd></td><td>Nghe chậm</td></tr>
         <tr><td><kbd>H</kbd></td><td>Gợi ý</td></tr>
@@ -43,6 +44,22 @@
     // nút đang được focus (Tab) thì để trình duyệt xử lý Space/Enter như thường
     const onButton=t&&t.tagName==="BUTTON";
 
+    // ↑ ↓: đưa viền (làm nổi) sang đáp án khác; Enter: chọn đáp án đang có viền
+    if(e.key==="ArrowDown"||e.key==="ArrowUp"){
+      const opts=[...q.querySelectorAll("[data-o]")].filter(b=>!b.disabled);
+      if(!opts.length)return;
+      e.preventDefault();
+      let i=opts.findIndex(b=>b.classList.contains("kbd-on"));
+      i=e.key==="ArrowDown"?(i<0?0:Math.min(i+1,opts.length-1)):(i<0?opts.length-1:Math.max(i-1,0));
+      opts.forEach(b=>b.classList.remove("kbd-on"));
+      opts[i].classList.add("kbd-on");opts[i].scrollIntoView({block:"nearest"});
+      return;
+    }
+    if(e.key==="Enter"&&!onButton){
+      const on=q.querySelector("[data-o].kbd-on:not([disabled])");
+      if(on&&!document.getElementById("tnext")&&!document.getElementById("tdone")){e.preventDefault();on.click()}
+      return;
+    }
     if(/^[1-6]$/.test(e.key)){
       const b=q.querySelectorAll("[data-o]")[+e.key-1];
       if(b&&!b.disabled){e.preventDefault();b.click()}
