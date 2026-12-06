@@ -286,6 +286,7 @@ function markAns(s,it,good){const k=keyOf(it);if(!k)return;const cs=C.s[s.id]=C.
   const b=briefOf(it)||{},st=(typeof RUN!=="undefined"&&RUN&&RUN.steps)?RUN.steps[RUN.si]:null;
   cs.h=cs.h||{};cs.h[k]={r:good?1:0,q:b.q||"",a:b.a||"",st,t:Date.now()};
   if(good){cs.ok=cs.ok||{};cs.ok[k]=1}
+  C.days=C.days||{};const dk=dayKey();C.days[dk]=(C.days[dk]||0)+1;
   saveC()}
 const PART_ORDER=[["c_in","🎬 Mở đầu"],["tu","🆕 Từ mới"],["ngu","🧩 Ngữ pháp"],["c_lt","🏋️ Luyện tập"],["c_nd","👂 Nghe – Đọc"],["c_nv","🗣️ Nói – Viết"]];
 /* Toàn bộ câu hỏi của một phần (không phụ thuộc lần ngẫu nhiên) */
@@ -374,24 +375,68 @@ function condHtml(s){const c=C.s[s.id]||{},g=gateOf(s),sy=c.say,tOk=!g.st.length
 const stOf=s=>{const c=C.s[s.id];return c&&c.done?"done":c&&c.t?"part":""};
 const curSess=()=>SESS.find(s=>!(C.s[s.id]&&C.s[s.id].done))||SESS[SESS.length-1];
 const label=s=>s.kind==="lesson"?(/\.0$/.test(s.id)?s.title:`B${s.id.split(".")[1]} · ${s.title}`):s.title;
+/* Ngày học: mỗi ngày đếm số câu đã làm (dùng cho chuỗi ngày, lịch tuần, vòng tiến độ) */
+const dayKey=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const GOAL_DAY=30;
+function streakN(){const d=C.days||{};const k=new Date();if(!d[dayKey(k)])k.setDate(k.getDate()-1);let n=0;while(d[dayKey(k)]){n++;k.setDate(k.getDate()-1)}return n}
+function weekStrip(){const t=new Date(),dow=(t.getDay()+6)%7,d=C.days||{};return ["T2","T3","T4","T5","T6","T7","CN"].map((l,i)=>{const x=new Date(t);x.setDate(t.getDate()-dow+i);const k=dayKey(x);return{l,on:!!d[k],today:k===dayKey(t)}})}
 function home(){
-  const done=SESS.filter(s=>stOf(s)==="done").length,cur=curSess(),book=(C.wrong||[]).length;
+  const done=SESS.filter(s=>stOf(s)==="done").length,cur=curSess(),wrongN=(C.wrong||[]).length;
   const kitsOn=window.appCfg&&appCfg().kits==="on";
-  const sessBtn=s=>{const st=stOf(s);return `<button class="tkit${st==="done"?" done":st==="part"?" part":""}${s===cur?" cur":""}${s.kind!=="lesson"?" rv":""}" data-c="sess" data-id="${s.id}"><span class="tkn">${s.kind==="lesson"?s.id:s.kind==="test"||s.kind==="exam"?"📝":"🔁"}</span><span class="tkt">${esc(s.title)}</span><span class="small">${st==="done"?"✓ "+((C.s[s.id]||{}).best!=null?C.s[s.id].best+"%":"qua"):st==="part"?"đang học":s.kind==="lesson"?sessWords(s).length+" từ":"ôn & kiểm tra"}</span></button>`};
-  root.innerHTML=`<div class="vtop">${kitsOn?`<button class="ibtn" data-t="home" aria-label="Quay lại">‹</button>`:"<span></span>"}<div class="vtitle">🎓 Lộ trình 0 → A2</div>${book?`<button class="ibtn mini" data-c="book">📒 Sổ lỗi sai · ${book}</button>`:"<span></span>"}</div>
-    <section class="win hero"><span class="sticker" aria-hidden="true">😊</span>
-      <div class="wbar"><i></i><i></i><i></i><span>tiến độ</span></div>
-      <div class="wbody">
-        <div class="hstat"><b class="hnum">${done}<small>/${SESS.length}</small></b><span class="small">buổi đã qua</span></div>
-        <span class="pbar"><i style="width:${Math.round(100*done/SESS.length)}%"></i></span>
-        <p class="small">Tháng ${cur.m} · Tuần ${cur.wk}</p>
-        <p class="hnext">${esc(label(cur))}</p>
-        <button class="prim" data-c="sess" data-id="${cur.id}">${C.s[cur.id]?"Học tiếp":"Bắt đầu"} →</button>
-      </div></section>
-    ${MONTHS.map(M=>{const ms=M.ws.flatMap(w=>w.ss),nd=ms.filter(s=>stOf(s)==="done").length,nw=new Set(ms.flatMap(sessWords).map(x=>x.w.w)).size;
-      return `<details class="cmonth"${M.n===cur.m?" open":""}><summary><b>Tháng ${M.n} · ${esc(M.t)}</b><span class="small">${nd}/${ms.length} buổi · ${nw} từ</span></summary>
+  const streak=streakN(),strip=weekStrip(),todayN=(C.days||{})[dayKey()]||0,pct=Math.min(1,todayN/GOAL_DAY);
+  const off=(289.03*(1-pct)).toFixed(1);
+  const now=new Date();
+  const hello=now.getHours()<11?"Chào buổi sáng":now.getHours()<18?"Chào buổi chiều":"Chào buổi tối";
+  const dateTxt=now.toLocaleDateString("vi-VN",{weekday:"long",day:"numeric",month:"long"});
+  const pctAll=Math.round(100*done/SESS.length);
+  const plan=[
+    `<li class="pi"><span class="pico">🎓</span><div><b>${esc(label(cur))}</b><small>Buổi hiện tại · khoảng 55 phút</small></div><button class="prim sm" data-c="sess" data-id="${cur.id}">${C.s[cur.id]?"Tiếp":"Bắt đầu"}</button></li>`,
+    wrongN?`<li class="pi"><span class="pico">📒</span><div><b>Sổ lỗi sai · ${wrongN} câu</b><small>Làm lại để nhớ lâu</small></div><button class="ibtn sm" data-c="book">Làm</button></li>`:"",
+    `<li class="pi"><span class="pico">🗂</span><div><b>Ôn từ vựng</b><small>khoảng 5 phút</small></div><button class="ibtn sm" data-nav="vocab">Mở</button></li>`
+  ].join("");
+  const mods=[
+    {c:"m1",i:"🎓",t:"Lộ trình",s:`${done}/${SESS.length} buổi`,nav:"tutor"},
+    {c:"m2",i:"🗂",t:"Từ vựng",s:"Ôn và thêm từ",nav:"vocab"},
+    {c:"m3",i:"🔍",t:"Tra từ",s:"Nghĩa, IPA, ví dụ",nav:"dict"},
+    {c:"m4",i:"🎤",t:"Phát âm",s:"Đọc và chấm điểm",nav:"word"},
+    {c:"m5",i:"ˈA",t:"Trọng âm",s:"Nghe và chọn",nav:"stress"},
+    {c:"m6",i:"ø",t:"IPA",s:"Bảng phiên âm",nav:"ipa"}];
+  const modHtml=mods.map((m,k)=>`<button class="mcard ${m.c}" style="--i:${k+6}" data-nav="${m.nav}"><span class="mico">${m.i}</span><b>${m.t}</b><small>${m.s}</small></button>`).join("");
+  const monthRows=MONTHS.map(M=>{const ms=M.ws.flatMap(w=>w.ss),nd=ms.filter(s=>stOf(s)==="done").length,p=ms.length?Math.round(100*nd/ms.length):0;
+    return `<div class="mrow"><div><b>Tháng ${M.n}</b><small>${esc(M.t)}</small></div><div class="mbar"><i style="width:${p}%"></i></div><span class="small">${nd}/${ms.length}</span></div>`}).join("");
+  const sessBtn=s=>{const st=stOf(s);return `<button class="tkit${st==="done"?" done":st==="part"?" part":""}${s===cur?" cur":""}${s.kind!=="lesson"?" rv":""}" data-c="sess" data-id="${s.id}"><span class="tkn">${s.kind==="lesson"?s.id:s.kind==="test"||s.kind==="exam"?"📝":"🔁"}</span><span class="tkt">${esc(s.title)}</span><span class="small">${st==="done"?"✓ "+((C.s[s.id]||{}).best!=null?C.s[s.id].best+"%":"đã qua"):st==="part"?"đang học":s.kind==="lesson"?sessWords(s).length+" từ":"ôn và kiểm tra"}</span></button>`};
+  const monthsAcc=MONTHS.map(M=>{const ms=M.ws.flatMap(w=>w.ss),nd=ms.filter(s=>stOf(s)==="done").length,nw=new Set(ms.flatMap(sessWords).map(x=>x.w.w)).size;
+    return `<details class="cmonth"${M.n===cur.m?" open":""}><summary><b>Tháng ${M.n} · ${esc(M.t)}</b><span class="small">${nd}/${ms.length} buổi · ${nw} từ</span></summary>
       <p class="small">${esc(M.sum)}</p>
-      ${M.ws.map(w=>{const nd=w.ss.filter(s=>stOf(s)==="done").length;return `<div class="cweek"><div class="wk-h"><b>Tuần ${w.n} · ${esc(w.t)}</b><span class="small">${nd}/${w.ss.length}</span></div><div class="tkits">${w.ss.map(sessBtn).join("")}</div></div>`}).join("")}</details>`}).join("")}`;
+      ${M.ws.map(w=>{const nd=w.ss.filter(s=>stOf(s)==="done").length;return `<div class="cweek"><div class="wk-h"><b>Tuần ${w.n} · ${esc(w.t)}</b><span class="small">${nd}/${w.ss.length}</span></div><div class="tkits">${w.ss.map(sessBtn).join("")}</div></div>`}).join("")}</details>`}).join("");
+  root.innerHTML=`<div class="dash">
+    <header class="dhead rise" style="--i:0">
+      <div>${kitsOn?`<button class="ibtn sm" data-t="home" aria-label="Quay lại">‹ Quay lại</button>`:""}<p class="dmeta">${esc(dateTxt)}</p><h1>${hello}, học tiếp nhé</h1></div>
+      <div class="streak" title="Chuỗi ngày học liên tiếp"><span class="flame">🔥</span><b>${streak}</b><small>ngày liên tiếp</small></div>
+    </header>
+    <div class="weekrow rise" style="--i:1">${strip.map(x=>`<div class="wd${x.on?" on":""}${x.today?" today":""}"><span>${x.l}</span><i>${x.on?"✓":""}</i></div>`).join("")}</div>
+    <div class="dgrid">
+      <section class="card plan rise" style="--i:2">
+        <div class="ringbox"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="rbg" cx="60" cy="60" r="46"/><circle class="rfg" cx="60" cy="60" r="46" style="--off:${off};${todayN?"":"opacity:0"}"/></svg><div class="rtxt"><b>${todayN}</b><small>/${GOAL_DAY} câu</small></div></div>
+        <div class="ptxt"><h2>Kế hoạch hôm nay</h2><ul class="plist">${plan}</ul></div>
+      </section>
+      <section class="card prog rise" style="--i:3">
+        <h2>Lộ trình</h2>
+        <div class="pnum"><b>${pctAll}%</b><small>đã qua ${done}/${SESS.length} buổi</small></div>
+        <div class="pbar big"><i style="width:${pctAll}%"></i></div>
+        ${monthRows}
+        <button class="ibtn sm" data-nav="tutor">Xem tất cả buổi ↓</button>
+      </section>
+    </div>
+    <h3 class="sechd rise" style="--i:5">Học nhanh</h3>
+    <div class="mgrid">${modHtml}</div>
+    <h3 class="sechd rise" style="--i:5">Tất cả buổi</h3>
+    ${monthsAcc}
+  </div>`;
+  root.querySelectorAll("[data-nav]").forEach(b=>b.onclick=()=>{
+    const v=b.dataset.nav;
+    if(v==="tutor"){root.querySelector(".cmonth")?.scrollIntoView({behavior:"smooth",block:"start"});return}
+    setView(v)});
   window.scrollTo({top:0})}
 function sessPage(id){
   const s=BY[id];if(!s)return home();const c=C.s[s.id]||{},ws=sessWords(s),steps=stepsOf(s),i=SESS.indexOf(s);
