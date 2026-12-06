@@ -76,8 +76,8 @@ const weekSess=wk=>SESS.filter(s=>s.wk===wk&&s.kind==="lesson");
 
 /* ---------- Giải thích tự động cho bài tập (dựa vào chủ điểm ngữ pháp của câu) ---------- */
 const VC=()=>window.VERB_CONJ||{};
-function conjLine(inf){const c=VC()[inf];if(!c||!c.p)return"";const f=c.p.split(";").map(x=>x.split("|")[0].replace(/^\*/,""));const pr=["ich","du","er/sie","wir","ihr","sie/Sie"];
-  return `Chia <b>${inf}</b>: `+f.map((x,i)=>`${pr[i]} <b>${esc(x)}</b>`).join(" · ")}
+function conjLine(inf){const c=VC()[inf];if(!c||!c.p)return"";const f=c.p.split(";").map(x=>x.split("|")[0].replace(/^\*/,""));const pr=[["ich","tôi"],["du","bạn"],["er/sie","anh ấy/cô ấy"],["wir","chúng tôi"],["ihr","các bạn"],["sie/Sie","họ/Quý vị"]];
+  return `Chia <b>${inf}</b>: `+f.map((x,i)=>`${pr[i][0]} <b>${esc(x)}</b> <span class="small">(${pr[i][1]})</span>`).join(" · ")}
 function infFromStem(stem){stem=String(stem||"").toLowerCase();for(const e of ["en","n","eln","ern"]){if(VC()[stem+e])return stem+e}return""}
 function autoWhy(type,P,it){
   const TW={tmi:"Giờ nói thường: <b>nach</b> = hơn, <b>vor</b> = kém, <b>Viertel</b> = 15 phút, <b>halb</b> + giờ <b>sau</b> (halb neun = 8:30, không phải 9:30).",

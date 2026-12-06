@@ -397,6 +397,11 @@ textarea{font:inherit;font-size:16px;width:100%;padding:12px 14px;border-radius:
 .sched[open]>summary{margin-bottom:10px}
 .tkit.cur{background:var(--yel)}
 .tkit.done{background:#e3f6ea}
+.kbdt{width:100%;border-collapse:collapse;margin-top:8px}
+.kbdt td{padding:8px 4px;border-top:1px solid var(--line);vertical-align:top}
+.kbdt td:first-child{white-space:nowrap;width:40%}
+kbd{font:700 13px/1 Figtree,system-ui,sans-serif;background:var(--card);border:2px solid var(--ink);border-bottom-width:4px;border-radius:8px;padding:4px 7px;display:inline-block}
+button:focus-visible,[tabindex]:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -1411,8 +1416,9 @@ if(!window.isSecureContext)$("err").textContent="Cần mở qua link https:// th
 <script src="course-data-m3.js?v=5"></script>
 <script src="course-ipa.js?v=1"></script>
 <script src="course-overlay.js?v=1"></script>
-<script src="course.js?v=25"></script>
+<script src="course.js?v=27"></script>
 <script src="tutor.js?v=30"></script>
+<script src="kbd.js?v=1"></script>
 <script src="para.js?v=12"></script>
 <script src="manage.js?v=2"></script>
 <script src="sync.js?v=t6"></script>
