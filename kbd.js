@@ -20,6 +20,7 @@
       <table class="kbdt">
         <tr><td><kbd>1</kbd>–<kbd>6</kbd></td><td>Chọn đáp án thứ mấy</td></tr>
         <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Đưa viền sang đáp án khác</td></tr>
+        <tr><td><kbd>→</kbd></td><td>Sang câu tiếp theo (sau khi đã trả lời)</td></tr>
         <tr><td><kbd>Enter</kbd></td><td>Chọn đáp án đang có viền; khi đã trả lời thì bấm Tiếp; khi đang gõ thì kiểm tra</td></tr>
         <tr><td><kbd>S</kbd> hoặc <kbd>Space</kbd></td><td>Nghe</td></tr>
         <tr><td><kbd>Shift</kbd>+<kbd>S</kbd></td><td>Nghe chậm (nếu câu có)</td></tr>
@@ -54,6 +55,12 @@
     if(/^[1-6]$/.test(e.key)){
       const b=opts[+e.key-1];
       if(b&&!b.disabled){e.preventDefault();b.click()}
+      return;
+    }
+    // → : sau khi đã trả lời, sang câu tiếp theo
+    if(e.key==="ArrowRight"){
+      const nb=nextBtn();
+      if(nb&&shown(nb)){e.preventDefault();nb.click()}
       return;
     }
     if(e.key==="ArrowDown"||e.key==="ArrowUp"){
