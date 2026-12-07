@@ -355,7 +355,7 @@ function finishSess(s,run,extra){
   const testOk=!gate.st.length||(cs.best??-1)>=gate.min,sayOk=sayDone(s);
   const partsOk=s.kind!=="lesson"||lessonPartsDone(s);const newly=testOk&&sayOk&&partsOk&&!cs.done;if(newly)cs.done=Date.now();
   saveC();
-  const nx=SESS[SESS.indexOf(s)+1],pass=!!cs.done;
+  const nx=SESS[SESS.indexOf(s)+1],pass=isDone(s);
   const rows=run.steps.map(st=>{const x=run.res[st];const q=x&&x.n?Math.round(100*x.r/x.n):null;const S=T().STEP[st]||{i:"",t:st};
     return `<div class="tsum"><span>${S.i} ${S.t}</span><span class="tmeter"><i style="width:${q??100}%;background:${q==null?"var(--line)":q>=80?"var(--green)":q>=60?"var(--orange)":"var(--red)"}"></i></span><b>${q==null?"–":q+"%"}</b></div>`}).join("");
   const wrongN=run.wrong.filter(it=>it.src).length;
@@ -376,8 +376,9 @@ function condHtml(s){const c=C.s[s.id]||{},g=gateOf(s),sy=c.say,tOk=!g.st.length
   return `<div class="ccond">${s.kind==="lesson"?`<div class="${pOk?"ok":""}">${pOk?"✅":"⬜"} Làm đúng hết câu ở 5 phần: Mở đầu, Từ mới, Ngữ pháp, Luyện tập, Nghe–Đọc</div>`:""}${g.st.length?`<div class="${tOk?"ok":""}">${tOk?"✅":"⬜"} ${s.kind==="lesson"?"Kiểm tra cuối buổi":s.kind==="review"?"Kiểm tra tuần":s.kind==="exam"?"Các phần thi":"Bài kiểm tra 40 câu"} ≥ ${g.min}%${c.best!=null&&c.best>=0?` · tốt nhất ${c.best}%`:" · chưa làm"}</div>`:""}
     ${s.t.length&&noSay()?`<div class="small">🔇 Đang ở chế độ không nói — bỏ qua phần nói, chỉ tính các phần khác.</div>`:s.t.length?`<div class="${sOk?"ok":""}">${sOk?"✅":"⬜"} Nói đoạn đầu ra: mọi câu ≥ ${window.ParaApp?ParaApp.pass():75}%${sy?` · đã đạt ${sy.pass}/${sy.n} câu`:" · chưa làm"}</div>`:""}</div>`}
 /* ---------- Trang lộ trình & trang buổi ---------- */
-const stOf=s=>{const c=C.s[s.id];return c&&c.done?"done":c&&c.t?"part":""};
-const curSess=()=>SESS.find(s=>!(C.s[s.id]&&C.s[s.id].done))||SESS[SESS.length-1];
+const isDone=s=>{const c=C.s[s.id];return !!(c&&c.done)&&(s.kind!=="lesson"||lessonPartsDone(s))};
+const stOf=s=>{const c=C.s[s.id];return isDone(s)?"done":c&&c.t?"part":""};
+const curSess=()=>SESS.find(s=>!isDone(s))||SESS[SESS.length-1];
 const label=s=>s.kind==="lesson"?(/\.0$/.test(s.id)?s.title:`B${s.id.split(".")[1]} · ${s.title}`):s.title;
 /* Ngày học: mỗi ngày đếm số câu đã làm (dùng cho chuỗi ngày, lịch tuần, vòng tiến độ) */
 const dayKey=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
@@ -449,8 +450,8 @@ function sessPage(id){
     <div class="card"><h2 class="tkh">${esc(s.title)}</h2><p class="cgoal">🎯 <b>${s.kind==="lesson"?"Hết buổi bạn nói được":"Đầu ra"}:</b> ${esc(s.goal)}</p>
       ${ws.length?`<div class="tchips">${ws.map(x=>`<button class="chip" data-lk2="${esc(x.w.w)}">${V().termHtml(x.w)}</button>`).join("")}</div>`:""}
       ${!prevOk?`<p class="small">ℹ️ Buổi trước chưa qua — nên học theo thứ tự, nhưng bạn vẫn có thể học trước.</p>`:""}
-      ${c.done?`<p class="cpass">✅ Đã qua buổi</p>`:""}${condHtml(s)}
-      <div class="row"><button class="prim big2" data-c="start" data-id="${s.id}">${c.done?"Học lại cả buổi":Object.keys(c.ok||{}).length?"Học tiếp":c.t?"Học lại từ đầu":"Bắt đầu"} →</button>${Object.keys(c.ok||{}).length||c.done?`<button class="ibtn" data-c="restart" data-id="${s.id}">↺ Làm lại từ đầu</button>`:""}</div></div>
+      ${isDone(s)?`<p class="cpass">✅ Đã qua buổi</p>`:""}${condHtml(s)}
+      <div class="row"><button class="prim big2" data-c="start" data-id="${s.id}">${isDone(s)?"Học lại cả buổi":Object.keys(c.ok||{}).length?"Học tiếp":c.t?"Học lại từ đầu":"Bắt đầu"} →</button>${Object.keys(c.ok||{}).length||c.done?`<button class="ibtn" data-c="restart" data-id="${s.id}">↺ Làm lại từ đầu</button>`:""}</div></div>
     <div class="card"><div class="sgh" style="margin-top:0"><b>Các phần</b><span class="small">bấm để làm riêng từng phần</span></div>
       ${steps.map(st=>{const S=T().STEP[st],b=(c.p||{})[st],rs=partStats(s,st),dn=rs.filter(r=>r.status!=="new").length,rt=rs.filter(r=>r.status==="ok").length,wr=rs.filter(r=>r.status==="bad").length;return `<button class="tstrow" data-c="pmod" data-id="${s.id}" data-s="${st}"><span>${S.i} ${S.t}</span><span class="small">${rs.length?`${dn}/${rs.length} câu · ✅${rt} ❌${wr}`:"không có câu hỏi riêng"}${b!=null&&b>=0?" · tốt nhất "+b+"%":""}</span></button>`}).join("")}</div>
     ${s.t.length&&window.ParaApp?`<div class="card"><div class="sgh" style="margin-top:0"><b>📝 Luyện riêng đoạn đầu ra</b><span class="small">${s.t.length} câu</span></div><p class="small">Mở đoạn nói của buổi trong Luyện đoạn văn: đọc từng câu, máy tô màu từng từ; đọc cả đoạn hoặc che chữ để nói thuộc.</p><div class="row"><button class="ibtn" data-c="para" data-id="${s.id}">📝 Mở trong Luyện đoạn</button></div></div>`:""}
