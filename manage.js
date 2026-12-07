@@ -11,13 +11,13 @@ const TITLES=["Nền móng: chào hỏi, bản thân, số, gia đình","Mua s�
 const isS=l=>l.startsWith("## "),isW=l=>l.startsWith("#W "),isM=l=>l.startsWith("#M ");
 const sid=l=>(l.slice(3).trim().match(/^(\S+)/)||[""])[0];
 const stitle=l=>l.slice(3).trim().replace(/^\S+\s*/,"");
-const BASE=()=>[window.COURSE_M1,window.COURSE_M2,window.COURSE_M3].filter(Boolean).join("\n");
+const BASE=()=>[window.COURSE_S].filter(Boolean).join("\n"); // khoá hiện tại: Schritte plus Neu A1
 
 /* ---------- Từ vựng ---------- */
 let SEED=null;
 function seed(){
   if(SEED)return SEED;SEED={};const seen=new Set();
-  for(const [txt,dm] of [[window.COURSE_M1,1],[window.COURSE_M2,2],[window.COURSE_M3,3]]){if(!txt)continue;let m=dm;
+  for(const [txt,dm] of [[window.COURSE_S,1]]){if(!txt)continue;let m=dm;
     for(const raw of txt.split("\n")){const line=raw.trim();
       if(line.startsWith("#M ")){m=+line.slice(3).split("|")[0].trim();continue}
       if(!line.startsWith("+w:"))continue;
@@ -112,12 +112,12 @@ function render(){
   if(!root)return;
   if(view==="months"){
     root.innerHTML=`<div class="mgrTop"><b>📅 Quản lý nội dung học</b></div>
-      <p class="small">Tháng 1–3 đã có sẵn nội dung lộ trình. Bạn có thể sửa từ vựng, buổi học, thêm tuần và buổi mới.</p>
-      ${Array.from({length:24},(_,i)=>i+1).map(m=>{const s=wstats(m);const ss=(effMonths().find(x=>x.m===m)||{weeks:[]});const ns=ss.weeks.reduce((n,w)=>n+w.sess.length,0);return `<button class="mgrMonth" data-mg="month" data-m="${m}">
-        <b>Tháng ${m}</b> · ${esc(TITLES[m-1]||"")}
+      <p class="small">Khoá hiện tại: Schritte plus Neu A1. Bạn có thể sửa từ vựng, buổi học, thêm tuần và buổi mới.</p>
+      ${effMonths().map(x=>x.m).map(m=>{const s=wstats(m);const ss=(effMonths().find(x=>x.m===m)||{weeks:[]});const ns=ss.weeks.reduce((n,w)=>n+w.sess.length,0);return `<button class="mgrMonth" data-mg="month" data-m="${m}">
+        <b>Tháng ${m}</b> · ${esc((effMonths().find(x=>x.m===m)||{}).t||"")}
         <span class="small">${ns} buổi · ${s.total} từ · 🟢 ${s.e} · 🟡 ${s.m} · 🔴 ${s.h} · chưa đánh giá ${s.n}</span></button>`}).join("")}`;
     return}
-  root.innerHTML=`<div class="mgrTop"><button class="ibtn mini" data-mg="months">‹ Các tháng</button><b>Tháng ${M} · ${esc(TITLES[M-1]||"")}</b></div>
+  root.innerHTML=`<div class="mgrTop"><button class="ibtn mini" data-mg="months">‹ Các tháng</button><b>Tháng ${M} · ${esc((effMonths().find(x=>x.m===M)||{}).t||"")}</b></div>
     <div class="mgrFilters"><button class="chip" aria-pressed="${tab==="words"}" data-mg="tab" data-t="words">🗂 Từ vựng</button><button class="chip" aria-pressed="${tab==="sess"}" data-mg="tab" data-t="sess">📚 Buổi học</button></div>
     ${tab==="words"?wordsHtml():sessHtml()}`;
 }
