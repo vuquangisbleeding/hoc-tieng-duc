@@ -3,7 +3,8 @@
    Buổi học đi đủ 6 phần: Mở đầu → Từ mới → Ngữ pháp → Luyện tập → Nghe–Đọc → Nói–Viết. Qua buổi khi phần nói đạt mức trong ⚙.
    Dùng chung bộ chạy bài và các dạng bài của Gia sư (window.TutorAPI). Tiến độ: localStorage "deCourse" (đồng bộ qua sync.js). */
 (function(){
-const TXT0=[window.COURSE_M1,window.COURSE_M2,window.COURSE_M3].filter(Boolean).join("\n");const TXT=window.courseOverlayTxt?window.courseOverlayTxt(TXT0):TXT0;if(!TXT)return;
+const TXT0=[window.COURSE_S].filter(Boolean).join("\n");// Khoá hiện tại: Schritte plus Neu A1. Lộ trình cũ (COURSE_M1..M3) được ẩn, dữ liệu vẫn giữ trong file.
+const TXT=window.courseOverlayTxt?window.courseOverlayTxt(TXT0):TXT0;if(!TXT)return;
 const V=()=>window.VocabAPI,T=()=>window.TutorAPI,DC=()=>window.DictCore;
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
