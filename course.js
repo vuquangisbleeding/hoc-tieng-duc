@@ -340,6 +340,9 @@ function startSess(s,steps,extra={}){
     onStep:(st,p)=>{const cs=C.s[s.id]=C.s[s.id]||{};cs.p=cs.p||{};cs.p[st]=Math.max(cs.p[st]??-1,p??100);cs.t=Date.now();C.last=s.id;saveC()},
     onAnswer:(it,good)=>markAns(s,it,good),onFinish:run=>finishSess(s,run,extra),onExit:()=>sessPage(s.id)};
   T().start(meta)}
+/* Buổi học chỉ được tính qua khi đã làm đúng hết các câu của 5 phần (phần Nói–Viết chấm riêng bằng sayDone). */
+function partDone(s,st){const rows=partStats(s,st);return rows.every(r=>r.status==="ok")}
+function lessonPartsDone(s){return PART_ORDER.every(([st])=>st==="c_nv"||partDone(s,st))}
 function finishSess(s,run,extra){
   const cs=C.s[s.id]=C.s[s.id]||{},gate=gateOf(s);
   // Sổ lỗi sai: thêm câu sai, gỡ câu đã làm đúng lại
@@ -350,7 +353,7 @@ function finishSess(s,run,extra){
   const p=n?Math.round(100*r/n):null,gated=gate.st.some(st=>run.res[st]);
   if(gated&&p!=null)cs.best=Math.max(cs.best??-1,p);
   const testOk=!gate.st.length||(cs.best??-1)>=gate.min,sayOk=sayDone(s);
-  const newly=testOk&&sayOk&&!cs.done;if(newly)cs.done=Date.now();
+  const partsOk=s.kind!=="lesson"||lessonPartsDone(s);const newly=testOk&&sayOk&&partsOk&&!cs.done;if(newly)cs.done=Date.now();
   saveC();
   const nx=SESS[SESS.indexOf(s)+1],pass=!!cs.done;
   const rows=run.steps.map(st=>{const x=run.res[st];const q=x&&x.n?Math.round(100*x.r/x.n):null;const S=T().STEP[st]||{i:"",t:st};
@@ -369,8 +372,8 @@ function finishSess(s,run,extra){
   finishSess.last={s,wrong:run.wrong.filter(it=>it.src).map(it=>it.src)}}
 const noSay=()=>!!(T()&&T().noSpeak&&T().noSpeak());
 const sayDone=s=>!s.t.length||noSay()||!!(C.s[s.id]&&C.s[s.id].say&&C.s[s.id].say.all);
-function condHtml(s){const c=C.s[s.id]||{},g=gateOf(s),sy=c.say,tOk=!g.st.length||(c.best??-1)>=g.min,sOk=sayDone(s);
-  return `<div class="ccond">${g.st.length?`<div class="${tOk?"ok":""}">${tOk?"✅":"⬜"} ${s.kind==="lesson"?"Kiểm tra cuối buổi":s.kind==="review"?"Kiểm tra tuần":s.kind==="exam"?"Các phần thi":"Bài kiểm tra 40 câu"} ≥ ${g.min}%${c.best!=null&&c.best>=0?` · tốt nhất ${c.best}%`:" · chưa làm"}</div>`:""}
+function condHtml(s){const c=C.s[s.id]||{},g=gateOf(s),sy=c.say,tOk=!g.st.length||(c.best??-1)>=g.min,sOk=sayDone(s);const pOk=s.kind==='lesson'&&lessonPartsDone(s);
+  return `<div class="ccond">${s.kind==="lesson"?`<div class="${pOk?"ok":""}">${pOk?"✅":"⬜"} Làm đúng hết câu ở 5 phần: Mở đầu, Từ mới, Ngữ pháp, Luyện tập, Nghe–Đọc</div>`:""}${g.st.length?`<div class="${tOk?"ok":""}">${tOk?"✅":"⬜"} ${s.kind==="lesson"?"Kiểm tra cuối buổi":s.kind==="review"?"Kiểm tra tuần":s.kind==="exam"?"Các phần thi":"Bài kiểm tra 40 câu"} ≥ ${g.min}%${c.best!=null&&c.best>=0?` · tốt nhất ${c.best}%`:" · chưa làm"}</div>`:""}
     ${s.t.length&&noSay()?`<div class="small">🔇 Đang ở chế độ không nói — bỏ qua phần nói, chỉ tính các phần khác.</div>`:s.t.length?`<div class="${sOk?"ok":""}">${sOk?"✅":"⬜"} Nói đoạn đầu ra: mọi câu ≥ ${window.ParaApp?ParaApp.pass():75}%${sy?` · đã đạt ${sy.pass}/${sy.n} câu`:" · chưa làm"}</div>`:""}</div>`}
 /* ---------- Trang lộ trình & trang buổi ---------- */
 const stOf=s=>{const c=C.s[s.id];return c&&c.done?"done":c&&c.t?"part":""};
