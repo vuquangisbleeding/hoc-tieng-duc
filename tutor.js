@@ -549,22 +549,35 @@ function passageResult(r,L){
     ${r.heard?`<div class="small">Máy nghe thành: <i>${esc(r.heard)}</i></div>`:""}${r.note?`<div class="small">${r.note}</div>`:""}${window.recRowHtml?recRowHtml({...r,target:null}):""}`}
 R.answer=(it,box)=>{
   const [q,model,kw,hint]=it.s,target=model.split(" / ")[0].replace(/…/g," ").replace(/\s+/g," ").trim();
+  const NEED=3;it.streak=it.streak||0;
   box.innerHTML=`<p class="qlabel">Trả lời bằng lời nói</p>${hint?`<div class="tnote small">${esc(hint)}</div>`:""}<div class="qbig tlong">${esc(q)}</div>
     <div class="row"><button class="ibtn" data-t="play">🔊 Nghe câu hỏi</button><button class="ibtn" data-t="slow">🐢</button></div>
     <div class="row"><button class="trybtn" data-t="mic">🎤 Trả lời</button><button class="ibtn" data-t="model">Xem câu mẫu</button></div>
-    <div class="small center">Nói xong bấm 🎤 lần nữa để dừng.</div><div class="small center tlive"></div><div id="tres"></div>`;
+    <div class="small center">Nói xong bấm 🎤 lần nữa để dừng. Cần <b>${NEED} lần liên tiếp</b> trôi chảy mới qua câu này.</div><div class="small center tlive"></div><div id="tres"></div>`;
   bindAudio(box,{text:q.replace(/\(.*?\)/g,"")});setTimeout(()=>speak(q.replace(/\(.*?\)/g,"")),250);
-  const showModel=(heard,chk)=>{const res=document.getElementById("tres");
+  const finish=ok=>{if(it.answered)return;answer(it,ok,ok?"Đủ 3 lần trôi chảy liên tiếp. 👍":"Bỏ qua câu này — đã ghi lại để ôn.")};
+  const tTargets=r=>(r&&r.words||[]).filter(w=>/t/i.test(w.w));
+  const showModel=(heard,chk,att)=>{const res=document.getElementById("tres");
+    const tHtml=att&&att.r&&att.r.words&&att.r.words.length&&window.phFeedbackHtml
+      ?`<div class="small">Âm <b>t</b> trong câu (chấm từng âm):</div>${tTargets(att.r).length?tTargets(att.r).map(w=>phFeedbackHtml(w)).join(""):`<div class="small">Câu này không có âm t cần chấm.</div>`}`
+      :(att&&att.r&&att.r.mode!=="azure"?`<div class="small">Chế độ miễn phí chỉ nghe được chữ, không chấm được từng âm t. Nhập khoá Azure trong ⚙ để chấm âm t.</div>`:"");
     res.innerHTML=`${heard!=null?`<div class="tryres"><div class="small">Máy nghe được:</div><div><b>${esc(heard||"(không nghe ra)")}</b></div>${chk?`<div class="kwl">${chk.res.map(r=>`<span class="${r.ok?"ok":"no"}">${r.ok?"✓":"✗"} ${esc(r.g.split("/")[0])}</span>`).join("")}</div>`:""}</div>`:""}
+      ${att?`<div class="tryv ${att.good?"good":"bad"}">${att.good?"✅":"❌"} Lần ${Math.min(it.streak,NEED)}/${NEED} ${att.good?"trôi chảy":"chưa đạt — nói lại"}</div>`:""}
+      ${tHtml}
       <div class="tmodel winfo"><div class="small">Câu mẫu:</div><div><b>${esc(model)}</b> <button class="spk sm" data-say="${esc(target)}" aria-label="Nghe câu mẫu">🔊</button><button class="spk sm trymic" data-tryread="${esc(target)}" aria-label="Đọc thử câu mẫu">🎤</button></div><div class="tryres"></div></div>`;
     if(it.answered)return;
-    if(chk&&heard){answer(it,chk.ok,chk.ok?"Câu trả lời có đủ ý chính. 👍":"Câu trả lời còn thiếu ý (xem các ✗). Thử nói lại theo câu mẫu.",{info:false,override:!chk.ok});return}
-    const row=document.createElement("div");row.className="row";row.innerHTML=`<button class="ibtn" data-t="selfok">✓ Tôi trả lời được</button><button class="ibtn" data-t="selfno">✗ Chưa được</button>`;res.appendChild(row);
-    row.querySelector('[data-t="selfok"]').onclick=()=>answer(it,true,"",{info:false});row.querySelector('[data-t="selfno"]').onclick=()=>answer(it,false,"Không sao — đọc to câu mẫu vài lần nhé.",{info:false})};
-  box.querySelector('[data-t="model"]').onclick=()=>showModel(null,null);
+    if(att&&att.good&&it.streak>=NEED)return finish(true);
+    const row=document.createElement("div");row.className="row";row.innerHTML=`<button class="ibtn" data-t="skipq">Bỏ qua câu này</button>`;res.appendChild(row);
+    row.querySelector('[data-t="skipq"]').onclick=()=>finish(false)};
+  box.querySelector('[data-t="model"]').onclick=()=>showModel(null,null,null);
   box.querySelector('[data-t="mic"]').onclick=e=>{const btn=e.currentTarget;
-    micRun(btn,target,(r,err)=>{if(err){showModel(null,null);const res=document.getElementById("tres");res.insertAdjacentHTML("afterbegin",`<div class="tryerr">⚠️ ${esc(err.message||err)}</div>`);return}
-      showModel(r.heard,kwCheck(r.heard||"",kw));document.getElementById("tres").insertAdjacentHTML("beforeend",recRowHtml(r))},box.querySelector(".tlive"))}};
+    micRun(btn,target,(r,err)=>{if(err){showModel(null,null,null);const res=document.getElementById("tres");res.insertAdjacentHTML("afterbegin",`<div class="tryerr">⚠️ ${esc(err.message||err)}</div>`);return}
+      const chk=kwCheck(r.heard||"",kw);
+      const j=r.mode==="azure"?judge(r,"sent"):null;
+      const good=j?j.ok:chk.ok;
+      it.streak=good?it.streak+1:0;
+      showModel(r.heard,chk,{r,good});
+      const res=document.getElementById("tres");if(res&&!it.answered){if(window.recRowHtml)res.insertAdjacentHTML("beforeend",recRowHtml({...r,target:null}));if(j&&!j.ok)res.insertAdjacentHTML("beforeend",`<div class="small">Chưa đạt: ${j.why.join("; ")}</div>`)}},box.querySelector(".tlive"))}};
 R.write=(it,box)=>{
   const [q,model,kw]=it.wq;
   box.innerHTML=`<p class="qlabel">Viết</p><div class="tnote">${esc(q)}</div><textarea id="tw" data-kbd="1" rows="4" autocapitalize="sentences" spellcheck="false" placeholder="Viết bằng tiếng Đức…"></textarea>${kbdHtml}
