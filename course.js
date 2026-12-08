@@ -205,7 +205,7 @@ function buildLesson(s,st){
     return items.length?[intro(`<div class="tintro"><div class="big">🏋️</div><p><b>${items.length} câu luyện tập</b>, dễ trước khó sau: nghe, trắc nghiệm, điền từ, sắp xếp câu, dịch.</p></div>`,"Bắt đầu"),...items]:[]}
   if(st==="c_nd"){const items=[];
     s.lq.forEach((q,i)=>items.push({type:"listenq",x:lqx(s,i),q,first:i===0,title:s.lt,src:`${s.id}|lq|${i}`}));
-    (s.lds||[]).forEach(t=>items.push({type:"dict",text:t}));
+    (s.lds||[]).forEach((t,i)=>items.push({type:"dict",text:t,src:`${s.id}|ld|${i}`}));
     const RG=s.rg.length?s.rg:[{t:s.rt||"",d:s.r}];RG.forEach((g,gi)=>{if(!g.d.length)return;items.push({type:"read",x:{t:g.t,d:g.d}});s.rq.forEach((q,i)=>{if(((s.rqg||[])[i]??0)===gi)items.push({type:"readq",x:{t:g.t,d:g.d},q,src:`${s.id}|rq|${i}`})})});
     return items}
   if(st==="c_nv")return speakWrite(s,true);
@@ -277,9 +277,10 @@ function briefOf(it){
   if(it.w&&it.w.w&&typeof it.w.w==="object")return{q:it.w.w.w,a:it.w.w.m||""};
   if(it.type==="listenq"||it.type==="readq")return{q:(it.type==="listenq"?"🎧 ":"📖 ")+stripH(it.q[0]),a:stripH(it.q[1])};
   if(it.type==="fill")return{q:it.sent.replace(/___/g,"____"),a:it.ans.join(" / ")};
+  if(it.type==="dict")return{q:"✍️ Nghe và chép lại câu",a:it.text};
   if(it.type==="mc"&&it.opts){const o=it.opts.find(x=>x.ok);return{q:stripH(it.q)+(it.say&&it.say.text?" 🔊 "+stripH(it.say.text):""),a:o?stripH(o.h):""}}
   return{q:stripH(it.q||it.sent||it.text||""),a:stripH(it.after||it.ans||"")}}
-const INTRO=new Set(["intro","card","dict","read"]);
+const INTRO=new Set(["intro","card","read"]);
 /* Nhớ câu đã làm đúng (deCourse.s[id].ok). Lần sau vào buổi thì bỏ các câu đó, chỉ đưa câu chưa đúng. */
 function markOk(s,it){const k=keyOf(it);if(!k)return;const cs=C.s[s.id]=C.s[s.id]||{};cs.ok=cs.ok||{};cs.ok[k]=1;saveC()}
 /* Ghi lại mọi câu đã trả lời: đúng/sai, đáp án, thuộc phần nào (cs.h); câu đúng cũng vào cs.ok để không hiện lại. */
@@ -297,7 +298,7 @@ function poolOf(s,st){
   else if(st==="tu")sessWords(s).forEach(x=>push({type:"mcWord",w:x}));
   else if(st==="ngu")lines(s,"gx").forEach(o=>push(exItem(o.l,o.src)));
   else if(st==="c_lt")lines(s,"x").forEach(o=>push(exItem(o.l,o.src)));
-  else if(st==="c_nd"){s.lq.forEach((q,i)=>push({type:"listenq",x:lqx(s,i),q,src:`${s.id}|lq|${i}`}));s.rq.forEach((q,i)=>push({type:"readq",x:rqx(s,i),q,src:`${s.id}|rq|${i}`}))}
+  else if(st==="c_nd"){(s.lds||[]).forEach((t,i)=>push({type:"dict",text:t,src:`${s.id}|ld|${i}`}));s.lq.forEach((q,i)=>push({type:"listenq",x:lqx(s,i),q,src:`${s.id}|lq|${i}`}));s.rq.forEach((q,i)=>push({type:"readq",x:rqx(s,i),q,src:`${s.id}|rq|${i}`}))}
   return out}
 /* Thống kê từng câu của một phần: chưa làm / đúng / sai */
 function partStats(s,st){
@@ -343,6 +344,9 @@ function startSess(s,steps,extra={}){
 /* Buổi học chỉ được tính qua khi đã làm đúng hết các câu của 5 phần (phần Nói–Viết chấm riêng bằng sayDone). */
 function partDone(s,st){const rows=partStats(s,st);return rows.every(r=>r.status==="ok")}
 function lessonPartsDone(s){return PART_ORDER.every(([st])=>st==="c_nv"||partDone(s,st))}
+/* Ôn nhớ có khoảng cách: sau khi qua buổi, ôn lại sau 1, 2 rồi 4 ngày (tức 1, 3, 7 ngày kể từ lần đầu). */
+const REV_GAP=[1,2,4];
+function revDue(){const R=C.rev||{};return SESS.filter(s=>{const r=R[s.id];return r&&r.n<REV_GAP.length&&Date.now()>=r.at+REV_GAP[r.n]*864e5})}
 function finishSess(s,run,extra){
   const cs=C.s[s.id]=C.s[s.id]||{},gate=gateOf(s);
   // Sổ lỗi sai: thêm câu sai, gỡ câu đã làm đúng lại
@@ -354,6 +358,9 @@ function finishSess(s,run,extra){
   if(gated&&p!=null)cs.best=Math.max(cs.best??-1,p);
   const testOk=!gate.st.length||(cs.best??-1)>=gate.min,sayOk=sayDone(s);
   const partsOk=s.kind!=="lesson"||lessonPartsDone(s);const newly=testOk&&sayOk&&partsOk&&!cs.done;if(newly)cs.done=Date.now();
+  C.rev=C.rev||{};
+  if(extra&&extra.review&&C.rev[s.id]){C.rev[s.id].n++;C.rev[s.id].at=Date.now()}
+  else if(isDone(s)&&!C.rev[s.id])C.rev[s.id]={at:Date.now(),n:0};
   saveC();
   const nx=SESS[SESS.indexOf(s)+1],pass=isDone(s);
   const rows=run.steps.map(st=>{const x=run.res[st];const q=x&&x.n?Math.round(100*x.r/x.n):null;const S=T().STEP[st]||{i:"",t:st};
@@ -394,8 +401,10 @@ function home(){
   const hello=now.getHours()<11?"Chào buổi sáng":now.getHours()<18?"Chào buổi chiều":"Chào buổi tối";
   const dateTxt=now.toLocaleDateString("vi-VN",{weekday:"long",day:"numeric",month:"long"});
   const pctAll=Math.round(100*done/SESS.length);
+  const due=revDue();
   const plan=[
     `<li class="pi"><span class="pico">🎓</span><div><b>${esc(label(cur))}</b><small>Buổi hiện tại · khoảng 55 phút</small></div><button class="prim sm" data-c="sess" data-id="${cur.id}">${C.s[cur.id]?"Tiếp":"Bắt đầu"}</button></li>`,
+    due.length?`<li class="pi"><span class="pico">🔁</span><div><b>Ôn nhớ · ${due.length} buổi đến hạn</b><small>Ôn lại sau 1, 3 và 7 ngày để nhớ lâu</small></div><button class="prim sm" data-c="rev" data-id="${due[0].id}">Ôn</button></li>`:"",
     wrongN?`<li class="pi"><span class="pico">📒</span><div><b>Sổ lỗi sai · ${wrongN} câu</b><small>Làm lại để nhớ lâu</small></div><button class="ibtn sm" data-c="book">Làm</button></li>`:"",
     `<li class="pi"><span class="pico">🗂</span><div><b>Ôn từ vựng</b><small>khoảng 5 phút</small></div><button class="ibtn sm" data-nav="vocab">Mở</button></li>`
   ].join("");
@@ -478,6 +487,7 @@ function onClick(e){const b=e.target.closest("[data-c]");if(!b||!root||!root.con
   if(a==="pmod"&&s)return openPartModal(s,b.dataset.s);
   if(a==="retest"&&s){const g=gateOf(s);return startSess(s,g.st)}
   if(a==="resay"&&s)return startSess(s,["c_nv"]);
+  if(a==="rev"&&s)return startSess(s,["tu","c_nd"],{review:true,title:"🔁 Ôn nhớ · "+label(s)});
   if(a==="redo")return redoWrong();
   if(a==="book")return bookRun();
   if(a==="para"&&s&&window.ParaApp)return ParaApp.openText(s.t.map(l=>l[1]).join("\n"),`Buổi ${s.id}: ${s.title}`)}

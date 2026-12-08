@@ -37,6 +37,9 @@ l: Herr Berger | Hallo, Jonas! Willkommen im Laden! | Chào Jonas! Chào mừng 
 lq: Ông Berger chào ai? | Jonas | Frau Kern | Mia
 t: Mia | Guten Abend, meine Damen und Herren. | Chào buổi tối, quý bà và quý ông.
 ans: Chào người khác và tạm biệt đúng cách. | Guten Tag! Auf Wiedersehen! | Lịch sự với người lạ, thân mật với bạn bè.
+ld: Guten Morgen, Frau Kern!
+ld: Auf Wiedersehen, Herr Kern.
+ld: Gute Nacht, Mama.
 
 ## 1.B Wie heißen Sie?
 goal: Hỏi và trả lời tên, dùng heißen và sein.
@@ -72,6 +75,9 @@ rq: Họ của Anna là Schulz. | R
 rq: Tên gọi của Karim là Yildiz. | F
 t: Anna | Ich bin Anna Schulz. Und du? | Tôi là Anna Schulz. Còn bạn?
 ans: Giới thiệu tên và hỏi tên người khác. | Ich heiße … Und wie heißt du? | Dùng du với bạn, Sie với người lạ.
+ld: Ich heiße Karim.
+ld: Ich bin Anna Schulz.
+ld: Wie heißt du?
 
 ## 1.C Woher kommst du?
 goal: Nói quê quán và ngôn ngữ mình nói, dùng kommen aus và sprechen.
@@ -108,6 +114,9 @@ l: Frau Kern | Ich komme aus Österreich. | Tôi đến từ Áo.
 lq: Bà Kern đến từ đâu? | Österreich | Deutschland | Schweiz
 t: Dana | Ich komme aus Polen. Und wie heißt du? | Tôi đến từ Ba Lan. Còn bạn tên gì?
 ans: Nói bạn đến từ đâu và bạn nói tiếng gì. | Ich komme aus … Ich spreche … | Mô hình: kommen aus + nước.
+ld: Ich komme aus der Türkei.
+ld: Ich spreche Polnisch und Deutsch.
+ld: Woher kommst du?
 
 ## 1.D Das Alphabet
 goal: Đọc bảng chữ cái và đánh vần tên bằng tiếng Đức.
@@ -133,6 +142,9 @@ l: Karim | A-N-N-A. | A-N-N-A.
 lq: Karim đánh vần tên gì? | ANNA | ANNE | NANA
 t: Karim | Ich buchstabiere: K-A-R-I-M. | Tôi đánh vần: K-A-R-I-M.
 ans: Đánh vần tên mình và hỏi người khác nhắc lại. | Ich buchstabiere … Können Sie das wiederholen? | Dùng khi nghe không rõ.
+ld: Können Sie das bitte wiederholen?
+ld: Ich buchstabiere: K-A-R-I-M.
+ld: Wie buchstabiert man das?
 
 ## 1.E Visitenkarten und Formulare
 goal: Đọc danh thiếp và điền mẫu đăng ký: tên, họ, nơi ở, quốc gia.
@@ -166,6 +178,9 @@ rq: Anna sống ở Österreich. | R
 rq: Anna đến từ Deutschland. | F
 t: Anna | Ich wohne in Wien in Österreich. | Tôi sống ở Wien, Áo.
 ans: Điền thông tin cá nhân vào mẫu. | Mein Vorname ist … Ich wohne in … | Vorname và Nachname là hai mục khác nhau.
+ld: Ich wohne in Wien in Österreich.
+ld: Hier ist meine Visitenkarte.
+ld: Bitte füllen Sie das Formular aus.
 
 #W 2 | Lektion 2 · Familie und Zahlen | Hỏi thăm, gia đình, tình trạng hôn nhân, số đếm và số điện thoại.
 
@@ -197,6 +212,9 @@ l: Frau Berg | Danke, sehr gut. Und Ihnen? | Cảm ơn, rất khoẻ. Còn ông?
 lq: Bà Berg trả lời thế nào? | Danke, sehr gut. | Ach, nicht so gut. | Guten Abend.
 t: Mia | Wie geht's? – Super! | Khoẻ không? – Tuyệt!
 ans: Hỏi thăm và trả lời về sức khoẻ. | Wie geht es dir? – Danke, gut. | Dùng du với bạn, Sie với người lạ.
+ld: Wie geht es dir?
+ld: Danke, sehr gut. Und Ihnen?
+ld: Na ja, es geht.
 
 ## 2.B Wer ist das?
 goal: Giới thiệu người thân và hỏi ai là ai, dùng mein/dein/Ihr.
@@ -232,6 +250,9 @@ l: Jonas | Und wer ist das? | Còn người đó là ai?
 lq: Em gái của Lena tên gì? | Mira | Oma | Lehrer
 t: Lena | Meine Familie ist klein. Wir sind vier Personen. | Gia đình tôi nhỏ. Chúng tôi có bốn người.
 ans: Giới thiệu người thân và hỏi ai là ai. | Das ist mein/meine … | Đổi mein → meine theo giống từ.
+ld: Das ist meine Oma.
+ld: Das ist mein Opa.
+ld: Meine Familie ist klein.
 
 ## 2.C Personalien
 goal: Điền thông tin cá nhân: tình trạng hôn nhân, con cái, nơi sinh và nơi ở.
@@ -265,6 +286,9 @@ rq: Người này sinh ở Wien. | F
 rq: Người này độc thân. | R
 t: Herr Kaya | Ich bin ledig und wohne in Wien. | Tôi độc thân và sống ở Wien.
 ans: Nói tình trạng hôn nhân, nơi sinh và nơi ở. | Ich bin ledig. Ich wohne in … | Chia đúng: ich bin verheiratet.
+ld: Sind Sie verheiratet?
+ld: Ich bin ledig und wohne in Wien.
+ld: Ich bin in Graz geboren.
 
 ## 2.D Zahlen und Telefonnummern
 goal: Đọc số đếm và số điện thoại, dùng haben và sein.
@@ -296,6 +320,9 @@ l: Herr Kaya | Null-sechs-sechs-vier, eins-zwei-drei-vier. | 0664 1234.
 lq: Số điện thoại của ông Kaya bắt đầu bằng gì? | null-sechs-sechs-vier | eins-zwei | zwanzig
 t: Mia | Meine Nummer ist null-sechs-vier-zwei. | Số của tôi là 0642.
 ans: Đọc số điện thoại và số lượng đồ vật. | Meine Telefonnummer ist … | Đọc từng chữ số.
+ld: Ich habe zwei Kinder.
+ld: Meine Telefonnummer ist 0664 1234.
+ld: Das kostet zwanzig Euro.
 ## 1.F Film · Folge 1: Ein Kaffee in Wien
 goal: Xem đoạn phim ngắn về hai người gặp nhau ở quán cà phê; nhận biết chào hỏi, tên và quê quán qua hình ảnh.
 words: Café; Gast; Kellnerin; Kaffee; Freund
