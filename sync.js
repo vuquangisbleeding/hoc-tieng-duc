@@ -1,4 +1,4 @@
-/* ============ Đồng bộ đám mây (Supabase) ============
+/* ============ Cloud sync (Supabase) ============
    Lưu toàn bộ tiến độ (các khoá localStorage bên dưới) vào bảng public.progress, mỗi người một dòng. */
 (function(){
 const RAW=window.__SYNC_OVERRIDE||{
@@ -14,7 +14,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
 /* ---------- Giao diện: biểu tượng trên đầu + mục trong Cài đặt ---------- */
-const btn=document.createElement("button");btn.className="ibtn";btn.id="cloudBtn";btn.setAttribute("aria-label","Đồng bộ đám mây");btn.textContent="☁︎";
+const btn=document.createElement("button");btn.className="ibtn";btn.id="cloudBtn";btn.setAttribute("aria-label","Cloud sync");btn.textContent="☁︎";
 $("btnSet").before(btn);
 const sec=document.createElement("div");sec.id="syncSec";sec.className="syncsec";
 $("setPanel").prepend(sec);
@@ -24,17 +24,17 @@ function setState(s,m){state=s;msg=m||"";render()}
 function render(){
   btn.dataset.s=state;btn.title=msg;
   btn.textContent={ok:"☁︎✓",busy:"☁︎…",err:"☁︎!",off:"☁︎"}[state]||"☁︎";
-  if(!CFG.url||!CFG.key){sec.innerHTML=`<b>☁︎ Đồng bộ đám mây</b><p class="small">Chưa bật. Tiến độ đang chỉ lưu trên máy này.</p>`;return}
-  if(CFG_BAD){btn.dataset.s="err";sec.innerHTML=`<b>☁︎ Đồng bộ đám mây</b><p class="small" style="color:var(--red)">Project URL hoặc key Supabase trong file sync.js không hợp lệ (có thể bị cắt ngắn hoặc lẫn ký tự lạ). Tiến độ vẫn đang được lưu trên máy này.</p>`;return}
-  if(!user){sec.innerHTML=`<b>☁︎ Đồng bộ đám mây</b>
-    <p class="small">Đăng nhập để lưu tiến độ lên đám mây và dùng trên nhiều máy. Tiến độ hiện có trên máy này sẽ được giữ và gộp lên.</p>
+  if(!CFG.url||!CFG.key){sec.innerHTML=`<b>☁︎ Cloud sync</b><p class="small">Not enabled. Progress is only saved on this device.</p>`;return}
+  if(CFG_BAD){btn.dataset.s="err";sec.innerHTML=`<b>☁︎ Cloud sync</b><p class="small" style="color:var(--red)">The Supabase project URL or key in sync.js is invalid (it may be cut short or contain odd characters). Progress is still saved on this device.</p>`;return}
+  if(!user){sec.innerHTML=`<b>☁︎ Cloud sync</b>
+    <p class="small">Sign in to save your progress to the cloud and use it on several devices. Progress already on this device will be kept and merged up.</p>
     <form id="syncForm"><label for="sEmail">Email</label><input id="sEmail" type="email" autocomplete="username" inputmode="email" autocapitalize="off">
-    <label for="sPass">Mật khẩu (ít nhất 6 ký tự)</label><input id="sPass" type="password" autocomplete="current-password">
-    <div class="row"><button class="prim" data-sa="in">Đăng nhập</button><button class="ibtn" type="button" data-sa="up">Tạo tài khoản</button></div></form>
+    <label for="sPass">Password (at least 6 characters)</label><input id="sPass" type="password" autocomplete="current-password">
+    <div class="row"><button class="prim" data-sa="in">Sign in</button><button class="ibtn" type="button" data-sa="up">Create account</button></div></form>
     <p class="small" id="sMsg">${esc(msg)}</p>`;return}
-  sec.innerHTML=`<b>☁︎ Đồng bộ đám mây</b>
-    <p class="small">Đã đăng nhập: <b>${esc(user.email)}</b><br>${state==="busy"?"Đang đồng bộ…":state==="err"?"⚠️ "+esc(msg):lastSync?"Đã đồng bộ lúc "+lastSync.toLocaleTimeString("vi-VN",{hour:"2-digit",minute:"2-digit"}):""}</p>
-    <div class="row"><button class="ibtn" type="button" data-sa="now">Đồng bộ ngay</button><button class="ibtn" type="button" data-sa="out">Đăng xuất</button></div>`;
+  sec.innerHTML=`<b>☁︎ Cloud sync</b>
+    <p class="small">Signed in as: <b>${esc(user.email)}</b><br>${state==="busy"?"Syncing…":state==="err"?"⚠️ "+esc(msg):lastSync?"Last synced at "+lastSync.toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"}):""}</p>
+    <div class="row"><button class="ibtn" type="button" data-sa="now">Sync now</button><button class="ibtn" type="button" data-sa="out">Sign out</button></div>`;
 }
 render();
 if(!CFG.url||!CFG.key||CFG_BAD)return;
@@ -76,23 +76,23 @@ const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 /* ---------- Lỗi → tiếng Việt ---------- */
 function friendly(e){
   const m=String(e?.message||e?.error_description||e||""),c=String(e?.code||"");
-  if(c==="PGRST205"||c==="42P01"||/could not find the table|does not exist|schema cache/i.test(m))return"Chưa có bảng “progress” trên Supabase — vào SQL Editor chạy đoạn SQL tạo bảng rồi thử lại.";
-  if(c==="42501"||/row-level security|permission denied/i.test(m))return"Supabase từ chối ghi (thiếu policy) — chạy lại đầy đủ đoạn SQL, gồm 3 dòng create policy.";
-  if(/invalid login/i.test(m))return"Sai email hoặc mật khẩu.";
-  if(/not confirmed/i.test(m))return"Email chưa được xác nhận — mở hộp thư (cả mục Spam), bấm link xác nhận rồi đăng nhập lại.";
-  if(/already registered|already exists/i.test(m))return"Email này đã có tài khoản — bấm Đăng nhập.";
-  if(/rate limit|too many/i.test(m))return"Gửi quá nhiều yêu cầu/email trong thời gian ngắn — đợi khoảng 1 giờ rồi thử lại.";
-  if(/signups not allowed|signup.*disabled/i.test(m))return"Supabase đang tắt đăng ký tài khoản mới — bật lại trong Authentication → Sign In / Providers.";
-  if(/password.*(short|least|weak)/i.test(m))return"Mật khẩu quá ngắn hoặc quá yếu — dùng ít nhất 6 ký tự.";
-  if(/invalid api key|no api key|jwt|apikey/i.test(m))return"Key Supabase không đúng — kiểm tra lại anon key trong sync.js.";
-  if(/failed to fetch|network|load failed/i.test(m))return"Không kết nối được Supabase — kiểm tra mạng (hoặc project đang bị tạm dừng, vào supabase.com bấm Restore).";
-  return"Lỗi: "+m;
+  if(c==="PGRST205"||c==="42P01"||/could not find the table|does not exist|schema cache/i.test(m))return"The “progress” table does not exist on Supabase yet — open the SQL Editor, run the SQL that creates the table, then try again.";
+  if(c==="42501"||/row-level security|permission denied/i.test(m))return"Supabase refused the write (missing policy) — run the full SQL again, including the 3 create policy lines.";
+  if(/invalid login/i.test(m))return"Wrong email or password.";
+  if(/not confirmed/i.test(m))return"Email not confirmed yet — open your inbox (and the Spam folder), click the confirmation link, then sign in again.";
+  if(/already registered|already exists/i.test(m))return"This email already has an account — tap Sign in.";
+  if(/rate limit|too many/i.test(m))return"Too many requests/emails in a short time — wait about an hour, then try again.";
+  if(/signups not allowed|signup.*disabled/i.test(m))return"Sign-ups are turned off in Supabase — turn them on again under Authentication → Sign In / Providers.";
+  if(/password.*(short|least|weak)/i.test(m))return"Password too short or too weak — use at least 6 characters.";
+  if(/invalid api key|no api key|jwt|apikey/i.test(m))return"Supabase key is wrong — check the anon key in sync.js.";
+  if(/failed to fetch|network|load failed/i.test(m))return"Could not reach Supabase — check your connection (or the project may be paused: go to supabase.com and click Restore).";
+  return"Error: "+m;
 }
 
 /* ---------- Supabase ---------- */
 let sb=null,started=false;
 function loadLib(){return window.supabase?Promise.resolve(window.supabase):new Promise((ok,no)=>{const s=document.createElement("script");
-  s.src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js";s.onload=()=>ok(window.supabase);s.onerror=()=>no(new Error("Không tải được thư viện đồng bộ (cần mạng)"));document.head.appendChild(s)})}
+  s.src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js";s.onload=()=>ok(window.supabase);s.onerror=()=>no(new Error("Could not load the sync library (needs internet)"));document.head.appendChild(s)})}
 const busyUI=()=>!!document.querySelector("#qcard, #flip, .mgrid, .mic.on, .trun, #pmod");   // #pmod: cửa sổ xem phần của buổi học, không được tải lại khi đồng bộ
 
 async function pull(reloadIfChanged){
@@ -102,7 +102,7 @@ async function pull(reloadIfChanged){
     if(error)throw error;
     const local=readLocal(),merged=data?merge(local,data.data):local;
     if(!data||!same(merged,data.data))await push(merged);
-    lastSync=new Date();setState("ok","Đã đồng bộ");
+    lastSync=new Date();setState("ok","Synced");
     if(!same(merged,local)){writeLocal(merged);
       if(reloadIfChanged&&!busyUI()){sessionStorage.setItem("deSyncReloaded","1");location.reload()}}
   }catch(e){setState("err",friendly(e))}
@@ -114,7 +114,7 @@ async function push(obj){
 }
 let timer=null;
 function schedulePush(){if(!user)return;clearTimeout(timer);setState("busy");
-  timer=setTimeout(async()=>{timer=null;try{await push();setState("ok","Đã đồng bộ")}catch(e){setState("err",friendly(e))}},2500)}
+  timer=setTimeout(async()=>{timer=null;try{await push();setState("ok","Synced")}catch(e){setState("err",friendly(e))}},2500)}
 
 /* mọi lần app lưu tiến độ → hẹn đẩy lên đám mây */
 const orig=Storage.prototype.setItem;
@@ -131,11 +131,11 @@ sec.addEventListener("click",async e=>{
   const b=e.target.closest("[data-sa]");if(!b)return;const a=b.dataset.sa;
   if(a==="in"||a==="up"){e.preventDefault();
     const email=$("sEmail").value.trim(),password=$("sPass").value;
-    if(!email||password.length<6){$("sMsg").textContent="Nhập email và mật khẩu (ít nhất 6 ký tự).";return}
-    $("sMsg").textContent=a==="in"?"Đang đăng nhập…":"Đang tạo tài khoản…";
+    if(!email||password.length<6){$("sMsg").textContent="Enter an email and a password (at least 6 characters).";return}
+    $("sMsg").textContent=a==="in"?"Signing in…":"Creating account…";
     let r;try{r=a==="in"?await sb.auth.signInWithPassword({email,password}):await sb.auth.signUp({email,password,options:{emailRedirectTo:location.origin+location.pathname}})}catch(err){r={error:err}}
     if(r.error){$("sMsg").textContent=friendly(r.error);return}
-    if(a==="up"&&!r.data.session){msg="";$("sMsg").innerHTML="✅ Đã tạo tài khoản. Mở email (xem cả mục Spam), bấm link <b>xác nhận</b>, rồi quay lại đây bấm <b>Đăng nhập</b>.";return}
+    if(a==="up"&&!r.data.session){msg="";$("sMsg").innerHTML="✅ Account created. Open your email (check Spam too), click the <b>confirmation</b> link, then come back here and tap <b>Sign in</b>.";return}
   }
   if(a==="now")pull(true);
   if(a==="out"){await sb.auth.signOut();user=null;setState("off","");}

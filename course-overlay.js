@@ -17,7 +17,7 @@ function apply(base){
     out.push(l)}
   for(const w of addW){
     let mi=out.findIndex(l=>isM(l)&&+l.slice(3).split("|")[0].trim()===+w.m);
-    if(mi<0){out.push(`#M ${w.m} | Tháng ${w.m} | `);mi=out.length-1}
+    if(mi<0){out.push(`#M ${w.m} | Month ${w.m} | `);mi=out.length-1}
     let j=mi+1;while(j<out.length&&!isM(out[j]))j++;
     out.splice(j,0,`#W ${w.n} | ${w.t||""} | ${w.out||""}`)}
   for(const s of addS){
@@ -27,5 +27,5 @@ function apply(base){
     let j=h+1;while(j<out.length&&!isW(out[j])&&!isM(out[j]))j++;
     out.splice(j,0,...String(text).split("\n"))}
   return out.join("\n")}
-window.courseOverlayTxt=base=>{try{return apply(base)}catch(e){console.warn("Lớp chỉnh sửa lộ trình lỗi, dùng bản gốc:",e);return base}};
+window.courseOverlayTxt=base=>{try{return apply(base)}catch(e){console.warn("Course edit layer failed, using the original:",e);return base}};
 })();

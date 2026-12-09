@@ -1,111 +1,111 @@
-@a1-so-thich|Sở thích & thời gian rảnh|13
-n|die Freizeit|–|thời gian rảnh|Was machst du in deiner [Freizeit]?|Bạn làm gì lúc rảnh?|
-n|das Hobby|die Hobbys|sở thích|Mein [Hobby] ist Fotografieren.|Sở thích của tôi là chụp ảnh.|
-v|spielen|spielt – hat gespielt|chơi|Am Wochenende [spielen] wir Karten.|Cuối tuần chúng tôi chơi bài.|
-n|der Sport|–|thể thao|Ich mache jeden Tag [Sport].|Ngày nào tôi cũng tập thể thao.|
-n|der Fußball|die Fußbälle|bóng đá; quả bóng|Am Samstag spiele ich [Fußball].|Thứ Bảy tôi chơi bóng đá.|
-v|schwimmen|schwimmt – ist geschwommen|bơi|Mein Sohn [schwimmt] sehr gut.|Con trai tôi bơi rất giỏi.|
-v|tanzen|tanzt – hat getanzt|nhảy, khiêu vũ|Wir [tanzen] gern Salsa.|Chúng tôi thích nhảy salsa.|
-v|singen|singt – hat gesungen|hát|Meine Schwester [singt] im Chor.|Chị tôi hát trong dàn hợp xướng.|
-n|die Musik|–|âm nhạc|Ich höre gern [Musik].|Tôi thích nghe nhạc.|Nhấn âm sau: mu-<b>SIK</b>.
-v|hören|hört – hat gehört|nghe|Ich [höre] jeden Morgen Radio.|Sáng nào tôi cũng nghe đài.|
-n|das Radio|die Radios|đài, radio|Im [Radio] kommen jetzt Nachrichten.|Trên đài đang có tin tức.|
-n|der Film|die Filme|bộ phim|Der [Film] war sehr lustig.|Bộ phim rất vui.|
-v|fernsehen|sieht fern – hat ferngesehen|xem tivi|Die Kinder [sehen] zu viel [fern].|Bọn trẻ xem tivi quá nhiều.|
-n|das Foto|die Fotos|bức ảnh|Ich mache ein [Foto] von euch.|Tôi chụp cho các bạn một tấm ảnh.|
-v|fotografieren|fotografiert – hat fotografiert|chụp ảnh|Ich [fotografiere] gern Blumen.|Tôi thích chụp ảnh hoa.|
-n|die Party|die Partys|bữa tiệc|Am Samstag mache ich eine [Party].|Thứ Bảy tôi tổ chức một bữa tiệc.|Từ tiếng Anh, số nhiều: die Partys.
-v|feiern|feiert – hat gefeiert|tổ chức, ăn mừng|Wir [feiern] heute meinen Geburtstag.|Hôm nay chúng tôi tổ chức sinh nhật cho tôi.|
-n|das Fest|die Feste|lễ hội, bữa tiệc|Das [Fest] beginnt um 18 Uhr.|Bữa tiệc bắt đầu lúc 18 giờ.|
-v|einladen|lädt ein – hat eingeladen|mời|Ich [lade] dich zum Essen [ein].|Tôi mời bạn đi ăn.|
-n|die Einladung|die Einladungen|lời mời; thiệp mời|Danke für die [Einladung]!|Cảm ơn vì lời mời!|
-v|treffen|trifft – hat getroffen|gặp|Ich [treffe] meine Freunde im Café.|Tôi gặp bạn bè ở quán cà phê.|
-v|spazieren gehen|geht spazieren – ist spazieren gegangen|đi dạo|Am Sonntag [gehen] wir im Park [spazieren].|Chủ nhật chúng tôi đi dạo trong công viên.|
-v|wandern|wandert – ist gewandert|đi bộ đường dài|Im Urlaub [wandern] wir in den Bergen.|Kỳ nghỉ chúng tôi đi bộ đường dài trên núi.|
-n|der Spaß|–|niềm vui|Deutsch lernen macht [Spaß]!|Học tiếng Đức thật vui!|<b>Sp</b> đầu từ đọc “schp”; a dài.
-n|die Lust|–|hứng thú, muốn|Hast du [Lust] auf Kino?|Bạn có muốn đi xem phim không?|
-n|das Spiel|die Spiele|trò chơi; trận đấu|Das [Spiel] beginnt um 20 Uhr.|Trận đấu bắt đầu lúc 20 giờ.|
-n|das Konzert|die Konzerte|buổi hoà nhạc|Wir gehen heute ins [Konzert].|Hôm nay chúng tôi đi xem hoà nhạc.|
-n|das Tier|die Tiere|con vật|Im Zoo gibt es viele [Tiere].|Trong sở thú có nhiều con vật.|
-n|der Hund|die Hunde|con chó|Unser [Hund] heißt Bello.|Con chó của chúng tôi tên là Bello.|
-n|die Katze|die Katzen|con mèo|Die [Katze] schläft auf dem Sofa.|Con mèo đang ngủ trên sofa.|
+@a1-so-thich|Hobbies & free time|13
+n|die Freizeit|–|free time|Was machst du in deiner [Freizeit]?|What do you do in your free time?|
+n|das Hobby|die Hobbys|hobby|Mein [Hobby] ist Fotografieren.|My hobby is photography.|
+v|spielen|spielt – hat gespielt|to play|Am Wochenende [spielen] wir Karten.|At the weekend we play cards.|
+n|der Sport|–|sport|Ich mache jeden Tag [Sport].|I do sport every day.|
+n|der Fußball|die Fußbälle|football; ball|Am Samstag spiele ich [Fußball].|On Saturday I play football.|
+v|schwimmen|schwimmt – ist geschwommen|to swim|Mein Sohn [schwimmt] sehr gut.|My son is a very good swimmer.|
+v|tanzen|tanzt – hat getanzt|to dance|Wir [tanzen] gern Salsa.|We like dancing salsa.|
+v|singen|singt – hat gesungen|to sing|Meine Schwester [singt] im Chor.|My sister sings in a choir.|
+n|die Musik|–|music|Ich höre gern [Musik].|I like listening to music.|Nhấn âm sau: mu-<b>SIK</b>.
+v|hören|hört – hat gehört|to listen|Ich [höre] jeden Morgen Radio.|Every morning I listen to the radio.|
+n|das Radio|die Radios|radio|Im [Radio] kommen jetzt Nachrichten.|There is news on the radio.|
+n|der Film|die Filme|film|Der [Film] war sehr lustig.|The film is very funny.|
+v|fernsehen|sieht fern – hat ferngesehen|to watch TV|Die Kinder [sehen] zu viel [fern].|The children watch far too much TV.|
+n|das Foto|die Fotos|photo|Ich mache ein [Foto] von euch.|I'll take a photo of you all.|
+v|fotografieren|fotografiert – hat fotografiert|to take photos|Ich [fotografiere] gern Blumen.|I like taking photos of flowers.|
+n|die Party|die Partys|party|Am Samstag mache ich eine [Party].|On Saturday I'm throwing a party.|An English word, plural: die Partys.
+v|feiern|feiert – hat gefeiert|to celebrate|Wir [feiern] heute meinen Geburtstag.|Today we are celebrating my birthday.|
+n|das Fest|die Feste|festival, celebration|Das [Fest] beginnt um 18 Uhr.|The party starts at 6 p.m.|
+v|einladen|lädt ein – hat eingeladen|to invite|Ich [lade] dich zum Essen [ein].|I invite you out for a meal.|
+n|die Einladung|die Einladungen|invitation|Danke für die [Einladung]!|Thank you for the invitation!|
+v|treffen|trifft – hat getroffen|to meet|Ich [treffe] meine Freunde im Café.|I meet friends at the café.|
+v|spazieren gehen|geht spazieren – ist spazieren gegangen|to go for a walk|Am Sonntag [gehen] wir im Park [spazieren].|On Sunday we go for a walk in the park.|
+v|wandern|wandert – ist gewandert|to hike|Im Urlaub [wandern] wir in den Bergen.|On holiday we hike in the mountains.|
+n|der Spaß|–|fun, joy|Deutsch lernen macht [Spaß]!|Learning German is really fun!|<b>Sp</b> đầu từ đọc “schp”; a dài.
+n|die Lust|–|to fancy, to want|Hast du [Lust] auf Kino?|Do you fancy going to the cinema?|
+n|das Spiel|die Spiele|game; match|Das [Spiel] beginnt um 20 Uhr.|The match starts at 8 p.m.|
+n|das Konzert|die Konzerte|concert|Wir gehen heute ins [Konzert].|Today we are going to a concert.|
+n|das Tier|die Tiere|animal|Im Zoo gibt es viele [Tiere].|There are many animals in the zoo.|
+n|der Hund|die Hunde|dog|Unser [Hund] heißt Bello.|Our dog is called Bello.|
+n|die Katze|die Katzen|cat|Die [Katze] schläft auf dem Sofa.|The cat is sleeping on the sofa.|
 
-@a1-du-lich|Du lịch|13
-n|die Reise|die Reisen|chuyến đi|Die [Reise] nach Italien war wunderbar.|Chuyến đi Ý thật tuyệt vời.|
-v|reisen|reist – ist gereist|đi du lịch|Wir [reisen] im Sommer nach Spanien.|Mùa hè chúng tôi đi du lịch Tây Ban Nha.|
-n|der Urlaub|die Urlaube|kỳ nghỉ (phép)|Wir machen zwei Wochen [Urlaub] am Meer.|Chúng tôi nghỉ hai tuần ở biển.|
-n|die Ferien|(chỉ có số nhiều)|kỳ nghỉ (của học sinh)|In den [Ferien] fahren wir zu Oma.|Kỳ nghỉ chúng tôi về chơi với bà.|
-n|das Einzelzimmer|die Einzelzimmer|phòng đơn|Ich möchte ein [Einzelzimmer] für zwei Nächte.|Tôi muốn một phòng đơn trong hai đêm.|
-n|das Doppelzimmer|die Doppelzimmer|phòng đôi|Haben Sie noch ein [Doppelzimmer] frei?|Ông/bà còn phòng đôi trống không?|
-v|buchen|bucht – hat gebucht|đặt (phòng, vé)|Ich habe das Hotel online [gebucht].|Tôi đã đặt khách sạn qua mạng.|
-n|der Koffer|die Koffer|va li|Mein [Koffer] ist zu schwer.|Va li của tôi nặng quá.|
-n|das Gepäck|–|hành lý|Wo kann ich mein [Gepäck] lassen?|Tôi có thể để hành lý ở đâu?|
-n|das Meer|die Meere|biển|Das [Meer] ist heute sehr ruhig.|Hôm nay biển rất lặng.|
-n|der Strand|die Strände|bãi biển|Wir liegen den ganzen Tag am [Strand].|Chúng tôi nằm cả ngày trên bãi biển.|
-n|der Berg|die Berge|ngọn núi|Der [Berg] ist 2000 Meter hoch.|Ngọn núi cao 2000 mét.|
-n|der See|die Seen|cái hồ|Im Sommer schwimmen wir im [See].|Mùa hè chúng tôi bơi ở hồ.|Bẫy: <b>der See</b> = hồ, còn <b>die See</b> = biển.
-n|das Ausland|–|nước ngoài|Ich möchte im [Ausland] arbeiten.|Tôi muốn làm việc ở nước ngoài.|
-n|der Tourist|die Touristen|khách du lịch (nam)|Im Sommer kommen viele [Touristen] nach Berlin.|Mùa hè có nhiều khách du lịch đến Berlin.|Nhấn âm sau: tu-<b>RIST</b>. Nữ: die Touristin.
-n|die Postkarte|die Postkarten|bưu thiếp|Ich schreibe meiner Mutter eine [Postkarte].|Tôi viết cho mẹ một tấm bưu thiếp.|
-n|der Ausflug|die Ausflüge|chuyến đi chơi (ngắn)|Am Sonntag machen wir einen [Ausflug].|Chủ nhật chúng tôi đi chơi xa một chuyến.|
-phr|Gute Reise!||Chúc thượng lộ bình an!|Du fliegst morgen nach Hanoi? [Gute Reise]!|Mai bạn bay về Hà Nội à? Chúc thượng lộ bình an!|
+@a1-du-lich|Travel|13
+n|die Reise|die Reisen|trip|Die [Reise] nach Italien war wunderbar.|The trip to Italy was wonderful.|
+v|reisen|reist – ist gereist|to travel|Wir [reisen] im Sommer nach Spanien.|In summer we travel to Spain.|
+n|der Urlaub|die Urlaube|holiday (vacation)|Wir machen zwei Wochen [Urlaub] am Meer.|We are having a two-week holiday at the seaside.|
+n|die Ferien|(chỉ có số nhiều)|school holiday|In den [Ferien] fahren wir zu Oma.|In the school holidays we visit grandma.|
+n|das Einzelzimmer|die Einzelzimmer|single room|Ich möchte ein [Einzelzimmer] für zwei Nächte.|I'd like a single room for two nights.|
+n|das Doppelzimmer|die Doppelzimmer|double room|Haben Sie noch ein [Doppelzimmer] frei?|Do you still have a double room free?|
+v|buchen|bucht – hat gebucht|to book|Ich habe das Hotel online [gebucht].|I've booked the hotel online.|
+n|der Koffer|die Koffer|suitcase|Mein [Koffer] ist zu schwer.|My suitcase is too heavy.|
+n|das Gepäck|–|luggage|Wo kann ich mein [Gepäck] lassen?|Where can I leave my luggage?|
+n|das Meer|die Meere|sea|Das [Meer] ist heute sehr ruhig.|The sea is very calm today.|
+n|der Strand|die Strände|beach|Wir liegen den ganzen Tag am [Strand].|We lie on the beach all day.|
+n|der Berg|die Berge|mountain|Der [Berg] ist 2000 Meter hoch.|The mountain is 2,000 metres high.|
+n|der See|die Seen|lake|Im Sommer schwimmen wir im [See].|In summer we swim in the lake.|Trap: <b>der See</b> = lake, while <b>die See</b> = sea.
+n|das Ausland|–|abroad|Ich möchte im [Ausland] arbeiten.|I want to work abroad.|
+n|der Tourist|die Touristen|tourist (male)|Im Sommer kommen viele [Touristen] nach Berlin.|In summer many tourists come to Berlin.|Nhấn âm sau: tu-<b>RIST</b>. Female: die Touristin.
+n|die Postkarte|die Postkarten|postcard|Ich schreibe meiner Mutter eine [Postkarte].|I write my mother a postcard.|
+n|der Ausflug|die Ausflüge|short trip|Am Sonntag machen wir einen [Ausflug].|On Sunday we take a short trip out.|
+phr|Gute Reise!||Have a good journey!|Du fliegst morgen nach Hanoi? [Gute Reise]!|You're flying back to Hanoi tomorrow? Have a good journey!|
 
-@a1-dong-tu-1|Động từ thông dụng (1)|14
+@a1-dong-tu-1|Common verbs (1)|14
 =sein
 =haben
-v|werden|wird – ist geworden|trở thành; sẽ|Mein Sohn [wird] Arzt.|Con trai tôi sẽ trở thành bác sĩ.|
+v|werden|wird – ist geworden|to become; will|Mein Sohn [wird] Arzt.|My son will become a doctor.|
 =können
-v|müssen|muss – hat gemusst|phải|Ich [muss] heute lange arbeiten.|Hôm nay tôi phải làm việc lâu.|
-v|dürfen|darf – hat gedurft|được phép|[Darf] ich hier sitzen?|Tôi ngồi đây được không?|
-v|wollen|will – hat gewollt|muốn|Ich [will] Deutsch lernen.|Tôi muốn học tiếng Đức.|Bẫy: <b>will</b> = muốn, không phải “sẽ” như tiếng Anh.
-v|sollen|soll – hat gesollt|nên, phải (theo lời người khác)|Der Arzt sagt, ich [soll] viel Wasser trinken.|Bác sĩ bảo tôi nên uống nhiều nước.|
-v|mögen|mag – hat gemocht|thích|Ich [mag] Schokolade.|Tôi thích sô-cô-la.|
+v|müssen|muss – hat gemusst|must, to have to|Ich [muss] heute lange arbeiten.|Today I have to work late.|
+v|dürfen|darf – hat gedurft|may|[Darf] ich hier sitzen?|May I sit here?|
+v|wollen|will – hat gewollt|to want|Ich [will] Deutsch lernen.|I want to learn German.|Trap: <b>will</b> = want, not “will” as in English.
+v|sollen|soll – hat gesollt|should, ought to|Der Arzt sagt, ich [soll] viel Wasser trinken.|The doctor told me I should drink plenty of water.|
+v|mögen|mag – hat gemocht|to like|Ich [mag] Schokolade.|I like chocolate.|
 =möchten
-v|wissen|weiß – hat gewusst|biết (một thông tin)|Ich [weiß] es nicht.|Tôi không biết.|wissen = biết một điều; kennen = quen biết người, nơi chốn.
-v|kennen|kennt – hat gekannt|biết, quen (người, nơi chốn)|[Kennst] du meinen Bruder?|Bạn có quen anh trai tôi không?|
+v|wissen|weiß – hat gewusst|to know (a fact)|Ich [weiß] es nicht.|I don't know.|wissen = to know a fact; kennen = to know a person or place.
+v|kennen|kennt – hat gekannt|to know (a person, a place)|[Kennst] du meinen Bruder?|Do you know my older brother?|
 =machen
-v|tun|tut – hat getan|làm|Was kann ich für Sie [tun]?|Tôi có thể làm gì cho ông/bà?|
-v|geben|gibt – hat gegeben|đưa, cho|[Gibst] du mir bitte das Salz?|Bạn đưa giúp mình lọ muối nhé?|Cụm cố định: <b>es gibt</b> = có (tồn tại).
-v|bekommen|bekommt – hat bekommen|nhận được|Ich [bekomme] viele E-Mails.|Tôi nhận được rất nhiều email.|Bẫy: bekommen = nhận được, không phải “trở thành” (become).
-v|nehmen|nimmt – hat genommen|lấy; dùng; chọn|Ich [nehme] die Suppe.|Tôi lấy món súp.|
-v|bringen|bringt – hat gebracht|mang đến|Der Kellner [bringt] die Rechnung.|Người phục vụ mang hoá đơn đến.|
-v|holen|holt – hat geholt|đi lấy, mang về|Ich [hole] schnell Brot.|Tôi chạy đi mua bánh mì.|
-v|sagen|sagt – hat gesagt|nói|Wie [sagt] man das auf Deutsch?|Cái này tiếng Đức nói thế nào?|
-v|zeigen|zeigt – hat gezeigt|chỉ, cho xem|Ich [zeige] dir meine Wohnung.|Tôi cho bạn xem căn hộ của tôi.|
+v|tun|tut – hat getan|to do, to make|Was kann ich für Sie [tun]?|What can I do for you?|
+v|geben|gibt – hat gegeben|to give, to pass|[Gibst] du mir bitte das Salz?|Could you pass me the salt?|Fixed phrase: <b>es gibt</b> = there is / there are.
+v|bekommen|bekommt – hat bekommen|to get, to receive|Ich [bekomme] viele E-Mails.|I receive a lot of emails.|Trap: bekommen = to get, not “to become”.
+v|nehmen|nimmt – hat genommen|to take; to have; to choose|Ich [nehme] die Suppe.|I'll have the soup.|
+v|bringen|bringt – hat gebracht|to bring|Der Kellner [bringt] die Rechnung.|The waiter brings the bill.|
+v|holen|holt – hat geholt|to fetch|Ich [hole] schnell Brot.|I'm going to fetch some bread.|
+v|sagen|sagt – hat gesagt|to speak, to say|Wie [sagt] man das auf Deutsch?|How do you say this in German?|
+v|zeigen|zeigt – hat gezeigt|to show|Ich [zeige] dir meine Wohnung.|I'll show you my flat.|
 =sehen
 =verstehen
-v|finden|findet – hat gefunden|tìm thấy; thấy (cho rằng)|Ich [finde] den Film langweilig.|Tôi thấy bộ phim chán.|
-v|suchen|sucht – hat gesucht|tìm|Ich [suche] eine Wohnung.|Tôi đang tìm căn hộ.|
+v|finden|findet – hat gefunden|to find; to think (an opinion)|Ich [finde] den Film langweilig.|I found the film boring.|
+v|suchen|sucht – hat gesucht|to look for|Ich [suche] eine Wohnung.|I'm looking for a flat.|
 
-@a1-dong-tu-2|Động từ thông dụng (2)|14
-v|denken|denkt – hat gedacht|nghĩ|Ich [denke] oft an meine Familie.|Tôi hay nghĩ về gia đình.|
-v|glauben|glaubt – hat geglaubt|tin; nghĩ rằng|Ich [glaube], er kommt heute nicht.|Tôi nghĩ hôm nay anh ấy không đến.|
-v|helfen|hilft – hat geholfen|giúp đỡ|Kannst du mir [helfen]?|Bạn giúp mình được không?|Đi với dativ: helfen + mir / dir / Ihnen.
-v|warten|wartet – hat gewartet|chờ, đợi|Ich [warte] auf den Bus.|Tôi đang đợi xe buýt.|
-v|bleiben|bleibt – ist geblieben|ở lại|Heute [bleibe] ich zu Hause.|Hôm nay tôi ở nhà.|
-v|beginnen|beginnt – hat begonnen|bắt đầu|Der Unterricht [beginnt] um neun Uhr.|Giờ học bắt đầu lúc chín giờ.|
-v|anfangen|fängt an – hat angefangen|bắt đầu|Wann [fängt] der Kurs [an]?|Khi nào khoá học bắt đầu?|
-v|aufhören|hört auf – hat aufgehört|dừng, ngừng|Es [hört] nicht [auf] zu regnen.|Trời mưa mãi không ngớt.|
-v|stehen|steht – hat gestanden|đứng; để (dựng đứng)|Das Auto [steht] vor dem Haus.|Chiếc ô tô đỗ trước nhà.|
-v|sitzen|sitzt – hat gesessen|ngồi|Wir [sitzen] im Garten.|Chúng tôi ngồi trong vườn.|
-v|liegen|liegt – hat gelegen|nằm|Köln [liegt] am Rhein.|Köln nằm bên sông Rhein.|
-v|legen|legt – hat gelegt|đặt (nằm xuống)|Ich [lege] das Handy auf den Tisch.|Tôi đặt điện thoại lên bàn.|
-v|stellen|stellt – hat gestellt|đặt (dựng đứng)|Ich [stelle] die Flasche in den Kühlschrank.|Tôi đặt chai vào tủ lạnh.|
-v|öffnen|öffnet – hat geöffnet|mở|Können Sie bitte das Fenster [öffnen]?|Ông/bà mở cửa sổ giúp được không?|
-v|schließen|schließt – hat geschlossen|đóng|Die Geschäfte [schließen] um 20 Uhr.|Các cửa hàng đóng cửa lúc 20 giờ.|
-v|gefallen|gefällt – hat gefallen|làm (ai) thích|Die Stadt [gefällt] mir sehr.|Tôi rất thích thành phố này.|Cấu trúc ngược: vật được thích là chủ ngữ, người thích ở dativ (mir, dir…).
-v|gehören|gehört – hat gehört|thuộc về|Das Fahrrad [gehört] mir.|Chiếc xe đạp này là của tôi.|
-v|schlafen|schläft – hat geschlafen|ngủ|[Schläfst] du schon?|Bạn ngủ chưa?|
+@a1-dong-tu-2|Common verbs (2)|14
+v|denken|denkt – hat gedacht|to think|Ich [denke] oft an meine Familie.|I often think about my family.|
+v|glauben|glaubt – hat geglaubt|to believe; to think that|Ich [glaube], er kommt heute nicht.|I think he won't come today.|
+v|helfen|hilft – hat geholfen|to help|Kannst du mir [helfen]?|Can you help me?|Takes the dative: helfen + mir / dir / Ihnen.
+v|warten|wartet – hat gewartet|to wait|Ich [warte] auf den Bus.|I'm waiting for the bus.|
+v|bleiben|bleibt – ist geblieben|to stay|Heute [bleibe] ich zu Hause.|Today I'm staying at home.|
+v|beginnen|beginnt – hat begonnen|to begin, to start|Der Unterricht [beginnt] um neun Uhr.|The lesson starts at nine.|
+v|anfangen|fängt an – hat angefangen|to begin, to start|Wann [fängt] der Kurs [an]?|When does the course start?|
+v|aufhören|hört auf – hat aufgehört|to stop|Es [hört] nicht [auf] zu regnen.|It keeps raining and won't stop.|
+v|stehen|steht – hat gestanden|to stand|Das Auto [steht] vor dem Haus.|The car is standing in front of the house.|
+v|sitzen|sitzt – hat gesessen|to sit|Wir [sitzen] im Garten.|We sit in the garden.|
+v|liegen|liegt – hat gelegen|to lie; to be located|Köln [liegt] am Rhein.|Köln lies on the Rhine.|
+v|legen|legt – hat gelegt|to lay (flat)|Ich [lege] das Handy auf den Tisch.|I put the phone on the table.|
+v|stellen|stellt – hat gestellt|to stand (upright)|Ich [stelle] die Flasche in den Kühlschrank.|I put the bottle in the fridge.|
+v|öffnen|öffnet – hat geöffnet|to open|Können Sie bitte das Fenster [öffnen]?|Could you open the window, please?|
+v|schließen|schließt – hat geschlossen|to close|Die Geschäfte [schließen] um 20 Uhr.|The shops close at 8 p.m.|
+v|gefallen|gefällt – hat gefallen|to like (something, of someone)|Die Stadt [gefällt] mir sehr.|I like this city very much.|Reversed structure: the thing liked is the subject, the person who likes is in the dative (mir, dir…).
+v|gehören|gehört – hat gehört|to belong to|Das Fahrrad [gehört] mir.|This bicycle belongs to me.|
+v|schlafen|schläft – hat geschlafen|to sleep|[Schläfst] du schon?|Are you asleep yet?|
 =aufstehen
-v|laufen|läuft – ist gelaufen|chạy; đi bộ|Ich [laufe] jeden Morgen im Park.|Sáng nào tôi cũng chạy bộ trong công viên.|
-v|anrufen|ruft an – hat angerufen|gọi điện thoại|[Rufst] du mich heute Abend [an]?|Tối nay bạn gọi cho mình nhé?|
-v|lachen|lacht – hat gelacht|cười|Die Kinder [lachen] viel.|Bọn trẻ cười rất nhiều.|
-v|leben|lebt – hat gelebt|sống|Meine Eltern [leben] in Vietnam.|Bố mẹ tôi sống ở Việt Nam.|
-v|vergessen|vergisst – hat vergessen|quên|Ich [vergesse] immer seinen Namen.|Tôi cứ quên tên anh ấy.|
-v|mitkommen|kommt mit – ist mitgekommen|đi cùng|Ich gehe ins Kino. [Kommst] du [mit]?|Tôi đi xem phim. Bạn đi cùng không?|
-v|mitbringen|bringt mit – hat mitgebracht|mang theo|Kannst du Brot [mitbringen]?|Bạn mang theo bánh mì được không?|
-v|telefonieren|telefoniert – hat telefoniert|nói chuyện điện thoại|Ich [telefoniere] mit meiner Mutter.|Tôi đang nói chuyện điện thoại với mẹ.|
-v|schicken|schickt – hat geschickt|gửi|Ich [schicke] dir ein Foto.|Tôi gửi cho bạn một tấm ảnh.|
-v|waschen|wäscht – hat gewaschen|giặt, rửa|Er [wäscht] sein Auto.|Anh ấy rửa xe.|
-v|benutzen|benutzt – hat benutzt|sử dụng|Darf ich dein Handy [benutzen]?|Mình dùng điện thoại của bạn được không?|
-v|schenken|schenkt – hat geschenkt|tặng|Ich [schenke] dir ein Buch.|Tôi tặng bạn một quyển sách.|
+v|laufen|läuft – ist gelaufen|to run; to jog|Ich [laufe] jeden Morgen im Park.|Every morning I jog in the park.|
+v|anrufen|ruft an – hat angerufen|to call|[Rufst] du mich heute Abend [an]?|Will you call me tonight?|
+v|lachen|lacht – hat gelacht|to laugh|Die Kinder [lachen] viel.|The children laugh a lot.|
+v|leben|lebt – hat gelebt|to live|Meine Eltern [leben] in Vietnam.|My parents live in Vietnam.|
+v|vergessen|vergisst – hat vergessen|to forget|Ich [vergesse] immer seinen Namen.|I keep forgetting his name.|
+v|mitkommen|kommt mit – ist mitgekommen|to come along|Ich gehe ins Kino. [Kommst] du [mit]?|I'm going to the cinema. Are you coming along?|
+v|mitbringen|bringt mit – hat mitgebracht|to bring along|Kannst du Brot [mitbringen]?|Can you bring some bread along?|
+v|telefonieren|telefoniert – hat telefoniert|to talk on the phone|Ich [telefoniere] mit meiner Mutter.|I'm talking to my mother on the phone.|
+v|schicken|schickt – hat geschickt|to send|Ich [schicke] dir ein Foto.|I'm sending you a photo.|
+v|waschen|wäscht – hat gewaschen|to wash|Er [wäscht] sein Auto.|He is washing the car.|
+v|benutzen|benutzt – hat benutzt|to use|Darf ich dein Handy [benutzen]?|Can I use your phone?|
+v|schenken|schenkt – hat geschenkt|to give (as a gift)|Ich [schenke] dir ein Buch.|I give you a book as a present.|

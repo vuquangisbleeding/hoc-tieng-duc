@@ -6,8 +6,8 @@
 const KEY="deVocMgr",CKEY="deCourseEdit";
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const LV={e:"🟢 Dễ",m:"🟡 Trung bình",h:"🔴 Khó"};
-const TITLES=["Nền móng: chào hỏi, bản thân, số, gia đình","Mua sắm, giờ giấc, ăn uống","A1 · nhà ở, đường đi, Dativ","A2.1: nhà ở, đường đi, Nebensätze","A2.2: công việc, quá khứ, so sánh","A2: du lịch, kế hoạch, Konjunktionen","A2 · B1.1: giáo dục, kể chuyện","B1.1: Konjunktiv II, môi trường","B1.2: Passiv, sức khoẻ, dịch vụ","B1 · truyền thông, quảng cáo","B2.1: tin tức, báo chí","B2.1: lập luận, nghề nghiệp","B2.1: công nghệ, xã hội","B2.2: pháp luật, quyền lợi","B2.2: kinh tế, thị trường lao động","B2 · văn hoá, lịch sử","B2: viết luận, email, thư xin việc","B2: nghe tin tức, đọc báo dài","B2: luyện đề thi","Tổng ôn & thi thử B2","Ôn tập tổng hợp","Ôn tập tổng hợp","Ôn tập tổng hợp","Ôn tập tổng hợp"];
+const LV={e:"🟢 Easy",m:"🟡 Medium",h:"🔴 Hard"};
+const TITLES=["Foundations: greetings, yourself, numbers, family","Shopping, time, eating and drinking","A1 · home, directions, Dativ","A2.1: home, directions, Nebensätze","A2.2: work, past tense, comparison","A2: travel, plans, Konjunktionen","A2 · B1.1: education, storytelling","B1.1: Konjunktiv II, environment","B1.2: Passiv, health, services","B1 · media, advertising","B2.1: news, press","B2.1: arguments, careers","B2.1: technology, society","B2.2: law, rights","B2.2: economy, job market","B2 · culture, history","B2: essays, emails, cover letters","B2: listening to news, reading long articles","B2: exam practice","Overall review & B2 mock exam","Overall review","Overall review","Overall review","Overall review"];
 const isS=l=>l.startsWith("## "),isW=l=>l.startsWith("#W "),isM=l=>l.startsWith("#M ");
 const sid=l=>(l.slice(3).trim().match(/^(\S+)/)||[""])[0];
 const stitle=l=>l.slice(3).trim().replace(/^\S+\s*/,"");
@@ -61,64 +61,64 @@ let view="months",M=1,tab="words",filter="all",q="",editKey=null,adding=false,sE
 
 function lvChips(key,cur){return `<div class="mgrLv">${["e","m","h"].map(l=>`<button class="chip" aria-pressed="${cur===l}" data-mg="lv" data-k="${esc(key)}" data-l="${l}">${LV[l]}</button>`).join("")}</div>`}
 function wformHtml(v){v=v||{};return `<div class="mgrForm">
-  <div class="mgrRow"><select id="mgA" aria-label="Mạo từ">${["","der","die","das"].map(x=>`<option value="${x}"${x===(v.a||"")?" selected":""}>${x||"—"}</option>`).join("")}</select>
-    <input id="mgDe" placeholder="Từ tiếng Đức" value="${esc(v.de||"")}"></div>
-  <input id="mgVi" placeholder="Nghĩa tiếng Việt" value="${esc(v.vi||"")}">
-  <input id="mgIpa" placeholder="IPA (để trống thì tự tra)" value="${esc(v.ipa||"")}">
-  <textarea id="mgNote" rows="2" placeholder="Ghi chú của bạn (mẹo nhớ, cách dùng…)">${esc(v.note||"")}</textarea>
-  <div class="mgrLvWrap"><span class="small">Mức độ:</span> ${["e","m","h"].map(l=>`<label class="chip"><input type="radio" name="mgLv" value="${l}"${v.lv===l?" checked":""}> ${LV[l]}</label>`).join("")}</div>
-  <div class="row"><button class="prim mini" data-mg="save" data-k="${esc(v.key||"")}">💾 Lưu</button><button class="ibtn mini" data-mg="cancel">Huỷ</button></div></div>`}
+  <div class="mgrRow"><select id="mgA" aria-label="Article">${["","der","die","das"].map(x=>`<option value="${x}"${x===(v.a||"")?" selected":""}>${x||"—"}</option>`).join("")}</select>
+    <input id="mgDe" placeholder="German word" value="${esc(v.de||"")}"></div>
+  <input id="mgVi" placeholder="Meaning" value="${esc(v.vi||"")}">
+  <input id="mgIpa" placeholder="IPA (leave blank to look up)" value="${esc(v.ipa||"")}">
+  <textarea id="mgNote" rows="2" placeholder="Your note (memory tip, usage…)">${esc(v.note||"")}</textarea>
+  <div class="mgrLvWrap"><span class="small">Level:</span> ${["e","m","h"].map(l=>`<label class="chip"><input type="radio" name="mgLv" value="${l}"${v.lv===l?" checked":""}> ${LV[l]}</label>`).join("")}</div>
+  <div class="row"><button class="prim mini" data-mg="save" data-k="${esc(v.key||"")}">💾 Save</button><button class="ibtn mini" data-mg="cancel">Cancel</button></div></div>`}
 function wordRow(w){
   const ipa=w.ipa||ipaOf(w.de);
   if(editKey===w.key)return `<div class="mgrItem">${wformHtml({...w,ipa:w.ipa||""})}</div>`;
-  return `<div class="mgrItem"><div class="mgrHead"><b>${esc((w.a?w.a+" ":"")+w.de)}</b>${ipa?` <span class="ipa-in">/${esc(ipa)}/</span>`:""}${w.seeded?"":` <span class="small">· tự thêm</span>`}</div>
-    <div>${esc(w.vi||"— chưa có nghĩa —")}</div>
+  return `<div class="mgrItem"><div class="mgrHead"><b>${esc((w.a?w.a+" ":"")+w.de)}</b>${ipa?` <span class="ipa-in">/${esc(ipa)}/</span>`:""}${w.seeded?"":` <span class="small">· added by you</span>`}</div>
+    <div>${esc(w.vi||"— no meaning yet —")}</div>
     ${w.note?`<div class="small mgrNote">📝 ${esc(w.note)}</div>`:""}
     ${lvChips(w.key,w.lv)}
-    <div class="row"><button class="ibtn mini" data-mg="edit" data-k="${esc(w.key)}">✏️ Sửa</button><button class="ibtn mini" data-mg="del" data-k="${esc(w.key)}">🗑 Xoá</button></div></div>`}
+    <div class="row"><button class="ibtn mini" data-mg="edit" data-k="${esc(w.key)}">✏️ Edit</button><button class="ibtn mini" data-mg="del" data-k="${esc(w.key)}">🗑 Delete</button></div></div>`}
 function wordsHtml(){
   const all=monthWords(M);
   const shown=all.filter(w=>(filter==="all"||(filter==="n"?!w.lv:w.lv===filter))&&(!q||(w.de+" "+(w.vi||"")+" "+(w.note||"")).toLowerCase().includes(q.toLowerCase())));
   const s=wstats(M);
-  return `<div class="mgrTools"><input id="mgQ" type="search" placeholder="🔎 Tìm từ, nghĩa, ghi chú…" value="${esc(q)}"></div>
-    <div class="mgrFilters">${[["all","Tất cả "+s.total],["e","🟢 Dễ "+s.e],["m","🟡 TB "+s.m],["h","🔴 Khó "+s.h],["n","Chưa đánh giá "+s.n]].map(([k,t])=>`<button class="chip" aria-pressed="${filter===k}" data-mg="filter" data-f="${k}">${t}</button>`).join("")}</div>
-    <div id="mgList">${shown.length?shown.map(wordRow).join(""):`<p class="small center">Không có từ nào khớp bộ lọc.</p>`}</div>
-    ${adding?`<section class="card"><b>＋ Thêm từ vào tháng ${M}</b>${wformHtml(null)}</section>`:`<div class="row"><button class="prim" data-mg="addOpen">＋ Thêm từ</button></div>`}`}
+  return `<div class="mgrTools"><input id="mgQ" type="search" placeholder="🔎 Search words, meanings, notes…" value="${esc(q)}"></div>
+    <div class="mgrFilters">${[["all","All "+s.total],["e","🟢 Easy "+s.e],["m","🟡 Med "+s.m],["h","🔴 Hard "+s.h],["n","Not rated "+s.n]].map(([k,t])=>`<button class="chip" aria-pressed="${filter===k}" data-mg="filter" data-f="${k}">${t}</button>`).join("")}</div>
+    <div id="mgList">${shown.length?shown.map(wordRow).join(""):`<p class="small center">No words match this filter.</p>`}</div>
+    ${adding?`<section class="card"><b>＋ Add a word to month ${M}</b>${wformHtml(null)}</section>`:`<div class="row"><button class="prim" data-mg="addOpen">＋ Add word</button></div>`}`}
 
 function sessRow(s){
-  if(sEdit===s.id)return `<div class="mgrItem"><b>${esc(s.id)}</b> <span class="small">sửa nội dung buổi</span>
+  if(sEdit===s.id)return `<div class="mgrItem"><b>${esc(s.id)}</b> <span class="small">editing the session content</span>
     <textarea id="mgCode" class="mgrCode" rows="14" spellcheck="false">${esc(sEdit_text(s))}</textarea>
-    <div class="small mgrHelp">Dòng đầu: <b>## mã tiêu đề</b>. Các dòng: <b>goal</b> mục tiêu · <b>words</b> từ mới (cách nhau bằng ;) · <b>+w</b> từ kèm nghĩa (t | a | từ | số nhiều | nghĩa | ví dụ | dịch) · <b>g</b> / <b>gt</b> ngữ pháp · <b>x</b> luyện tập · <b>i</b>/<b>iq</b> mở đầu · <b>l</b>/<b>r</b>/<b>w</b> nghe, đọc, viết.</div>
+    <div class="small mgrHelp">First line: <b>## id title</b>. Other lines: <b>goal</b> objective · <b>words</b> new words (separated by ;) · <b>+w</b> word with meaning (t | a | word | plural | meaning | example | translation) · <b>g</b> / <b>gt</b> grammar · <b>x</b> practice · <b>i</b>/<b>iq</b> opening · <b>l</b>/<b>r</b>/<b>w</b> listen, read, write.</div>
     ${sErr?`<div class="tryerr">⚠️ ${esc(sErr)}</div>`:""}
-    <div class="row"><button class="prim mini" data-mg="ssave" data-id="${esc(s.id)}">💾 Lưu buổi</button><button class="ibtn mini" data-mg="scancel">Huỷ</button></div></div>`;
+    <div class="row"><button class="prim mini" data-mg="ssave" data-id="${esc(s.id)}">💾 Save session</button><button class="ibtn mini" data-mg="scancel">Cancel</button></div></div>`;
   return `<div class="mgrItem"><div class="mgrHead"><b>## ${esc(s.id)}</b> ${esc(s.title)}</div>
-    <div class="row"><button class="ibtn mini" data-mg="sedit" data-id="${esc(s.id)}">✏️ Sửa nội dung</button><button class="ibtn mini" data-mg="sdel" data-id="${esc(s.id)}">🗑 Xoá buổi</button></div></div>`}
+    <div class="row"><button class="ibtn mini" data-mg="sedit" data-id="${esc(s.id)}">✏️ Edit content</button><button class="ibtn mini" data-mg="sdel" data-id="${esc(s.id)}">🗑 Delete session</button></div></div>`}
 function sEdit_text(s){return s.text}
 function sessHtml(){
   const Mo=effMonths().find(x=>x.m===M)||{weeks:[]};const d=cedit();
   const deleted=Object.keys(d.del);
   const base=parseTxt(BASE());const bt={};base.forEach(m=>m.weeks.forEach(w=>w.sess.forEach(s=>bt[s.id]=s.title)));
-  return `<p class="small">Chỉnh buổi học, tuần và nội dung từng buổi. Sau khi lưu, bấm <b>🔄 Áp dụng</b> để app tải lại lộ trình.</p>
-  ${Mo.weeks.length?"":`<p class="small center">Tháng này chưa có tuần nào.</p>`}
-  ${Mo.weeks.map(w=>`<section class="card"><div class="mgrHead"><b>Tuần ${w.n} · ${esc(w.t)}</b></div><div class="small">${esc(w.out)}</div>
-    ${w.sess.map(sessRow).join("")||`<p class="small">Chưa có buổi nào.</p>`}
-    ${sAdd&&sAdd.wk===w.n?`<div class="mgrForm"><input id="mgSid" placeholder="Tiêu đề buổi mới" value=""><div class="row"><button class="prim mini" data-mg="saddsave" data-wk="${w.n}">Tạo buổi</button><button class="ibtn mini" data-mg="scancel">Huỷ</button></div></div>`:`<div class="row"><button class="ibtn mini" data-mg="saddopen" data-wk="${w.n}">＋ Buổi mới</button></div>`}
+  return `<p class="small">Edit sessions, weeks and the content of each session. After saving, tap <b>🔄 Apply</b> to reload the course in the app.</p>
+  ${Mo.weeks.length?"":`<p class="small center">This month has no weeks yet.</p>`}
+  ${Mo.weeks.map(w=>`<section class="card"><div class="mgrHead"><b>Week ${w.n} · ${esc(w.t)}</b></div><div class="small">${esc(w.out)}</div>
+    ${w.sess.map(sessRow).join("")||`<p class="small">No sessions yet.</p>`}
+    ${sAdd&&sAdd.wk===w.n?`<div class="mgrForm"><input id="mgSid" placeholder="New session title" value=""><div class="row"><button class="prim mini" data-mg="saddsave" data-wk="${w.n}">Create session</button><button class="ibtn mini" data-mg="scancel">Cancel</button></div></div>`:`<div class="row"><button class="ibtn mini" data-mg="saddopen" data-wk="${w.n}">＋ New session</button></div>`}
   </section>`).join("")}
-  ${wAdd?`<section class="card"><b>＋ Tuần mới cho tháng ${M}</b><div class="mgrForm"><input id="mgWt" placeholder="Tên tuần"><input id="mgWo" placeholder="Mục tiêu của tuần"><div class="row"><button class="prim mini" data-mg="wsave">Tạo tuần</button><button class="ibtn mini" data-mg="scancel">Huỷ</button></div></div></section>`:`<div class="row"><button class="ibtn" data-mg="waddopen">＋ Thêm tuần</button></div>`}
-  ${deleted.length?`<section class="card"><b>Đã xoá</b>${deleted.map(id=>`<div class="mgrItem"><b>## ${esc(id)}</b> ${esc(bt[id]||"")} <button class="ibtn mini" data-mg="restore" data-id="${esc(id)}">↩︎ Khôi phục</button></div>`).join("")}</section>`:""}
-  <div class="row"><button class="prim" data-mg="apply">🔄 Áp dụng (tải lại app)</button></div>`}
+  ${wAdd?`<section class="card"><b>＋ New week for month ${M}</b><div class="mgrForm"><input id="mgWt" placeholder="Week name"><input id="mgWo" placeholder="Week goal"><div class="row"><button class="prim mini" data-mg="wsave">Create week</button><button class="ibtn mini" data-mg="scancel">Cancel</button></div></div></section>`:`<div class="row"><button class="ibtn" data-mg="waddopen">＋ Add week</button></div>`}
+  ${deleted.length?`<section class="card"><b>Deleted</b>${deleted.map(id=>`<div class="mgrItem"><b>## ${esc(id)}</b> ${esc(bt[id]||"")} <button class="ibtn mini" data-mg="restore" data-id="${esc(id)}">↩︎ Restore</button></div>`).join("")}</section>`:""}
+  <div class="row"><button class="prim" data-mg="apply">🔄 Apply (reload app)</button></div>`}
 
 function render(){
   if(!root)return;
   if(view==="months"){
-    root.innerHTML=`<div class="mgrTop"><b>📅 Quản lý nội dung học</b></div>
-      <p class="small">Khoá hiện tại: Schritte plus Neu A1. Bạn có thể sửa từ vựng, buổi học, thêm tuần và buổi mới.</p>
+    root.innerHTML=`<div class="mgrTop"><b>📅 Manage course content</b></div>
+      <p class="small">Current course: Schritte plus Neu A1. You can edit vocabulary and sessions, and add weeks and new sessions.</p>
       ${effMonths().map(x=>x.m).map(m=>{const s=wstats(m);const ss=(effMonths().find(x=>x.m===m)||{weeks:[]});const ns=ss.weeks.reduce((n,w)=>n+w.sess.length,0);return `<button class="mgrMonth" data-mg="month" data-m="${m}">
-        <b>Tháng ${m}</b> · ${esc((effMonths().find(x=>x.m===m)||{}).t||"")}
-        <span class="small">${ns} buổi · ${s.total} từ · 🟢 ${s.e} · 🟡 ${s.m} · 🔴 ${s.h} · chưa đánh giá ${s.n}</span></button>`}).join("")}`;
+        <b>Month ${m}</b> · ${esc((effMonths().find(x=>x.m===m)||{}).t||"")}
+        <span class="small">${ns} sessions · ${s.total} words · 🟢 ${s.e} · 🟡 ${s.m} · 🔴 ${s.h} · not rated ${s.n}</span></button>`}).join("")}`;
     return}
-  root.innerHTML=`<div class="mgrTop"><button class="ibtn mini" data-mg="months">‹ Các tháng</button><b>Tháng ${M} · ${esc((effMonths().find(x=>x.m===M)||{}).t||"")}</b></div>
-    <div class="mgrFilters"><button class="chip" aria-pressed="${tab==="words"}" data-mg="tab" data-t="words">🗂 Từ vựng</button><button class="chip" aria-pressed="${tab==="sess"}" data-mg="tab" data-t="sess">📚 Buổi học</button></div>
+  root.innerHTML=`<div class="mgrTop"><button class="ibtn mini" data-mg="months">‹ Months</button><b>Month ${M} · ${esc((effMonths().find(x=>x.m===M)||{}).t||"")}</b></div>
+    <div class="mgrFilters"><button class="chip" aria-pressed="${tab==="words"}" data-mg="tab" data-t="words">🗂 Vocabulary</button><button class="chip" aria-pressed="${tab==="sess"}" data-mg="tab" data-t="sess">📚 Sessions</button></div>
     ${tab==="words"?wordsHtml():sessHtml()}`;
 }
 function fail(msg){sErr=msg;render()}
@@ -134,8 +134,8 @@ function clickHandler(e){
   if(a==="addOpen"){adding=true;editKey=null;render();return}
   if(a==="del"){
     if(b.dataset.sure){delWord(k);editKey=null;render();return}
-    b.dataset.sure=1;b.textContent="Xoá?";b.classList.add("danger");
-    setTimeout(()=>{if(b.isConnected){delete b.dataset.sure;b.textContent="🗑 Xoá";b.classList.remove("danger")}},2500);return}
+    b.dataset.sure=1;b.textContent="Delete?";b.classList.add("danger");
+    setTimeout(()=>{if(b.isConnected){delete b.dataset.sure;b.textContent="🗑 Delete";b.classList.remove("danger")}},2500);return}
   if(a==="save"){
     const de=root.querySelector("#mgDe").value.trim();if(!de){root.querySelector("#mgDe").focus();return}
     const p={de,a:root.querySelector("#mgA").value,vi:root.querySelector("#mgVi").value.trim(),ipa:root.querySelector("#mgIpa").value.trim(),note:root.querySelector("#mgNote").value.trim(),lv:(root.querySelector('input[name="mgLv"]:checked')||{}).value||null};
@@ -147,10 +147,10 @@ function clickHandler(e){
   if(a==="ssave"){
     const id=b.dataset.id,text=(root.querySelector("#mgCode").value||"").replace(/\s+$/,"");
     const first=text.split("\n")[0].trim();
-    if(!first.startsWith("## ")||!sid(first)){return fail("Dòng đầu phải có dạng: ## mã tiêu đề (ví dụ: ## 2.3 Mua đồ ăn)")}
+    if(!first.startsWith("## ")||!sid(first)){return fail("The first line must look like: ## id title (for example: ## 2.3 Buying food)")}
     const nid=sid(first);
     const taken=effMonths().some(m=>m.weeks.some(w=>w.sess.some(s=>s.id===nid&&s.id!==id)));
-    if(taken)return fail("Mã buổi "+nid+" đã có. Đổi mã khác.");
+    if(taken)return fail("Session id "+nid+" already exists. Choose another id.");
     const d=cedit(),addS=d.addSess.find(x=>x.id===id);
     if(addS){addS.id=nid;addS.wk=+nid.split(".")[0]||addS.wk;addS.text=text}
     else{d.edits[id]=text}
@@ -158,20 +158,20 @@ function clickHandler(e){
   if(a==="sdel"){
     if(b.dataset.sure){const id=b.dataset.id,d=cedit(),i=d.addSess.findIndex(x=>x.id===id);
       if(i>=0)d.addSess.splice(i,1);else d.del[id]=true;store.set(CKEY,d);sSure=null;render();return}
-    b.dataset.sure=1;b.textContent="Xoá buổi?";b.classList.add("danger");
-    setTimeout(()=>{if(b.isConnected){delete b.dataset.sure;b.textContent="🗑 Xoá buổi";b.classList.remove("danger")}},2500);return}
+    b.dataset.sure=1;b.textContent="Delete session?";b.classList.add("danger");
+    setTimeout(()=>{if(b.isConnected){delete b.dataset.sure;b.textContent="🗑 Delete session";b.classList.remove("danger")}},2500);return}
   if(a==="restore"){const d=cedit();delete d.del[b.dataset.id];store.set(CKEY,d);render();return}
   if(a==="saddopen"){sAdd={wk:+b.dataset.wk};sEdit=null;wAdd=false;sErr="";render();return}
   if(a==="saddsave"){
-    const t=(root.querySelector("#mgSid").value||"").trim()||"Buổi mới";const wk=+b.dataset.wk;
+    const t=(root.querySelector("#mgSid").value||"").trim()||"New session";const wk=+b.dataset.wk;
     const ws=effMonths().flatMap(m=>m.weeks).filter(w=>w.n===wk);const wsess=ws[0]?ws[0].sess:[];
     const used=new Set(effMonths().flatMap(m=>m.weeks.flatMap(w=>w.sess.map(s=>s.id))));
     let n=wsess.length+1,id;do{id=wk+"."+n++}while(used.has(id));
-    const text=`## ${id} ${t}\ngoal: Mục tiêu của buổi\nwords: từ 1; từ 2\ng: <b>Ghi chú ngữ pháp</b>\nx: Câu luyện tập | đáp án`;
+    const text=`## ${id} ${t}\ngoal: Session objective\nwords: word 1; word 2\ng: <b>Grammar note</b>\nx: Practice sentence | answer`;
     const d=cedit();d.addSess.push({wk,id,text});store.set(CKEY,d);sAdd=false;sEdit=id;sErr="";render();return}
   if(a==="waddopen"){wAdd=true;sAdd=false;sEdit=null;sErr="";render();return}
   if(a==="wsave"){
-    const t=(root.querySelector("#mgWt").value||"").trim()||"Tuần mới",o=(root.querySelector("#mgWo").value||"").trim();
+    const t=(root.querySelector("#mgWt").value||"").trim()||"New week",o=(root.querySelector("#mgWo").value||"").trim();
     const d=cedit();d.addWeeks.push({m:M,n:maxWeek()+1,t,out:o});store.set(CKEY,d);wAdd=false;render();return}
   if(a==="apply"){location.reload();return}
 }

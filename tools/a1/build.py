@@ -403,7 +403,7 @@ def check_noun(w):
         for k, v in r.get("flexion", {}).items():
             if k.startswith("nominativ plural"):
                 plurals.add(v)
-    if not gen_ok and w["pl"] not in ("(chỉ có số nhiều)", "(thường dùng số nhiều)"):
+    if not gen_ok and w["pl"] not in ("(plural only)", "(usually plural)"):
         warn("GIỐNG KHÁC TỪ ĐIỂN", w["a"], w["w"], [r.get("genus") or r.get("genus 1") for r in res])
     if pl and pl not in ("–", "—") and not pl.startswith("(") and plurals and pl not in plurals:
         warn("SỐ NHIỀU KHÁC TỪ ĐIỂN", w["a"], w["w"], "→", pl, "| từ điển:", sorted(plurals))
