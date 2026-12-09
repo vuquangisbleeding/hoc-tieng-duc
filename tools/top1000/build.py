@@ -7,6 +7,13 @@ for line in open(os.path.join(HERE, "words.txt"), encoding="utf-8"):
         continue
     rank, word, pos, meaning, level = line.rstrip("\n").split("|")
     words[int(rank)] = dict(word=word, pos=pos, meaning=meaning, level=level)
+ipa = {}
+for f in [os.path.join(HERE,"ipa_01.txt"), os.path.join(HERE,"ipa_02.txt")]:
+    for line in open(f, encoding="utf-8"):
+        if line.strip():
+            r, v = line.rstrip("\n").split("|")
+            ipa[int(r)] = v
+assert sorted(ipa) == list(range(1, 1001)), "ipa ranks incomplete"
 ex = {}
 for f in sorted(glob.glob(os.path.join(HERE, "ex_*.txt"))):
     for line in open(f, encoding="utf-8"):
@@ -33,7 +40,7 @@ for r in range(1, 1001):
         if pl in ("—", ""):
             pl = "(plural only)" if word in ("Leute", "Eltern") else ""
     item = {"rk": r, "t": TYPE.get(w["pos"], w["pos"]), "w": word, "m": w["meaning"],
-            "lv": w["level"], "ex": e["ex"], "exv": e["exv"]}
+            "lv": w["level"], "i": ipa[r], "ex": e["ex"], "exv": e["exv"]}
     if art:
         item["a"] = art
     if pl:

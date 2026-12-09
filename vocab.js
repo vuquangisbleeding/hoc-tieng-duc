@@ -247,6 +247,8 @@ function infoBlock(w,opts={}){ // phần giải nghĩa đầy đủ – dùng �
     ${w.pl?`<div class="wrow"><span>Plural</span>${w.pl==="—"?"<i>usually no plural</i>":esc(w.pl)}</div>`:""}
     ${w.f&&!ct?`<div class="wrow"><span>Chia</span>${esc(w.f)}</div>`:""}
     ${w.n?`<div class="wnote"><b>🗣 Pronunciation & stress:</b> ${w.n}</div>`:""}
+    ${w.lv?`<div class="wnote"><b>Level:</b> ${esc(w.lv)}${w.rk?` · Top 1000 rank ${w.rk}`:""}</div>`:""}
+    ${w.c?`<div class="wnote"><b>🧩 Compound:</b> ${esc(w.c)}</div>`:""}
     ${notesBlock(w)}
     ${sylBlock(w)}
     ${ct}
