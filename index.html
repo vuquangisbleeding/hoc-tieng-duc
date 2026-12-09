@@ -9,7 +9,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
-<title>Luyện phát âm tiếng Đức</title>
+<title>German Pronunciation Practice</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Noto+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -508,85 +508,85 @@ body{background:radial-gradient(circle at 10% 6%,#ffe6d3 0,transparent 30%),radi
 <div class="wrap">
   <header>
     <span class="flag" aria-hidden="true"></span>
-    <h1 id="title">Luyện phát âm</h1>
-    <button class="ibtn" id="btnList" aria-label="Danh sách">☰</button>
-    <button class="ibtn" id="btnSet" aria-label="Cài đặt">⚙</button>
+    <h1 id="title">Pronunciation</h1>
+    <button class="ibtn" id="btnList" aria-label="List">☰</button>
+    <button class="ibtn" id="btnSet" aria-label="Settings">⚙</button>
   </header>
 
   <section class="card hidden" id="setPanel">
-    <b>Cài đặt</b>
-    <label for="rate">Tốc độ giọng mẫu</label>
+    <b>Settings</b>
+    <label for="rate">Model voice speed</label>
     <input id="rate" type="range" min="0.5" max="1.1" step="0.1" value="0.85">
-    <label for="sayPass">Mức đạt mỗi câu nói (Lộ trình, đọc đoạn văn, luyện từ yếu)</label>
+    <label for="sayPass">Pass level per spoken item (course, paragraph reading, weak-word practice)</label>
     <select id="sayPass">
-      <option value="70">Dễ – ≥ 70% (người Đức hiểu được, còn giọng nước ngoài)</option>
-      <option value="75">Vừa – ≥ 75% (khuyên dùng cho A1–A2)</option>
-      <option value="80">Khó – ≥ 80% (rõ ràng, ít lỗi)</option>
-      <option value="85">Rất khó – ≥ 85% (gần chuẩn)</option>
+      <option value="70">Easy – ≥ 70% (Germans understand you, foreign accent OK)</option>
+      <option value="75">Medium – ≥ 75% (recommended for A1–A2)</option>
+      <option value="80">Hard – ≥ 80% (clear, few errors)</option>
+      <option value="85">Very hard – ≥ 85% (near native)</option>
     </select>
-    <label for="level">Độ khó khi chấm (chế độ miễn phí)</label>
+    <label for="level">Scoring strictness (free mode)</label>
     <select id="level">
-      <option value="0.7">Dễ – máy chắc chắn ≥ 70%</option>
-      <option value="0.85">Vừa – ≥ 85%</option>
-      <option value="0.9">Khó – ≥ 90% và máy không phân vân</option>
+      <option value="0.7">Easy – recognizer confident ≥ 70%</option>
+      <option value="0.85">Medium – ≥ 85%</option>
+      <option value="0.9">Hard – ≥ 90% and no hesitation from the recognizer</option>
     </select>
-    <p class="small">Mặc định app dùng nhận diện giọng nói có sẵn của điện thoại (miễn phí). Nếu nhập khóa Azure Speech, app sẽ chấm chi tiết đến từng âm.</p>
-    <label for="azKey">Khóa Azure Speech (không bắt buộc)</label>
-    <input id="azKey" type="password" autocomplete="off" placeholder="Để trống = dùng chế độ miễn phí">
-    <label for="azReg">Vùng Azure (Location/Region)</label>
+    <p class="small">By default the app uses your device's built-in speech recognition (free). If you enter an Azure Speech key, the app scores down to individual sounds.</p>
+    <label for="azKey">Azure Speech key (optional)</label>
+    <input id="azKey" type="password" autocomplete="off" placeholder="Leave empty = free mode">
+    <label for="azReg">Azure region (Location/Region)</label>
     <input id="azReg" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="vd: westeurope">
-    <div class="modebox"><b>📚 Chế độ học</b>
-      <div class="row"><button class="chip" id="modeSay" aria-pressed="true">🎤 Có phần nói</button><button class="chip" id="modeNo" aria-pressed="false">🔇 Không nói</button></div>
-      <p class="small">Có đủ các bài nói (chấm phát âm). Chọn 🔇 khi đang ở nơi không tiện nói: các bài phải nói sẽ được lược đi.</p>
+    <div class="modebox"><b>📚 Study mode</b>
+      <div class="row"><button class="chip" id="modeSay" aria-pressed="true">🎤 With speaking</button><button class="chip" id="modeNo" aria-pressed="false">🔇 No speaking</button></div>
+      <p class="small">Includes all speaking exercises (pronunciation is scored). Choose 🔇 when you can't speak aloud: speaking exercises are skipped.</p>
       <input type="checkbox" id="nospeak" hidden></div>
-    <details class="sched"><summary><b>📅 Lịch học gợi ý · khoảng 1,5 tiếng mỗi ngày</b></summary>
-      <div class="cday"><div><b>Thứ Hai – Năm</b><span>55′ buổi học mới · 15′ làm Sổ lỗi sai · 20′ nghe lại bài</span></div><div><b>Thứ Sáu</b><span>60′ buổi ôn tuần / kiểm tra</span></div><div><b>Thứ Bảy</b><span>30′ làm lại Sổ lỗi sai, nói lại đoạn đầu ra</span></div><div><b>Chủ nhật</b><span>15′ ôn nhẹ hoặc nghỉ</span></div></div>
-      <p class="small">Qua buổi khi phần nói đạt mức đã chọn ở trên; qua tuần khi kiểm tra tuần ≥ 75% và nói được đoạn đầu ra.</p></details>
-    <label class="chk"><input type="checkbox" id="sfx" checked> 🔔 Âm thanh hiệu ứng (đúng · sai · bấm nút)</label>
-    <label class="chk"><input type="checkbox" id="kits"> 🧩 Hiện thêm lộ trình cũ "180 kit · 18 chặng" ở tab Gia sư (mặc định chỉ học Lộ trình 0 → A2)</label>
-    <label class="chk"><input type="checkbox" id="azStrict" checked> 🎯 Chấm nghiêm (Azure không biết trước đáp án → nói sai là bị chấm sai)</label>
-    <label class="chk"><input type="checkbox" id="azTts"> 🔊 Giọng mẫu dùng giọng Azure (tự nhiên hơn, cần mạng và khóa Azure)</label>
+    <details class="sched"><summary><b>📅 Suggested schedule · about 1.5 hours a day</b></summary>
+      <div class="cday"><div><b>Mon – Thu</b><span>55′ new lesson · 15′ mistake notebook · 20′ re-listen</span></div><div><b>Fri</b><span>60′ weekly review / test</span></div><div><b>Sat</b><span>30′ redo mistake notebook, say the output paragraph again</span></div><div><b>Sun</b><span>15′ light review or rest</span></div></div>
+      <p class="small">A session is passed when the speaking part reaches the level chosen above; a week is passed when the weekly test is ≥ 75% and you can say the output paragraph.</p></details>
+    <label class="chk"><input type="checkbox" id="sfx" checked> 🔔 Sound effects (correct · wrong · button press)</label>
+    <label class="chk"><input type="checkbox" id="kits"> 🧩 Show the old "180 kit · 18 stages" roadmap in the Tutor tab (by default only the 0 → A2 course is shown)</label>
+    <label class="chk"><input type="checkbox" id="azStrict" checked> 🎯 Strict scoring (Azure doesn't know the answer in advance → wrong speech is marked wrong)</label>
+    <label class="chk"><input type="checkbox" id="azTts"> 🔊 Model voice uses Azure (more natural, needs internet and an Azure key)</label>
     <select id="azVoice">
-      <option value="de-DE-KatjaNeural">Katja – nữ</option>
-      <option value="de-DE-ConradNeural">Conrad – nam</option>
-      <option value="de-DE-AmalaNeural">Amala – nữ</option>
-      <option value="de-DE-KillianNeural">Killian – nam</option>
+      <option value="de-DE-KatjaNeural">Katja – female</option>
+      <option value="de-DE-ConradNeural">Conrad – male</option>
+      <option value="de-DE-AmalaNeural">Amala – female</option>
+      <option value="de-DE-KillianNeural">Killian – male</option>
     </select>
-    <div class="row"><button class="ibtn" id="testAz">🔑 Kiểm tra khóa</button><button class="prim" id="saveSet">Lưu</button><button class="ibtn" id="resetProg">Xoá tiến độ</button></div>
+    <div class="row"><button class="ibtn" id="testAz">🔑 Test key</button><button class="prim" id="saveSet">Save</button><button class="ibtn" id="resetProg">Reset progress</button></div>
     <p class="small" id="azTest"></p>
     <p class="small" id="modeInfo"></p>
   </section>
 
   <section class="card hidden" id="listPanel">
-    <b id="listTitle">Chọn</b>
+    <b id="listTitle">Choose</b>
     <div class="list" id="list" style="margin-top:10px"></div>
   </section>
 
   <!-- ===== Luyện nói: từ & câu dài ===== -->
   <div id="vTutor" class="hidden"></div>
-  <div id="openMgrRow" class="row hidden"><button class="ibtn" id="openMgr">📅 Quản lý từ theo tháng</button></div>
+  <div id="openMgrRow" class="row hidden"><button class="ibtn" id="openMgr">📅 Manage words by month</button></div>
   <div id="vVocab" class="hidden"></div>
   <div id="vDict" class="hidden"></div>
   <div id="vMgr" class="hidden"></div>
 
   <div id="vSpeak">
-    <div class="seg" id="seg"><button data-v="word" aria-pressed="true">Từ</button><button data-v="sent" aria-pressed="false">Câu dài</button><button data-v="para" aria-pressed="false">📝 Đoạn văn</button></div>
+    <div class="seg" id="seg"><button data-v="word" aria-pressed="true">Words</button><button data-v="sent" aria-pressed="false">Sentences</button><button data-v="para" aria-pressed="false">📝 Paragraph</button></div>
     <div id="vPara"></div>
     <div class="chips" id="cats"></div>
     <section class="card" id="practice">
       <div class="nav">
-        <button class="ibtn" id="prev" aria-label="Trước">‹</button>
+        <button class="ibtn" id="prev" aria-label="Previous">‹</button>
         <span id="counter"></span>
-        <button class="ibtn" id="next" aria-label="Sau">›</button>
+        <button class="ibtn" id="next" aria-label="Next">›</button>
       </div>
       <div class="word"><div class="art" id="art"></div><div class="de" id="de"></div><div class="ipa" id="ipa"></div></div>
       <div class="vi" id="vi"></div>
       <div class="tip" id="tip"></div>
       <div class="row">
-        <button class="ibtn" id="listen">🔊 Nghe mẫu</button>
-        <button class="ibtn" id="listenSlow">🐢 Nghe chậm</button>
+        <button class="ibtn" id="listen">🔊 Listen</button>
+        <button class="ibtn" id="listenSlow">🐢 Slow</button>
       </div>
-      <button class="mic" id="mic" aria-label="Bấm để nói">
+      <button class="mic" id="mic" aria-label="Tap to speak">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-2.08A7 7 0 0 0 19 12h-2Z"/></svg>
       </button>
       <div class="status" id="status"></div>
@@ -600,32 +600,32 @@ body{background:radial-gradient(circle at 10% 6%,#ffe6d3 0,transparent 30%),radi
       <div class="scores hidden" id="scores"></div>
       <div id="detail"></div>
       <div class="alts" id="alts"></div>
-      <div class="row"><button class="ibtn" id="again">↻ Đọc lại</button><button class="prim" id="goNext">Tiếp →</button></div>
+      <div class="row"><button class="ibtn" id="again">↻ Again</button><button class="prim" id="goNext">Next →</button></div>
     </section>
 
     <section class="card">
-      <b id="customLabel">Tự nhập từ hoặc câu</b>
-      <div class="row"><input id="custom" placeholder="vd: Ich möchte ein Brötchen"></div>
-      <div class="row"><button class="ibtn" id="useCustom">Luyện câu này</button></div>
+      <b id="customLabel">Type your own word or sentence</b>
+      <div class="row"><input id="custom" placeholder="e.g. Ich möchte ein Brötchen"></div>
+      <div class="row"><button class="ibtn" id="useCustom">Practise this</button></div>
     </section>
   </div>
 
-  <!-- ===== Trọng âm ===== -->
+  <!-- ===== Word stress ===== -->
   <div id="vStress" class="hidden">
     <section class="card">
       <div class="score-line" id="stScore"></div>
-      <p class="big-q" style="margin-top:12px">Chạm vào âm tiết mang <b>trọng âm</b> (đọc mạnh nhất)</p>
+      <p class="big-q" style="margin-top:12px">Tap the syllable with the <b>stress</b> (the strongest one)</p>
       <div class="vi" id="stVi" style="margin:6px 0 0"></div>
       <div class="syls" id="stSyls"></div>
       <div class="ipa" id="stIpa"></div>
       <div class="feedback" id="stFb"></div>
       <div class="row">
-        <button class="ibtn" id="stListen">🔊 Nghe</button>
-        <button class="prim" id="stNext">Từ tiếp →</button>
+        <button class="ibtn" id="stListen">🔊 Listen</button>
+        <button class="prim" id="stNext">Next word →</button>
       </div>
     </section>
     <section class="card">
-      <b>Quy tắc trọng âm cần nhớ</b>
+      <b>Stress rules to remember</b>
       <ul class="small" style="padding-left:18px;margin:8px 0 0;font-size:14px">
         <li>Từ gốc Đức: trọng âm thường ở <b>âm tiết đầu</b> (Arbeit, Bahnhof).</li>
         <li>Tiền tố <b>be-, ge-, er-, ver-, ent-, zer-</b> không bao giờ nhận trọng âm (bekommen, verstehen).</li>
@@ -637,35 +637,35 @@ body{background:radial-gradient(circle at 10% 6%,#ffe6d3 0,transparent 30%),radi
     </section>
   </div>
 
-  <!-- ===== Bài tập nguyên âm IPA ===== -->
+  <!-- ===== IPA vowel exercise ===== -->
   <div id="vIpa" class="hidden">
     <section class="card">
       <div class="score-line" id="ipScore"></div>
-      <p class="big-q" style="margin-top:12px">Chọn <b>nguyên âm IPA</b> còn thiếu (nguyên âm mang trọng âm)</p>
+      <p class="big-q" style="margin-top:12px">Choose the missing <b>IPA vowel</b> (the stressed vowel)</p>
       <div class="word" style="margin-top:10px"><div class="de long" id="ipWord" style="font-size:30px"></div></div>
       <div class="vi" id="ipVi" style="margin:4px 0"></div>
       <div class="ipaq" id="ipQ"></div>
       <div class="opts" id="ipOpts"></div>
       <div class="feedback" id="ipFb"></div>
       <div class="row">
-        <button class="ibtn" id="ipListen">🔊 Nghe</button>
-        <button class="prim" id="ipNext">Từ tiếp →</button>
+        <button class="ibtn" id="ipListen">🔊 Listen</button>
+        <button class="prim" id="ipNext">Next word →</button>
       </div>
     </section>
     <section class="card">
-      <b>Bảng nguyên âm tiếng Đức</b>
-      <p class="small">Chạm vào một dòng để nghe từ ví dụ. Dấu <b>ː</b> = đọc dài; nguyên âm dài thường căng hơn, ngắn thì lỏng và mở hơn.</p>
-      <table><thead><tr><th>IPA</th><th>Ví dụ</th><th>Mẹo cho người Việt</th></tr></thead><tbody id="vTable"></tbody></table>
+      <b>German vowel chart</b>
+      <p class="small">Tap a row to hear an example word. The mark <b>ː</b> means long; long vowels are usually tenser, short ones looser and more open.</p>
+      <table><thead><tr><th>IPA</th><th>Examples</th><th>Tips for Vietnamese speakers</th></tr></thead><tbody id="vTable"></tbody></table>
     </section>
   </div>
 </div>
 
 <nav class="tabbar" id="tabbar">
-  <button data-v="tutor" aria-current="true"><b>🎓</b>Gia sư</button>
-  <button data-v="vocab"><b>🗂</b>Từ vựng</button>
-  <button data-v="dict"><b>🔍</b>Tra từ</button>
-  <button data-v="word"><b>🎤</b>Phát âm</button>
-  <button data-v="stress"><b>ˈA</b>Trọng âm</button>
+  <button data-v="tutor" aria-current="true"><b>🎓</b>Tutor</button>
+  <button data-v="vocab"><b>🗂</b>Vocabulary</button>
+  <button data-v="dict"><b>🔍</b>Dictionary</button>
+  <button data-v="word"><b>🎤</b>Pronounce</button>
+  <button data-v="stress"><b>ˈA</b>Stress</button>
   <button data-v="ipa"><b>ø</b>IPA</button>
 </nav>
 
@@ -673,73 +673,73 @@ body{background:radial-gradient(circle at 10% 6%,#ffe6d3 0,transparent 30%),radi
 {
 /* ================= DỮ LIỆU ================= */
 const WORDS=[
- {c:"ö ü ä",a:"das",w:"Brötchen",i:"ˈbʁøːtçən",m:"bánh mì nhỏ",t:"<b>ö</b>: lưỡi đặt như “ê”, môi tròn như “ô”. <b>ch</b> sau ö là tiếng xì nhẹ, không phải “k”."},
- {c:"ö ü ä",a:"die",w:"Küche",i:"ˈkʏçə",m:"nhà bếp",t:"<b>ü</b>: lưỡi như “i”, môi chu tròn như “u”. Đừng nhầm với <i>Kuchen</i>."},
- {c:"ö ü ä",a:"",w:"schön",i:"ʃøːn",m:"đẹp",t:"<b>sch</b> như “s” uốn lưỡi, môi hơi chu. <b>ö</b> dài."},
- {c:"ö ü ä",a:"",w:"müde",i:"ˈmyːdə",m:"mệt",t:"<b>ü</b> dài; <b>d</b> rõ, <b>-e</b> cuối đọc nhẹ “ơ”."},
- {c:"ö ü ä",a:"das",w:"Mädchen",i:"ˈmɛːtçən",m:"cô gái",t:"<b>ä</b> dài gần “e” mở. <b>d</b> trước ch đọc thành “t”."},
- {c:"ö ü ä",a:"",w:"fünf",i:"fʏnf",m:"số năm",t:"<b>ü</b> ngắn, môi tròn. Kết thúc bằng <b>nf</b>: răng trên chạm môi dưới."},
- {c:"ch",a:"",w:"ich",i:"ɪç",m:"tôi",t:"<b>ch</b> sau i/e: lưỡi gần vòm, thổi hơi xì như mèo phì. Không đọc “ích”."},
- {c:"ch",a:"der",w:"Kuchen",i:"ˈkuːxn̩",m:"bánh ngọt",t:"<b>ch</b> sau a/o/u: khàn ở cổ, giống “kh” tiếng Việt."},
- {c:"ch",a:"",w:"acht",i:"axt",m:"số tám",t:"<b>ch</b> khàn như “kh”, rồi bật <b>t</b> rõ."},
- {c:"ch",a:"die",w:"Milch",i:"mɪlç",m:"sữa",t:"Sau <b>l</b>, <b>ch</b> là âm xì nhẹ [ç]."},
- {c:"r",a:"",w:"rot",i:"ʁoːt",m:"màu đỏ",t:"<b>r</b> đầu từ [ʁ]: rung nhẹ ở cuống họng, không rung đầu lưỡi."},
- {c:"r",a:"der",w:"Vater",i:"ˈfaːtɐ",m:"bố",t:"<b>-er</b> cuối từ đọc thành [ɐ] (gần “a” nhẹ). <b>V</b> = “ph”."},
- {c:"r",a:"das",w:"Frühstück",i:"ˈfʁyːʃtʏk",m:"bữa sáng",t:"<b>Fr</b>: r họng ngay sau f. <b>st</b> đầu âm tiết = “scht”."},
- {c:"ei ie eu",a:"das",w:"Bier",i:"biːɐ̯",m:"bia",t:"<b>ie</b> = “i” dài. <b>r</b> cuối gần như “a” nhẹ."},
- {c:"ei ie eu",a:"der",w:"Wein",i:"vaɪ̯n",m:"rượu vang",t:"<b>ei</b> = “ai”. <b>W</b> = “v”."},
- {c:"ei ie eu",a:"",w:"heute",i:"ˈhɔʏ̯tə",m:"hôm nay",t:"<b>eu</b> = “oi”. <b>h</b> bật hơi."},
- {c:"ei ie eu",a:"das",w:"Haus",i:"haʊ̯s",m:"ngôi nhà",t:"<b>au</b> = “ao”. <b>s</b> cuối không rung."},
- {c:"z sch sp",a:"",w:"zehn",i:"tseːn",m:"số mười",t:"<b>z</b> = “ts”. <b>eh</b> = “ê” dài."},
- {c:"z sch sp",a:"die",w:"Zeit",i:"tsaɪ̯t",m:"thời gian",t:"<b>Z</b> = “ts”, <b>ei</b> = “ai”: “tsai-t”."},
- {c:"z sch sp",a:"",w:"sprechen",i:"ˈʃpʁɛçn̩",m:"nói",t:"<b>sp</b> đầu từ = “schp”. <b>ch</b> sau e xì nhẹ."},
- {c:"z sch sp",a:"die",w:"Straße",i:"ˈʃtʁaːsə",m:"con đường",t:"<b>st</b> = “scht”, <b>ß</b> = “s” mạnh, <b>a</b> dài."},
- {c:"z sch sp",a:"",w:"Entschuldigung",i:"ɛntˈʃʊldɪɡʊŋ",m:"xin lỗi",t:"<b>tsch</b> như “ch” bật mạnh. Trọng âm ở <b>schul</b>."},
- {c:"Câu ngắn",a:"",w:"Guten Morgen",i:"ˈɡuːtn̩ ˈmɔʁɡn̩",m:"chào buổi sáng",t:"<b>-en</b> đọc lướt thành [n̩]. <b>r</b> trong Morgen rất nhẹ."},
- {c:"Câu ngắn",a:"",w:"Wie geht es dir",i:"viː ɡeːt ɛs diːɐ̯",m:"bạn khoẻ không",t:"<b>W</b> = “v”, <b>ie</b> = “i” dài, <b>g</b> luôn cứng."},
- {c:"Câu ngắn",a:"",w:"Ich möchte ein Brötchen",i:"ɪç ˈmœçtə aɪ̯n ˈbʁøːtçən",m:"tôi muốn một ổ bánh mì",t:"<b>ö</b> ngắn [œ] trong möchte, <b>ö</b> dài [øː] trong Brötchen."}
+ {c:"ö ü ä",a:"das",w:"Brötchen",i:"ˈbʁøːtçən",m:"small bread roll",t:"<b>ö</b>: lưỡi đặt như “ê”, môi tròn như “ô”. <b>ch</b> sau ö là tiếng xì nhẹ, không phải “k”."},
+ {c:"ö ü ä",a:"die",w:"Küche",i:"ˈkʏçə",m:"kitchen",t:"<b>ü</b>: lưỡi như “i”, môi chu tròn như “u”. Đừng nhầm với <i>Kuchen</i>."},
+ {c:"ö ü ä",a:"",w:"schön",i:"ʃøːn",m:"beautiful",t:"<b>sch</b> như “s” uốn lưỡi, môi hơi chu. <b>ö</b> dài."},
+ {c:"ö ü ä",a:"",w:"müde",i:"ˈmyːdə",m:"tired",t:"<b>ü</b> dài; <b>d</b> rõ, <b>-e</b> cuối đọc nhẹ “ơ”."},
+ {c:"ö ü ä",a:"das",w:"Mädchen",i:"ˈmɛːtçən",m:"girl",t:"<b>ä</b> dài gần “e” mở. <b>d</b> trước ch đọc thành “t”."},
+ {c:"ö ü ä",a:"",w:"fünf",i:"fʏnf",m:"the number five",t:"<b>ü</b> ngắn, môi tròn. Kết thúc bằng <b>nf</b>: răng trên chạm môi dưới."},
+ {c:"ch",a:"",w:"ich",i:"ɪç",m:"I / me",t:"<b>ch</b> sau i/e: lưỡi gần vòm, thổi hơi xì như mèo phì. Không đọc “ích”."},
+ {c:"ch",a:"der",w:"Kuchen",i:"ˈkuːxn̩",m:"cake",t:"<b>ch</b> sau a/o/u: khàn ở cổ, giống “kh” tiếng Việt."},
+ {c:"ch",a:"",w:"acht",i:"axt",m:"the number eight",t:"<b>ch</b> khàn như “kh”, rồi bật <b>t</b> rõ."},
+ {c:"ch",a:"die",w:"Milch",i:"mɪlç",m:"milk",t:"Sau <b>l</b>, <b>ch</b> là âm xì nhẹ [ç]."},
+ {c:"r",a:"",w:"rot",i:"ʁoːt",m:"red (colour)",t:"<b>r</b> đầu từ [ʁ]: rung nhẹ ở cuống họng, không rung đầu lưỡi."},
+ {c:"r",a:"der",w:"Vater",i:"ˈfaːtɐ",m:"father",t:"<b>-er</b> cuối từ đọc thành [ɐ] (gần “a” nhẹ). <b>V</b> = “ph”."},
+ {c:"r",a:"das",w:"Frühstück",i:"ˈfʁyːʃtʏk",m:"breakfast",t:"<b>Fr</b>: r họng ngay sau f. <b>st</b> đầu âm tiết = “scht”."},
+ {c:"ei ie eu",a:"das",w:"Bier",i:"biːɐ̯",m:"beer",t:"<b>ie</b> = “i” dài. <b>r</b> cuối gần như “a” nhẹ."},
+ {c:"ei ie eu",a:"der",w:"Wein",i:"vaɪ̯n",m:"wine",t:"<b>ei</b> = “ai”. <b>W</b> = “v”."},
+ {c:"ei ie eu",a:"",w:"heute",i:"ˈhɔʏ̯tə",m:"today",t:"<b>eu</b> = “oi”. <b>h</b> bật hơi."},
+ {c:"ei ie eu",a:"das",w:"Haus",i:"haʊ̯s",m:"house",t:"<b>au</b> = “ao”. <b>s</b> cuối không rung."},
+ {c:"z sch sp",a:"",w:"zehn",i:"tseːn",m:"the number ten",t:"<b>z</b> = “ts”. <b>eh</b> = “ê” dài."},
+ {c:"z sch sp",a:"die",w:"Zeit",i:"tsaɪ̯t",m:"time",t:"<b>Z</b> = “ts”, <b>ei</b> = “ai”: “tsai-t”."},
+ {c:"z sch sp",a:"",w:"sprechen",i:"ˈʃpʁɛçn̩",m:"to speak",t:"<b>sp</b> đầu từ = “schp”. <b>ch</b> sau e xì nhẹ."},
+ {c:"z sch sp",a:"die",w:"Straße",i:"ˈʃtʁaːsə",m:"street / road",t:"<b>st</b> = “scht”, <b>ß</b> = “s” mạnh, <b>a</b> dài."},
+ {c:"z sch sp",a:"",w:"Entschuldigung",i:"ɛntˈʃʊldɪɡʊŋ",m:"sorry",t:"<b>tsch</b> như “ch” bật mạnh. Trọng âm ở <b>schul</b>."},
+ {c:"Short phrases",a:"",w:"Guten Morgen",i:"ˈɡuːtn̩ ˈmɔʁɡn̩",m:"good morning",t:"<b>-en</b> đọc lướt thành [n̩]. <b>r</b> trong Morgen rất nhẹ."},
+ {c:"Short phrases",a:"",w:"Wie geht es dir",i:"viː ɡeːt ɛs diːɐ̯",m:"how are you (informal)",t:"<b>W</b> = “v”, <b>ie</b> = “i” dài, <b>g</b> luôn cứng."},
+ {c:"Short phrases",a:"",w:"Ich möchte ein Brötchen",i:"ɪç ˈmœçtə aɪ̯n ˈbʁøːtçən",m:"I would like a bread roll",t:"<b>ö</b> ngắn [œ] trong möchte, <b>ö</b> dài [øː] trong Brötchen."}
 ];
 const SENTS=[
- {c:"Giới thiệu",w:"Ich heiße Lan und ich komme aus Vietnam.",i:"ɪç ˈhaɪ̯sə lan ʊnt ɪç ˈkɔmə aʊ̯s viɛtˈnam",m:"Tôi tên là Lan và tôi đến từ Việt Nam.",t:"<b>ß</b> = “s” mạnh; <b>und</b> đọc “unt” (d cuối thành t)."},
- {c:"Giới thiệu",w:"Ich wohne seit zwei Jahren in Berlin.",i:"ɪç ˈvoːnə zaɪ̯t tsvaɪ̯ ˈjaːʁən ɪn bɛʁˈliːn",m:"Tôi sống ở Berlin được hai năm rồi.",t:"<b>s</b> trước nguyên âm rung [z]: seit = “zait”. <b>zw</b> = “tsv”."},
- {c:"Giới thiệu",w:"Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.",i:"ɪç ˈlɛʁnə dɔʏ̯tʃ vaɪ̯l ɪç ɪn ˈdɔʏ̯tʃlant ˈaʁbaɪ̯tn̩ ˈmœçtə",m:"Tôi học tiếng Đức vì muốn làm việc ở Đức.",t:"<b>eu</b> = “oi”, <b>tsch</b> = “ch” bật. Ngắt nhẹ ở dấu phẩy."},
- {c:"Hằng ngày",w:"Zum Frühstück esse ich meistens ein Brötchen mit Käse.",i:"tsʊm ˈfʁyːʃtʏk ˈɛsə ɪç ˈmaɪ̯stn̩s aɪ̯n ˈbʁøːtçən mɪt ˈkɛːzə",m:"Bữa sáng tôi thường ăn một ổ bánh mì với phô mai.",t:"Ba âm khó trong một câu: <b>ü</b>, <b>ö</b>, <b>ä</b>."},
- {c:"Hằng ngày",w:"Am Wochenende gehe ich gern mit meinen Freunden spazieren.",i:"am ˈvɔxn̩ˌʔɛndə ˈɡeːə ɪç ɡɛʁn mɪt ˈmaɪ̯nən ˈfʁɔʏ̯ndn̩ ʃpaˈtsiːʁən",m:"Cuối tuần tôi thích đi dạo với bạn bè.",t:"<b>Wochenende</b>: ngắt nhẹ [ʔ] trước “ende”. <b>sp</b> = “schp”."},
- {c:"Hằng ngày",w:"Das Wetter ist heute schön, aber morgen soll es regnen.",i:"das ˈvɛtɐ ɪst ˈhɔʏ̯tə ʃøːn ˈaːbɐ ˈmɔʁɡn̩ zɔl ɛs ˈʁeːɡnən",m:"Hôm nay trời đẹp, nhưng mai nghe nói sẽ mưa.",t:"<b>-er</b> cuối (Wetter, aber) đọc [ɐ], không cuốn r."},
- {c:"Giao tiếp",w:"Könnten Sie mir bitte sagen, wo der Bahnhof ist?",i:"ˈkœntn̩ ziː miːɐ̯ ˈbɪtə ˈzaːɡn̩ voː deːɐ̯ ˈbaːnhoːf ɪst",m:"Ông/bà có thể chỉ giúp tôi nhà ga ở đâu không?",t:"Câu hỏi có từ để hỏi (wo): giọng <b>đi xuống</b> ở cuối."},
- {c:"Giao tiếp",w:"Ich möchte einen Termin beim Arzt vereinbaren.",i:"ɪç ˈmœçtə ˈaɪ̯nən tɛʁˈmiːn baɪ̯m aːɐ̯tst fɛɐ̯ˈʔaɪ̯nbaːʁən",m:"Tôi muốn đặt lịch hẹn với bác sĩ.",t:"<b>ver-</b> không nhận trọng âm; ngắt nhẹ trước <b>ein</b>."},
- {c:"Giao tiếp",w:"Entschuldigung, ich habe das nicht verstanden.",i:"ɛntˈʃʊldɪɡʊŋ ɪç ˈhaːbə das nɪçt fɛɐ̯ˈʃtandn̩",m:"Xin lỗi, tôi không hiểu câu đó.",t:"<b>nicht</b>: ch xì nhẹ [ç] rồi bật t."},
- {c:"Nói nhanh",w:"Fischers Fritz fischt frische Fische.",i:"ˈfɪʃɐs fʁɪts fɪʃt ˈfʁɪʃə ˈfɪʃə",m:"Fritz nhà Fischer câu cá tươi. (câu nói nhanh)",t:"Luyện <b>f</b>, <b>sch</b> và <b>r</b> họng. Đọc chậm trước rồi tăng tốc."},
- {c:"Nói nhanh",w:"Zwischen zwei Zwetschgenzweigen sitzen zwei zwitschernde Schwalben.",i:"ˈtsvɪʃn̩ tsvaɪ̯ ˈtsvɛtʃɡn̩ˌtsvaɪ̯ɡn̩ ˈzɪtsn̩ tsvaɪ̯ ˈtsvɪtʃɐndə ˈʃvalbn̩",m:"Giữa hai cành mận có hai con én đang hót. (câu nói nhanh)",t:"Luyện <b>zw</b> = “tsv” liên tục. Rất khó — đừng nản!"}
+ {c:"Introductions",w:"Ich heiße Lan und ich komme aus Vietnam.",i:"ɪç ˈhaɪ̯sə lan ʊnt ɪç ˈkɔmə aʊ̯s viɛtˈnam",m:"My name is Lan and I come from Vietnam.",t:"<b>ß</b> = “s” mạnh; <b>und</b> đọc “unt” (d cuối thành t)."},
+ {c:"Introductions",w:"Ich wohne seit zwei Jahren in Berlin.",i:"ɪç ˈvoːnə zaɪ̯t tsvaɪ̯ ˈjaːʁən ɪn bɛʁˈliːn",m:"I have been living in Berlin for two years.",t:"<b>s</b> trước nguyên âm rung [z]: seit = “zait”. <b>zw</b> = “tsv”."},
+ {c:"Introductions",w:"Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.",i:"ɪç ˈlɛʁnə dɔʏ̯tʃ vaɪ̯l ɪç ɪn ˈdɔʏ̯tʃlant ˈaʁbaɪ̯tn̩ ˈmœçtə",m:"I am learning German because I want to work in Germany.",t:"<b>eu</b> = “oi”, <b>tsch</b> = “ch” bật. Ngắt nhẹ ở dấu phẩy."},
+ {c:"Daily life",w:"Zum Frühstück esse ich meistens ein Brötchen mit Käse.",i:"tsʊm ˈfʁyːʃtʏk ˈɛsə ɪç ˈmaɪ̯stn̩s aɪ̯n ˈbʁøːtçən mɪt ˈkɛːzə",m:"For breakfast I usually eat a bread roll with cheese.",t:"Ba âm khó trong một câu: <b>ü</b>, <b>ö</b>, <b>ä</b>."},
+ {c:"Daily life",w:"Am Wochenende gehe ich gern mit meinen Freunden spazieren.",i:"am ˈvɔxn̩ˌʔɛndə ˈɡeːə ɪç ɡɛʁn mɪt ˈmaɪ̯nən ˈfʁɔʏ̯ndn̩ ʃpaˈtsiːʁən",m:"At the weekend I like going for walks with friends.",t:"<b>Wochenende</b>: ngắt nhẹ [ʔ] trước “ende”. <b>sp</b> = “schp”."},
+ {c:"Daily life",w:"Das Wetter ist heute schön, aber morgen soll es regnen.",i:"das ˈvɛtɐ ɪst ˈhɔʏ̯tə ʃøːn ˈaːbɐ ˈmɔʁɡn̩ zɔl ɛs ˈʁeːɡnən",m:"The weather is nice today, but tomorrow it is supposed to rain.",t:"<b>-er</b> cuối (Wetter, aber) đọc [ɐ], không cuốn r."},
+ {c:"Conversation",w:"Könnten Sie mir bitte sagen, wo der Bahnhof ist?",i:"ˈkœntn̩ ziː miːɐ̯ ˈbɪtə ˈzaːɡn̩ voː deːɐ̯ ˈbaːnhoːf ɪst",m:"Could you please tell me where the train station is?",t:"Câu hỏi có từ để hỏi (wo): giọng <b>đi xuống</b> ở cuối."},
+ {c:"Conversation",w:"Ich möchte einen Termin beim Arzt vereinbaren.",i:"ɪç ˈmœçtə ˈaɪ̯nən tɛʁˈmiːn baɪ̯m aːɐ̯tst fɛɐ̯ˈʔaɪ̯nbaːʁən",m:"I would like to make an appointment with the doctor.",t:"<b>ver-</b> không nhận trọng âm; ngắt nhẹ trước <b>ein</b>."},
+ {c:"Conversation",w:"Entschuldigung, ich habe das nicht verstanden.",i:"ɛntˈʃʊldɪɡʊŋ ɪç ˈhaːbə das nɪçt fɛɐ̯ˈʃtandn̩",m:"Sorry, I did not understand that sentence.",t:"<b>nicht</b>: ch xì nhẹ [ç] rồi bật t."},
+ {c:"Tongue twisters",w:"Fischers Fritz fischt frische Fische.",i:"ˈfɪʃɐs fʁɪts fɪʃt ˈfʁɪʃə ˈfɪʃə",m:"Fischer's Fritz fishes fresh fish. (tongue twister)",t:"Luyện <b>f</b>, <b>sch</b> và <b>r</b> họng. Đọc chậm trước rồi tăng tốc."},
+ {c:"Tongue twisters",w:"Zwischen zwei Zwetschgenzweigen sitzen zwei zwitschernde Schwalben.",i:"ˈtsvɪʃn̩ tsvaɪ̯ ˈtsvɛtʃɡn̩ˌtsvaɪ̯ɡn̩ ˈzɪtsn̩ tsvaɪ̯ ˈtsvɪtʃɐndə ˈʃvalbn̩",m:"Between two plum branches two swallows are singing. (tongue twister)",t:"Luyện <b>zw</b> = “tsv” liên tục. Rất khó — đừng nản!"}
 ];
 const STRESS=[
- {s:["Ar","beit"],k:0,i:"ˈaʁbaɪ̯t",m:"công việc",r:"Từ gốc Đức → âm tiết đầu."},
- {s:["Bahn","hof"],k:0,i:"ˈbaːnhoːf",m:"nhà ga",r:"Từ ghép → trọng âm ở từ đầu."},
- {s:["Deutsch","land"],k:0,i:"ˈdɔʏ̯tʃlant",m:"nước Đức",r:"Từ ghép → trọng âm ở từ đầu."},
- {s:["Früh","stück"],k:0,i:"ˈfʁyːʃtʏk",m:"bữa sáng",r:"Từ ghép → trọng âm ở từ đầu."},
- {s:["Su","per","markt"],k:0,i:"ˈzuːpɐˌmaʁkt",m:"siêu thị",r:"Từ ghép → trọng âm ở từ đầu (Super)."},
- {s:["A","bend","es","sen"],k:0,i:"ˈaːbn̩tˌʔɛsn̩",m:"bữa tối",r:"Từ ghép → trọng âm ở từ đầu (Abend)."},
- {s:["auf","ste","hen"],k:0,i:"ˈaʊ̯fˌʃteːən",m:"thức dậy",r:"Tiền tố tách được (auf-) → nhận trọng âm."},
- {s:["be","kom","men"],k:1,i:"bəˈkɔmən",m:"nhận được",r:"Tiền tố be- không bao giờ nhận trọng âm."},
- {s:["ver","ste","hen"],k:1,i:"fɛɐ̯ˈʃteːən",m:"hiểu",r:"Tiền tố ver- không bao giờ nhận trọng âm."},
- {s:["er","klä","ren"],k:1,i:"ɛɐ̯ˈklɛːʁən",m:"giải thích",r:"Tiền tố er- không bao giờ nhận trọng âm."},
- {s:["Ge","schenk"],k:1,i:"ɡəˈʃɛŋk",m:"món quà",r:"Tiền tố ge- không bao giờ nhận trọng âm."},
- {s:["Ge","burts","tag"],k:1,i:"ɡəˈbuːɐ̯tsˌtaːk",m:"sinh nhật",r:"ge- không nhận trọng âm; từ ghép → trọng âm ở phần đầu (Geburt)."},
- {s:["Ent","schul","di","gung"],k:1,i:"ɛntˈʃʊldɪɡʊŋ",m:"xin lỗi",r:"Tiền tố ent- không bao giờ nhận trọng âm."},
- {s:["stu","die","ren"],k:1,i:"ʃtuˈdiːʁən",m:"học đại học",r:"Động từ đuôi -ieren → trọng âm ở “ie”."},
- {s:["Bä","cke","rei"],k:2,i:"bɛkəˈʁaɪ̯",m:"tiệm bánh",r:"Đuôi -ei luôn nhận trọng âm."},
- {s:["Po","li","zei"],k:2,i:"poliˈtsaɪ̯",m:"cảnh sát",r:"Đuôi -ei luôn nhận trọng âm."},
- {s:["U","ni","ver","si","tät"],k:4,i:"univɛʁziˈtɛːt",m:"trường đại học",r:"Đuôi -tät luôn nhận trọng âm."},
- {s:["In","for","ma","ti","on"],k:4,i:"ɪnfɔʁmaˈtsi̯oːn",m:"thông tin",r:"Đuôi -ion luôn nhận trọng âm."},
- {s:["Prä","si","dent"],k:2,i:"pʁɛziˈdɛnt",m:"tổng thống",r:"Đuôi -ent (từ mượn) nhận trọng âm."},
- {s:["Ho","tel"],k:1,i:"hoˈtɛl",m:"khách sạn",r:"Từ mượn tiếng Pháp → trọng âm cuối."},
- {s:["Mu","sik"],k:1,i:"muˈziːk",m:"âm nhạc",r:"Từ mượn → trọng âm cuối."},
- {s:["Res","tau","rant"],k:2,i:"ʁɛstoˈʁɑ̃ː",m:"nhà hàng",r:"Từ mượn tiếng Pháp → trọng âm cuối."},
- {s:["Ba","na","ne"],k:1,i:"baˈnaːnə",m:"quả chuối",r:"Từ mượn → trọng âm ở âm tiết thứ hai."},
- {s:["Fa","mi","lie"],k:1,i:"faˈmiːli̯ə",m:"gia đình",r:"Từ gốc Latin → trọng âm ở “mi”."},
- {s:["Kar","tof","fel"],k:1,i:"kaʁˈtɔfl̩",m:"khoai tây",r:"Ngoại lệ cần nhớ: trọng âm ở “tof”."},
- {s:["The","a","ter"],k:1,i:"teˈaːtɐ",m:"nhà hát",r:"Từ gốc Hy Lạp → trọng âm ở “a”."},
- {s:["Com","pu","ter"],k:1,i:"kɔmˈpjuːtɐ",m:"máy tính",r:"Từ mượn tiếng Anh → giữ trọng âm như tiếng Anh."}
+ {s:["Ar","beit"],k:0,i:"ˈaʁbaɪ̯t",m:"work / job",r:"Từ gốc Đức → âm tiết đầu."},
+ {s:["Bahn","hof"],k:0,i:"ˈbaːnhoːf",m:"train station",r:"Từ ghép → trọng âm ở từ đầu."},
+ {s:["Deutsch","land"],k:0,i:"ˈdɔʏ̯tʃlant",m:"Germany",r:"Từ ghép → trọng âm ở từ đầu."},
+ {s:["Früh","stück"],k:0,i:"ˈfʁyːʃtʏk",m:"breakfast",r:"Từ ghép → trọng âm ở từ đầu."},
+ {s:["Su","per","markt"],k:0,i:"ˈzuːpɐˌmaʁkt",m:"supermarket",r:"Từ ghép → trọng âm ở từ đầu (Super)."},
+ {s:["A","bend","es","sen"],k:0,i:"ˈaːbn̩tˌʔɛsn̩",m:"dinner",r:"Từ ghép → trọng âm ở từ đầu (Abend)."},
+ {s:["auf","ste","hen"],k:0,i:"ˈaʊ̯fˌʃteːən",m:"to get up",r:"Tiền tố tách được (auf-) → nhận trọng âm."},
+ {s:["be","kom","men"],k:1,i:"bəˈkɔmən",m:"to receive",r:"Tiền tố be- không bao giờ nhận trọng âm."},
+ {s:["ver","ste","hen"],k:1,i:"fɛɐ̯ˈʃteːən",m:"to understand",r:"Tiền tố ver- không bao giờ nhận trọng âm."},
+ {s:["er","klä","ren"],k:1,i:"ɛɐ̯ˈklɛːʁən",m:"to explain",r:"Tiền tố er- không bao giờ nhận trọng âm."},
+ {s:["Ge","schenk"],k:1,i:"ɡəˈʃɛŋk",m:"gift",r:"Tiền tố ge- không bao giờ nhận trọng âm."},
+ {s:["Ge","burts","tag"],k:1,i:"ɡəˈbuːɐ̯tsˌtaːk",m:"birthday",r:"ge- không nhận trọng âm; từ ghép → trọng âm ở phần đầu (Geburt)."},
+ {s:["Ent","schul","di","gung"],k:1,i:"ɛntˈʃʊldɪɡʊŋ",m:"sorry",r:"Tiền tố ent- không bao giờ nhận trọng âm."},
+ {s:["stu","die","ren"],k:1,i:"ʃtuˈdiːʁən",m:"to study at university",r:"Động từ đuôi -ieren → trọng âm ở “ie”."},
+ {s:["Bä","cke","rei"],k:2,i:"bɛkəˈʁaɪ̯",m:"bakery",r:"Đuôi -ei luôn nhận trọng âm."},
+ {s:["Po","li","zei"],k:2,i:"poliˈtsaɪ̯",m:"police",r:"Đuôi -ei luôn nhận trọng âm."},
+ {s:["U","ni","ver","si","tät"],k:4,i:"univɛʁziˈtɛːt",m:"university",r:"Đuôi -tät luôn nhận trọng âm."},
+ {s:["In","for","ma","ti","on"],k:4,i:"ɪnfɔʁmaˈtsi̯oːn",m:"information",r:"Đuôi -ion luôn nhận trọng âm."},
+ {s:["Prä","si","dent"],k:2,i:"pʁɛziˈdɛnt",m:"president",r:"Đuôi -ent (từ mượn) nhận trọng âm."},
+ {s:["Ho","tel"],k:1,i:"hoˈtɛl",m:"hotel",r:"Từ mượn tiếng Pháp → trọng âm cuối."},
+ {s:["Mu","sik"],k:1,i:"muˈziːk",m:"music",r:"Từ mượn → trọng âm cuối."},
+ {s:["Res","tau","rant"],k:2,i:"ʁɛstoˈʁɑ̃ː",m:"restaurant",r:"Từ mượn tiếng Pháp → trọng âm cuối."},
+ {s:["Ba","na","ne"],k:1,i:"baˈnaːnə",m:"banana",r:"Từ mượn → trọng âm ở âm tiết thứ hai."},
+ {s:["Fa","mi","lie"],k:1,i:"faˈmiːli̯ə",m:"family",r:"Từ gốc Latin → trọng âm ở “mi”."},
+ {s:["Kar","tof","fel"],k:1,i:"kaʁˈtɔfl̩",m:"potato",r:"Ngoại lệ cần nhớ: trọng âm ở “tof”."},
+ {s:["The","a","ter"],k:1,i:"teˈaːtɐ",m:"theatre",r:"Từ gốc Hy Lạp → trọng âm ở “a”."},
+ {s:["Com","pu","ter"],k:1,i:"kɔmˈpjuːtɐ",m:"computer",r:"Từ mượn tiếng Anh → giữ trọng âm như tiếng Anh."}
 ];
 const VOWELS=[
  ["iː","Bier, Liebe","“i” dài, căng, miệng cười"],
@@ -772,7 +772,7 @@ const CONF={"iː":["ɪ","eː","yː"],"ɪ":["iː","ɛ","ʏ"],"yː":["ʏ","iː","�
 const $=id=>document.getElementById(id);
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let prog=store.get("deProg",{}),cfg=store.get("deCfg",{rate:.85,key:"",reg:""});
-let view="word",cat="Tất cả",list=WORDS,idx=0,custom=null,busy=false,activeRec=null;
+let view="word",cat="All",list=WORDS,idx=0,custom=null,busy=false,activeRec=null;
 const data=()=>view==="sent"?SENTS:WORDS;
 const cur=()=>custom||list[idx];
 const full=x=>(x.a?x.a+" ":"")+x.w;
@@ -825,7 +825,7 @@ function speakBrowser(text,slow,lang="de-DE"){
 
 /* ================= LUYỆN NÓI: HIỂN THỊ ================= */
 function renderCats(){
-  const cats=["Tất cả",...new Set(data().map(x=>x.c))];
+  const cats=["All",...new Set(data().map(x=>x.c))];
   $("cats").innerHTML=cats.map(c=>`<button class="chip" aria-pressed="${c===cat}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
 }
 function renderWord(){
@@ -835,19 +835,19 @@ function renderWord(){
   $("ipa").textContent=x.i?`/${x.i}/`:"";
   $("vi").textContent=x.m||"";
   $("tip").innerHTML=x.t||"";$("tip").classList.toggle("hidden",!x.t);
-  $("counter").textContent=custom?"Tự nhập":`${idx+1} / ${list.length}${prog[x.w]?" · tốt nhất "+prog[x.w]+"%":""}`;
+  $("counter").textContent=custom?"Typed":`${idx+1} / ${list.length}${prog[x.w]?" · best "+prog[x.w]+"%":""}`;
   $("result").classList.add("hidden");$("err").textContent="";
-  $("status").textContent=view==="sent"?"Bấm mic, đọc hết câu, rồi bấm mic lần nữa để dừng":"Bấm mic rồi đọc "+(x.w.includes(" ")?"câu":"từ")+" trên";
+  $("status").textContent=view==="sent"?"Tap the mic, read the whole sentence, then tap the mic again to stop":"Tap the mic and read the "+(x.w.includes(" ")?"sentence":"word")+" above";
 }
 function renderList(){
-  if(view==="stress"||view==="ipa"){$("listTitle").textContent="Chọn từ";
+  if(view==="stress"||view==="ipa"){$("listTitle").textContent="Choose a word";
     const src=view==="stress"?STRESS:IPA_POOL;
     $("list").innerHTML=src.map((x,i)=>`<button class="li" data-i="${i}">${esc(x.s?x.s.join(""):x.w)}<small>${esc(x.m)}</small></button>`).join("");return}
-  $("listTitle").textContent=view==="sent"?"Chọn câu":"Chọn từ";
+  $("listTitle").textContent=view==="sent"?"Choose a sentence":"Choose a word";
   $("list").innerHTML=data().map((x,i)=>{const p=prog[x.w];const col=p==null?"":p>=85?"var(--green)":p>=60?"var(--orange)":"var(--red)";
     return `<button class="li" data-i="${i}"><span class="dot" style="${col?"background:"+col:""}"></span>${esc(view==="sent"?x.w.slice(0,40)+(x.w.length>40?"…":""):x.w)}<small>${esc(x.m)}</small></button>`}).join("");
 }
-function setCat(c){cat=c;list=c==="Tất cả"?data():data().filter(x=>x.c===c);idx=0;custom=null;renderCats();renderWord()}
+function setCat(c){cat=c;list=c==="All"?data():data().filter(x=>x.c===c);idx=0;custom=null;renderCats();renderWord()}
 
 /* ================= SO KHỚP ================= */
 function align(a,b){ // Levenshtein (ký tự hoặc mảng từ) → cờ đúng/sai cho từng phần tử của a
@@ -875,9 +875,9 @@ function highlightWords(okFlags){ // tô từng TỪ của câu
 }
 function show(pct,heard){
   const x=cur(),good=pct>=85,mid=pct>=60;
-  $("verdict").textContent=good?"✅ Chuẩn rồi!":mid?"🙂 Gần đúng":"❌ Chưa chuẩn";
+  $("verdict").textContent=good?"✅ Correct!":mid?"🙂 Almost":"❌ Not quite";
   $("verdict").style.color=good?"var(--green)":mid?"var(--orange)":"var(--red)";
-  $("heard").innerHTML=heard?`Máy nghe thành: <b>${esc(heard)}</b>`:"Máy không nghe ra từ nào";
+  $("heard").innerHTML=heard?`Recognised as: <b>${esc(heard)}</b>`:"No words recognised";
   $("bar").style.width=pct+"%";$("bar").style.background=good?"var(--green)":mid?"var(--orange)":"var(--red)";
   $("result").classList.remove("hidden");
   if(!custom){prog[x.w]=Math.max(prog[x.w]||0,pct);store.set("deProg",prog)}
@@ -888,38 +888,38 @@ function show(pct,heard){
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 const IOS_STANDALONE=navigator.standalone===true;
 function listenFree(retry){
-  if(!SR){$("err").textContent="Trình duyệt này không hỗ trợ nhận diện giọng nói. Dùng Chrome (Android) hoặc Safari (iPhone).";return}
+  if(!SR){$("err").textContent="This browser does not support speech recognition. Use Chrome (Android) or Safari (iPhone).";return}
   const long=view==="sent"||cur().w.split(" ").length>3;
   const r=new SR();r.lang="de-DE";r.interimResults=true;r.maxAlternatives=long?1:5;r.continuous=long;
   const col=srCollector(long);let aborted=false,err="";if(!retry)start();activeRec=r;
-  const unready=srReady(r,()=>{if(busy&&activeRec===r)$("status").textContent=long?"Đang nghe… đọc xong bấm mic để dừng":"Đang nghe… hãy đọc"});
-  r.onresult=e=>{col.add(e);const l=col.live();if(l)$("status").textContent="🎧 Máy đang nghe được: "+l};
-  r.onerror=e=>{if(e.error==="aborted"){aborted=true;return}err=FREE_ERR[e.error]||("Lỗi: "+e.error)};
+  const unready=srReady(r,()=>{if(busy&&activeRec===r)$("status").textContent=long?"Listening… tap the mic to stop when done":"Listening… go ahead"});
+  r.onresult=e=>{col.add(e);const l=col.live();if(l)$("status").textContent="🎧 Hearing: "+l};
+  r.onerror=e=>{if(e.error==="aborted"){aborted=true;return}err=FREE_ERR[e.error]||("Error: "+e.error)};
   r.onend=()=>{activeRec=null;unready();
     const res=col.result();
     if(!res&&aborted){
       if(!retry){setTimeout(()=>listenFree(true),400);return}
-      stop();$("err").textContent=IOS_STANDALONE?"iPhone không cho nhận diện miễn phí khi mở app từ màn hình chính. Hãy mở link trong Safari, hoặc nhập khóa Azure trong ⚙.":"Máy đã ngắt nhận diện. Thử lại; nếu vẫn lỗi, mở trong Safari/Chrome hoặc dùng chế độ Azure (⚙).";return}
-    stop();if(!res){$("err").textContent=err||"Không nghe thấy gì, thử nói to và gần hơn.";return}
+      stop();$("err").textContent=IOS_STANDALONE?"iPhone does not allow free recognition when the app is opened from the home screen. Open the link in Safari, or enter an Azure key in ⚙.":"Recognition stopped. Try again; if it still fails, open in Safari/Chrome or use Azure mode (⚙).";return}
+    stop();if(!res){$("err").textContent=err||"Nothing heard, try speaking louder and closer.";return}
     long?gradeSentence(res.heard):gradeWord(res.alts);
   };
-  try{r.start()}catch(e){stop();activeRec=null;$("err").textContent="Không mở được micro: "+e.message}
+  try{r.start()}catch(e){stop();activeRec=null;$("err").textContent="Could not open the microphone: "+e.message}
 }
 function gradeWord(got){
   const top=got[0],thr=+cfg.level||0.9,target=full(cur());
   const s=[target,cur().w].map(t=>score(t,top.t)).sort((x,y)=>y.pct-x.pct)[0];
   const exact=s.pct===100,hasConf=top.c>0,conf=Math.round(top.c*100);
   let pct=s.pct,note="";
-  if(exact&&hasConf&&top.c<thr){pct=Math.max(60,Math.min(84,conf));note=`Máy nghe ra <b>đúng từ</b> nhưng chỉ chắc chắn ${conf}% (mức hiện tại cần ≥ ${Math.round(thr*100)}%). Có thể một âm chưa thật rõ — thử đọc chậm, rõ từng âm. Chế độ Azure (⚙) sẽ chỉ chính xác âm nào.`}
-  else if(exact&&hasConf){pct=Math.max(85,conf);note=`Độ chắc chắn của máy: ${conf}%.`}
-  else if(exact){note="Máy không cho biết độ chắc chắn, nên kết quả chỉ mang tính tham khảo."}
-  else note=`Chữ <span style="color:var(--red)">đỏ</span> trên thẻ là chỗ máy nghe khác đi. Nghe mẫu chậm rồi thử lại.`;
+  if(exact&&hasConf&&top.c<thr){pct=Math.max(60,Math.min(84,conf));note=`The recogniser heard the <b>right word</b> but is only ${conf}% sure (current level needs ≥ ${Math.round(thr*100)}%). One sound may not be clear — try reading slowly and clearly. Azure mode (⚙) will show exactly which sound.`}
+  else if(exact&&hasConf){pct=Math.max(85,conf);note=`Recogniser confidence: ${conf}%.`}
+  else if(exact){note="The recogniser gave no confidence, so the result is only a guide."}
+  else note=`<span style="color:var(--red)">Red</span> words on the card are where the recogniser heard something different. Listen slowly and try again.`;
   const others=got.slice(1).map(g=>g.t).filter(t=>![top.t,target,cur().w].some(v=>norm(v)===norm(t)));
-  if(exact&&pct>=85&&others.length>=2&&thr>=0.9){pct=84;note+=" Máy còn phân vân với: "+others.slice(0,3).map(esc).join(", ")+"."}
+  if(exact&&pct>=85&&others.length>=2&&thr>=0.9){pct=84;note+=" The recogniser is also unsure about: "+others.slice(0,3).map(esc).join(", ")+"."}
   highlightChars(top.t);
   $("scores").classList.add("hidden");$("detail").innerHTML=`<p class="small">${note}</p>`;
   show(pct,top.t);
-  $("alts").textContent=others.length?"Máy cũng đoán: "+others.join(" · "):"";
+  $("alts").textContent=others.length?"Also heard as: "+others.join(" · "):"";
 }
 function gradeSentence(heard){
   const tw=norm(cur().w).split(" "),hw=norm(heard).split(" ").filter(Boolean);
@@ -928,7 +928,7 @@ function gradeSentence(heard){
   highlightWords(ok);
   const miss=tw.filter((_,i)=>!ok[i]);
   $("scores").classList.add("hidden");
-  $("detail").innerHTML=`<p class="small">Máy nghe đúng <b>${n}/${tw.length}</b> từ.${miss.length?` Các từ <span style="color:var(--red)">đỏ</span> trên thẻ bị nghe sai hoặc thiếu: <b>${miss.map(esc).join(", ")}</b>. Bấm “Nghe chậm”, luyện riêng từng từ đó rồi đọc lại cả câu.`:" Đọc rất rõ!"}</p>`;
+  $("detail").innerHTML=`<p class="small">Recognised <b>${n}/${tw.length}</b> words correctly.${miss.length?` The <span style="color:var(--red)">red</span> words on the card were heard wrong or missing: <b>${miss.map(esc).join(", ")}</b>. Tap “Slow”, practise those words one by one, then read the whole sentence again.`:" Very clear!"}</p>`;
   show(pct,heard);$("alts").textContent="";
 }
 
@@ -936,17 +936,17 @@ function gradeSentence(heard){
 const cleanKey=v=>String(v||"").replace(/[^A-Za-z0-9]/g,"");
 const cleanReg=v=>String(v||"").toLowerCase().replace(/[^a-z0-9]/g,"");   // "West Europe" → "westeurope"
 function azErr(d){d=String(d||"");
-  if(/401|authenticat|unauthori|invalid subscription|access denied|forbidden/i.test(d))return"Khóa Azure sai, hoặc khóa không thuộc vùng đã nhập. Kiểm tra lại KEY 1 và Location/Region trong trang Keys and Endpoint.";
-  if(/403|quota|exceeded|429|too many/i.test(d))return"Đã dùng hết lượt miễn phí của tháng (gói F0) hoặc gửi quá nhiều yêu cầu cùng lúc. Đợi một lúc rồi thử lại.";
-  if(/microphone|notallowed|permission|getusermedia|audio source/i.test(d))return"Chưa cho phép micro. Bấm biểu tượng ổ khoá/“aA” trên thanh địa chỉ → cho phép Micro, rồi thử lại.";
-  if(/1006|unable to contact|websocket|network|connection|timeout/i.test(d))return"Không kết nối được Azure. Kiểm tra mạng, và kiểm tra vùng đã nhập có đúng không (vd: westeurope).";
-  return"Lỗi Azure: "+d;}
+  if(/401|authenticat|unauthori|invalid subscription|access denied|forbidden/i.test(d))return"Wrong Azure key, or the key does not belong to the region you entered. Check KEY 1 and Location/Region on the Keys and Endpoint page.";
+  if(/403|quota|exceeded|429|too many/i.test(d))return"You have used up this month's free quota (F0 plan) or sent too many requests at once. Wait a moment and try again.";
+  if(/microphone|notallowed|permission|getusermedia|audio source/i.test(d))return"Microphone not allowed. Tap the lock/“aA” icon in the address bar → allow Microphone, then try again.";
+  if(/1006|unable to contact|websocket|network|connection|timeout/i.test(d))return"Could not connect to Azure. Check the internet and whether the region you entered is correct (e.g. westeurope).";
+  return"Azure error: "+d;}
 /* ================= GHI ÂM TẠM THỜI + HIỂN THỊ ĐANG NGHE =================
    Bản ghi chỉ nằm trong bộ nhớ trình duyệt (blob URL), đọc lần mới là xoá bản cũ. Không lưu localStorage, không đồng bộ. */
 function heardHtml(s,label){s=String(s||"").trim();
-  return `<div class="hlive${s?"":" wait"}"><div class="lvl"><i></i></div>${label||(s?"🎧 Máy đang nghe được:":"🎧 Đang nghe… nói đi")}<b>${s?esc(s):"(chưa nghe ra chữ nào)"}</b></div>`}
+  return `<div class="hlive${s?"":" wait"}"><div class="lvl"><i></i></div>${label||(s?"🎧 Hearing:":"🎧 Listening… go ahead")}<b>${s?esc(s):"(no words yet)"}</b></div>`}
 function liveBind(el){let txt="";const draw=l=>{if(el)el.innerHTML=heardHtml(txt,l)};
-  return{ready:()=>draw(),interim:s=>{if(s)txt=s;draw()},processing:()=>draw("⏳ Đang chấm… máy đã nghe được:"),
+  return{ready:()=>draw(),interim:s=>{if(s)txt=s;draw()},processing:()=>draw("⏳ Scoring… recognised:"),
     level:v=>{const i=el&&el.querySelector(".lvl i");if(i)i.style.width=Math.min(100,Math.round(Math.sqrt(v)*260))+"%"},
     get text(){return txt}}}
 let ACX=null;
@@ -954,20 +954,20 @@ function audioCtx(){try{if(!ACX){const AC=window.AudioContext||window.webkitAudi
 let lastRecUrl=null,recAudio=null;
 function forgetRec(){if(recAudio){try{recAudio.pause()}catch(e){}recAudio=null}if(lastRecUrl){try{URL.revokeObjectURL(lastRecUrl)}catch(e){}lastRecUrl=null}}
 async function micOpen(){
-  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia)throw new Error("Trình duyệt này không cho dùng micro (cần mở bằng https).");
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia)throw new Error("This browser does not allow microphone use (needs https).");
   let stream;
   try{stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true,channelCount:1}})}
   catch(e){const n=(e&&(e.name+" "+e.message))||"";
-    throw new Error(/NotAllowed|Permission|denied|Security/i.test(n)?"Chưa cho phép micro. Bấm biểu tượng bên trái thanh địa chỉ → cho phép Micro, rồi thử lại."
-      :/NotFound|DevicesNotFound/i.test(n)?"Không tìm thấy micro nào trên máy.":/NotReadable|TrackStart/i.test(n)?"Micro đang bị ứng dụng khác dùng. Tắt ứng dụng đó rồi thử lại.":"Không mở được micro: "+n)}
-  const ctx=audioCtx();if(!ctx){stream.getTracks().forEach(t=>t.stop());throw new Error("Trình duyệt không hỗ trợ ghi âm.")}
+    throw new Error(/NotAllowed|Permission|denied|Security/i.test(n)?"Microphone not allowed. Tap the icon on the left of the address bar → allow Microphone, then try again."
+      :/NotFound|DevicesNotFound/i.test(n)?"No microphone found on this device.":/NotReadable|TrackStart/i.test(n)?"The microphone is being used by another app. Close that app and try again.":"Could not open the microphone: "+n)}
+  const ctx=audioCtx();if(!ctx){stream.getTracks().forEach(t=>t.stop());throw new Error("This browser does not support recording.")}
   try{await ctx.resume()}catch(e){}
   const src=ctx.createMediaStreamSource(stream),proc=ctx.createScriptProcessor(4096,1,1);
   const m={rate:ctx.sampleRate,onChunk:null,onLevel:null,closed:false};
   proc.onaudioprocess=e=>{if(m.closed)return;const d=new Float32Array(e.inputBuffer.getChannelData(0));
     let s=0;for(let i=0;i<d.length;i++)s+=d[i]*d[i];
     m.onChunk&&m.onChunk(d);m.onLevel&&m.onLevel(Math.sqrt(s/d.length))};
-  src.connect(proc);proc.connect(ctx.destination);   // không ghi gì ra loa (bộ đệm ra để trống = im lặng)
+  src.connect(proc);proc.connect(ctx.destination);   // no sound to speakers (empty output buffer = silence)
   m.close=()=>{if(m.closed)return;m.closed=true;try{proc.disconnect();src.disconnect()}catch(e){}stream.getTracks().forEach(t=>t.stop())};
   return m}
 /* đổi tần số lấy mẫu về 16 kHz, 16-bit (định dạng Azure cần) — chạy dần theo từng khúc */
@@ -1022,7 +1022,7 @@ function levD(a,b){if(Math.abs(a.length-b.length)>2)return 9;const d=Array.from(
   for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[a.length][b.length]}
 window.deSpell=function(text){const W=spellWords(),out=[],seen=new Set();
   for(const raw of String(text||"").split(/\s+/)){const t=raw.replace(/^[„“"(]+|[.,!?;:"“”)…]+$/g,"");if(!t||/\d/.test(t)||seen.has(t))continue;seen.add(t);const k=t.toLowerCase();
-    if(W.has(k)){if(W.nouns.has(k)&&W.get(k)!==k&&k!=="sie"&&k!=="ihr"&&t===k)out.push({from:t,to:t[0].toUpperCase()+t.slice(1),why:"Danh từ tiếng Đức luôn viết hoa"});continue}
+    if(W.has(k)){if(W.nouns.has(k)&&W.get(k)!==k&&k!=="sie"&&k!=="ihr"&&t===k)out.push({from:t,to:t[0].toUpperCase()+t.slice(1),why:"German nouns are always capitalised"});continue}
     if(k.length<4)continue;
     {const m=k.match(/^(.+?)(em|en|er|es|e|s|n)$/);if(m&&(W.has(m[1])||W.has(m[1]+"e")||W.has(m[1]+"en")))continue}   // đuôi biến cách/chia: welchem, letztes…
     let bd=9,cands=[];for(const [kk,c] of W){if(Math.abs(kk.length-k.length)>2)continue;const dd=levD(k,kk);if(dd<bd){bd=dd;cands=[c]}else if(dd===bd&&cands.length<3)cands.push(c)}
@@ -1058,32 +1058,32 @@ function phFeedbackHtml(w,opts={}){
   const ph=w.ph||[],lab=phLabels(w.w,ph.length),ipa=window.ipaFor?ipaFor(w.w):"";
   const c=s=>s>=80?"g":s>=60?"o":"r",cc=s=>"ph"+c(s);
   let h=`<div class="tryph"><b>${esc(w.w)}</b>${ipa&&!ipa.includes("…")?` <span class="ipa-in">/${esc(ipa)}/</span>`:""} · <b class="phsc ${cc(w.acc)}">${w.acc}</b>`;
-  if(w.err==="Omission"){return h+`<div class="phtip">Máy không nghe thấy từ này — đọc rõ và chậm hơn một chút.</div></div>`}
+  if(w.err==="Omission"){return h+`<div class="phtip">The recogniser did not hear this word — read it a little more clearly and slowly.</div></div>`}
   if(ph.length)h+=`<div class="phrow">${ph.map((x,i)=>`<span class="ph ${c(x.s)}">${lab?`<i>${esc(lab[i])}</i>`:""}${x.s}</span>`).join("")}</div>`;
   const bad=ph.map((x,i)=>({s:x.s,t:lab?lab[i]:null,i})).filter(x=>x.s<70).sort((a,b)=>a.s-b.s).slice(0,3);
   if(bad.length)h+=`<ul class="phtips">${bad.map(b=>{const inf=b.t&&phInfo(b.t);
-    return `<li>${b.t?`Âm <b>/${esc(b.t)}/</b>${inf?` (${esc(inf[0])})`:""}`:`Âm thứ ${b.i+1}`}: <b class="phsc ${cc(b.s)}">${b.s}</b> — ${inf?esc(inf[1]):b.t?"so với giọng mẫu còn lệch, nghe 🐢 chậm rồi bắt chước":"nghe 🐢 chậm rồi bắt chước đúng vị trí này"}.</li>`}).join("")}</ul>`;
-  else if(w.acc<80)h+=`<div class="phtip">Từng âm tạm ổn — chú ý trọng âm và ngữ điệu: nghe mẫu rồi đọc lại liền mạch.</div>`;
+    return `<li>${b.t?`Sound <b>/${esc(b.t)}/</b>${inf?` (${esc(inf[0])})`:""}`:`Sound ${b.i+1}`}: <b class="phsc ${cc(b.s)}">${b.s}</b> — ${inf?esc(inf[1]):b.t?"off compared with the model — listen 🐢 slowly and copy":"listen 🐢 slowly and copy this position"}.</li>`}).join("")}</ul>`;
+  else if(w.acc<80)h+=`<div class="phtip">Individual sounds are roughly fine — watch the stress and intonation: listen to the model, then read it in one smooth go.</div>`;
   return h+`</div>`}
 /* Dòng điểm dễ hiểu + giải thích các con số */
 function scoreHelpHtml(r){const S=r.scores||{};if(!r.scores)return"";
   const v=k=>S[k]==null?"–":Math.round(S[k]);const comp=S["Đúng từ"]!=null?"Đúng từ":"Đầy đủ";
-  return `<div class="scline"><span>🎯 Phát âm <b>${v("Chính xác")}</b></span><span>🌊 Trôi chảy <b>${v("Trôi chảy")}</b></span><span>📝 Đủ từ <b>${v(comp)}</b></span></div>
-    <details class="schelp"><summary>Các số này nghĩa là gì?</summary><ul>
-      <li><b>Điểm lớn (%)</b> = 60% 🎯 Phát âm + 20% 🌊 Trôi chảy + 20% 📝 Đủ từ. Nếu có từ nào dưới 60 điểm (đỏ) thì điểm lớn bị giữ ngay dưới mức đạt (${(+cfg.sayPass||75)}%), phải sửa từ đó mới qua. Mức đạt chỉnh trong ⚙.</li>
-      <li><b>🎯 Phát âm</b> (Chính xác): các âm bạn phát ra giống giọng người Đức đến đâu — điểm quan trọng nhất.</li>
-      <li><b>🌊 Trôi chảy</b>: đọc liền mạch, ngắt nghỉ tự nhiên, không ngập ngừng giữa chừng.</li>
-      <li><b>📝 Đủ từ</b>: đọc đúng và đủ các từ, không bỏ sót hay đọc thừa (100 = đủ hết).</li>
-      <li><b>Ô nhỏ dưới mỗi từ</b>: điểm từng âm trong từ, theo thứ tự phiên âm IPA (chữ nghiêng là tên âm). Xanh ≥ 80 · cam 60–79 · đỏ dưới 60.</li>
-      <li><b>Điểm của từ</b> (số cạnh từ) do máy chấm cho cả từ — tính cả cách nối các âm và trọng âm — nên <i>không phải</i> trung bình các ô nhỏ. Từ có nhiều ô xanh vẫn có thể thấp nếu một âm sai rõ (ô đỏ) hoặc đọc sai trọng âm.</li></ul></details>`}
+  return `<div class="scline"><span>🎯 Pronunciation <b>${v("Chính xác")}</b></span><span>🌊 Fluency <b>${v("Trôi chảy")}</b></span><span>📝 Complete <b>${v(comp)}</b></span></div>
+    <details class="schelp"><summary>What do these numbers mean?</summary><ul>
+      <li><b>Overall score (%)</b> = 60% 🎯 Pronunciation + 20% 🌊 Fluency + 20% 📝 Complete. If any word scores below 60 (red), the overall score is capped just below the pass level (${(+cfg.sayPass||75)}%) — you must fix that word to pass. Change the pass level in ⚙.</li>
+      <li><b>🎯 Pronunciation</b> (accuracy): how close your sounds are to a German speaker — the most important score.</li>
+      <li><b>🌊 Fluency</b>: smooth reading, natural pauses, no hesitation in the middle.</li>
+      <li><b>📝 Complete</b>: all words read correctly, none missed or added (100 = everything).</li>
+      <li><b>Small boxes under each word</b>: score for each sound in the word, in IPA order (italic = sound name). Green ≥ 80 · orange 60–79 · red below 60.</li>
+      <li><b>The word score</b> (the number beside the word) is given by the recogniser for the whole word, including how sounds join and the stress — so it is <i>not</i> the average of the small boxes. A word with many green boxes can still score low if one sound is clearly wrong (red box) or the stress is wrong.</li></ul></details>`}
 window.phFeedbackHtml=phFeedbackHtml;window.scoreHelpHtml=scoreHelpHtml;window.ipaTokens=ipaTokens;
 
 window.ipaFor=ipaFor;
 /* hàng nút sau khi chấm: nghe lại giọng mình · nghe chữ máy hiểu · nghe giọng mẫu */
 function recRowHtml(r){if(!r)return"";const b=[];
-  if(r.audio&&r.audio.url)b.push(`<button class="ibtn" data-playrec="${r.audio.url}">▶ Giọng bạn</button>`);
-  if(r.heard)b.push(`<button class="ibtn" data-sayx="${esc(r.heard)}">🔊 Máy nghe</button>`);
-  if(r.target)b.push(`<button class="ibtn" data-sayx="${esc(r.target)}">🔊 Mẫu</button>`);
+  if(r.audio&&r.audio.url)b.push(`<button class="ibtn" data-playrec="${r.audio.url}">▶ Your voice</button>`);
+  if(r.heard)b.push(`<button class="ibtn" data-sayx="${esc(r.heard)}">🔊 Heard</button>`);
+  if(r.target)b.push(`<button class="ibtn" data-sayx="${esc(r.target)}">🔊 Model</button>`);
   return b.length?`<div class="row recrow">${b.join("")}</div>`:""}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-playrec],[data-sayx]");if(!b)return;e.stopPropagation();e.preventDefault();
   if(b.dataset.sayx){if(recAudio){try{recAudio.pause()}catch(x){}}speak(b.dataset.sayx);return}
@@ -1094,7 +1094,7 @@ Object.assign(window,{heardHtml,liveBind,recRowHtml,audioCtx,micOpen,makeRes,cat
 let sdkP=null;
 function loadSdk(){return sdkP||(sdkP=new Promise((ok,no)=>{const s=document.createElement("script");
   s.src="https://cdn.jsdelivr.net/npm/microsoft-cognitiveservices-speech-sdk@1.41.0/distrib/browser/microsoft.cognitiveservices.speech.sdk.bundle-min.js";
-  s.onload=()=>ok(window.SpeechSDK);s.onerror=()=>{sdkP=null;no(new Error("Không tải được Azure SDK"))};document.head.appendChild(s)}))}
+  s.onload=()=>ok(window.SpeechSDK);s.onerror=()=>{sdkP=null;no(new Error("Could not load the Azure SDK"))};document.head.appendChild(s)}))}
 async function listenAzure(){
   audioCtx();start();const lv=liveBind($("status"));let r;
   try{r=await appScore(full(cur()),{onReady:lv.ready,onInterim:lv.interim,onLevel:lv.level,onProcessing:lv.processing})}
@@ -1103,43 +1103,43 @@ async function listenAzure(){
   const cls=v=>v>=80?"g":v>=60?"o":"r";
   $("scores").innerHTML=Object.entries(r.scores||{}).map(([n,v])=>`<div class="sc"><b>${v==null?"–":Math.round(v)}</b><span>${n}</span></div>`).join("");
   $("scores").classList.toggle("hidden",!r.scores);
-  const err={Mispronunciation:"đọc sai",Omission:"bị bỏ sót / máy không nghe ra",Insertion:"đọc thừa"};
+  const err={Mispronunciation:"mispronounced",Omission:"omitted / not heard",Insertion:"extra word"};
   const words=r.words||[];
   const chips=`<div class="wchips">${words.map(w=>`<span class="${cls(w.acc)}">${esc(w.w)}</span>`).join("")}</div>`;
   const weak=words.filter(w=>words.length<=3||w.acc<80||w.err!=="None");
   $("detail").innerHTML=(r.note?`<p class="small">${r.note}</p>`:"")+recRowHtml(r)+
-    (words.length>3?chips+(weak.length?`<p class="small">Các từ cần luyện thêm:</p>`:`<p class="small">Tất cả các từ đều tốt!</p>`):"")+
+    (words.length>3?chips+(weak.length?`<p class="small">Words to practise more:</p>`:`<p class="small">All words are good!</p>`):"")+
     weak.map(w=>`<div class="wd"><span class="w">${esc(w.w)}</span> · ${w.acc} ${w.err!=="None"?`<span style="color:var(--red)">(${err[w.err]||w.err})</span>`:""}<br>${
       w.ph.map(x=>`<span class="ph ${cls(x.s)}">${esc(x.p)} ${x.s}</span>`).join("")}</div>`).join("");
-  $("de").textContent=cur().w;$("alts").textContent=r.others&&r.others.length?"Máy cũng đoán: "+r.others.join(" · "):"";
+  $("de").textContent=cur().w;$("alts").textContent=r.others&&r.others.length?"Also heard as: "+r.others.join(" · "):"";
   show(r.pct,r.heard);
 }
 /* Kiểm tra khóa: tổng hợp thử một câu ngắn (không cần micro, không phát ra loa) */
 async function testAzureKey(){
   const key=cleanKey($("azKey").value),reg=cleanReg($("azReg").value),out=$("azTest");
-  if(!key||!reg){out.innerHTML=`<span style="color:var(--red)">Nhập cả khóa và vùng trước đã.</span>`;return}
-  if(key.length<32){out.innerHTML=`<span style="color:var(--red)">Khóa có vẻ bị thiếu (mới ${key.length} ký tự). Chép lại toàn bộ KEY 1.</span>`;return}
-  out.textContent="Đang kiểm tra…";
+  if(!key||!reg){out.innerHTML=`<span style="color:var(--red)">Enter both the key and the region first.</span>`;return}
+  if(key.length<32){out.innerHTML=`<span style="color:var(--red)">The key seems incomplete (only ${key.length} characters). Copy the whole KEY 1 again.</span>`;return}
+  out.textContent="Testing…";
   let S;try{S=await loadSdk()}catch(e){out.textContent=e.message;return}
   try{
     const sc=S.SpeechConfig.fromSubscription(key,reg);sc.speechSynthesisVoiceName="de-DE-KatjaNeural";
     const syn=new S.SpeechSynthesizer(sc,null);
-    const done=(ok,msg)=>{try{syn.close()}catch(e){}out.innerHTML=ok?`<span style="color:var(--green)">✅ Khóa hoạt động (vùng <b>${reg}</b>). Bấm <b>Lưu</b> là dùng được chế độ chấm từng âm.</span>`:`<span style="color:var(--red)">❌ ${esc(msg)}</span>`};
-    const timer=setTimeout(()=>done(false,"Không có phản hồi từ Azure. Kiểm tra mạng và vùng."),15000);
+    const done=(ok,msg)=>{try{syn.close()}catch(e){}out.innerHTML=ok?`<span style="color:var(--green)">✅ Key works (region <b>${reg}</b>). Tap <b>Save</b> to use per-sound scoring.</span>`:`<span style="color:var(--red)">❌ ${esc(msg)}</span>`};
+    const timer=setTimeout(()=>done(false,"No response from Azure. Check the internet and the region."),15000);
     syn.speakTextAsync("Hallo",r=>{clearTimeout(timer);
       if(r.reason===S.ResultReason.SynthesizingAudioCompleted)done(true);
       else{let d=r.errorDetails;try{d=S.CancellationDetails.fromResult(r).errorDetails||d}catch(e){}done(false,azErr(d))}},
       e=>{clearTimeout(timer);done(false,azErr(e))});
   }catch(e){out.innerHTML=`<span style="color:var(--red)">❌ ${esc(azErr(e&&e.message||e))}</span>`}
 }
-function start(){busy=true;$("mic").classList.add("on");$("status").textContent=useAzure()?"Đang nghe… hãy đọc":"⏳ Đợi mic mở…";$("err").textContent="";$("result").classList.add("hidden");$("de").textContent=cur().w;try{if(window.speechSynthesis&&speechSynthesis.speaking)speechSynthesis.cancel()}catch(e){}}
-function stop(){busy=false;$("mic").classList.remove("on");$("status").textContent="Bấm mic để đọc lại"}
+function start(){busy=true;$("mic").classList.add("on");$("status").textContent=useAzure()?"Listening… go ahead":"⏳ Waiting for the mic…";$("err").textContent="";$("result").classList.add("hidden");$("de").textContent=cur().w;try{if(window.speechSynthesis&&speechSynthesis.speaking)speechSynthesis.cancel()}catch(e){}}
+function stop(){busy=false;$("mic").classList.remove("on");$("status").textContent="Tap the mic to read again"}
 function useAzure(){return cfg.key&&cfg.reg}
-function modeInfo(){$("modeInfo").textContent="Đang dùng: "+(useAzure()?"Azure – chấm từng âm":"nhận diện miễn phí của trình duyệt")+" · Giọng mẫu: "+(useAzTts()?"Azure":"của trình duyệt")}
+function modeInfo(){$("modeInfo").textContent="Using: "+(useAzure()?"Azure – per-sound scoring":"free browser recognition")+" · Model voice: "+(useAzTts()?"Azure":"browser")}
 /* ================= BỘ CHẤM DÙNG CHUNG (nút "Đọc thử" ở phần Từ vựng) =================
    window.appScore(text,{onInterim}) → Promise<{mode,pct,heard,note,others,targetHtml,scores,words}> */
 let engineActive=null;
-const FREE_ERR={"not-allowed":"Chưa cho phép micro. Bấm biểu tượng ổ khoá/“aA” trên thanh địa chỉ → cho phép Micro.","no-speech":"Không nghe thấy gì, thử nói to và gần hơn.","network":"Cần có mạng để nhận diện.","service-not-allowed":"iPhone: bật Đọc chính tả (Cài đặt → Chung → Bàn phím → Bật Đọc chính tả), và mở app bằng Safari.","audio-capture":"Không tìm thấy micro."};
+const FREE_ERR={"not-allowed":"Microphone not allowed. Tap the lock/“aA” icon in the address bar → allow Microphone.","no-speech":"Nothing heard, try speaking louder and closer.","network":"Internet is needed for recognition.","service-not-allowed":"iPhone: turn on Dictation (Settings → General → Keyboard → Enable Dictation), and open the app in Safari.","audio-capture":"No microphone found."};
 /* Gom kết quả nhận diện. Safari đôi khi tắt mic mà KHÔNG gửi kết quả "chốt" (isFinal) dù đã nghe ra chữ
    (hiện ở dòng "… Tag") → khi kết thúc, phần nghe tạm thời cuối cùng được dùng như kết quả. */
 function srCollector(long){
@@ -1160,7 +1160,7 @@ function srReady(r,cb){let done=false,t=null;const go=()=>{if(!done){done=true;c
   r.onaudiostart=go;r.onstart=()=>{if(!done)t=setTimeout(go,700)};return()=>{done=true;clearTimeout(t)}}
 function engineFree(long,onInterim,onReady,lang="de-DE"){
   return new Promise((resolve,reject)=>{
-    if(!SR){reject(new Error("Trình duyệt này không hỗ trợ nhận diện giọng nói. Dùng Chrome (Android) hoặc Safari (iPhone)."));return}
+    if(!SR){reject(new Error("This browser does not support speech recognition. Use Chrome (Android) or Safari (iPhone)."));return}
     let tries=0;
     const run=()=>{
       const r=new SR();r.lang=lang;r.interimResults=true;r.maxAlternatives=long?1:5;r.continuous=long;
@@ -1168,14 +1168,14 @@ function engineFree(long,onInterim,onReady,lang="de-DE"){
       engineActive={stop:()=>{try{r.stop()}catch(e){}}};
       const unready=srReady(r,onReady);
       r.onresult=e=>{col.add(e);onInterim&&onInterim(col.live())};
-      r.onerror=e=>{if(e.error==="aborted"){aborted=true;return}err=FREE_ERR[e.error]||("Lỗi: "+e.error)};
+      r.onerror=e=>{if(e.error==="aborted"){aborted=true;return}err=FREE_ERR[e.error]||("Error: "+e.error)};
       r.onend=()=>{unready();const res=col.result();
         if(!res&&aborted&&tries++<1){setTimeout(run,400);return}
         engineActive=null;
-        if(!res){reject(new Error(err||(aborted?(IOS_STANDALONE?"iPhone không cho nhận diện miễn phí khi mở app từ màn hình chính. Hãy mở link trong Safari, hoặc nhập khóa Azure trong ⚙.":"Máy đã ngắt nhận diện, thử lại."):"Không nghe thấy gì, thử nói to và gần hơn.")));return}
+        if(!res){reject(new Error(err||(aborted?(IOS_STANDALONE?"iPhone does not allow free recognition when the app is opened from the home screen. Open the link in Safari, or enter an Azure key in ⚙.":"Recognition stopped, try again."):"Nothing heard, try speaking louder and closer.")));return}
         resolve(res);
       };
-      try{r.start()}catch(e){engineActive=null;reject(new Error("Không mở được micro: "+e.message))}
+      try{r.start()}catch(e){engineActive=null;reject(new Error("Could not open the microphone: "+e.message))}
     };
     run();
   });
@@ -1261,9 +1261,9 @@ async function scoreAzure(target,long,opts){
   const lex=R.heard.map(s=>((((s.json||{}).NBest)||[])[0]||{}).Lexical||s.text).join(" ");
   const alts=R.heard.length===1?((((R.heard[0].json||{}).NBest)||[]).map(n=>({t:n.Lexical||n.Display||"",c:n.Confidence||0})).filter(a=>a.t)):[];
   if(!hText){
-    if(!R.spoke&&R.maxL<0.01)throw new Error("Không thu được tiếng nào từ micro. Kiểm tra micro đang dùng (macOS: System Settings → Sound → Input) và quyền micro của trình duyệt.");
+    if(!R.spoke&&R.maxL<0.01)throw new Error("No sound received from the microphone. Check the microphone in use (macOS: System Settings → Sound → Input) and the browser's microphone permission.");
     return{mode:"azure",pct:0,heard:"",audio:R.audio,words:[],targetHtml:`<span class="bad">${esc(target)}</span>`,
-      note:"Máy không nhận ra chữ nào. Bấm ▶ nghe lại giọng bạn xem có rõ không, rồi đọc to, chậm và rõ hơn."}}
+      note:"No words recognised. Tap ▶ to hear your voice and check it is clear, then read louder, slower and clearer."}}
   const pa=R.pa.length?mergeAz(R.pa):null,nb=pa?((((pa.json||{}).NBest)||[])[0]||{}):{},p=nb.PronunciationAssessment||{};
   const paW=(nb.Words||[]).filter(w=>!/Insertion|Omission/.test(w.PronunciationAssessment?.ErrorType||"")).map(w=>({w:w.Word,acc:Math.round(w.PronunciationAssessment?.AccuracyScore??0),off:w.Offset,dur:w.Duration,
     err:w.PronunciationAssessment?.ErrorType||"None",ph:(w.Phonemes||[]).map(x=>({p:x.Phoneme,s:Math.round(x.PronunciationAssessment?.AccuracyScore??0)}))}));
@@ -1296,10 +1296,10 @@ async function scoreAzure(target,long,opts){
   let base=pa?Math.round(fluV!=null&&tWords.length>1?0.6*accV+0.2*fluV+0.2*compV:0.8*accV+0.2*compV):(all?70:0);
   const weakW=words.filter(w=>w.acc<60);if(pa&&weakW.length)base=Math.min(base,(+cfg.sayPass||75)-1);
   let pct=base,note="";
-  if(!pa)note="Chưa chấm được từng âm (Azure không trả kết quả chấm) — điểm chỉ dựa vào chữ máy nghe ra.";
+  if(!pa)note="Sounds could not be scored (Azure returned no scoring) — the score is based only on the recognised words.";
   if(strict&&!all){
-    if(near){pct=Math.min(base,short?80:70);note=short&&paOk?`Từ rất ngắn nên máy nghe riêng ra <b>“${esc(hText)}”</b>, nhưng chấm theo từng âm thì bạn đọc khá tốt. Bấm ▶ nghe lại để tự kiểm tra.`:`Máy phân vân: nghe thành <b>“${esc(hText)}”</b>, cũng có thể là “${esc(target)}”. Đọc rõ hơn một chút nhé.`}
-    else{pct=Math.min(base,Math.max(40,Math.round(80*nOk/(tWords.length||1))));note=`Máy nghe thành <b>“${esc(hText)}”</b> — khác với từ cần đọc. Bấm ▶ nghe lại giọng bạn rồi so với 🔊 giọng mẫu.`}}
+    if(near){pct=Math.min(base,short?80:70);note=short&&paOk?`The word is very short, so the recogniser heard <b>“${esc(hText)}”</b> separately, but sound by sound you read it fairly well. Tap ▶ to check yourself.`:`The recogniser is unsure: it heard <b>“${esc(hText)}”</b>, which could also be “${esc(target)}”. Read a little more clearly.`}
+    else{pct=Math.min(base,Math.max(40,Math.round(80*nOk/(tWords.length||1))));note=`Recognised as <b>“${esc(hText)}”</b> — different from the word to read. Tap ▶ to hear your voice, then compare with the 🔊 model.`}}
   const others=alts.slice(1).map(a=>a.t).filter(t=>norm(t)!==norm(lex)).slice(0,3);
   // độ trôi chảy: tốc độ nói và số lần ngắt > 1 giây ở giữa câu (ngắt sau dấu . ! ? , thì không tính)
   let flu=null;
@@ -1334,20 +1334,20 @@ async function freeScore(target,long,opts){
     const pct=n===tw.length&&hw.length<=tw.length+1?100:Math.min(84,Math.round(100*n/tw.length));
     let k=0;const html=target.split(/\s+/).map(p=>{if(!norm(p))return esc(p);return `<span class="${ok[k++]?"ok":"bad"}">${esc(p)}</span>`}).join(" ");
     const miss=tw.filter((_,i)=>!ok[i]);
-    return{mode:"free",pct,heard:r.heard,targetHtml:html,note:`Máy nghe đúng <b>${n}/${tw.length}</b> từ.${miss.length?" Từ đỏ là chỗ máy nghe sai hoặc thiếu.":""}`};
+    return{mode:"free",pct,heard:r.heard,targetHtml:html,note:`Recognised <b>${n}/${tw.length}</b> words correctly.${miss.length?" Red words were heard wrong or missing.":""}`};
   }
   const m=target.match(/^(der|die|das) (.+)$/i),bare=m?m[2]:target,art=m?m[1].toLowerCase():"";
   const top=r.alts[0],thr=+cfg.level||0.9;
   const s=[target,bare].map(t=>score(t,top.t)).sort((a,b)=>b.pct-a.pct)[0];
   const exact=s.pct===100,hasConf=top.c>0,conf=Math.round(top.c*100);let pct=s.pct,note="";
-  if(exact&&hasConf&&top.c<thr){pct=Math.max(60,Math.min(84,conf));note=`Máy nghe ra <b>đúng từ</b> nhưng chỉ chắc chắn ${conf}%. Thử đọc chậm, rõ từng âm.`}
-  else if(exact&&hasConf){pct=Math.max(85,conf);note=`Độ chắc chắn của máy: ${conf}%.`}
-  else if(exact)note="Máy không cho biết độ chắc chắn, nên kết quả chỉ mang tính tham khảo.";
-  else note="Chữ <span class=\"bad-t\">đỏ</span> là chỗ máy nghe khác đi. Bấm 🔊 nghe mẫu rồi đọc lại.";
+  if(exact&&hasConf&&top.c<thr){pct=Math.max(60,Math.min(84,conf));note=`The recogniser heard the <b>right word</b> but is only ${conf}% sure. Try reading slowly, sound by sound.`}
+  else if(exact&&hasConf){pct=Math.max(85,conf);note=`Recogniser confidence: ${conf}%.`}
+  else if(exact)note="The recogniser gave no confidence, so the result is only a guide.";
+  else note="<span class=\"bad-t\">Red</span> words are where the recogniser heard something different. Tap 🔊 to hear the model, then read again.";
   const others=r.alts.slice(1).map(g=>g.t).filter(t=>![top.t,target,bare].some(v=>norm(v)===norm(t)));
-  if(exact&&pct>=85&&others.length>=2&&thr>=0.9){pct=84;note+=" Máy còn phân vân với: "+others.slice(0,3).map(esc).join(", ")+"."}
+  if(exact&&pct>=85&&others.length>=2&&thr>=0.9){pct=84;note+=" The recogniser is also unsure about: "+others.slice(0,3).map(esc).join(", ")+"."}
   const h0=norm(top.t),artHeard=art&&h0.startsWith(art+" ");let h=h0;if(artHeard)h=h0.slice(art.length+1);
-  return{mode:"free",pct,heard:top.t,note,others,targetHtml:(m?`<span class="${artHeard?"ok":"art-miss"}" title="${artHeard?"Máy nghe thấy mạo từ":"Máy không nghe thấy mạo từ"}">${esc(m[1])}</span> `:"")+colorChars(bare,align(norm(bare),h).ok)};
+  return{mode:"free",pct,heard:top.t,note,others,targetHtml:(m?`<span class="${artHeard?"ok":"art-miss"}" title="${artHeard?"Article heard":"Article not heard"}">${esc(m[1])}</span> `:"")+colorChars(bare,align(norm(bare),h).ok)};
 }
 window.appScore=appScore;
 window.appScoreStop=()=>{if(engineActive&&engineActive.stop)engineActive.stop()};
@@ -1360,14 +1360,14 @@ function renderStress(){
   const x=stCur();st.done=false;
   $("stVi").textContent=x.m;$("stIpa").textContent="";$("stFb").innerHTML="";
   $("stSyls").innerHTML=x.s.map((s,i)=>`<button class="syl" data-k="${i}">${esc(s)}</button>`).join("");
-  $("stScore").textContent=st.total?`Đúng ${st.right}/${st.total}`:`${STRESS.length} từ · trộn ngẫu nhiên`;
+  $("stScore").textContent=st.total?`Correct ${st.right}/${st.total}`:`${STRESS.length} words · shuffled`;
 }
 function answerStress(k){
   if(st.done)return;st.done=true;const x=stCur(),good=k===x.k;st.total++;if(good)st.right++;
   [...$("stSyls").children].forEach((b,i)=>{if(i===x.k)b.classList.add(good?"right":"answer");if(i===k&&!good)b.classList.add("wrong")});
   $("stIpa").textContent=`/${x.i}/`;
-  $("stFb").innerHTML=`<b style="color:${good?"var(--green)":"var(--red)"}">${good?"✅ Đúng!":"❌ Chưa đúng"}</b> — trọng âm ở <b>${esc(x.s[x.k])}</b>.<br><span class="small">${esc(x.r)}</span>`;
-  $("stScore").textContent=`Đúng ${st.right}/${st.total}`;
+  $("stFb").innerHTML=`<b style="color:${good?"var(--green)":"var(--red)"}">${good?"✅ Correct!":"❌ Not quite"}</b> — stress is on <b>${esc(x.s[x.k])}</b>.<br><span class="small">${esc(x.r)}</span>`;
+  $("stScore").textContent=`Correct ${st.right}/${st.total}`;
   speak(x.s.join(""),false);
 }
 
@@ -1396,15 +1396,15 @@ function renderIpa(){
   $("ipQ").innerHTML="/"+esc(x.i.slice(0,sv.p))+`<span class="blank">?</span>`+esc(x.i.slice(sv.p+sv.v.length))+"/";
   const opts=shuffle([sv.v,...CONF[sv.v]].filter((v,i,a)=>a.indexOf(v)===i).slice(0,4));
   $("ipOpts").innerHTML=opts.map(v=>`<button class="opt" data-v="${v}">${v}</button>`).join("");
-  $("ipScore").textContent=ip.total?`Đúng ${ip.right}/${ip.total}`:`${IPA_POOL.length} từ · trộn ngẫu nhiên`;
+  $("ipScore").textContent=ip.total?`Correct ${ip.right}/${ip.total}`:`${IPA_POOL.length} words · shuffled`;
 }
 function answerIpa(v){
   if(ip.done)return;ip.done=true;const x=ipCur(),sv=stressedVowel(x.i),good=v===sv.v;ip.total++;if(good)ip.right++;
   [...$("ipOpts").children].forEach(b=>{if(b.dataset.v===sv.v)b.classList.add("right");else if(b.dataset.v===v)b.classList.add("wrong")});
   $("ipQ").innerHTML="/"+esc(x.i.slice(0,sv.p))+`<span class="blank" style="color:var(--green);border-color:var(--green)">${sv.v}</span>`+esc(x.i.slice(sv.p+sv.v.length))+"/";
   const info=VOWELS.find(r=>r[0]===sv.v);
-  $("ipFb").innerHTML=`<b style="color:${good?"var(--green)":"var(--red)"}">${good?"✅ Đúng!":"❌ Chưa đúng"}</b> — đáp án <b style="font-family:'Noto Sans'">${sv.v}</b>${info?`: ${esc(info[2])}`:""}.${!good&&VOWELS.find(r=>r[0]===v)?`<br><span class="small">Bạn chọn <b>${v}</b>: ${esc(VOWELS.find(r=>r[0]===v)[2])}</span>`:""}`;
-  $("ipScore").textContent=`Đúng ${ip.right}/${ip.total}`;
+  $("ipFb").innerHTML=`<b style="color:${good?"var(--green)":"var(--red)"}">${good?"✅ Correct!":"❌ Not quite"}</b> — answer <b style="font-family:'Noto Sans'">${sv.v}</b>${info?`: ${esc(info[2])}`:""}.${!good&&VOWELS.find(r=>r[0]===v)?`<br><span class="small">Bạn chọn <b>${v}</b>: ${esc(VOWELS.find(r=>r[0]===v)[2])}</span>`:""}`;
+  $("ipScore").textContent=`Correct ${ip.right}/${ip.total}`;
   speak(x.w,false);
 }
 $("vTable").innerHTML=VOWELS.map(r=>`<tr class="play" data-ex="${esc(r[1].split(",")[0])}"><td class="sym">${r[0]}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join("");
@@ -1431,9 +1431,9 @@ function setView(v){
   $("vStress").classList.toggle("hidden",v!=="stress");
   $("vIpa").classList.toggle("hidden",v!=="ipa");
   $("listPanel").classList.add("hidden");$("setPanel").classList.add("hidden");
-  $("title").textContent={tutor:"Gia sư tiếng Đức",vocab:"Từ vựng",mgr:"Quản lý từ theo tháng",dict:"Tra từ",word:"Luyện phát âm",sent:"Luyện đọc câu dài",para:"Luyện đọc đoạn văn",stress:"Bài tập trọng âm",ipa:"Bài tập nguyên âm IPA"}[v];
-  if(v==="word"||v==="sent"){cat="Tất cả";list=data();idx=0;custom=null;renderCats();renderWord();
-    $("customLabel").textContent=v==="sent"?"Tự nhập câu dài":"Tự nhập từ hoặc câu";
+  $("title").textContent={tutor:"German Tutor",vocab:"Vocabulary",mgr:"Manage words by month",dict:"Dictionary",word:"Pronounce",sent:"Read long sentences",para:"Read paragraphs",stress:"Stress exercise",ipa:"IPA vowel exercise"}[v];
+  if(v==="word"||v==="sent"){cat="All";list=data();idx=0;custom=null;renderCats();renderWord();
+    $("customLabel").textContent=v==="sent"?"Type your own long sentence":"Type your own word or sentence";
     $("custom").placeholder=v==="sent"?"vd: Ich habe heute keine Zeit, weil ich arbeiten muss.":"vd: Ich möchte ein Brötchen"}
   if(v==="stress")renderStress();
   if(v==="ipa")renderIpa();
@@ -1461,7 +1461,7 @@ $("btnList").onclick=()=>{renderList();$("listPanel").classList.toggle("hidden")
 $("list").onclick=e=>{const b=e.target.closest("[data-i]");if(!b)return;const i=+b.dataset.i;
   if(view==="stress"){st.p=st.order.indexOf(i);renderStress()}
   else if(view==="ipa"){ip.p=ip.order.indexOf(i);renderIpa()}
-  else{cat="Tất cả";list=data();idx=i;custom=null;renderCats();renderWord()}
+  else{cat="All";list=data();idx=i;custom=null;renderCats();renderWord()}
   $("listPanel").classList.add("hidden")};
 
 /* ---------- 🔔 Âm thanh hiệu ứng (tạo bằng Web Audio, không cần file): đúng · sai · bấm nút · qua buổi ---------- */
@@ -1502,7 +1502,7 @@ $("modeSay").onclick=()=>{appSetCfg("nospeak","");modeChips()};
 $("modeNo").onclick=()=>{appSetCfg("nospeak","on");modeChips()};
 $("rate").value=cfg.rate;$("level").value=cfg.level||"0.9";$("azKey").value=cfg.key||"";$("azReg").value=cfg.reg||"";$("azTts").checked=cfg.tts==="azure";$("azStrict").checked=cfg.strict!=="off";$("sfx").checked=cfg.sfx!=="off";$("kits").checked=cfg.kits==="on";$("sayPass").value=cfg.sayPass||"75";$("nospeak").checked=cfg.nospeak==="on";$("azVoice").value=cfg.voice||"de-DE-KatjaNeural";modeInfo();modeChips();
 setView("tutor");
-if(!window.isSecureContext)$("err").textContent="Cần mở qua link https:// thì micro mới hoạt động.";
+if(!window.isSecureContext)$("err").textContent="Open via an https:// link for the microphone to work.";
 }
 </script>
 <script src="vocab-data.js?v=a2"></script>
