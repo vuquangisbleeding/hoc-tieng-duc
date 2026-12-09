@@ -1,89 +1,89 @@
 # Nguồn từ vựng A1 – mỗi dòng: loại|từ|số nhiều hoặc dạng chia|nghĩa|câu ví dụ ([..] = chỗ điền)|dịch câu|ghi chú
 # "=Từ" = dùng lại mục đã có trong vocab-data.js. "@id|tên bộ|số phần trong tài liệu" = mở bộ mới.
 
-@a1-giao-tiep|Chào hỏi & giao tiếp|1
+@a1-giao-tiep|Greetings & communication|1
 =Hallo
-phr|Guten Morgen||chào buổi sáng|[Guten Morgen], Frau Weber!|Chào buổi sáng, bà Weber!|Dùng đến khoảng 10–11 giờ trưa.
+phr|Guten Morgen||good morning|[Guten Morgen], Frau Weber!|Good morning, Mrs Weber!|Used until about 10–11 a.m.
 =Guten Tag
-phr|Guten Abend||chào buổi tối|[Guten Abend], Herr Klein!|Chào buổi tối, ông Klein!|Dùng khi gặp nhau từ khoảng 18 giờ.
-phr|Gute Nacht||chúc ngủ ngon|[Gute Nacht], schlaf gut!|Chúc ngủ ngon nhé!|Chỉ nói khi đi ngủ hoặc chia tay lúc khuya, không dùng để chào khi gặp.
-phr|Auf Wiedersehen||tạm biệt (lịch sự)|[Auf Wiedersehen], bis nächste Woche!|Tạm biệt, hẹn tuần sau!|Nhấn <b>Wie</b>: auf <b>WIE</b>-der-se-hen; <b>ie</b> đọc “i” dài.
+phr|Guten Abend||good evening|[Guten Abend], Herr Klein!|Good evening, Mr Klein!|Used when meeting people from about 6 p.m.
+phr|Gute Nacht||good night|[Gute Nacht], schlaf gut!|Sleep well!|Only said when going to bed or parting late at night, not as a greeting.
+phr|Auf Wiedersehen||goodbye (formal)|[Auf Wiedersehen], bis nächste Woche!|Goodbye, see you next week!|Nhấn <b>Wie</b>: auf <b>WIE</b>-der-se-hen; <b>ie</b> đọc “i” dài.
 =Tschüss
-phr|bis bald||hẹn sớm gặp lại|Tschüss, [bis bald]!|Tạm biệt, hẹn sớm gặp lại!|
-phr|bis morgen||mai gặp lại|Ich gehe jetzt nach Hause. [Bis morgen]!|Giờ tôi về nhà đây. Mai gặp nhé!|
-phr|Wie geht es Ihnen?||Ông/bà có khoẻ không? (lịch sự)|Guten Tag, Herr Braun! [Wie geht es Ihnen]?|Chào ông Braun! Ông có khoẻ không?|Với bạn bè nói <b>Wie geht's?</b> hoặc Wie geht es dir?
-phr|Wie geht es dir?||Bạn khoẻ không? (thân mật)|Hallo Lisa, [wie geht es dir]?|Chào Lisa, bạn khoẻ không?|
-phr|Mir geht es gut.||Tôi khoẻ.|Danke, [mir geht es gut]. Und dir?|Cảm ơn, tôi khoẻ. Còn bạn?|Dùng <b>mir</b> chứ không phải ich: nghĩa đen là “với tôi thì ổn”.
-phr|Freut mich.||Rất vui được gặp.|Ich bin Paul. – [Freut mich], ich bin Mai.|Tôi là Paul. – Rất vui được gặp, tôi là Mai.|
+phr|bis bald||see you soon|Tschüss, [bis bald]!|Bye, see you soon!|
+phr|bis morgen||see you tomorrow|Ich gehe jetzt nach Hause. [Bis morgen]!|I'm heading home now. See you tomorrow!|
+phr|Wie geht es Ihnen?||How are you? (formal)|Guten Tag, Herr Braun! [Wie geht es Ihnen]?|Hello Mr Braun! How are you?|With friends, say <b>Wie geht's?</b> or Wie geht es dir?
+phr|Wie geht es dir?||How are you? (informal)|Hallo Lisa, [wie geht es dir]?|Hi Lisa, how are you?|
+phr|Mir geht es gut.||I'm fine.|Danke, [mir geht es gut]. Und dir?|Thanks, I'm fine. And you?|Use <b>mir</b>, not ich: literally “with me it's good”.
+phr|Freut mich.||Nice to meet you.|Ich bin Paul. – [Freut mich], ich bin Mai.|I'm Paul. – Nice to meet you, I'm Mai.|
 =danke
-phr|vielen Dank||cảm ơn nhiều|[Vielen Dank] für das Geschenk!|Cảm ơn nhiều vì món quà!|
+phr|vielen Dank||thank you very much|[Vielen Dank] für das Geschenk!|Thank you very much for the gift!|
 =bitte
-phr|bitte schön||xin mời; không có gì|Hier ist Ihr Kaffee, [bitte schön].|Cà phê của ông đây, xin mời.|
+phr|bitte schön||please; you're welcome|Hier ist Ihr Kaffee, [bitte schön].|Here is your coffee, please.|
 =Entschuldigung
-phr|Es tut mir leid.||Tôi rất tiếc, tôi xin lỗi.|[Es tut mir leid], ich habe heute keine Zeit.|Tôi xin lỗi, hôm nay tôi không có thời gian.|Dùng khi thật sự lấy làm tiếc. Muốn hỏi đường hay làm phiền ai thì nói <b>Entschuldigung</b>.
-phr|kein Problem||không sao đâu|Ich komme zehn Minuten später. – [Kein Problem]!|Tôi đến muộn mười phút. – Không sao!|
-phr|Wie bitte?||Xin lỗi, bạn nói gì cơ?|[Wie bitte]? Ich verstehe Sie nicht.|Xin lỗi, gì cơ? Tôi không hiểu ông nói gì.|Lên giọng ở cuối khi hỏi lại.
-phr|noch einmal||thêm một lần nữa|Können Sie das bitte [noch einmal] sagen?|Ông có thể nói lại lần nữa được không?|
+phr|Es tut mir leid.||I'm very sorry, I apologise.|[Es tut mir leid], ich habe heute keine Zeit.|I'm sorry, I don't have time today.|Use when you really feel sorry. To ask for directions or interrupt someone, say <b>Entschuldigung</b>.
+phr|kein Problem||no problem|Ich komme zehn Minuten später. – [Kein Problem]!|I'm ten minutes late. – No problem!|
+phr|Wie bitte?||Sorry, what did you say?|[Wie bitte]? Ich verstehe Sie nicht.|Sorry, what? I don't understand what you said.|Raise your intonation at the end when asking again.
+phr|noch einmal||once more|Können Sie das bitte [noch einmal] sagen?|Could you say that once more?|
 =ja
 =nein
-adv|doch||có chứ (đáp lại câu hỏi phủ định)|Kommst du nicht mit? – [Doch], ich komme mit!|Bạn không đi cùng à? – Có chứ, tôi đi cùng!|Chỉ dùng để nói “có” khi câu hỏi mang ý phủ định; trả lời <b>ja</b> ở đây là sai.
-phr|Herzlich willkommen!||Nhiệt liệt chào mừng!|[Herzlich willkommen] in Berlin!|Chào mừng bạn đến Berlin!|
-phr|Herzlichen Glückwunsch!||Xin chúc mừng!|[Herzlichen Glückwunsch] zum Geburtstag!|Chúc mừng sinh nhật!|
-phr|Alles Gute!||Chúc mọi điều tốt đẹp!|[Alles Gute] für die Prüfung!|Chúc thi tốt nhé!|
-phr|Viel Glück!||Chúc may mắn!|Morgen hast du die Prüfung? [Viel Glück]!|Mai bạn thi à? Chúc may mắn!|
-phr|Guten Appetit!||Chúc ngon miệng!|Das Essen ist fertig. [Guten Appetit]!|Đồ ăn xong rồi. Chúc ngon miệng!|
-phr|Schönes Wochenende!||Cuối tuần vui vẻ!|Tschüss und [schönes Wochenende]!|Tạm biệt và chúc cuối tuần vui vẻ!|
-phr|Prost!||Cạn ly! Dzô!|Alle zusammen: [Prost]!|Tất cả cùng nào: dzô!|<b>o</b> dài như “ô”: “prôst”.
-phr|Moment, bitte.||Xin chờ một chút.|[Moment, bitte], ich komme gleich.|Chờ chút nhé, tôi đến ngay.|
-phr|Ich verstehe nicht.||Tôi không hiểu.|Entschuldigung, [ich verstehe nicht].|Xin lỗi, tôi không hiểu.|
-phr|Wie heißt das auf Deutsch?||Cái này tiếng Đức gọi là gì?|Entschuldigung, [wie heißt das auf Deutsch]?|Xin lỗi, cái này tiếng Đức gọi là gì?|
-phr|Was bedeutet das?||Cái đó nghĩa là gì?|„Zug“? [Was bedeutet das]?|“Zug” à? Từ đó nghĩa là gì?|
-n|der Gruß|die Grüße|lời chào|Viele [Grüße] an deine Familie!|Gửi lời chào tới gia đình bạn nhé!|Cuối thư hay viết <b>Viele Grüße</b> hoặc Liebe Grüße.
+adv|doch||yes, indeed (answering a negative question)|Kommst du nicht mit? – [Doch], ich komme mit!|You're not coming along? – Yes, I am coming!|Only used for “yes” when the question is negative; answering <b>ja</b> here is wrong.
+phr|Herzlich willkommen!||Welcome!|[Herzlich willkommen] in Berlin!|Welcome to Berlin!|
+phr|Herzlichen Glückwunsch!||Congratulations!|[Herzlichen Glückwunsch] zum Geburtstag!|Happy birthday!|
+phr|Alles Gute!||All the best!|[Alles Gute] für die Prüfung!|Good luck in the exam!|
+phr|Viel Glück!||Good luck!|Morgen hast du die Prüfung? [Viel Glück]!|You have an exam tomorrow? Good luck!|
+phr|Guten Appetit!||Enjoy your meal!|Das Essen ist fertig. [Guten Appetit]!|The food is ready. Enjoy your meal!|
+phr|Schönes Wochenende!||Have a nice weekend!|Tschüss und [schönes Wochenende]!|Goodbye and have a nice weekend!|
+phr|Prost!||Cheers!|Alle zusammen: [Prost]!|Everyone together: cheers!|Nhấn <b>o</b> dài như “ô”: “prôst”.
+phr|Moment, bitte.||Please wait a moment.|[Moment, bitte], ich komme gleich.|Wait a moment, I'm coming right away.|
+phr|Ich verstehe nicht.||I don't understand.|Entschuldigung, [ich verstehe nicht].|Sorry, I don't understand.|
+phr|Wie heißt das auf Deutsch?||What is this called in German?|Entschuldigung, [wie heißt das auf Deutsch]?|Sorry, what is this called in German?|
+phr|Was bedeutet das?||What does that mean?|„Zug“? [Was bedeutet das]?|“Zug”? What does that word mean?|
+n|der Gruß|die Grüße|regards|Viele [Grüße] an deine Familie!|Give my regards to your family!|At the end of a letter people often write <b>Viele Grüße</b> or Liebe Grüße.
 
-@a1-ca-nhan|Thông tin cá nhân|2
+@a1-ca-nhan|Personal information|2
 =Name
-n|der Vorname|die Vornamen|tên (tên riêng)|Mein [Vorname] ist Felix, mein Familienname ist Neumann.|Tên tôi là Felix, họ tôi là Neumann.|Người Đức ghi tên trước, họ sau.
-n|der Familienname|die Familiennamen|họ|Wie ist Ihr [Familienname]?|Họ của ông/bà là gì?|Cũng nói <b>der Nachname</b>.
+n|der Vorname|die Vornamen|first name|Mein [Vorname] ist Felix, mein Familienname ist Neumann.|My first name is Felix, my surname is Neumann.|Germans write the first name before the surname.
+n|der Familienname|die Familiennamen|surname|Wie ist Ihr [Familienname]?|What is your surname?|Also called <b>der Nachname</b>.
 =heißen
-n|die Adresse|die Adressen|địa chỉ|Wie ist Ihre [Adresse]?|Địa chỉ của ông/bà là gì?|Nhấn âm giữa: a-<b>DRES</b>-se.
-n|die Hausnummer|die Hausnummern|số nhà|Meine [Hausnummer] ist 12.|Số nhà của tôi là 12.|
-n|die Postleitzahl|die Postleitzahlen|mã bưu chính|Die [Postleitzahl] von Berlin-Mitte ist 10115.|Mã bưu chính của Berlin-Mitte là 10115.|Viết tắt <b>PLZ</b>, đọc “pê-en-tsét”.
-n|der Wohnort|die Wohnorte|nơi ở|Mein [Wohnort] ist Hamburg.|Nơi ở của tôi là Hamburg.|
+n|die Adresse|die Adressen|address|Wie ist Ihre [Adresse]?|What is your address?|Nhấn âm giữa: a-<b>DRES</b>-se.
+n|die Hausnummer|die Hausnummern|house number|Meine [Hausnummer] ist 12.|My house number is 12.|
+n|die Postleitzahl|die Postleitzahlen|postcode|Die [Postleitzahl] von Berlin-Mitte ist 10115.|The postcode of Berlin-Mitte is 10115.|Abbreviated <b>PLZ</b>, pronounced “pê-en-tsét”.
+n|der Wohnort|die Wohnorte|place of residence|Mein [Wohnort] ist Hamburg.|I live in Hamburg.|
 =wohnen
-n|die Telefonnummer|die Telefonnummern|số điện thoại|Wie ist deine [Telefonnummer]?|Số điện thoại của bạn là gì?|
-n|das Handy|die Handys|điện thoại di động|Mein [Handy] ist kaputt.|Điện thoại của tôi bị hỏng.|Từ “Anh tự chế”: người Anh không gọi điện thoại là handy. Đọc “hen-đi”.
-n|die E-Mail|die E-Mails|thư điện tử, email|Bitte schicken Sie mir eine [E-Mail].|Vui lòng gửi email cho tôi.|Đọc như tiếng Anh: “i-mêu”.
-n|das Alter|–|tuổi|Bitte schreiben Sie Ihr [Alter] in das Formular.|Vui lòng ghi tuổi của ông/bà vào mẫu đơn.|
-adj|alt||già; cũ; … tuổi|Unser Haus ist sehr [alt].|Ngôi nhà của chúng tôi rất cũ.|Hỏi tuổi: <b>Wie alt bist du?</b>
-adj|geboren||được sinh ra|Ich bin 1998 in Hanoi [geboren].|Tôi sinh năm 1998 ở Hà Nội.|Hỏi: Wann / Wo sind Sie geboren?
+n|die Telefonnummer|die Telefonnummern|phone number|Wie ist deine [Telefonnummer]?|What is your phone number?|
+n|das Handy|die Handys|mobile phone|Mein [Handy] ist kaputt.|My mobile phone is broken.|An Anglicism: English speakers don't call a phone a handy. Pronounced “hen-đi”.
+n|die E-Mail|die E-Mails|email|Bitte schicken Sie mir eine [E-Mail].|Please send me an email.|Pronounced like English: “i-mêu”.
+n|das Alter|–|age|Bitte schreiben Sie Ihr [Alter] in das Formular.|Please write your age on the form.|
+adj|alt||old; ... years old|Unser Haus ist sehr [alt].|Our house is very old.|Asking someone's age: <b>Wie alt bist du?</b>
+adj|geboren||was born|Ich bin 1998 in Hanoi [geboren].|I was born in 1998 in Hanoi.|Asking: Wann / Wo sind Sie geboren?
 =Geburtstag
-n|das Geburtsdatum|die Geburtsdaten|ngày sinh|Bitte schreiben Sie hier Ihr [Geburtsdatum].|Vui lòng ghi ngày sinh của ông/bà vào đây.|
-n|der Geburtsort|die Geburtsorte|nơi sinh|Mein [Geburtsort] ist Da Nang.|Nơi sinh của tôi là Đà Nẵng.|
+n|das Geburtsdatum|die Geburtsdaten|date of birth|Bitte schreiben Sie hier Ihr [Geburtsdatum].|Please write your date of birth here.|
+n|der Geburtsort|die Geburtsorte|place of birth|Mein [Geburtsort] ist Da Nang.|My place of birth is Da Nang.|
 =Land
 =kommen
-n|Deutschland|–|nước Đức|Ich wohne seit zwei Jahren in [Deutschland].|Tôi sống ở Đức được hai năm.|Phần lớn tên nước không dùng mạo từ: in Deutschland, aus Vietnam.
-n|Österreich|–|nước Áo|Wien ist die Hauptstadt von [Österreich].|Vienna là thủ đô của nước Áo.|<b>Ö</b> dài, nhấn âm đầu: <b>Ö</b>-ster-reich.
-n|die Schweiz|–|Thụy Sĩ|Mein Bruder arbeitet in der [Schweiz].|Anh trai tôi làm việc ở Thụy Sĩ.|Tên nước có mạo từ: <b>die</b> Schweiz → in der Schweiz, aus der Schweiz.
-n|Vietnam|–|Việt Nam|[Vietnam] liegt in Asien.|Việt Nam nằm ở châu Á.|
+n|Deutschland|–|Germany|Ich wohne seit zwei Jahren in [Deutschland].|I have lived in Germany for two years.|Most country names take no article: in Deutschland, aus Vietnam.
+n|Österreich|–|Austria|Wien ist die Hauptstadt von [Österreich].|Vienna is the capital of Austria.|Nhấn <b>Ö</b> dài, nhấn âm đầu: <b>Ö</b>-ster-reich.
+n|die Schweiz|–|Switzerland|Mein Bruder arbeitet in der [Schweiz].|My older brother works in Switzerland.|Some country names have an article: <b>die</b> Schweiz → in der Schweiz, aus der Schweiz.
+n|Vietnam|–|Vietnam|[Vietnam] liegt in Asien.|Vietnam is in Asia.|
 =Sprache
-n|Deutsch|–|tiếng Đức|Ich lerne seit drei Monaten [Deutsch].|Tôi học tiếng Đức được ba tháng.|Tên ngôn ngữ viết hoa, không cần mạo từ: Ich spreche Deutsch.
-n|Englisch|–|tiếng Anh|Sprechen Sie [Englisch]?|Ông/bà có nói tiếng Anh không?|
+n|Deutsch|–|German (language)|Ich lerne seit drei Monaten [Deutsch].|I have been learning German for three months.|Language names are capitalised and take no article: Ich spreche Deutsch.
+n|Englisch|–|English (language)|Sprechen Sie [Englisch]?|Do you speak English?|
 =sprechen
-adj|ledig||độc thân|Ich bin nicht verheiratet, ich bin [ledig].|Tôi chưa kết hôn, tôi độc thân.|
+adj|ledig||single|Ich bin nicht verheiratet, ich bin [ledig].|I'm not married, I'm single.|
 =verheiratet
-adj|geschieden||đã ly hôn|Meine Eltern sind [geschieden].|Bố mẹ tôi đã ly hôn.|
-n|der Familienstand|–|tình trạng hôn nhân|Bitte kreuzen Sie Ihren [Familienstand] an.|Vui lòng đánh dấu tình trạng hôn nhân của ông/bà.|
-n|die Nationalität|die Nationalitäten|quốc tịch|Welche [Nationalität] haben Sie?|Ông/bà mang quốc tịch nào?|<b>ti</b> trước nguyên âm đọc [tsi]: na-tsi-o-na-li-<b>TÄT</b>.
-v|buchstabieren|buchstabiert – hat buchstabiert|đánh vần|Können Sie Ihren Namen bitte [buchstabieren]?|Ông/bà đánh vần tên mình được không?|
-n|die Unterschrift|die Unterschriften|chữ ký|Hier fehlt noch Ihre [Unterschrift].|Ở đây còn thiếu chữ ký của ông/bà.|
+adj|geschieden||divorced|Meine Eltern sind [geschieden].|My parents are divorced.|
+n|der Familienstand|–|marital status|Bitte kreuzen Sie Ihren [Familienstand] an.|Please tick your marital status.|
+n|die Nationalität|die Nationalitäten|nationality|Welche [Nationalität] haben Sie?|What is your nationality?|<b>ti</b> before a vowel is read [tsi]: na-tsi-o-na-li-<b>TÄT</b>.
+v|buchstabieren|buchstabiert – hat buchstabiert|to spell|Können Sie Ihren Namen bitte [buchstabieren]?|Could you spell your name?|
+n|die Unterschrift|die Unterschriften|signature|Hier fehlt noch Ihre [Unterschrift].|Your signature is still missing here.|
 =Herr
 =Frau
-n|der Pass|die Pässe|hộ chiếu|Haben Sie Ihren [Pass] dabei?|Ông/bà có mang theo hộ chiếu không?|
-n|der Ausweis|die Ausweise|giấy tờ tuỳ thân, thẻ căn cước|Zeigen Sie mir bitte Ihren [Ausweis].|Vui lòng cho tôi xem giấy tờ tuỳ thân.|
-adj|männlich||nam (giới tính)|Im Formular kreuze ich [männlich] an.|Trong mẫu đơn tôi đánh dấu ô “nam”.|
-adj|weiblich||nữ (giới tính)|Bitte ankreuzen: männlich oder [weiblich]?|Vui lòng đánh dấu: nam hay nữ?|
+n|der Pass|die Pässe|passport|Haben Sie Ihren [Pass] dabei?|Have you brought your passport?|
+n|der Ausweis|die Ausweise|identity card|Zeigen Sie mir bitte Ihren [Ausweis].|Please show me your identity card.|
+adj|männlich||male (gender)|Im Formular kreuze ich [männlich] an.|On the form I ticked the “male” box.|
+adj|weiblich||female (gender)|Bitte ankreuzen: männlich oder [weiblich]?|Please tick: male or female?|
 
-@a1-con-nguoi|Gia đình & con người|3
+@a1-con-nguoi|Family & people|3
 =Familie
 =Eltern
 =Vater
@@ -93,29 +93,29 @@ adj|weiblich||nữ (giới tính)|Bitte ankreuzen: männlich oder [weiblich]?|Vu
 =Tochter
 =Bruder
 =Schwester
-n|die Geschwister|(chỉ có số nhiều)|anh chị em ruột|Hast du [Geschwister]?|Bạn có anh chị em không?|
+n|die Geschwister|(chỉ có số nhiều)|sibling|Hast du [Geschwister]?|Do you have any siblings?|
 =Großvater
 =Großmutter
-n|die Großeltern|(chỉ có số nhiều)|ông bà|Am Sonntag besuchen wir die [Großeltern].|Chủ nhật chúng tôi đi thăm ông bà.|
-n|der Opa|die Opas|ông (cách gọi thân mật)|Mein [Opa] spielt gern Schach.|Ông tôi thích chơi cờ vua.|
-n|die Oma|die Omas|bà (cách gọi thân mật)|Meine [Oma] wohnt auf dem Land.|Bà tôi sống ở nông thôn.|
+n|die Großeltern|(chỉ có số nhiều)|grandparents|Am Sonntag besuchen wir die [Großeltern].|On Sunday we visit our grandparents.|
+n|der Opa|die Opas|grandfather (informal)|Mein [Opa] spielt gern Schach.|My grandfather likes playing chess.|
+n|die Oma|die Omas|grandmother (informal)|Meine [Oma] wohnt auf dem Land.|My grandmother lives in the countryside.|
 =Onkel
 =Tante
 =Mann
-n|der Partner|die Partner|bạn đời; đối tác (nam)|Mein [Partner] heißt Jonas.|Bạn đời của tôi tên là Jonas.|Nữ: <b>die Partnerin</b>.
-n|der Freund|die Freunde|bạn; bạn trai|Das ist mein [Freund] Tom.|Đây là bạn tôi, Tom.|<b>eu</b> đọc “oi”: “froint”. Nữ: die Freundin.
-n|die Freundin|die Freundinnen|bạn (nữ); bạn gái|Meine [Freundin] wohnt in München.|Bạn gái tôi sống ở München.|
+n|der Partner|die Partner|partner (male)|Mein [Partner] heißt Jonas.|My partner is called Jonas.|Female: <b>die Partnerin</b>.
+n|der Freund|die Freunde|friend; boyfriend|Das ist mein [Freund] Tom.|This is my friend Tom.|<b>eu</b> đọc “oi”: “froint”. Female: die Freundin.
+n|die Freundin|die Freundinnen|friend (female); girlfriend|Meine [Freundin] wohnt in München.|My girlfriend lives in München.|
 =Baby
-n|der Junge|die Jungen|cậu bé, con trai|Der [Junge] ist zehn Jahre alt.|Cậu bé mười tuổi.|
-n|das Mädchen|die Mädchen|cô bé, con gái|Das [Mädchen] heißt Lena.|Cô bé tên là Lena.|
-n|der Mensch|die Menschen|con người|In Berlin leben viele [Menschen].|Ở Berlin có rất nhiều người sinh sống.|
-n|die Leute|(chỉ có số nhiều)|mọi người, người ta|Die [Leute] hier sind sehr nett.|Người ở đây rất tử tế.|
-n|die Person|die Personen|người (khi đếm)|Ein Tisch für vier [Personen], bitte.|Cho một bàn bốn người.|
-n|die Dame|die Damen|quý bà, quý cô|Die [Dame] dort ist meine Lehrerin.|Quý bà đằng kia là cô giáo tôi.|
-n|der Nachbar|die Nachbarn|hàng xóm (nam)|Mein [Nachbar] hat einen Hund.|Hàng xóm của tôi có một con chó.|Nữ: <b>die Nachbarin</b>.
-n|der Gast|die Gäste|khách|Heute Abend haben wir [Gäste].|Tối nay nhà chúng tôi có khách.|
-v|lieben|liebt – hat geliebt|yêu|Ich [liebe] meine Familie.|Tôi yêu gia đình mình.|
-v|heiraten|heiratet – hat geheiratet|kết hôn, cưới|Meine Schwester [heiratet] im Mai.|Chị gái tôi cưới vào tháng Năm.|
-v|kennenlernen|lernt kennen – hat kennengelernt|làm quen, quen biết|Wo hast du deine Frau [kennengelernt]?|Bạn đã quen vợ mình ở đâu?|
-v|besuchen|besucht – hat besucht|thăm|Am Wochenende [besuche] ich meine Eltern.|Cuối tuần tôi đi thăm bố mẹ.|
-adj|jung||trẻ|Mein Vater ist noch [jung].|Bố tôi vẫn còn trẻ.|
+n|der Junge|die Jungen|boy|Der [Junge] ist zehn Jahre alt.|The boy is ten years old.|
+n|das Mädchen|die Mädchen|girl|Das [Mädchen] heißt Lena.|The girl is called Lena.|
+n|der Mensch|die Menschen|human being|In Berlin leben viele [Menschen].|Many people live in Berlin.|
+n|die Leute|(chỉ có số nhiều)|people, one (general)|Die [Leute] hier sind sehr nett.|People here are very kind.|
+n|die Person|die Personen|person (when counting)|Ein Tisch für vier [Personen], bitte.|A table for four people.|
+n|die Dame|die Damen|madam, Miss|Die [Dame] dort ist meine Lehrerin.|The lady over there is my teacher.|
+n|der Nachbar|die Nachbarn|neighbour (male)|Mein [Nachbar] hat einen Hund.|My neighbour has a dog.|Female: <b>die Nachbarin</b>.
+n|der Gast|die Gäste|guest|Heute Abend haben wir [Gäste].|We have guests at home tonight.|
+v|lieben|liebt – hat geliebt|to love|Ich [liebe] meine Familie.|I love my family.|
+v|heiraten|heiratet – hat geheiratet|to marry|Meine Schwester [heiratet] im Mai.|My older sister got married in May.|
+v|kennenlernen|lernt kennen – hat kennengelernt|to get to know|Wo hast du deine Frau [kennengelernt]?|Where did you get to know your wife?|
+v|besuchen|besucht – hat besucht|to visit|Am Wochenende [besuche] ich meine Eltern.|At the weekend I visit my parents.|
+adj|jung||young|Mein Vater ist noch [jung].|My father is still young.|

@@ -1,0 +1,100 @@
+201|||Ich [bringe] dir Kaffee.|I'll bring you coffee.|
+202|die|Ängste|Ich habe keine [Angst].|I'm not afraid.|
+203|||Das Kind ist [klein].|The child is small.|
+204|||[Oh], das ist schön!|Oh, that's beautiful!|
+205|das|Dinge|Das ist ein komisches [Ding].|That's a strange thing.|
+206|||Er ist sehr [nett].|He's very nice.|
+207|||Wir spielen [gegen] Berlin.|We play against Berlin.|
+208|||Ich [fahre] mit dem Zug.|I travel by train.|
+209|||Wir [essen] zusammen.|We eat together.|
+210|||[Nun] gehen wir.|Now we go.|
+211|der|Menschen|Der [Mensch] braucht Wasser.|People need water.|
+212|die|Fragen|Ich habe eine [Frage].|I have a question.|
+213|||Ich habe [wenig] Zeit.|I have little time.|
+214|||Das [stimmt]!|That's right!|
+215|||Ich [schlafe] gut.|I sleep well.|
+216|||Ich [hoffe] auf Glück.|I hope for luck.|
+217|der|Momente|Einen [Moment] bitte!|One moment, please!|
+218|||Ich war [einmal] in Wien.|I was in Vienna once.|
+219|||Ich [rufe] dich an.|I'll call you.|
+220|||Das ist [halt] so.|That's just how it is.|
+221|das|Autos|Das [Auto] ist neu.|The car is new.|
+222|||Ich [kriege] einen Job.|I'm getting a job.|
+223|||Das Wetter ist [schlecht].|The weather is bad.|
+224|||Du [siehst] müde aus.|You look tired.|
+225|||Ist da [jemand]?|Is someone there?|
+226|die|Uhren|Wie spät ist es auf der [Uhr]?|What time is it on the clock?|
+227|||[Niemand] ist da.|No one is there.|
+228|||Ein [bisschen] Zucker, bitte.|A little sugar, please.|
+229|der|Jungen|Der [Junge] spielt Fußball.|The boy plays football.|
+230|||Das ist [wohl] wahr.|That's probably true.|
+231|||Kannst du mir das [zeigen]?|Can you show me that?|
+232|||Der [nächste] Bus kommt.|The next bus is coming.|
+233|||Der Zug [hält] hier.|The train stops here.|
+234|der|Wege|Der [Weg] ist lang.|The way is long.|
+235|||Das ist die [erste] Stunde.|This is the first lesson.|
+236|||Du bist [endlich] da!|You're finally here!|
+237|||[Beide] sind nett.|Both are nice.|
+238|die|Stunden|Der Kurs dauert zwei [Stunden].|The course lasts two hours.|
+239|||Bitte [setzen] Sie sich.|Please sit down.|
+240|||Das ist die [letzte] Folge.|This is the last episode.|
+241|||Das Buch [gehört] mir.|The book belongs to me.|
+242|||Wo gehst du [hin]?|Where are you going?|
+243|||Komm [her]!|Come here!|
+244|das|Mädchen|Das [Mädchen] heißt Lena.|The girl is called Lena.|
+245|||Ich bin [dabei].|I'm in.|
+246|||Ich [fühle] mich gut.|I feel good.|
+247|die|Ordnungen|In meinem Zimmer ist [Ordnung].|My room is tidy.|
+248|||[Einer] von uns.|One of us.|
+249|||[Verdammt], das ist teuer!|Damn, that's expensive!|
+250|||Ich esse [weniger] Fleisch.|I eat less meat.|
+251|||Ich bin [fertig].|I'm finished.|
+252|||Ich habe meinen Schlüssel [verloren].|I've lost my key.|
+253|das|Essen|Das [Essen] schmeckt gut.|The food tastes good.|
+254|||Ich [sitze] am Tisch.|I'm sitting at the table.|
+255|||[Eigentlich] wollte ich kommen.|Actually I wanted to come.|
+256|||Ich [schaue] fern.|I'm watching TV.|
+257|der|Papas|Mein [Papa] kocht.|My dad cooks.|
+258|die|Wochen|Eine [Woche] hat sieben Tage.|A week has seven days.|
+259|die|Mamas|Meine [Mama] ist nett.|My mum is nice.|
+260|||Das Buch [liegt] auf dem Tisch.|The book is on the table.|
+261|||Das ist [ziemlich] teuer.|That's rather expensive.|
+262|die|Minuten|Ich komme in fünf [Minuten].|I'll come in five minutes.|
+263|||Geh [raus]!|Get out!|
+264|||Komm [rein]!|Come in!|
+265|||Der Film ist sehr [lang].|The film is very long.|
+266|||Ich [erinnere] mich.|I remember.|
+267|||Ich gehe [zur] Schule.|I go to school.|
+268|||Das ist [besser].|That's better.|
+269|||Ich trinke [lieber] Tee.|I prefer to drink tea.|
+270|die|Geschichten|Das ist eine lustige [Geschichte].|That's a funny story.|
+271|||Das ist [komisch].|That's strange.|
+272|||Er [erzählt] gern.|He likes telling stories.|
+273|||[Leider] kann ich nicht.|Unfortunately I can't.|
+274|||Ich bin [froh].|I'm glad.|
+275|||Das ist [verrückt]!|That's crazy!|
+276|das|Enden|Am [Ende] war alles gut.|In the end everything was fine.|
+277|||Ich [trinke] Wasser.|I drink water.|
+278|||Ich mache es [selbst].|I do it myself.|
+279|die|Ideen|Das ist eine gute [Idee].|That's a good idea.|
+280|||Ich [kaufe] Brot.|I buy bread.|
+281|||Das ist [überhaupt] nicht schlimm.|That's not bad at all.|
+282|||Ich bin sehr [müde].|I'm very tired.|
+283|||[Ach], das ist schade.|Oh, that's a pity.|
+284|||Das geht [irgendwie].|That somehow works.|
+285|||Das ist [bestimmt] richtig.|That's certainly right.|
+286|||Er kommt [wahrscheinlich].|He's probably coming.|
+287|||Kommst du [mit]?|Are you coming along?|
+288|die|Türen|Mach die [Tür] zu!|Close the door!|
+289|||Es [tut] mir leid.|I'm sorry.|
+290|||Das ist [wahr].|That's true.|
+291|die|Schulen|Die [Schule] beginnt um acht.|School starts at eight.|
+292|||Wir [wohnen] in Wien.|We live in Vienna.|
+293|||Ich bin [eben] gekommen.|I've just arrived.|
+294|das|—|Ein Glas [Wasser], bitte.|A glass of water, please.|
+295|||Das ist eine [dumme] Idee.|That's a stupid idea.|
+296|der|Monate|Ein [Monat] hat etwa 30 Tage.|A month has about 30 days.|
+297|||Sei nicht [böse]!|Don't be angry!|
+298|||Der Film ist [kurz].|The film is short.|
+299|||Das ist [schwer].|That's difficult.|
+300|||Ein [paar] Minuten.|A few minutes.|

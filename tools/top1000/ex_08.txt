@@ -1,0 +1,100 @@
+691|der|Präsidenten|Der [Präsident] spricht.|The president speaks.|
+692|||Ich [ziehe] mich [an].|I get dressed.|
+693|||Das ist [dringend].|That's urgent.|
+694|die|Situationen|Die [Situation] ist schwierig.|The situation is difficult.|
+695|||Ich [hole] dich [ab].|I'll pick you up.|
+696|der|Bahnhöfe|Der [Bahnhof] ist groß.|The station is big.|Bahn + Hof
+697|der|Fische|Der [Fisch] ist frisch.|The fish is fresh.|
+698|der|—|Der [Regen] kommt.|The rain is coming.|
+699|das|Gläser|Ein [Glas] Wasser.|A glass of water.|
+700|die|Flaschen|Eine [Flasche] Wein.|A bottle of wine.|
+701|||Der Kühlschrank ist [leer].|The fridge is empty.|
+702|||Ich bin [nervös].|I'm nervous.|
+703|||Der Hund [springt].|The dog jumps.|
+704|die|Erinnerungen|Das ist eine schöne [Erinnerung].|That's a nice memory.|
+705|das|Brote|Ein [Brot], bitte.|A loaf of bread, please.|
+706|||Der Bus fährt [hinten].|The bus is at the back.|
+707|der|Sterne|Die [Sterne] sind hell.|The stars are bright.|
+708|||Das kostet [tausend] Euro.|That costs one thousand euros.|
+709|||Ich [renne] zum Bus.|I run to the bus.|
+710|die|Zeitungen|Ich lese die [Zeitung].|I read the newspaper.|
+711|||Das dauert [mindestens] zwei Stunden.|That takes at least two hours.|
+712|das|Hotels|Das [Hotel] ist teuer.|The hotel is expensive.|
+713|||Ich [schwimme] gern.|I like swimming.|
+714|der|Münder|Mach den [Mund] auf!|Open your mouth!|
+715|der|Kollegen|Mein [Kollege] ist nett.|My colleague is nice.|
+716|die|Bars|Wir gehen in eine [Bar].|We go to a bar.|
+717|||Ich [koche] gern.|I like cooking.|
+718|die|Klassen|Die [Klasse] ist groß.|The class is big.|
+719|der|Spiegel|Der [Spiegel] ist kaputt.|The mirror is broken.|
+720|||Ich habe es [erfahren].|I found out.|
+721|der|Schlüssel|Wo ist der [Schlüssel]?|Where is the key?|
+722|die|Aufgaben|Die [Aufgabe] ist schwer.|The task is hard.|
+723|das|Wunder|Das ist ein [Wunder]!|That's a miracle!|
+724|die|Pistolen|Die [Pistole] ist gefährlich.|The pistol is dangerous.|
+725|die|Sorgen|Keine [Sorge]!|Don't worry!|
+726|||Ich [schließe] die Tür.|I close the door.|
+727|der|Kämpfe|Der [Kampf] war lang.|The fight was long.|
+728|die|Künste|Die [Kunst] ist schön.|Art is beautiful.|
+729|das|Schiffe|Das [Schiff] fährt nach Hamburg.|The ship sails to Hamburg.|
+730|der|—|Ich habe [Stress].|I'm stressed.|
+731|||Das ist [langweilig].|That's boring.|
+732|||Er [wirft] den Ball.|He throws the ball.|
+733|der|Gäste|Der [Gast] kommt.|The guest is coming.|
+734|die|Hälften|Die [Hälfte] ist weg.|Half is gone.|
+735|der|Witze|Das ist ein guter [Witz].|That's a good joke.|
+736|||[Hoffentlich] kommt er.|Hopefully he's coming.|
+737|der|Professoren|Der [Professor] lehrt gut.|The professor teaches well.|
+738|||Er [verlangt] mehr Geld.|He demands more money.|
+739|der|Besuche|Wir haben [Besuch].|We have visitors.|
+740|||Ich [fange] den Ball.|I catch the ball.|
+741|der|Unfälle|Es gab einen [Unfall].|There was an accident.|
+742|||Die Ampel ist [grün].|The traffic light is green.|
+743|||Ich bin [zwanzig] Jahre alt.|I'm twenty years old.|
+744|der|Schmerzen|Ich habe [Schmerzen].|I have pain.|
+745|||Der Himmel ist [blau].|The sky is blue.|
+746|||[Zumindest] regnet es nicht.|At least it isn't raining.|
+747|das|Opfer|Er war das [Opfer].|He was the victim.|
+748|die|Regeln|Das ist eine [Regel].|That's a rule.|
+749|die|Gruppen|Die [Gruppe] ist nett.|The group is nice.|
+750|||[Übrigens], ich komme auch.|By the way, I'm coming too.|
+751|||Das ist [nötig].|That's necessary.|
+752|||Er [baut] ein Haus.|He builds a house.|
+753|der|Gärten|Der [Garten] ist schön.|The garden is nice.|
+754|der|Gedanken|Das ist ein guter [Gedanke].|That's a good thought.|
+755|das|Teams|Das [Team] gewinnt.|The team wins.|
+756|das|Pferde|Das [Pferd] läuft schnell.|The horse runs fast.|
+757|||Das Feuer [brennt].|The fire burns.|
+758|||Das mache ich [niemals].|I'll never do that.|
+759|der|Preise|Der [Preis] ist hoch.|The price is high.|
+760|die|Ehen|Die [Ehe] ist schön.|Marriage is nice.|
+761|die|Freiheiten|Ich liebe die [Freiheit].|I love freedom.|
+762|das|—|Ich esse kein [Fleisch].|I don't eat meat.|
+763|der|Streite|Es gab einen [Streit].|There was an argument.|
+764|||Wir [streiten] oft.|We argue often.|
+765|die|Nasen|Meine [Nase] ist kalt.|My nose is cold.|
+766|das|Papiere|Ich brauche [Papier].|I need paper.|
+767|der|Montage|Am [Montag] arbeite ich.|On Monday I work.|
+768|||Ich [begleite] dich.|I'll accompany you.|
+769|der|Freitage|Am [Freitag] komme ich.|On Friday I'm coming.|
+770|der|Samstage|Am [Samstag] schlafe ich lang.|On Saturday I sleep in.|
+771|||Ich [beende] die Arbeit.|I finish the work.|
+772|das|Gebäude|Das [Gebäude] ist alt.|The building is old.|
+773|der|Sonntage|Am [Sonntag] ruhe ich mich aus.|On Sunday I rest.|
+774|||Er hat mich [verraten].|He betrayed me.|
+775|der|Läden|Der [Laden] ist offen.|The shop is open.|
+776|das|—|Der Ring ist aus [Gold].|The ring is made of gold.|
+777|||Ich [schneide] das Brot.|I cut the bread.|
+778|die|Universitäten|Ich studiere an der [Universität].|I study at the university.|
+779|der|Zweifel|Ohne [Zweifel]!|Without doubt!|
+780|||Die Post ist [links].|The post office is on the left.|
+781|||Der Bahnhof ist [rechts].|The station is on the right.|
+782|der|Studenten|Der [Student] lernt viel.|The student studies a lot.|
+783|||Das ist [geheim].|That's secret.|
+784|das|Geheimnisse|Das ist ein [Geheimnis].|That's a secret.|
+785|die|Taschen|Meine [Tasche] ist schwer.|My bag is heavy.|
+786|||Jemand [klopft] an die Tür.|Someone knocks at the door.|
+787|der|Ringe|Der [Ring] ist schön.|The ring is beautiful.|
+788|der|Schuhe|Der [Schuh] ist neu.|The shoe is new.|
+789|die|Regierungen|Die [Regierung] entscheidet.|The government decides.|
+790|die|—|Ich trinke [Milch].|I drink milk.|

@@ -1,0 +1,110 @@
+891|||Sie [lächelt].|She smiles.|
+892|die|Erfahrungen|Das ist eine gute [Erfahrung].|That's a good experience.|
+893|der|Strände|Am [Strand] ist es schön.|The beach is nice.|
+894|||Ich habe ihn [vorhin] gesehen.|I saw him a moment ago.|
+895|||Ich bin [hungrig].|I'm hungry.|
+896|die|Listen|Die [Liste] ist lang.|The list is long.|
+897|||[Darum] bin ich hier.|That's why I'm here.|
+898|das|—|Frohe [Weihnachten]!|Merry Christmas!|
+899|||Ich [gebe] zu, dass ich Fehler mache.|I admit that I make mistakes.|zu (Präposition) + geben (74)
+900|der|Bälle|Der [Ball] rollt.|The ball rolls.|
+901|||Das ist [längst] vorbei.|That's long over.|
+902|das|Eier|Ein [Ei], bitte.|One egg, please.|
+903|||[Sowieso] komme ich.|I'm coming anyway.|
+904|der|Urlaube|Ich bin im [Urlaub].|I'm on holiday.|
+905|||Was ist [geschehen]?|What happened?|
+906|die|Häute|Meine [Haut] ist trocken.|My skin is dry.|
+907|||Ich [wasche] die Wäsche.|I wash the laundry.|
+908|||Das Buch ist sehr [dick].|The book is very thick.|
+909|die|Tränen|Eine [Träne] fällt.|A tear falls.|
+910|||[Entweder] Tee [oder] Kaffee.|Either tea or coffee.|
+911|die|Seelen|Meine [Seele] ist ruhig.|My soul is calm.|
+912|||Das ist [peinlich].|That's embarrassing.|
+913|||Er [stiehlt] mein Fahrrad.|He steals my bicycle.|
+914|der|—|Ich trinke keinen [Alkohol].|I don't drink alcohol.|
+915|||Ich [erreiche] den Zug.|I catch the train.|
+916|der|Ehemänner|Mein [Ehemann] arbeitet hier.|My husband works here.|Ehe (760) + Mann (101)
+917|||Ich bin [mitten] im Park.|I'm right in the park.|
+918|das|Taxis|Ich nehme ein [Taxi].|I take a taxi.|
+919|die|Drogen|Die [Droge] ist gefährlich.|The drug is dangerous.|
+920|||Ich war [zweimal] dort.|I was there twice.|
+921|die|Zigaretten|Ich rauche eine [Zigarette].|I'm smoking a cigarette.|
+922|||Er wurde [erschossen].|He was shot dead.|
+923|die|Blumen|Die [Blume] blüht.|The flower is blooming.|
+924|||Das Kind ist sehr [klug].|The child is very clever.|
+925|der|Fußbälle|Ich spiele [Fußball].|I play football.|Fuß (660) + Ball (900)
+926|||Ich bin [enttäuscht].|I'm disappointed.|
+927|das|Verbrechen|Das ist ein [Verbrechen].|That's a crime.|
+928|die|Hosen|Die [Hose] ist neu.|The trousers are new.|
+929|||[Bisher] war alles gut.|So far everything was good.|
+930|der|Richter|Der [Richter] spricht.|The judge speaks.|
+931|||Mir ist [übel].|I feel sick.|
+932|der|Zeugen|Der [Zeuge] sagt aus.|The witness testifies.|
+933|||Ich bin sehr [aufgeregt].|I'm very excited.|
+934|die|Maschinen|Die [Maschine] läuft.|The machine is running.|
+935|||Sie [betet].|She prays.|
+936|der|Koffer|Mein [Koffer] ist schwer.|My suitcase is heavy.|
+937|||Die Polizei [verfolgt] ihn.|The police pursue him.|
+938|die|Brillen|Wo ist meine [Brille]?|Where are my glasses?|
+939|||Die Banane ist [gelb].|The banana is yellow.|
+940|||[Nachts] schlafe ich gut.|At night I sleep well.|
+941|||Die Polizei [verhaftet] ihn.|The police arrest him.|
+942|das|Interessen|Ich habe [Interesse].|I'm interested.|
+943|||[Solange] du hier bist, ist alles gut.|As long as you're here, all is well.|
+944|||Bitte [mach] weiter!|Please carry on!|
+945|die|Rechnungen|Die [Rechnung], bitte!|The bill, please!|
+946|der|Schauspieler|Der [Schauspieler] ist berühmt.|The actor is famous.|Schau (256) + Spieler (von spielen, 167)
+947|||Der Himmel ist [grau].|The sky is grey.|
+948|||Ich bin [besorgt].|I'm worried.|
+949|||Er [schweigt].|He is silent.|
+950|||[Trotz] des Regens.|Despite the rain.|
+951|die|Mitten|In der [Mitte] ist ein Baum.|There is a tree in the middle.|
+952|||[Lass] los!|Let go!|
+953|||Das ist sehr [billig].|That's very cheap.|
+954|das|Schlösser|Das [Schloss] ist alt.|The castle is old.|
+955|||[Inzwischen] ist es Nacht.|Meanwhile it's night.|
+956|||Ich [drücke] die Taste.|I press the button.|
+957|die|Kameras|Die [Kamera] ist neu.|The camera is new.|
+958|||Das Zimmer ist [sauber].|The room is clean.|
+959|||Das ist [geil]!|That's awesome!|
+960|der|Winde|Der [Wind] ist stark.|The wind is strong.|
+961|||[Sobald] ich kann, komme ich.|As soon as I can, I'll come.|
+962|der|Teller|Der [Teller] ist leer.|The plate is empty.|
+963|||Das ist [fair].|That's fair.|
+964|das|Medikamente|Ich nehme ein [Medikament].|I take a medicine.|
+965|die|Inseln|Die [Insel] ist schön.|The island is beautiful.|
+966|||Ich habe nichts [dagegen].|I have nothing against it.|
+967|der|Diebe|Der [Dieb] läuft weg.|The thief runs away.|
+968|||Der Bus [hält] an.|The bus stops.|
+969|||Die Hose ist [schmutzig].|The trousers are dirty.|
+970|der|Flüsse|Der [Fluss] ist breit.|The river is wide.|
+971|||Ich denke [daran].|I'm thinking of it.|
+972|||Der Bus fährt [vorne].|The bus is at the front.|
+973|||Er [flieht].|He flees.|
+974|die|Ehefrauen|Seine [Ehefrau] arbeitet.|His wife works.|Ehe (760) + Frau (115)
+975|der|Äpfel|Der [Apfel] ist rot.|The apple is red.|
+976|||Das Haus ist [gegenüber].|The house is opposite.|
+977|||Ich [drehe] mich [um].|I turn around.|
+978|das|Salze|Gibst du mir das [Salz]?|Will you pass me the salt?|
+979|||Ich [steige] hier [aus].|I get off here.|
+980|die|Wolken|Die [Wolke] ist weiß.|The cloud is white.|
+981|||Ich bin [satt].|I'm full.|
+982|der|Seen|Der [See] ist ruhig.|The lake is calm.|
+983|||Die Straße ist [eng].|The street is narrow.|
+984|||Er ist [erwachsen].|He is an adult.|
+985|der|—|Ich nehme [Zucker].|I take sugar.|
+986|||Ich [empfehle] dir das.|I recommend that to you.|
+987|die|Übungen|Die [Übung] ist schwer.|The exercise is hard.|
+988|||Das Papier ist [dünn].|The paper is thin.|
+989|||Ich finde ihn [nirgendwo].|I can't find him anywhere.|
+990|der|Mäntel|Der [Mantel] ist warm.|The coat is warm.|
+991|||[Seitdem] bin ich hier.|Since then I've been here.|
+992|die|Suppen|Die [Suppe] ist heiß.|The soup is hot.|
+993|der|—|Ich esse [Käse].|I eat cheese.|
+994|||[Weder] er [noch] ich.|Neither he nor I.|
+995|das|Konzerte|Das [Konzert] war toll.|The concert was great.|
+996|||Er [repariert] das Auto.|He repairs the car.|
+997|der|Künstler|Der [Künstler] malt.|The artist paints.|
+998|||[Mittlerweile] ist es spät.|By now it's late.|
+999|||[Steig] ein!|Get in!|
+1000|||Das Flugzeug [landet].|The plane lands.|

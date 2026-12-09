@@ -34,7 +34,7 @@ function build(){
   const entries=[],byKey=new Map(),F=new Map(),kitOf=new Map();
   const TUT=G.TUTOR;
   if(TUT)for(const k of TUT.kits)for(const key of (k.w||[]))kitOf.set(key,k.n);
-  const groupOf=s=>s.custom?"Bộ của bạn":(s.group||(s.id.startsWith("a1-")?"A1":"Bộ khởi động"));
+  const groupOf=s=>s.custom?"My sets":(s.group||(s.id.startsWith("a1-")?"A1":"Starter sets"));
   function entryFor(w,src,obj,set){
     const key=(w.a||"")+"|"+w.w+"|"+(w.t||"");
     let e=byKey.get(key);
@@ -47,43 +47,43 @@ function build(){
   function nounForms(e,w){
     add(w.w,e,"",0);
     const pl=(w.pl||"").replace(/^die /,"");
-    if(pl&&!/[—(]/.test(pl)&&pl!==w.w){add(pl,e,"số nhiều",1);if(!/[ns]$/.test(pl))add(pl+"n",e,"số nhiều (cách 3)",2)}
+    if(pl&&!/[—(]/.test(pl)&&pl!==w.w){add(pl,e,"plural",1);if(!/[ns]$/.test(pl))add(pl+"n",e,"plural (form 3)",2)}
     if(!w.w.includes(" ")){
-      add(w.w+"n",e,"dạng biến đổi",2);add(w.w+"en",e,"dạng biến đổi",2);add(w.w+"s",e,"sở hữu cách",3);add(w.w+"es",e,"sở hữu cách",3);
-      if(w.a==="der"){const st=w.w.replace(/e$/,"");add(st+"in",e,"dạng giống cái",2);add(st+"innen",e,"dạng giống cái, số nhiều",2)}}
+      add(w.w+"n",e,"inflected form",2);add(w.w+"en",e,"inflected form",2);add(w.w+"s",e,"genitive",3);add(w.w+"es",e,"genitive",3);
+      if(w.a==="der"){const st=w.w.replace(/e$/,"");add(st+"in",e,"feminine form",2);add(st+"innen",e,"feminine form, plural",2)}}
   }
   function adjForms(e,w){
     const x=w.w;add(x,e,"",0);if(x.includes(" "))return;
     const st=/e$/.test(x)?x.slice(0,-1):x, alt=/[^aeiouäöü](el|er)$/.test(x)?x.replace(/e([lr])$/,"$1"):null;
-    for(const end of["e","en","er","es","em"]){add(st+end,e,"tính từ có đuôi",1);if(alt)add(alt+end,e,"tính từ có đuôi",1)}
+    for(const end of["e","en","er","es","em"]){add(st+end,e,"adjective ending",1);if(alt)add(alt+end,e,"adjective ending",1)}
     if(w.t==="adj"){
-      add(st+"er",e,"so sánh hơn",2);
+      add(st+"er",e,"comparative",2);
       const um=x.replace(/^([^aou]*)([aou])([^aeiouäöü]*)$/,(m,a,v,c)=>a+{a:"ä",o:"ö",u:"ü"}[v]+c);
-      if(um!==x){add(um+"er",e,"so sánh hơn",2);for(const end of["e","en","es","em"])add(um+"er"+end,e,"so sánh hơn",2)}
-      for(const end of["e","en","es","em"])add(st+"er"+end,e,"so sánh hơn",2);
-      add(st+"sten",e,"so sánh nhất",2);add(st+"esten",e,"so sánh nhất",2)}
+      if(um!==x){add(um+"er",e,"comparative",2);for(const end of["e","en","es","em"])add(um+"er"+end,e,"comparative",2)}
+      for(const end of["e","en","es","em"])add(st+"er"+end,e,"comparative",2);
+      add(st+"sten",e,"superlative",2);add(st+"esten",e,"superlative",2)}
   }
   function verbForms(e,w,c){
     add(w.w,e,"",0);
-    if(!c){const st=w.w.replace(/e?n$/,"");add(st,e,"dạng chia",2);for(const end of["e","st","t","en","et","est","te","ten","test"])add(st+end,e,"dạng chia",2);add("ge"+st+"t",e,"phân từ II",2);if(/ieren$/.test(w.w))add(st+"t",e,"phân từ II",2);return}
+    if(!c){const st=w.w.replace(/e?n$/,"");add(st,e,"verb form",2);for(const end of["e","st","t","en","et","est","te","ten","test"])add(st+end,e,"verb form",2);add("ge"+st+"t",e,"past participle",2);if(/ieren$/.test(w.w))add(st+"t",e,"past participle",2);return}
     const p=c.p.split(";").map(x=>x.replace(/^\*/,"").split("|")[0]);
     let particle="";
     p.forEach((f,i)=>{const parts=f.replace(/ \(.*\)/,"").split(" ");add(parts[0],e,`${w.w} (${PERSON[i]})`,parts.length>1?2:1);if(parts.length>1){particle=parts.slice(1).join(" ");add(f,e,`${w.w} (${PERSON[i]})`,1)}});
-    const prt=c.prt.replace(/^\*/,"").split("|")[0].replace(/ \(.*\)/,"").split(" ");add(prt[0],e,`${w.w} (quá khứ)`,1);
-    for(const end of /e$/.test(prt[0])?["st","n","t"]:["st","en","t"])add(prt[0]+end,e,`${w.w} (quá khứ)`,2);
+    const prt=c.prt.replace(/^\*/,"").split("|")[0].replace(/ \(.*\)/,"").split(" ");add(prt[0],e,`${w.w} (past)`,1);
+    for(const end of /e$/.test(prt[0])?["st","n","t"]:["st","en","t"])add(prt[0]+end,e,`${w.w} (past)`,2);
     const pf=c.pf.replace(/^\*/,"").split("|")[0].replace(/ \(.*\)/,"").split(" ");const part=pf[pf.length-1];
-    add(part,e,`${w.w} (phân từ II – Perfekt: ${pf[0]} ${pf.slice(1).join(" ")})`,1);
+    add(part,e,`${w.w} (past participle – Perfekt: ${pf[0]} ${pf.slice(1).join(" ")})`,1);
     // mệnh lệnh ngôi du
     const du=p[1].split(" ")[0],inf=particle?w.w.slice(particle.length):w.w,stem=inf.replace(/e?n$/,"");
     let imp=stem;if(/i/.test(du)&&/e/.test(stem)&&!/i/.test(stem))imp=/[sßz]$/.test(stem)?du.slice(0,-1):du.replace(/st$/,"");
-    add(imp,e,`${w.w} (mệnh lệnh – du)`,2);if(/[td]$|[^aeiouäöülrh]n$/.test(stem))add(stem+"e",e,`${w.w} (mệnh lệnh – du)`,2);
-    if(particle){add(particle+"zu"+inf,e,`${w.w} (zu + nguyên mẫu)`,2)}
+    add(imp,e,`${w.w} (imperative – du)`,2);if(/[td]$|[^aeiouäöülrh]n$/.test(stem))add(stem+"e",e,`${w.w} (imperative – du)`,2);
+    if(particle){add(particle+"zu"+inf,e,`${w.w} (zu + infinitive)`,2)}
   }
   function pronForms(e,w){add(w.w,e,"",0);const x=w.w;
-    if(/^(mein|dein|sein|unser|Ihr|ihr|kein|euer)$/.test(x)){const st=x==="euer"?"eur":x;for(const end of["e","en","er","es","em"])add(st+end,e,"có đuôi theo giống/cách",1);if(x==="unser")for(const end of["e","en","er","es","em"])add("unsr"+end,e,"có đuôi theo giống/cách",2)}
-    if(x==="welcher")for(const end of["e","en","es","em"])add("welch"+end,e,"có đuôi theo giống/cách",1);
-    if(x==="alle")for(const end of["er","en","es","em"])add("all"+end,e,"có đuôi",1)}
-  function phraseForms(e,w){add(w.w,e,"",0);const toks=fold(w.w).split(" ");if(toks.length>1)for(const t of toks)if(t.length>2)add(t,e,"nằm trong cụm “"+w.w+"”",4)}
+    if(/^(mein|dein|sein|unser|Ihr|ihr|kein|euer)$/.test(x)){const st=x==="euer"?"eur":x;for(const end of["e","en","er","es","em"])add(st+end,e,"adjective ending (gender/case)",1);if(x==="unser")for(const end of["e","en","er","es","em"])add("unsr"+end,e,"adjective ending (gender/case)",2)}
+    if(x==="welcher")for(const end of["e","en","es","em"])add("welch"+end,e,"adjective ending (gender/case)",1);
+    if(x==="alle")for(const end of["er","en","es","em"])add("all"+end,e,"adjective ending",1)}
+  function phraseForms(e,w){add(w.w,e,"",0);const toks=fold(w.w).split(" ");if(toks.length>1)for(const t of toks)if(t.length>2)add(t,e,"part of the phrase “"+w.w+"”",4)}
   function indexWord(w,src,set){
     const e=entryFor(w,src,w,set);
     if(set&&!e.kit){const k=kitOf.get(set.id+"|"+w.w);if(k)e.kit=k}
@@ -95,15 +95,15 @@ function build(){
     else add(w.w,e,"",0);
     return e}
   for(const s of sets)for(const w of s.words){
-    const src={kind:s.custom?"custom":s.id.startsWith("a1-")?"a1":"start",label:(s.custom?"Bộ của bạn: ":s.id.startsWith("a1-")?"A1 · ":"Khởi động · ")+s.title,setId:s.id};
+    const src={kind:s.custom?"custom":s.id.startsWith("a1-")?"a1":"start",label:(s.custom?"My sets: ":s.id.startsWith("a1-")?"A1 · ":"Starter · ")+s.title,setId:s.id};
     indexWord(w,src,s)}
-  for(const w of (G.APP_WORDS||[])){const ww={w:w.w,a:w.a||"",m:w.m||"",t:w.a?"n":"",i:w.i};const e=entryFor(ww,{kind:"speak",label:"Phát âm · "+(w.c||"")},null,null);add(w.w,e,"",0);if(!e.obj)e.obj=ww}
-  for(const w of (G.TUTOR_GLOSS||[])){const e=entryFor(w,{kind:"gloss",label:"Từ trong bài kit"},w,null);e.gl=e.gl!==false&&!e.set;
+  for(const w of (G.APP_WORDS||[])){const ww={w:w.w,a:w.a||"",m:w.m||"",t:w.a?"n":"",i:w.i};const e=entryFor(ww,{kind:"speak",label:"Pronounce · "+(w.c||"")},null,null);add(w.w,e,"",0);if(!e.obj)e.obj=ww}
+  for(const w of (G.TUTOR_GLOSS||[])){const e=entryFor(w,{kind:"gloss",label:"Word in a kit"},w,null);e.gl=e.gl!==false&&!e.set;
     if(w.t==="n")nounForms(e,w);else if(w.t==="v")verbForms(e,w,CONJ[w.w]);else if(w.t==="adj"||w.t==="adv")adjForms(e,w);else if(w.t==="phr")phraseForms(e,w);else add(w.w,e,"",0)}
   for(const [form,lemma,note] of (G.TUTOR_ALIAS||[])){
     const [lw,sid]=lemma.split("@");
     const targets=entries.filter(e=>(e.w===lw||(!sid&&fold(e.w)===fold(lw)))&&(!sid||(e.set&&e.set.id===sid)));
-    for(const e of targets)add(form,e,note||("dạng của "+lemma),1)}
+    for(const e of targets)add(form,e,note||("form of "+lemma),1)}
   IDX={entries,F,byKey};
   return IDX}
 const idx=()=>IDX||build();
@@ -136,7 +136,7 @@ function search(q){
   const put=(e,sc,why)=>{const o=out.get(e);if(!o||o.sc<sc)out.set(e,{e,sc,why:why||(o&&o.why)||""})};
   (F.get(qf)||[]).forEach(h=>put(h.e,100-h.p*8,h.why));
   const r=lookup(q);if(r.approx)r.hits.forEach(h=>put(h.e,55,h.why));
-  if(r.compound)r.compound.forEach(c=>c.hits.slice(0,1).forEach(h=>put(h.e,50,"phần của từ ghép")));
+  if(r.compound)r.compound.forEach(c=>c.hits.slice(0,1).forEach(h=>put(h.e,50,"part of a compound")));
   for(const e of entries){
     const wf=fold(e.w);
     if(wf===qf)put(e,98);
@@ -165,7 +165,7 @@ const root=document.getElementById("vDict");
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const speak=(t,s)=>G.appSpeak&&G.appSpeak(t,s);
 const VA=()=>G.VocabAPI||{};
-const TYPE={n:"danh từ",v:"động từ",adj:"tính từ",adv:"trạng từ",phr:"cụm từ",num:"số từ",pron:"đại từ",prep:"giới từ",conj:"liên từ",qw:"từ để hỏi",art:"mạo từ",name:"tên riêng"};
+const TYPE={n:"noun",v:"verb",adj:"adjective",adv:"adverb",phr:"phrase",num:"number",pron:"pronoun",prep:"preposition",conj:"conjunction",qw:"question word",art:"article",name:"proper noun"};
 const termOf=e=>(e.a?e.a+" ":"")+e.w;
 const termHtml=e=>(e.a?`<span class="art-${e.a}">${e.a}</span> `:"")+esc(e.w);
 let HIST=[];try{HIST=JSON.parse(localStorage.getItem("deDictHist"))||[]}catch(e){}
@@ -177,13 +177,13 @@ function srcChips(e){
   e.src.forEach(s=>{if(s.kind==="gloss"&&e.set)return;chips.push(`<span class="chip ${s.kind}">${esc(s.label)}</span>`)});
   return chips.join("")}
 function row(r){const e=r.e;return `<button class="drow" data-e="${e.id}"><span class="dterm">${termHtml(e)}</span><span class="dmean">${esc(e.m)}</span>
-  <span class="dmeta">${e.t?`<i>${TYPE[e.t]||e.t}</i>`:""}${r.why?` · ${esc(r.why)}`:""}${e.kit?` · Kit ${e.kit}`:""}${e.src.some(s=>s.kind==="custom")?" · Bộ của bạn":""}</span></button>`}
+  <span class="dmeta">${e.t?`<i>${TYPE[e.t]||e.t}</i>`:""}${r.why?` · ${esc(r.why)}`:""}${e.kit?` · Kit ${e.kit}`:""}${e.src.some(s=>s.kind==="custom")?" · My sets":""}</span></button>`}
 function home(){
   detail=null;
   const list=q?search(q):[];
   const kb=`<div class="kbd">${["ä","ö","ü","ß"].map(c=>`<button type="button" data-ch="${c}">${c}</button>`).join("")}</div>`;
-  root.innerHTML=`<div class="card dsearch"><label for="dQ" class="small">Tra từ tiếng Đức hoặc nghĩa tiếng Việt — chỉ trong tài liệu học của bạn</label>
-    <div class="dqrow"><input id="dQ" data-kbd="1" type="search" value="${esc(q)}" placeholder="vd: Bahnhof, ging, nhà ga, kommst…" autocomplete="off" autocapitalize="off" spellcheck="false"></div>${kb}</div>
+  root.innerHTML=`<div class="card dsearch"><label for="dQ" class="small">Look up a German word or an English meaning — only within your study material</label>
+    <div class="dqrow"><input id="dQ" data-kbd="1" type="search" value="${esc(q)}" placeholder="e.g. Bahnhof, ging, station, kommst…" autocomplete="off" autocapitalize="off" spellcheck="false"></div>${kb}</div>
     <div id="dRes">${resultsHtml(list)}</div>`;
   const inp=document.getElementById("dQ");
   inp.oninput=()=>{q=inp.value;clearTimeout(home.t);home.t=setTimeout(()=>{document.getElementById("dRes").innerHTML=resultsHtml(search(q))},120)};
@@ -193,12 +193,12 @@ function resultsHtml(list){
   if(!q){const {entries}=idx();const n=entries.length;
     const recent=HIST.map(id=>entries.find(e=>e.w+"|"+e.t===id)).filter(Boolean).slice(0,12);
     const pick=entries.filter(e=>e.set&&e.set.id.startsWith("a1-"));const today=pick.length?pick[Math.floor(Date.now()/864e5)%pick.length]:null;
-    return `<div class="card"><p class="small">Từ điển gồm <b>${n}</b> mục: bộ A1, bộ khởi động, bộ bạn tự tạo, tab Phát âm và các từ xuất hiện trong bài kit. Gõ được cả dạng đã chia (kommst, ging, Bücher), không dấu (Bruecke = Brücke) hoặc nghĩa tiếng Việt.</p>
-      ${today?`<p class="small">Từ của hôm nay:</p>${row({e:today})}`:""}</div>
-      ${recent.length?`<div class="card"><div class="sgh" style="margin-top:0">Vừa tra</div>${recent.map(e=>row({e})).join("")}</div>`:""}`}
+    return `<div class="card"><p class="small">The dictionary has <b>${n}</b> entries: the A1 set, the starter sets, the sets you create, the Pronounce tab and the words that appear in the kits. You can type conjugated forms (kommst, ging, Bücher), without umlauts (Bruecke = Brücke) or an English meaning.</p>
+      ${today?`<p class="small">Word of the day:</p>${row({e:today})}`:""}</div>
+      ${recent.length?`<div class="card"><div class="sgh" style="margin-top:0">Recently looked up</div>${recent.map(e=>row({e})).join("")}</div>`:""}`}
   if(!list.length){const r=lookup(q);
-    if(r.num)return `<div class="card"><b>${esc(q)}</b> = ${r.num.kind==="ord"?"số thứ tự "+r.num.n+".":r.num.kind==="year"?"năm "+r.num.n:"số "+r.num.n} <button class="spk" data-say="${esc(q)}">🔊</button></div>`;
-    return `<div class="card center"><p>Không có “<b>${esc(q)}</b>” trong tài liệu học của bạn.</p><p class="small">Thử gõ dạng gốc (vd: <i>gehen</i> thay cho <i>gegangen</i>) hoặc nghĩa tiếng Việt. Bạn có thể tự thêm từ mới ở tab Từ vựng → “Tạo bộ của bạn”.</p></div>`}
+    if(r.num)return `<div class="card"><b>${esc(q)}</b> = ${r.num.kind==="ord"?"ordinal number "+r.num.n+".":r.num.kind==="year"?"year "+r.num.n:"number "+r.num.n} <button class="spk" data-say="${esc(q)}">🔊</button></div>`;
+    return `<div class="card center"><p>“<b>${esc(q)}</b>” is not in your study material.</p><p class="small">Try the base form (e.g. <i>gehen</i> instead of <i>gegangen</i>) or an English meaning. You can add new words yourself in the Vocabulary tab → “Create your own set”.</p></div>`}
   return `<div class="card dlist">${list.map(row).join("")}</div>`}
 function show(e){
   detail=e;const id=e.w+"|"+e.t;HIST=[id,...HIST.filter(x=>x!==id)];saveHist();
@@ -208,11 +208,11 @@ function show(e){
     ${e.obj&&(window.VocabAPI?VocabAPI.ipaOf(e.obj):e.obj.i)?`<div class="wipa">/${esc(window.VocabAPI?VocabAPI.ipaOf(e.obj):e.obj.i)}/</div>`:""}<div class="wmean">${esc(e.m)} <span class="wtype">${TYPE[e.t]||""}</span></div></div>`;
   const occ=occurrences(e).slice(0,8);
   const TUT=G.TUTOR,kt=e.kit&&TUT?TUT.kits[e.kit-1]:null;
-  root.innerHTML=`<div class="vtop"><button class="ibtn" data-dact="back" aria-label="Quay lại">‹</button><div class="vtitle">Tra từ</div><span></span></div>
+  root.innerHTML=`<div class="vtop"><button class="ibtn" data-dact="back" aria-label="Back">‹</button><div class="vtitle">Look up</div><span></span></div>
     <div class="card">${body}</div>
-    <div class="card"><div class="sgh" style="margin-top:0">Có trong tài liệu</div><div class="chips">${srcChips(e)}</div>
-      ${kt?`<p class="small">Học trong <b>Kit ${kt.n}: ${esc(kt.t)}</b> <button class="ibtn mini" data-kit="${kt.n}">Mở kit ›</button></p>`:""}</div>
-    ${occ.length?`<div class="card"><div class="sgh" style="margin-top:0">Gặp trong bài hội thoại</div>${occ.map(o=>`<div class="docc"><button class="spk sm" data-say="${esc(o.de)}">🔊</button> <span>${esc(o.de)}</span><br><span class="small">${esc(o.vi)} · <button class="linkb" data-kit="${o.k}">Kit ${o.k}</button></span></div>`).join("")}</div>`:""}`;
+    <div class="card"><div class="sgh" style="margin-top:0">In your material</div><div class="chips">${srcChips(e)}</div>
+      ${kt?`<p class="small">Studied in <b>Kit ${kt.n}: ${esc(kt.t)}</b> <button class="ibtn mini" data-kit="${kt.n}">Open kit ›</button></p>`:""}</div>
+    ${occ.length?`<div class="card"><div class="sgh" style="margin-top:0">Found in dialogues</div>${occ.map(o=>`<div class="docc"><button class="spk sm" data-say="${esc(o.de)}">🔊</button> <span>${esc(o.de)}</span><br><span class="small">${esc(o.vi)} · <button class="linkb" data-kit="${o.k}">Kit ${o.k}</button></span></div>`).join("")}</div>`:""}`;
   window.scrollTo({top:0});
 }
 root.addEventListener("click",ev=>{
@@ -234,15 +234,15 @@ function popup(token){
   closeSheet();const r=lookup(token);
   const hitHtml=h=>`<div class="lkrow"><div><b class="lkterm">${termHtml(h.e)}</b> <button class="spk sm" data-say="${esc(termOf(h.e))}" aria-label="Nghe">🔊</button></div>
     <div>${esc(h.e.m)}${h.e.t?` <span class="wtype">${TYPE[h.e.t]||""}</span>`:""}</div>${h.why?`<div class="small">↳ ${esc(h.why)}</div>`:""}
-    <button class="linkb" data-e="${h.e.id}">Xem đầy đủ ›</button></div>`;
+    <button class="linkb" data-e="${h.e.id}">See full entry ›</button></div>`;
   let body="";
-  if(r.hits&&r.hits.length)body=(r.approx?`<div class="small">Gần đúng với:</div>`:"")+r.hits.slice(0,3).map(hitHtml).join("");
-  else if(r.num)body=`<div class="lkrow">${r.num.kind==="ord"?"Số thứ tự: <b>"+r.num.n+".</b>":r.num.kind==="year"?"Năm <b>"+r.num.n+"</b>":"Số <b>"+r.num.n+"</b>"}</div>`;
-  else if(r.compound)body=`<div class="small">Từ ghép:</div>`+r.compound.map(c=>c.hits.length?`<div class="lkrow"><span class="small">${esc(c.t)} →</span> ${hitHtml(c.hits[0])}</div>`:"").join("");
+  if(r.hits&&r.hits.length)body=(r.approx?`<div class="small">Close matches:</div>`:"")+r.hits.slice(0,3).map(hitHtml).join("");
+  else if(r.num)body=`<div class="lkrow">${r.num.kind==="ord"?"Ordinal number: <b>"+r.num.n+".</b>":r.num.kind==="year"?"Year <b>"+r.num.n+"</b>":"Number <b>"+r.num.n+"</b>"}</div>`;
+  else if(r.compound)body=`<div class="small">Compound:</div>`+r.compound.map(c=>c.hits.length?`<div class="lkrow"><span class="small">${esc(c.t)} →</span> ${hitHtml(c.hits[0])}</div>`:"").join("");
   else if(r.parts)body=r.parts.map(x=>x.r.hits&&x.r.hits.length?hitHtml(x.r.hits[0]):x.r.num?`<div class="lkrow">${esc(x.p)} = ${x.r.num.n}</div>`:"").join("");
-  else body=`<div class="small">Không có trong tài liệu học.</div>`;
+  else body=`<div class="small">Not in your study material.</div>`;
   sheet=document.createElement("div");sheet.className="lksheet";sheet.setAttribute("role","dialog");
-  sheet.innerHTML=`<div class="lkbox"><div class="lkhead"><b>${esc(token)}</b> <button class="spk sm" data-say="${esc(token)}">🔊</button><button class="ibtn mini lkx" aria-label="Đóng">✕</button></div>${body}</div>`;
+  sheet.innerHTML=`<div class="lkbox"><div class="lkhead"><b>${esc(token)}</b> <button class="spk sm" data-say="${esc(token)}">🔊</button><button class="ibtn mini lkx" aria-label="Close">✕</button></div>${body}</div>`;
   document.body.appendChild(sheet);
   sheet.addEventListener("click",ev=>{
     const t=ev.target.closest("button");

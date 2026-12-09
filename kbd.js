@@ -1,7 +1,7 @@
 /* Phím tắt khi học bằng bàn phím ngoài (iPad, máy tính).
-   1–6: chọn đáp án · ↑ ↓: đưa viền sang đáp án khác · Enter: chọn đáp án có viền, hoặc Tiếp/Kiểm tra
-   S hoặc Space: nghe · Shift+S: nghe chậm · H: gợi ý · gõ chữ: đưa con trỏ vào ô trả lời
-   Esc: đóng cửa sổ · ?: bảng phím tắt
+   1–6: choose an answer · ↑ ↓: move the highlight to another answer · Enter: choose the highlighted answer, or Next/Check
+   S or Space: listen · Shift+S: listen slowly · H: hint · type: move the cursor into the answer box
+   Esc: close the window · ?: this shortcut list
    Hoạt động ở cả bài học (#tq) và luyện từ vựng (#qcard). */
 (function(){
   const isTyping=t=>!!t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable);
@@ -15,19 +15,19 @@
   function toggleHelp(){
     const old=document.getElementById("kbdHelp");if(old){old.remove();return}
     const h=document.createElement("div");h.id="kbdHelp";h.className="pm-wrap";
-    h.innerHTML=`<div class="pm-box" role="dialog" aria-label="Phím tắt">
-      <div class="pm-top"><b>⌨️ Phím tắt</b><button class="ibtn mini" id="kbdClose">✕</button></div>
+    h.innerHTML=`<div class="pm-box" role="dialog" aria-label="Shortcuts">
+      <div class="pm-top"><b>⌨️ Shortcuts</b><button class="ibtn mini" id="kbdClose">✕</button></div>
       <table class="kbdt">
-        <tr><td><kbd>1</kbd>–<kbd>6</kbd></td><td>Chọn đáp án thứ mấy</td></tr>
-        <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Đưa viền sang đáp án khác</td></tr>
-        <tr><td><kbd>→</kbd></td><td>Sang câu tiếp theo (sau khi đã trả lời)</td></tr>
-        <tr><td><kbd>Enter</kbd></td><td>Chọn đáp án đang có viền; khi đã trả lời thì bấm Tiếp; khi đang gõ thì kiểm tra</td></tr>
-        <tr><td><kbd>S</kbd> hoặc <kbd>Space</kbd></td><td>Nghe</td></tr>
-        <tr><td><kbd>Shift</kbd>+<kbd>S</kbd></td><td>Nghe chậm (nếu câu có)</td></tr>
-        <tr><td><kbd>H</kbd></td><td>Gợi ý</td></tr>
-        <tr><td>Gõ chữ</td><td>Đưa con trỏ vào ô trả lời</td></tr>
-        <tr><td><kbd>Esc</kbd></td><td>Đóng cửa sổ</td></tr>
-        <tr><td><kbd>?</kbd></td><td>Mở/đóng bảng này</td></tr>
+        <tr><td><kbd>1</kbd>–<kbd>6</kbd></td><td>Choose answer number</td></tr>
+        <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Move the highlight to another answer</td></tr>
+        <tr><td><kbd>→</kbd></td><td>Next question (after answering)</td></tr>
+        <tr><td><kbd>Enter</kbd></td><td>Choose the highlighted answer; after answering, press Next; while typing, check</td></tr>
+        <tr><td><kbd>S</kbd> hoặc <kbd>Space</kbd></td><td>Listen</td></tr>
+        <tr><td><kbd>Shift</kbd>+<kbd>S</kbd></td><td>Listen slowly (if available)</td></tr>
+        <tr><td><kbd>H</kbd></td><td>Hint</td></tr>
+        <tr><td>Type</td><td>Move the cursor into the answer box</td></tr>
+        <tr><td><kbd>Esc</kbd></td><td>Close the window</td></tr>
+        <tr><td><kbd>?</kbd></td><td>Open/close this list</td></tr>
       </table></div>`;
     h.onclick=e=>{if(e.target===h||e.target.id==="kbdClose")h.remove()};
     document.body.appendChild(h);

@@ -1,0 +1,100 @@
+501|||[Vorher] war ich in Wien.|I was in Vienna before.|
+502|das|Babys|Das [Baby] schläft.|The baby is sleeping.|
+503|der|Orte|Das ist ein schöner [Ort].|That's a beautiful place.|
+504|||Ich [sorge] für meine Familie.|I take care of my family.|
+505|||Ich verstehe [kaum] etwas.|I hardly understand anything.|
+506|die|Partys|Die [Party] ist toll.|The party is great.|
+507|||Ich [verstecke] mich.|I'm hiding.|
+508|der|Sinne|Das macht keinen [Sinn].|That makes no sense.|
+509|||[Wem] gehört das?|Whom does this belong to?|
+510|||Das ist die [einzige] Lösung.|That's the only solution.|
+511|die|Millionen|Eine [Million] Euro.|One million euros.|
+512|das|Krankenhäuser|Er ist im [Krankenhaus].|He is in the hospital.|krank (414) + Haus (152)
+513|||Wir sehen uns [irgendwann].|We'll see each other sometime.|
+514|||Ich bin [dafür].|I'm for it.|
+515|der|Doktoren|Der [Doktor] kommt.|The doctor is coming.|
+516|||Ich [kümmere] mich um das Kind.|I take care of the child.|
+517|||Die Ampel ist [rot].|The traffic light is red.|
+518|die|Höllen|Das ist die [Hölle]!|This is hell!|
+519|die|Stimmen|Ich höre deine [Stimme].|I hear your voice.|
+520|||Mir [fehlt] Geld.|I lack money.|
+521|||Ich [verdiene] gut.|I earn well.|
+522|||Ich suche [überall].|I'm looking everywhere.|
+523|der|Dollar|Das kostet zehn [Dollar].|That costs ten dollars.|
+524|die|—|Ich brauche [Ruhe].|I need peace and quiet.|
+525|||Es ist schon [dunkel].|It's already dark.|
+526|die|Gefahren|Das ist eine [Gefahr].|That's a danger.|
+527|||Ich [hasse] Lügen.|I hate lies.|
+528|das|Ziele|Das [Ziel] ist nah.|The goal is near.|
+529|||Was [bedeutet] das?|What does that mean?|
+530|die|Sonnen|Die [Sonne] scheint.|The sun is shining.|
+531|||Das ist [interessant].|That's interesting.|
+532|||Die Aufgabe ist [schwierig].|The task is difficult.|
+533|das|Tiere|Der Hund ist ein [Tier].|The dog is an animal.|
+534|das|Kinos|Wir gehen ins [Kino].|We're going to the cinema.|
+535|||Der Kuchen ist [süß].|The cake is sweet.|
+536|das|Meere|Das [Meer] ist blau.|The sea is blue.|
+537|||Die Tür ist [offen].|The door is open.|
+538|der|Onkel|Mein [Onkel] wohnt in Hamburg.|My uncle lives in Hamburg.|
+539|||Wann kommst du [zurück]?|When are you coming back?|
+540|||[Entschuldigen] Sie bitte!|Excuse me, please!|
+541|der|—|Das ist [Mist]!|That's rubbish!|
+542|der|Punkte|Das ist ein [Punkt].|That's a point.|
+543|der|Sommer|Im [Sommer] ist es warm.|In summer it's warm.|
+544|||Er hat sich [verletzt].|He hurt himself.|
+545|die|Arten|Das ist eine gute [Art].|That's a good way.|
+546|||Ich [besuche] meine Oma.|I visit my grandma.|
+547|die|—|Die [Zukunft] ist unsicher.|The future is uncertain.|
+548|der|Anfänge|Am [Anfang] war es schwer.|At the beginning it was hard.|
+549|||Der Kaffee ist [schwarz].|The coffee is black.|
+550|||Ich bin [wach].|I'm awake.|
+551|||Die Hitze [bringt] mich um.|The heat is killing me.|
+552|der|Geburtstage|Alles Gute zum [Geburtstag]!|Happy birthday!|Geburt + Tag (110)
+553|der|Idioten|Er ist ein [Idiot].|He's an idiot.|
+554|||Ich [fliege] nach Hanoi.|I'm flying to Hanoi.|
+555|der|Reste|Den [Rest] esse ich.|I'll eat the rest.|
+556|||[Damals] war ich jung.|Back then I was young.|
+557|das|—|Das [Wetter] ist schön.|The weather is nice.|
+558|die|Tanten|Meine [Tante] wohnt in Graz.|My aunt lives in Graz.|
+559|||Ich [folge] dir.|I follow you.|
+560|||Ich [erwarte] dich.|I expect you.|
+561|der|Blicke|Ein [Blick] genügt.|One look is enough.|
+562|||Du [lügst]!|You're lying!|
+563|das|Biere|Ein [Bier], bitte.|A beer, please.|
+564|||Die Wand ist [weiß].|The wall is white.|
+565|||Das Auto ist [kaputt].|The car is broken.|
+566|||Das ist [anders].|That's different.|
+567|der|Teufel|Der [Teufel] ist böse.|The devil is evil.|
+568|||Ich [nehme] dich [mit].|I'll take you along.|
+569|||Das ist [wunderbar]!|That's wonderful!|
+570|||[Zuerst] essen wir.|First we eat.|
+571|||Die Wohnung ist [unten].|The flat is downstairs.|
+572|||Ich [trage] die Tasche.|I carry the bag.|
+573|der|Weine|Ein Glas [Wein], bitte.|A glass of wine, please.|
+574|||Ich [ändere] meine Pläne.|I change my plans.|
+575|||Ich [erkenne] dich.|I recognise you.|
+576|||Ich [überlege] noch.|I'm still thinking.|
+577|das|Gefängnisse|Er ist im [Gefängnis].|He is in prison.|
+578|||Ich [vermisse] dich.|I miss you.|
+579|||[Wenigstens] regnet es nicht.|At least it's not raining.|
+580|die|Hochzeiten|Die [Hochzeit] ist im Juni.|The wedding is in June.|
+581|||Ich [ziehe] nach Berlin.|I'm moving to Berlin.|
+582|||Wir [tanzen] gern.|We like dancing.|
+583|||[Solche] Fehler passieren.|Such mistakes happen.|
+584|das|Ohren|Ich habe zwei [Ohren].|I have two ears.|
+585|||Es ist [zwar] kalt, aber schön.|It's admittedly cold, but nice.|
+586|||Ich möchte dich [kennenlernen].|I'd like to get to know you.|
+587|der|Böden|Der [Boden] ist nass.|The floor is wet.|
+588|||Ich bin [verheiratet].|I'm married.|
+589|||Er hat den Unfall [überlebt].|He survived the accident.|
+590|der|Züge|Der [Zug] kommt pünktlich.|The train comes on time.|
+591|||Sie [singt] gern.|She likes singing.|
+592|||Das Auto [des] Mannes.|The man's car.|
+593|||Ich bin [bereits] da.|I'm already here.|
+594|die|Katzen|Die [Katze] schläft.|The cat is sleeping.|
+595|||Ich komme nicht, [nämlich] ich bin krank.|I'm not coming, namely I'm ill.|
+596|||Ich [gebe] nicht [auf].|I won't give up.|
+597|der|Ärsche|Er ist ein [Arsch].|He's a jerk.|
+598|||Das ist [normal].|That's normal.|
+599|||[Falls] du kommst, ruf an.|In case you come, call.|
+600|||Ich [genauso].|Me too.|

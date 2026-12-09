@@ -1,0 +1,100 @@
+401|||Das ist sehr [gefährlich].|That's very dangerous.|
+402|die|—|Ruf die [Polizei]!|Call the police!|
+403|||Ich [verspreche] es dir.|I promise you.|
+404|der|Typen|Der [Typ] ist nett.|The guy is nice.|
+405|||Sie [kämpfen] für ihre Rechte.|They fight for their rights.|
+406|||Wir sind [sechs].|There are six of us.|
+407|||Der Zug fährt um [sieben].|The train leaves at seven.|
+408|||Ich schlafe [acht] Stunden.|I sleep eight hours.|
+409|||Mein Sohn ist [neun].|My son is nine.|
+410|die|Ahnungen|Ich habe keine [Ahnung].|I have no idea.|
+411|||Das ist [toll]!|That's great!|
+412|die|Nachrichten|Ich habe eine [Nachricht] für dich.|I have a message for you.|
+413|||Ich wohne [seit] zwei Jahren hier.|I've lived here for two years.|
+414|||Ich bin [krank].|I'm ill.|
+415|||[Unser] Haus ist groß.|Our house is big.|
+416|die|Waffen|Die [Waffe] ist gefährlich.|The weapon is dangerous.|
+417|||Sie ist sehr [jung].|She is very young.|
+418|||Das ist [echt]!|That's real!|
+419|der|Jobs|Ich habe einen neuen [Job].|I have a new job.|
+420|||Das ist [möglich].|That's possible.|
+421|||Ich [freue] mich.|I'm glad.|
+422|||Das Geld [reicht] nicht.|The money isn't enough.|
+423|||Das ist [weit] weg.|That's far away.|
+424|der|Chefs|Der [Chef] ist nett.|The boss is nice.|
+425|||[Sonst] komme ich zu spät.|Otherwise I'll be late.|
+426|der|Teile|Ein [Teil] des Buches.|A part of the book.|
+427|||Ich [stehe] um sieben [auf].|I get up at seven.|
+428|||[Zwischen] Berlin und Hamburg.|Between Berlin and Hamburg.|
+429|der|Kaffees|Ein [Kaffee], bitte.|A coffee, please.|
+430|||Ich [schaffe] das.|I can manage that.|
+431|||Das [passt] gut.|That fits well.|
+432|||[Eins], zwei, drei!|One, two, three!|
+433|||Ich [rufe] meine Mutter.|I'm calling my mother.|
+434|das|Stücke|Ein [Stück] Kuchen.|A piece of cake.|
+435|||Ich helfe [ihnen].|I'm helping them.|
+436|||Das ist [besonders] schön.|That's especially beautiful.|
+437|||Fahr bitte [langsam]!|Please drive slowly!|
+438|das|Lichter|Das [Licht] ist an.|The light is on.|
+439|||Die Sonne [scheint].|The sun is shining.|
+440|||Kannst du das [erklären]?|Can you explain that?|
+441|||Bitte [nochmal]!|Once more, please!|
+442|die|—|Ich höre gern [Musik].|I like listening to music.|
+443|||[Welcher] Zug fährt nach Wien?|Which train goes to Vienna?|
+444|||[Früher] wohnte ich in Berlin.|Formerly I lived in Berlin.|
+445|||Ich komme [vom] Bahnhof.|I'm coming from the station.|
+446|||[Trotzdem] gehe ich.|Nevertheless I'm going.|
+447|das|Spiele|Das [Spiel] beginnt um acht.|The game starts at eight.|
+448|der|Pläne|Ich habe einen [Plan].|I have a plan.|
+449|||Es ist kalt [draußen].|It's cold outside.|
+450|||Das [klingt] gut.|That sounds good.|
+451|||Das ist [ernst].|That's serious.|
+452|die|Wohnungen|Meine [Wohnung] ist klein.|My apartment is small.|
+453|die|Entschuldigungen|Ich bitte um [Entschuldigung].|I ask for forgiveness.|entschuldigen (540) + -ung (Nomenbildung)
+454|||Ist der Platz [frei]?|Is this seat free?|
+455|||Ich bin [zuhause].|I'm at home.|
+456|||Ich [bezahle] die Rechnung.|I'll pay the bill.|
+457|||[Wen] liebst du?|Whom do you love?|
+458|der|Euro|Das kostet fünf [Euro].|That costs five euros.|
+459|||Ich bin [beim] Arzt.|I'm at the doctor's.|
+460|||Er [schlägt] den Ball.|He hits the ball.|
+461|||Ich habe [irgendwas] gehört.|I heard something.|
+462|||Der Bus ist [voll].|The bus is full.|
+463|||Ich habe [davon] genug.|I have enough of that.|
+464|||Das Essen ist [super].|The food is great.|
+465|||Darf ich mich [vorstellen]?|May I introduce myself?|
+466|die|Schulden|Die [Schuld] liegt bei mir.|The blame is mine.|
+467|||Das [kostet] viel.|That costs a lot.|
+468|||Die Wohnung ist [oben].|The flat is upstairs.|
+469|das|—|Das [Zeug] ist teuer.|That stuff is expensive.|
+470|||Das ist [perfekt]!|That's perfect!|
+471|||Wir [zahlen] bitte!|We'd like to pay, please!|
+472|||Ich [lege] das Buch hin.|I put the book down.|
+473|||Ich gebe [einem] Mann Geld.|I give money to a man.|
+474|||[Bevor] ich gehe, esse ich.|Before I go, I eat.|
+475|||Das ist [total] schön.|That's totally beautiful.|
+476|der|Himmel|Der [Himmel] ist blau.|The sky is blue.|
+477|der|Schätze|Der [Schatz] ist alt.|The treasure is old.|
+478|||Er [rettet] das Kind.|He saves the child.|
+479|der|Fehler|Das ist ein [Fehler].|That's a mistake.|
+480|||Pass bitte [auf]!|Please pay attention!|
+481|der|—|Ich habe [Hunger].|I'm hungry.|
+482|||Das ist [cool].|That's cool.|
+483|||[Deshalb] bleibe ich.|That's why I'm staying.|
+484|die|Chancen|Das ist meine [Chance].|That's my chance.|
+485|das|Feuer|Das [Feuer] brennt.|The fire is burning.|
+486|||Er [schießt] ein Tor.|He shoots a goal.|
+487|das|Bilder|Das [Bild] hängt im Flur.|The picture hangs in the hallway.|
+488|||Ich [antworte] dir morgen.|I'll answer you tomorrow.|
+489|||Wie soll ich dich [nennen]?|What should I call you?|
+490|||Ich [sehe] mir den Film an.|I'm watching the film.|
+491|||Das ist [schrecklich].|That's terrible.|
+492|der|Kerle|Der [Kerl] ist nett.|The guy is nice.|
+493|||Ich [verkaufe] mein Auto.|I'm selling my car.|
+494|der|Tische|Der [Tisch] ist groß.|The table is big.|
+495|der|Wagen|Der [Wagen] steht vor dem Haus.|The car is in front of the house.|
+496|die|Sekunden|Warte eine [Sekunde]!|Wait a second!|
+497|||Es ist [halb] acht.|It's half past seven.|
+498|||Auf [Wiedersehen]!|Goodbye!|wieder (83) + sehen (54)
+499|die|Personen|Eine [Person] kommt.|A person is coming.|
+500|||Ich habe ein [eigenes] Haus.|I have my own house.|

@@ -1,0 +1,100 @@
+791|das|Bäder|Das [Bad] ist sauber.|The bathroom is clean.|
+792|||Ich [erledige] das heute.|I'll take care of that today.|
+793|||Das ist [witzig].|That's funny.|
+794|die|Tassen|Eine [Tasse] Tee, bitte.|A cup of tea, please.|
+795|das|Boote|Das [Boot] fährt auf dem See.|The boat sails on the lake.|
+796|||Er ist sehr [schlau].|He's very clever.|
+797|der|Zähne|Mein [Zahn] tut weh.|My tooth hurts.|
+798|||Die Bank ist [drüben].|The bank is over there.|
+799|der|Fernseher|Der [Fernseher] ist neu.|The TV is new.|
+800|das|Hemden|Das [Hemd] ist weiß.|The shirt is white.|
+801|||Sei [vorsichtig]!|Be careful!|
+802|die|—|[Vorsicht], heiß!|Careful, hot!|
+803|der|Kuchen|Der [Kuchen] ist lecker.|The cake is delicious.|
+804|||Das [schmeckt] gut.|That tastes good.|
+805|der|Finger|Mein [Finger] tut weh.|My finger hurts.|
+806|der|Hälse|Mein [Hals] ist trocken.|My throat is dry.|
+807|||Das ist [komplett] fertig.|That's completely finished.|
+808|der|Erfolge|Das ist ein [Erfolg]!|That's a success!|
+809|||Das [dauert] lange.|That takes a long time.|
+810|der|Wünsche|Ich habe einen [Wunsch].|I have a wish.|
+811|||Ich [schenke] dir ein Buch.|I'll give you a book.|
+812|||Das ist [direkt] neben dem Bahnhof.|That's right next to the station.|
+813|||Wir [feiern] heute.|We're celebrating today.|
+814|der|Stürme|Der [Sturm] ist stark.|The storm is strong.|
+815|die|Decken|Die [Decke] ist weiß.|The ceiling is white.|
+816|der|Keller|Im [Keller] ist es kalt.|It's cold in the cellar.|
+817|das|Museen|Das [Museum] ist alt.|The museum is old.|
+818|der|Helden|Er ist ein [Held].|He is a hero.|
+819|||Der Hund [greift] an.|The dog attacks.|
+820|der|Flughäfen|Der [Flughafen] ist groß.|The airport is big.|Flug + Hafen
+821|das|Flugzeuge|Das [Flugzeug] startet.|The plane takes off.|Flug + Zeug (Gerät)
+822|die|Brücken|Die [Brücke] ist lang.|The bridge is long.|
+823|||[Schließlich] haben wir es geschafft.|After all, we managed it.|
+824|||Bist du [ehrlich]?|Are you honest?|
+825|||Ich [melde] mich.|I'm reporting in.|
+826|das|Löcher|Der Schuh hat ein [Loch].|The shoe has a hole.|
+827|der|Monde|Der [Mond] ist hell.|The moon is bright.|
+828|||Die Wäsche ist [trocken].|The laundry is dry.|
+829|der|Vögel|Der [Vogel] singt.|The bird sings.|
+830|||Das Kissen ist [weich].|The pillow is soft.|
+831|das|Dächer|Das [Dach] ist rot.|The roof is red.|
+832|der|—|Der [Schnee] ist weiß.|The snow is white.|
+833|||Ich [atme] tief.|I breathe deeply.|
+834|die|Wände|Die [Wand] ist weiß.|The wall is white.|
+835|der|Stühle|Der [Stuhl] ist bequem.|The chair is comfortable.|
+836|die|Treppen|Die [Treppe] ist steil.|The staircase is steep.|
+837|das|Dörfer|Das [Dorf] ist klein.|The village is small.|
+838|||Ich [sammle] Briefmarken.|I collect stamps.|
+839|||Ich [klettere] auf den Berg.|I climb the mountain.|
+840|||Er ist sehr [mutig].|He is very brave.|
+841|der|—|Ich habe [Mut].|I have courage.|
+842|die|Prüfungen|Die [Prüfung] ist morgen.|The exam is tomorrow.|
+843|||Ich [bestehe] die Prüfung.|I pass the exam.|
+844|der|Anrufe|Ich habe einen [Anruf] bekommen.|I got a phone call.|an + Ruf (433)
+845|die|Mengen|Eine [Menge] Leute.|A lot of people.|
+846|der|Termine|Ich habe einen [Termin].|I have an appointment.|
+847|||Ich [wette] nicht.|I don't bet.|
+848|||Das kostet [ungefähr] zehn Euro.|That costs about ten euros.|
+849|||[Deswegen] komme ich nicht.|That's why I'm not coming.|
+850|||Ich [bitte] dich um Hilfe.|I ask you for help.|
+851|||Das ist [seltsam].|That's strange.|
+852|die|Banken|Die [Bank] ist offen.|The bank is open.|
+853|||Ich [träume] oft.|I often dream.|
+854|||Es [klappt] gut.|It's working well.|
+855|||Er ist sehr [reich].|He is very rich.|
+856|||Es sind [etwa] zehn.|There are about ten.|
+857|der|Bäume|Der [Baum] ist alt.|The tree is old.|
+858|||Er ist [arm].|He is poor.|
+859|||Ich denke [darüber] nach.|I think about it.|
+860|||Das ist [wunderschön]!|That's gorgeous!|
+861|das|Messer|Das [Messer] ist scharf.|The knife is sharp.|
+862|||[Diesmal] komme ich.|This time I'm coming.|
+863|||Das [funktioniert] nicht.|That doesn't work.|
+864|der|—|Ich mache gern [Sport].|I like doing sport.|
+865|||Das ist [furchtbar].|That's awful.|
+866|||Ich [bestelle] einen Kaffee.|I order a coffee.|
+867|||Der Tee ist [schwach].|The tea is weak.|
+868|das|—|In welchem [Alter] bist du?|At what age are you?|
+869|||[Nachdem] ich gegessen habe, gehe ich.|After I've eaten, I'm going.|
+870|||Der Film wird [gedreht].|The film is being shot.|
+871|||Das war [gemein]!|That was mean!|
+872|||Ich freue mich [darauf].|I'm looking forward to it.|
+873|das|Restaurants|Das [Restaurant] ist gut.|The restaurant is good.|
+874|||Ich bin [verliebt].|I'm in love.|
+875|||Der Schlüssel [steckt].|The key is stuck.|
+876|||[Außerdem] ist es spät.|Besides, it's late.|
+877|das|Fahrräder|Das [Fahrrad] ist neu.|The bicycle is new.|fahren (208) + Rad
+878|||Das Bild [hängt] an der Wand.|The picture hangs on the wall.|
+879|||Ich fühle mich [einsam].|I feel lonely.|
+880|||Er [zerstört] das Haus.|He destroys the house.|
+881|||Er ist sehr [berühmt].|He is very famous.|
+882|der|Engel|Du bist ein [Engel].|You're an angel.|
+883|||[Nachher] essen wir.|Afterwards we eat.|
+884|||Das Zimmer ist [hell].|The room is bright.|
+885|der|Geister|Der [Geist] ist weg.|The ghost is gone.|
+886|||Ich [schwöre] es dir.|I swear it to you.|
+887|||[Jedenfalls] komme ich.|In any case I'm coming.|
+888|||Ich [bereite] das Essen vor.|I prepare the food.|
+889|der|Polizisten|Der [Polizist] hilft.|The police officer helps.|
+890|||[Außer] mir ist niemand da.|Apart from me, nobody is here.|
