@@ -1,0 +1,100 @@
+101|der|Männer|Der [Mann] wohnt in Berlin.|The man lives in Berlin.|
+102|||Wie [heißt] du?|What is your name?|
+103|der|Götter|[Gott] sei Dank!|Thank God!|
+104|||Ich habe [einen] Hund.|I have a dog.|
+105|||Ich [finde] das gut.|I think that's good.|
+106|die|Zeiten|Ich habe keine [Zeit].|I have no time.|
+107|||[Danke] schön!|Thank you very much!|
+108|||Wir [reden] über Politik.|We talk about politics.|
+109|||Ich [nehme] den Bus.|I take the bus.|
+110|der|Tage|Guten [Tag]!|Good day!|
+111|||[Vor] dem Haus steht ein Auto.|There is a car in front of the house.|
+112|||Ich [bleibe] zu Hause.|I'm staying at home.|
+113|||[Dieser] Mann ist nett.|This man is nice.|
+114|||Ich [mag] Kaffee.|I like coffee.|
+115|die|Frauen|Die [Frau] ist Ärztin.|The woman is a doctor.|
+116|||Sprichst du [Deutsch]?|Do you speak German?|
+117|||[Hallo], wie geht's?|Hi, how are you?|
+118|||[Wann] kommst du?|When are you coming?|
+119|||[Alle] sind da.|Everyone is here.|
+120|||Ich [frage] den Lehrer.|I ask the teacher.|
+121|die|—|Die [Leute] sind nett.|The people are nice.|
+122|||Ich komme [gleich].|I'm coming right away.|
+123|||Das ist [einfach].|That is simple.|
+124|||Ich weiß nicht, [ob] er kommt.|I don't know whether he is coming.|
+125|||Ich [höre] Musik.|I'm listening to music.|
+126|||Ich [verstehe] dich.|I understand you.|
+127|||[Natürlich] komme ich!|Of course I'm coming!|
+128|||Ich [warte] auf den Bus.|I'm waiting for the bus.|
+129|||Wir sprechen [über] das Wetter.|We talk about the weather.|
+130|||Das ist [richtig].|That's correct.|
+131|das|Leben|Das [Leben] ist schön.|Life is beautiful.|
+132|||Die [anderen] Kinder spielen.|The other children are playing.|
+133|||Was [meinst] du?|What do you think?|
+134|||Der Tisch [steht] in der Küche.|The table stands in the kitchen.|
+135|||[Dein] Buch liegt hier.|Your book is here.|
+136|der|Väter|Mein [Vater] arbeitet viel.|My father works a lot.|
+137|||Das ist [gar] nicht schlimm.|That's not bad at all.|
+138|||Alles [klar]!|All clear!|
+139|||Wir [leben] in Berlin.|We live in Berlin.|
+140|die|Mütter|Meine [Mutter] kocht gut.|My mother cooks well.|
+141|||Kannst du mir [helfen]?|Can you help me?|
+142|||Das Wetter ist [schön].|The weather is nice.|
+143|||Ich [kenne] Wien.|I know Vienna.|
+144|||Die Katze ist [weg].|The cat is gone.|
+145|||Ich habe [zwei] Kinder.|I have two children.|
+146|||Ich [laufe] jeden Morgen.|I run every morning.|
+147|das|Jahre|Ein [Jahr] hat zwölf Monate.|A year has twelve months.|
+148|||Ich [liebe] die Musik.|I love music.|
+149|||Hier [darf] man parken.|Here one may park.|
+150|||[Heute] ist Montag.|Today is Monday.|
+151|||Ich [versuche] es.|I'll try.|
+152|das|Häuser|Das [Haus] ist groß.|The house is big.|
+153|||Ich komme [am] Montag.|I'm coming on Monday.|
+154|der|Herren|Guten Tag, [Herr] Müller!|Good day, Mr Müller!|
+155|||Ich liebe [euch].|I love you (plural).|
+156|||Ich komme [erst] um acht.|I'm not coming until eight.|
+157|das|Kinder|Das [Kind] spielt.|The child is playing.|
+158|||Bis [morgen]!|See you tomorrow!|
+159|der|Freunde|Mein [Freund] wohnt in Graz.|My friend lives in Graz.|
+160|||Ich war [nie] in Italien.|I've never been to Italy.|
+161|||Ich komme bald [zurück].|I'll be back soon.|
+162|||Mein Bruder ist [groß].|My brother is tall.|
+163|||[Gestern] war ich krank.|Yesterday I was ill.|
+164|der|Abende|Guten [Abend]!|Good evening!|
+165|||Ich [bekomme] einen Brief.|I'm getting a letter.|
+166|||[Hey], wie geht's?|Hey, how's it going?|
+167|||Die Kinder [spielen] im Garten.|The children play in the garden.|
+168|||Ich habe [drei] Brüder.|I have three brothers.|
+169|||Wir wohnen [zusammen].|We live together.|
+170|||Bitte [weiter] gehen!|Please keep going!|
+171|das|Gelder|Ich habe kein [Geld].|I have no money.|
+172|||[Okay], ich komme.|Okay, I'm coming.|
+173|||Der Bus steht [dort].|The bus is over there.|
+174|||Bist du [sicher]?|Are you sure?|
+175|||Ich gehe [zum] Bahnhof.|I'm going to the station.|
+176|der|Namen|Wie ist Ihr [Name]?|What is your name?|
+177|||Die Pflanze ist [gestorben].|The plant has died.|
+178|||Was ist [passiert]?|What happened?|
+179|die|Nächte|Gute [Nacht]!|Good night!|
+180|||[Jeder] kann das lernen.|Everyone can learn this.|
+181|||Ich warte schon [lange].|I've been waiting for a long time.|
+182|die|Welten|Die [Welt] ist groß.|The world is big.|
+183|||Ich wohne [allein].|I live alone.|
+184|||Ich habe es [vergessen].|I forgot it.|
+185|||Das geht [schnell].|That's quick.|
+186|||Mein Opa ist sehr [alt].|My grandpa is very old.|
+187|||Ich komme [sofort]!|I'm coming immediately!|
+188|die|Hände|Gib mir die [Hand].|Give me your hand.|
+189|die|Sachen|Das ist eine gute [Sache].|That's a good thing.|
+190|||Das ist sehr [wichtig].|That is very important.|
+191|||Das ist [genau] richtig.|That's exactly right.|
+192|der|Morgen|Guten [Morgen]!|Good morning!|
+193|||Ich [arbeite] in Berlin.|I work in Berlin.|
+194|||[Morgen] komme ich.|I'm coming tomorrow.|
+195|||Das Auto ist [neu].|The car is new.|
+196|das|Probleme|Das ist kein [Problem].|That's no problem.|
+197|||Kaffee [ohne] Zucker.|Coffee without sugar.|
+198|||Ich [treffe] meine Freunde.|I'm meeting my friends.|
+199|||Ich [suche] meinen Schlüssel.|I'm looking for my key.|
+200|||Die Blume ist [tot].|The flower is dead.|

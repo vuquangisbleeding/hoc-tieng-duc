@@ -1,0 +1,1001 @@
+# rank|word|pos|meaning|level  (level "?" = not yet confirmed from source)
+1|ich|pron|I|A1
+2|sein|v|to be; his/its|A1
+3|das|art|the (neuter); that/this|A1
+4|die|art|the (feminine/plural); who/which|A1
+5|du|pron|you (informal singular)|A1
+6|der|art|the (masculine); who/which|A1
+7|nicht|adv|not|A1
+8|und|conj|and|A1
+9|es|pron|it|A1
+10|sie|pron|she/they; formal you|A1
+11|haben|v|to have|A1
+12|was|pron|what; something|A1
+13|wir|pron|we|A1
+14|zu|prep|to; too much|A1
+15|ein|art|a/an; one|A1
+16|er|pron|he|A1
+17|werden|v|to become; future auxiliary|A1
+18|in|prep|in/into|A1
+19|mit|prep|with|A1
+20|ja|adv|yes; indeed|A1
+21|wie|adv|how; like/as|A1
+22|den|art|the (masc. accusative)|A1
+23|mir|pron|me (dative)|A1
+24|können|v|can; be able to|A1
+25|auf|prep|on/onto/upon|A1
+26|mich|pron|me (accusative)|A1
+27|dass|conj|that|A1
+28|so|adv|so; like this|A1
+29|eine|art|a/an (feminine)|A1
+30|aber|conj|but; however|A1
+31|hier|adv|here|A1
+32|für|prep|for|A1
+33|von|prep|from; of; by|A1
+34|wollen|v|to want|A1
+35|dich|pron|you (accusative)|A1
+36|noch|adv|still; yet; another|A1
+37|an|prep|at/on/to|A1
+38|da|adv|there; since|A1
+39|dir|pron|you (dative)|A1
+40|wenn|conj|if; when|A1
+41|gut|adj|good; well|A1
+42|man|pron|one/people|A1
+43|auch|adv|also; too|A1
+44|nur|adv|only; just|A1
+45|machen|v|to do; make|A1
+46|wissen|v|to know (a fact)|A1
+47|gehen|v|to go; work out|A1
+48|jetzt|adv|now|A1
+49|mein|det|my|A1
+50|doch|adv|yet; after all|A1
+51|kommen|v|to come|A1
+52|müssen|v|must; have to|A1
+53|sagen|v|to say; tell|A1
+54|sehen|v|to see|A1
+55|nein|adv|no|A1
+56|dann|adv|then|A1
+57|sehr|adv|very|A1
+58|im|prep|in the|A1
+59|sollen|v|should|A1
+60|ihn|pron|him (accusative)|A1
+61|uns|pron|us|A1
+62|schon|adv|already|A1
+63|mal|adv|time(s); once|A1
+64|kein|det|no; not a|A1
+65|oder|conj|or|A1
+66|denn|conj|because; then|A1
+67|um|prep|around; at (time)|A1
+68|mehr|adv|more|A1
+69|also|adv|so; therefore|A1
+70|ihm|pron|him/it (dative)|A1
+71|wo|adv|where|A1
+72|sich|pron|himself/herself|A1
+73|alles|pron|everything|A1
+74|nach|prep|after; to|A1
+75|ihr|pron|you (plural); her/their|A1
+76|aus|prep|out of; from|A1
+77|bei|prep|at; near|A1
+78|geben|v|to give; there is|A1
+79|immer|adv|always|A1
+80|etwas|pron|something|A1
+81|warum|adv|why|A1
+82|nichts|pron|nothing|A1
+83|wieder|adv|again|A1
+84|tun|v|to do|A1
+85|lassen|v|to let; leave|A1
+86|denken|v|to think|A1
+87|als|conj|when; than|A1
+88|dem|art|the (dative masc./neut.)|A1
+89|gerade|adv|just; right now|A1
+90|wirklich|adv|really|A1
+91|glauben|v|to believe|A1
+92|viel|det|much; a lot|A1
+93|brauchen|v|to need|A1
+94|weil|conj|because|A1
+95|vielleicht|adv|maybe|A1
+96|wer|pron|who|A1
+97|gern|adv|gladly|A1
+98|bitte|interj|please|A1
+99|ganz|adv|quite; completely|A1
+100|los|adv|going on; go!|A1
+101|der Mann|n|man; husband|A1
+102|heißen|v|to be called|A1
+103|der Gott|n|God|A1
+104|einen|art|a/an (masc. accusative)|A1
+105|finden|v|to find|A1
+106|die Zeit|n|time|A1
+107|danke|interj|thank you|A1
+108|reden|v|to talk|A1
+109|nehmen|v|to take|A1
+110|der Tag|n|day|A1
+111|vor|prep|before; ago|A1
+112|bleiben|v|to stay|A1
+113|dieser|det|this|A1
+114|mögen|v|to like|A1
+115|die Frau|n|woman; wife|A1
+116|sprechen|v|to speak|A1
+117|hallo|interj|hello|A1
+118|wann|adv|when|A1
+119|alle|pron|all; everyone|A1
+120|fragen|v|to ask|A1
+121|die (pl.) Leute|n|people|A1
+122|gleich|adv|in a moment|A1
+123|einfach|adv|simply; simple|A1
+124|ob|conj|whether|A1
+125|hören|v|to hear|A1
+126|verstehen|v|to understand|A1
+127|natürlich|adv|of course|A1
+128|warten|v|to wait|A1
+129|über|prep|over; about|A1
+130|richtig|adj|right; correct|A1
+131|das Leben|n|life|A1
+132|andere|det|other|A1
+133|meinen|v|to mean|A1
+134|stehen|v|to stand|A1
+135|dein|det|your (informal)|A1
+136|der Vater|n|father|A1
+137|gar|adv|at all|A1
+138|klar|adj|clear; sure|A1
+139|leben|v|to live|A1
+140|die Mutter|n|mother|A1
+141|helfen|v|to help|A1
+142|schön|adj|beautiful; nice|A1
+143|kennen|v|to know (person/place)|A1
+144|weg|adv|away; gone|A1
+145|zwei|num|two|A1
+146|laufen|v|to run; walk|A1
+147|das Jahr|n|year|A1
+148|lieben|v|to love|A1
+149|dürfen|v|to be allowed|A1
+150|heute|adv|today|A1
+151|versuchen|v|to try|A2
+152|das Haus|n|house; home|A1
+153|am|prep|at the; most|A1
+154|der Herr|n|gentleman; Mr|A1
+155|euch|pron|you (plural)|A1
+156|erst|adv|first; not until|A1
+157|das Kind|n|child|A1
+158|bis|prep|until; by|A1
+159|der Freund|n|friend|A1
+160|nie|adv|never|A1
+161|zurück|adv|back|A1
+162|groß|adj|big; tall|A1
+163|gestern|adv|yesterday|A1
+164|der Abend|n|evening|A1
+165|bekommen|v|to get; receive|A1
+166|hey|interj|hey|A1
+167|spielen|v|to play|A1
+168|drei|num|three|A1
+169|zusammen|adv|together|A1
+170|weiter|adv|further; on|A1
+171|das Geld|n|money|A1
+172|okay|interj|okay|A1
+173|dort|adv|there|A1
+174|sicher|adj|sure; safe|A1
+175|zum|prep|to the|A1
+176|der Name|n|name|A1
+177|sterben|v|to die|A2
+178|passieren|v|to happen|A2
+179|die Nacht|n|night|A1
+180|jeder|det|each; every|A1
+181|lange|adv|for a long time|A1
+182|die Welt|n|world|A1
+183|allein|adv|alone|A2
+184|vergessen|v|to forget|A2
+185|schnell|adj|fast; quick|A1
+186|alt|adj|old|A1
+187|sofort|adv|immediately|A2
+188|die Hand|n|hand|A1
+189|die Sache|n|thing; matter|A2
+190|wichtig|adj|important|A1
+191|genau|adv|exactly|A1
+192|der Morgen|n|morning|A1
+193|arbeiten|v|to work|A1
+194|morgen|adv|tomorrow|A1
+195|neu|adj|new|A1
+196|das Problem|n|problem|A1
+197|ohne|prep|without|A1
+198|treffen|v|to meet|A2
+199|suchen|v|to look for|A1
+200|tot|adj|dead|A2
+201|bringen|v|to bring|A1
+202|die Angst|n|fear|A2
+203|klein|adj|small|A1
+204|oh|interj|oh|A1
+205|das Ding|n|thing|A2
+206|nett|adj|nice; kind|A1
+207|gegen|prep|against; around|A2
+208|fahren|v|to drive|A1
+209|essen|v|to eat|A1
+210|nun|adv|now; well|A2
+211|der Mensch|n|human; person|A1
+212|die Frage|n|question|A1
+213|wenig|det|little; few|A1
+214|stimmen|v|to be right; vote|A2
+215|schlafen|v|to sleep|A1
+216|hoffen|v|to hope|A2
+217|der Moment|n|moment|A1
+218|einmal|adv|once|A1
+219|anrufen|v|to call|A2
+220|halt|adv|just; simply|A2
+221|das Auto|n|car|A1
+222|kriegen|v|to get|A2
+223|schlecht|adj|bad|A1
+224|aussehen|v|to look; appear|A2
+225|jemand|pron|someone|A2
+226|die Uhr|n|clock; watch|A1
+227|niemand|pron|no one|A2
+228|bisschen|det|a little|A1
+229|der Junge|n|boy|A2
+230|wohl|adv|probably|A2
+231|zeigen|v|to show|A1
+232|nächste|adj|next|A2
+233|halten|v|to hold; stop|A2
+234|der Weg|n|way; path|A2
+235|erste|adj|first|A1
+236|endlich|adv|finally|A2
+237|beide|det|both|A2
+238|die Stunde|n|hour; lesson|A1
+239|setzen|v|to set; sit down|A2
+240|letzte|adj|last|A2
+241|gehören|v|to belong to|A2
+242|hin|adv|there; toward|A2
+243|her|adv|here; toward speaker|A2
+244|das Mädchen|n|girl|A1
+245|dabei|adv|with it|A2
+246|fühlen|v|to feel|A2
+247|die Ordnung|n|order|A2
+248|einer|pron|one; somebody|A2
+249|verdammt|adj|damned|B1
+250|weniger|adv|less; fewer|A2
+251|fertig|adj|finished; ready|A1
+252|verlieren|v|to lose|A2
+253|das Essen|n|food; meal|A1
+254|sitzen|v|to sit|A2
+255|eigentlich|adv|actually|A2
+256|schauen|v|to look|A2
+257|der Papa|n|dad|A1
+258|die Woche|n|week|A1
+259|die Mama|n|mom|A1
+260|liegen|v|to lie; be located|A2
+261|ziemlich|adv|quite; fairly|A2
+262|die Minute|n|minute|A1
+263|raus|adv|out|A2
+264|rein|adv|in(side)|A2
+265|lang|adj|long|A1
+266|erinnern|v|to remind; remember|A2
+267|zur|prep|to the|A1
+268|besser|adj|better|A1
+269|lieber|adv|rather|A1
+270|die Geschichte|n|story; history|A2
+271|komisch|adj|funny; strange|A2
+272|erzählen|v|to tell (a story)|A2
+273|leider|adv|unfortunately|A1
+274|froh|adj|glad; happy|A2
+275|verrückt|adj|crazy|A2
+276|das Ende|n|end|A1
+277|trinken|v|to drink|A1
+278|selbst|pron|myself; even|A2
+279|die Idee|n|idea|A2
+280|kaufen|v|to buy|A1
+281|überhaupt|adv|at all; anyway|B1
+282|müde|adj|tired|A1
+283|ach|interj|oh; I see|A2
+284|irgendwie|adv|somehow|B1
+285|bestimmt|adv|certainly|A2
+286|wahrscheinlich|adv|probably|A2
+287|mitkommen|v|to come along|A2
+288|die Tür|n|door|A1
+289|leidtun|v|to be sorry|A2
+290|wahr|adj|true|A2
+291|die Schule|n|school|A1
+292|wohnen|v|to live, reside|A1
+293|eben|adv|just now; exactly; flat|B1
+294|das Wasser|n|water|A1
+295|dumm|adj|stupid, dumb|A2
+296|der Monat|n|month|A1
+297|böse|adj|evil, angry, mean|A2
+298|kurz|adj|short, brief|A1
+299|schwer|adj|heavy; difficult|A2
+300|paar|det|a few, a couple of|A2
+301|leicht|adj|light; easy|A2
+302|spät|adj|late|A1
+303|gefallen|v|to please|A2
+304|die Liebe|n|love|A1
+305|anfangen|v|to begin, start|A2
+306|die Stadt|n|city, town|A2
+307|verschwinden|v|to disappear|B1
+308|der Kopf|n|head|A2
+309|egal|adj|doesn't matter|A2
+310|das Land|n|country; land|A1
+311|fast|adv|almost, nearly|A2
+312|früh|adj|early|A1
+313|damit|conj|so that; with it|A2
+314|die (pl.) Eltern|n|parents|A1
+315|der Bruder|n|brother|A1
+316|glücklich|adj|happy|A2
+317|die Schwester|n|sister; nurse|A1
+318|laut|adj|loud|A2
+319|sogar|adv|even|B1
+320|das Herz|n|heart|A2
+321|na|interj|well|A2
+322|ruhig|adj|calm, quiet|A2
+323|danach|adv|afterwards|A2
+324|vorbei|adv|over, past|A2
+325|die Hilfe|n|help|A1
+326|durch|prep|through, by|A2
+327|das Buch|n|book|A1
+328|lesen|v|to read|A1
+329|die Arbeit|n|work, job|A1
+330|schreiben|v|to write|A1
+331|der Film|n|movie, film|A1
+332|der Spaß|n|fun|A2
+333|das Glück|n|luck; happiness|A2
+334|hübsch|adj|pretty|A2
+335|heiraten|v|to marry|A2
+336|die Freundin|n|friend (f); girlfriend|A1
+337|zuhören|v|to listen|A2
+338|aufhören|v|to stop, quit|A2
+339|das Zimmer|n|room|A1
+340|gucken|v|to look (colloquial)|A2
+341|tschüss|interj|bye|A1
+342|der Grund|n|reason; ground|B1
+343|lernen|v|to learn|A1
+344|zehn|num|ten|A1
+345|vier|num|four|A1
+346|der Sohn|n|son|A2
+347|fünf|num|five|A1
+348|die Tochter|n|daughter|A2
+349|die Familie|n|family|A1
+350|lachen|v|to laugh|A2
+351|weinen|v|to cry|A2
+352|der Tod|n|death|B1
+353|töten|v|to kill|B1
+354|der Arzt|n|doctor, physician|A1
+355|keiner|pron|no one; none|A2
+356|fallen|v|to fall|A2
+357|gewinnen|v|to win|A2
+358|das Auge|n|eye|A2
+359|wegen|prep|because of|B1
+360|das Gesicht|n|face|A2
+361|der Fall|n|case; fall|B1
+362|lustig|adj|funny|A2
+363|traurig|adj|sad|A2
+364|die Straße|n|street, road|A1
+365|der Platz|n|place, seat; square|A2
+366|bald|adv|soon|A1
+367|oft|adv|often|A1
+368|plötzlich|adv|suddenly|B1
+369|das Wort|n|word|A2
+370|stark|adj|strong|A2
+371|manchmal|adv|sometimes|A1
+372|der Krieg|n|war|B1
+373|bereit|adj|ready|B1
+374|das Beispiel|n|example|A2
+375|kalt|adj|cold|A1
+376|die Scheiße|n|shit (vulgar)|B1
+377|holen|v|to fetch, get|A2
+378|die Nummer|n|number|A2
+379|warm|adj|warm|A1
+380|das Telefon|n|telephone|A1
+381|stellen|v|to put, place|A2
+382|das Bett|n|bed|A1
+383|heiß|adj|hot|A2
+384|der Hund|n|dog|A1
+385|wohin|adv|where (to)|A2
+386|schlimm|adj|bad, terrible|A2
+387|obwohl|conj|although|A2
+388|die Antwort|n|answer|A1
+389|schicken|v|to send|A2
+390|falsch|adj|wrong|A1
+391|hoch|adj|high, tall|A2
+392|die Seite|n|side; page|A2
+393|genug|adv|enough|A2
+394|wünschen|v|to wish|A2
+395|blöd|adj|stupid (colloquial)|A2
+396|der Traum|n|dream|A2
+397|ins|prep|into the|A1
+398|die Wahrheit|n|truth|B1
+399|wieso|adv|why|A2
+400|verlassen|v|to leave|B1
+401|gefährlich|adj|dangerous|A2
+402|die Polizei|n|police|A2
+403|versprechen|v|to promise|B1
+404|der Typ|n|guy; type|B1
+405|kämpfen|v|to fight|B1
+406|sechs|num|six|A1
+407|sieben|num|seven|A1
+408|acht|num|eight|A1
+409|neun|num|nine|A1
+410|die Ahnung|n|idea, inkling|B1
+411|toll|adj|great, awesome|A2
+412|die Nachricht|n|message; news|A2
+413|seit|prep|since|A2
+414|krank|adj|sick, ill|A1
+415|unser|det|our|A1
+416|die Waffe|n|weapon, gun|B1
+417|jung|adj|young|A1
+418|echt|adv|really; genuine|A2
+419|der Job|n|job|A2
+420|möglich|adj|possible|A2
+421|freuen|v|to be glad|A2
+422|reichen|v|to be enough; to hand|B1
+423|weit|adj|far; wide|A2
+424|der Chef|n|boss|A2
+425|sonst|adv|otherwise|A2
+426|der Teil|n|part|B1
+427|aufstehen|v|to get up|A1
+428|zwischen|prep|between|A2
+429|der Kaffee|n|coffee|A1
+430|schaffen|v|to manage; create|B1
+431|passen|v|to fit, suit|A2
+432|eins|num|one|A1
+433|rufen|v|to call, shout|A2
+434|das Stück|n|piece; play|A2
+435|ihnen|pron|them; you (formal)|A1
+436|besonders|adv|especially|A2
+437|langsam|adj|slow|A1
+438|das Licht|n|light|A2
+439|scheinen|v|to seem; to shine|B1
+440|erklären|v|to explain|A2
+441|nochmal|adv|again|A2
+442|die Musik|n|music|A1
+443|welcher|det|which|A1
+444|früher|adv|formerly; earlier|A2
+445|vom|prep|from the|A1
+446|trotzdem|adv|nevertheless|A2
+447|das Spiel|n|game; play|A1
+448|der Plan|n|plan|A2
+449|draußen|adv|outside|A2
+450|klingen|v|to sound|B1
+451|ernst|adj|serious|B1
+452|die Wohnung|n|apartment|A1
+453|die Entschuldigung|n|apology|A1
+454|frei|adj|free|A2
+455|zuhause|adv|at home|A1
+456|bezahlen|v|to pay|A2
+457|wen|pron|whom (accusative)|A1
+458|der Euro|n|euro|A1
+459|beim|prep|at the|A2
+460|schlagen|v|to hit, beat|B1
+461|irgendwas|pron|something|B1
+462|voll|adj|full; totally|A2
+463|davon|adv|of it; away|A2
+464|super|adj|great|A1
+465|vorstellen|v|to introduce; imagine|A2
+466|die Schuld|n|guilt; debts|B1
+467|kosten|v|to cost|A2
+468|oben|adv|up, upstairs|A2
+469|das Zeug|n|stuff|B1
+470|perfekt|adj|perfect|A2
+471|zahlen|v|to pay|A2
+472|legen|v|to lay, put down|A2
+473|einem|art|a (dative)|A1
+474|bevor|conj|before|A2
+475|total|adv|totally|A2
+476|der Himmel|n|sky; heaven|A2
+477|der Schatz|n|treasure; darling|B1
+478|retten|v|to save, rescue|B1
+479|der Fehler|n|mistake|A2
+480|aufpassen|v|to pay attention|A2
+481|der Hunger|n|hunger|A1
+482|cool|adj|cool|A2
+483|deshalb|adv|therefore|A2
+484|die Chance|n|chance|B1
+485|das Feuer|n|fire|A2
+486|schießen|v|to shoot|B1
+487|das Bild|n|picture|A2
+488|antworten|v|to answer|A1
+489|nennen|v|to name|A2
+490|ansehen|v|to look at|A2
+491|schrecklich|adj|terrible|A2
+492|der Kerl|n|guy, fellow|B1
+493|verkaufen|v|to sell|A2
+494|der Tisch|n|table|A1
+495|der Wagen|n|car|A2
+496|die Sekunde|n|second|A2
+497|halb|adj|half|A2
+498|wiedersehen|v|to see again|A2
+499|die Person|n|person|A2
+500|eigen|adj|own|B1
+501|vorher|adv|before|A2
+502|das Baby|n|baby|A1
+503|der Ort|n|place, location|B1
+504|sorgen|v|to take care of|B1
+505|kaum|adv|hardly|B1
+506|die Party|n|party|A2
+507|verstecken|v|to hide|A2
+508|der Sinn|n|sense, meaning|B1
+509|wem|pron|whom (dative)|A2
+510|einzige|adj|only, sole|A2
+511|die Million|n|million|A2
+512|das Krankenhaus|n|hospital|A2
+513|irgendwann|adv|sometime|B1
+514|dafür|adv|for it|A2
+515|der Doktor|n|doctor (title)|A2
+516|kümmern|v|to take care of|B1
+517|rot|adj|red|A1
+518|die Hölle|n|hell|B1
+519|die Stimme|n|voice; vote|B1
+520|fehlen|v|to be missing|A2
+521|verdienen|v|to earn; deserve|A2
+522|überall|adv|everywhere|A2
+523|der Dollar|n|dollar|A2
+524|die Ruhe|n|quiet, calm|B1
+525|dunkel|adj|dark|A2
+526|die Gefahr|n|danger|B1
+527|hassen|v|to hate|A2
+528|das Ziel|n|goal; destination|B1
+529|bedeuten|v|to mean|A2
+530|die Sonne|n|sun|A2
+531|interessant|adj|interesting|A2
+532|schwierig|adj|difficult|A2
+533|das Tier|n|animal|A1
+534|das Kino|n|cinema|A1
+535|süß|adj|sweet; cute|A2
+536|das Meer|n|sea, ocean|A2
+537|offen|adj|open|A2
+538|der Onkel|n|uncle|A2
+539|zurückkommen|v|to come back|A2
+540|entschuldigen|v|to excuse|A2
+541|der Mist|n|crap; manure|B1
+542|der Punkt|n|point; dot|B1
+543|der Sommer|n|summer|A1
+544|verletzen|v|to hurt, injure|B1
+545|die Art|n|kind, sort; way|B1
+546|besuchen|v|to visit|A1
+547|die Zukunft|n|future|B1
+548|der Anfang|n|beginning|A2
+549|schwarz|adj|black|A1
+550|wach|adj|awake|B1
+551|umbringen|v|to kill (colloquial)|B1
+552|der Geburtstag|n|birthday|A1
+553|der Idiot|n|idiot|B1
+554|fliegen|v|to fly|A2
+555|der Rest|n|rest, remainder|B1
+556|damals|adv|back then|B1
+557|das Wetter|n|weather|A1
+558|die Tante|n|aunt|A2
+559|folgen|v|to follow|B1
+560|erwarten|v|to expect|B1
+561|der Blick|n|look, glance|B1
+562|lügen|v|to lie|B1
+563|das Bier|n|beer|A1
+564|weiß|adj|white|A1
+565|kaputt|adj|broken|A2
+566|anders|adv|differently|A2
+567|der Teufel|n|devil|B1
+568|mitnehmen|v|to take along|A2
+569|wunderbar|adj|wonderful|A2
+570|zuerst|adv|first|A2
+571|unten|adv|down, below|A2
+572|tragen|v|to carry; to wear|A2
+573|der Wein|n|wine|A2
+574|ändern|v|to change|A2
+575|erkennen|v|to recognize|B1
+576|überlegen|v|to consider|B1
+577|das Gefängnis|n|prison|B1
+578|vermissen|v|to miss|B1
+579|wenigstens|adv|at least|B1
+580|die Hochzeit|n|wedding|A2
+581|ziehen|v|to pull; to move|B1
+582|tanzen|v|to dance|A2
+583|solche|det|such|A2
+584|das Ohr|n|ear|A2
+585|zwar|adv|admittedly|B1
+586|kennenlernen|v|to get to know|A2
+587|der Boden|n|floor, ground|B1
+588|verheiratet|adj|married|A2
+589|überleben|v|to survive|B1
+590|der Zug|n|train|A2
+591|singen|v|to sing|A2
+592|des|art|of the (genitive)|B1
+593|bereits|adv|already|B1
+594|die Katze|n|cat|A1
+595|nämlich|adv|namely|B1
+596|aufgeben|v|to give up|?
+597|der Arsch|n|ass, butt (vulgar)|B1
+598|normal|adj|normal|A2
+599|falls|conj|in case, if|B1
+600|genauso|adv|just as, exactly the same|A2
+601|die Nähe|n|closeness; nearby|B1
+602|verzeihen|v|to forgive|B1
+603|die Ecke|n|corner|A2
+604|wundern|v|to be surprised|B1
+605|die Sprache|n|language|A1
+606|tief|adj|deep|B1
+607|einige|det|some, a few|A2
+608|hart|adj|hard, tough|A2
+609|das Wochenende|n|weekend|A1
+610|schreien|v|to scream, shout|B1
+611|die Luft|n|air|A2
+612|nachdenken|v|to think about, reflect|B1
+613|die Erde|n|earth; soil|A2
+614|der Stein|n|stone, rock|B1
+615|der Wald|n|forest, woods|A2
+616|gesund|adj|healthy|A1
+617|der Winter|n|winter|A1
+618|der Bus|n|bus|A1
+619|dazu|adv|to it, in addition|B1
+620|der Anwalt|n|lawyer|B1
+621|der Beweis|n|proof, evidence|B1
+622|während|prep|during; while|B1
+623|sauer|adj|angry (colloquial); sour|A2
+624|das Handy|n|cell phone|A1
+625|unmöglich|adj|impossible|B1
+626|fremd|adj|foreign, strange|B1
+627|wütend|adj|angry, furious|B1
+628|stolz|adj|proud|B1
+629|irgendwo|adv|somewhere|B1
+630|bekannt|adj|well-known, familiar|A2
+631|der Mord|n|murder|B1
+632|das Frühstück|n|breakfast|A1
+633|die Krankheit|n|illness, disease|B1
+634|das Büro|n|office|A2
+635|vertrauen|v|to trust|B1
+636|das Gespräch|n|conversation, talk|B1
+637|das Fenster|n|window|A1
+638|erlauben|v|to allow, permit|B1
+639|die Meinung|n|opinion|B1
+640|aufwachen|v|to wake up|B1
+641|der Brief|n|letter (mail)|A2
+642|das Gericht|n|court; dish (food)|B1
+643|küssen|v|to kiss|B1
+644|die Möglichkeit|n|possibility, option|B1
+645|der Lehrer|n|teacher|A1
+646|teuer|adj|expensive|A1
+647|wehtun|v|to hurt|A2
+648|die Entscheidung|n|decision|B1
+649|entscheiden|v|to decide|B1
+650|die Kirche|n|church|A2
+651|die Oma|n|grandma|A1
+652|das Bein|n|leg|A2
+653|der Feind|n|enemy|B1
+654|verpassen|v|to miss (a train, a chance)|B1
+655|das Blut|n|blood|B1
+656|stören|v|to disturb, bother|B1
+657|öffnen|v|to open|A2
+658|der König|n|king|B1
+659|die Küche|n|kitchen|A1
+660|der Fuß|n|foot|A2
+661|das Geschenk|n|present, gift|A2
+662|mitbringen|v|to bring along|A2
+663|der Arm|n|arm|A2
+664|der Soldat|n|soldier|B1
+665|fürchten|v|to fear|B1
+666|das Thema|n|topic, subject|B1
+667|das Haar|n|hair|A2
+668|einladen|v|to invite|A2
+669|der Berg|n|mountain|A2
+670|hundert|num|hundred|A2
+671|der Quatsch|n|nonsense (colloquial)|B1
+672|die Kraft|n|strength, power|B1
+673|beginnen|v|to begin|A2
+674|ärgern|v|to annoy|B1
+675|die Firma|n|company, firm|A2
+676|nass|adj|wet|B1
+677|einkaufen|v|to shop|A1
+678|benutzen|v|to use|A2
+679|die Karte|n|card; map; ticket|A2
+680|unglaublich|adj|unbelievable|B1
+681|das Foto|n|photo|A1
+682|das Lied|n|song|A2
+683|aufmachen|v|to open (colloquial)|A2
+684|der Nachbar|n|neighbor|A2
+685|leise|adj|quiet, soft(ly)|A2
+686|der Opa|n|grandpa|A1
+687|das Kleid|n|dress|A2
+688|die Reise|n|trip, journey|A2
+689|die Richtung|n|direction|B1
+690|verschieden|adj|different, various|B1
+691|der Präsident|n|president|B1
+692|anziehen|v|to put on, get dressed|A2
+693|dringend|adj|urgent(ly)|B1
+694|die Situation|n|situation|B1
+695|abholen|v|to pick up|A2
+696|der Bahnhof|n|train station|A1
+697|der Fisch|n|fish|A1
+698|der Regen|n|rain|A2
+699|das Glas|n|glass|A2
+700|die Flasche|n|bottle|A2
+701|leer|adj|empty|A2
+702|nervös|adj|nervous|B1
+703|springen|v|to jump|B1
+704|die Erinnerung|n|memory|B1
+705|das Brot|n|bread|A1
+706|hinten|adv|at the back, behind|A2
+707|der Stern|n|star|B1
+708|tausend|num|thousand|A2
+709|rennen|v|to run, race|B1
+710|die Zeitung|n|newspaper|A2
+711|mindestens|adv|at least|B1
+712|das Hotel|n|hotel|A1
+713|schwimmen|v|to swim|A2
+714|der Mund|n|mouth|A2
+715|der Kollege|n|colleague|A2
+716|die Bar|n|bar (for drinks)|B1
+717|kochen|v|to cook|A2
+718|die Klasse|n|class; great|A2
+719|der Spiegel|n|mirror|B1
+720|erfahren|v|to find out|B1
+721|der Schlüssel|n|key|A2
+722|die Aufgabe|n|task; homework|A2
+723|das Wunder|n|miracle, wonder|B1
+724|die Pistole|n|pistol, gun|B1
+725|die Sorge|n|worry|B1
+726|schließen|v|to close; conclude|A2
+727|der Kampf|n|fight, battle|B1
+728|die Kunst|n|art|B1
+729|das Schiff|n|ship|A2
+730|der Stress|n|stress|B1
+731|langweilig|adj|boring|A2
+732|werfen|v|to throw|B1
+733|der Gast|n|guest|A2
+734|die Hälfte|n|half|B1
+735|der Witz|n|joke|B1
+736|hoffentlich|adv|hopefully|A2
+737|der Professor|n|professor|B1
+738|verlangen|v|to demand, require|B1
+739|der Besuch|n|visit; visitor(s)|A2
+740|fangen|v|to catch|B1
+741|der Unfall|n|accident|B1
+742|grün|adj|green|A1
+743|zwanzig|num|twenty|A1
+744|der Schmerz|n|pain|B1
+745|blau|adj|blue|A1
+746|zumindest|adv|at least|B1
+747|das Opfer|n|victim; sacrifice|B2
+748|die Regel|n|rule|B1
+749|die Gruppe|n|group|B1
+750|übrigens|adv|by the way|B1
+751|nötig|adj|necessary|B1
+752|bauen|v|to build|A2
+753|der Garten|n|garden, yard|A1
+754|der Gedanke|n|thought|B1
+755|das Team|n|team|B1
+756|das Pferd|n|horse|A2
+757|brennen|v|to burn|B1
+758|niemals|adv|never|B1
+759|der Preis|n|price; prize|B1
+760|die Ehe|n|marriage|B2
+761|die Freiheit|n|freedom|B1
+762|das Fleisch|n|meat|A2
+763|der Streit|n|argument, quarrel|B1
+764|streiten|v|to argue|B1
+765|die Nase|n|nose|A2
+766|das Papier|n|paper|A2
+767|der Montag|n|Monday|A1
+768|begleiten|v|to accompany|B1
+769|der Freitag|n|Friday|A1
+770|der Samstag|n|Saturday|A1
+771|beenden|v|to end, finish|B1
+772|das Gebäude|n|building|B1
+773|der Sonntag|n|Sunday|A1
+774|verraten|v|to betray; reveal|B1
+775|der Laden|n|shop, store|B1
+776|das Gold|n|gold|B1
+777|schneiden|v|to cut|B1
+778|die Universität|n|university|A2
+779|der Zweifel|n|doubt|B2
+780|links|adv|left|A2
+781|rechts|adv|right|A2
+782|der Student|n|student|A2
+783|geheim|adj|secret|B1
+784|das Geheimnis|n|secret|B1
+785|die Tasche|n|bag; pocket|A2
+786|klopfen|v|to knock|B1
+787|der Ring|n|ring|A1
+788|der Schuh|n|shoe|B1
+789|die Regierung|n|government|B2
+790|die Milch|n|milk|A1
+791|das Bad|n|bathroom; bath|A2
+792|erledigen|v|to take care of|B1
+793|witzig|adj|funny, witty|B1
+794|die Tasse|n|cup|A2
+795|das Boot|n|boat|B1
+796|schlau|adj|clever, smart|B1
+797|der Zahn|n|tooth|A2
+798|drüben|adv|over there|B1
+799|der Fernseher|n|TV set|A2
+800|das Hemd|n|shirt|A2
+801|vorsichtig|adj|careful|B1
+802|die Vorsicht|n|caution|B1
+803|der Kuchen|n|cake|A2
+804|schmecken|v|to taste|A2
+805|der Finger|n|finger|A2
+806|der Hals|n|neck, throat|B1
+807|komplett|adj|complete|B1
+808|der Erfolg|n|success|B1
+809|dauern|v|to last|A2
+810|der Wunsch|n|wish|B1
+811|schenken|v|to give as a gift|A2
+812|direkt|adj|direct|B1
+813|feiern|v|to celebrate|A2
+814|der Sturm|n|storm|B1
+815|die Decke|n|blanket; ceiling|B1
+816|der Keller|n|basement|B1
+817|das Museum|n|museum|A2
+818|der Held|n|hero|B1
+819|angreifen|v|to attack|B2
+820|der Flughafen|n|airport|A2
+821|das Flugzeug|n|airplane|A2
+822|die Brücke|n|bridge|B1
+823|schließlich|adv|finally|B1
+824|ehrlich|adj|honest|A2
+825|melden|v|to get in touch; report|B1
+826|das Loch|n|hole|B2
+827|der Mond|n|moon|B1
+828|trocken|adj|dry|B1
+829|der Vogel|n|bird|A2
+830|weich|adj|soft|B1
+831|das Dach|n|roof|B1
+832|der Schnee|n|snow|A2
+833|atmen|v|to breathe|B1
+834|die Wand|n|wall|B1
+835|der Stuhl|n|chair|A2
+836|die Treppe|n|stairs|B1
+837|das Dorf|n|village|B1
+838|sammeln|v|to collect|B1
+839|klettern|v|to climb|B1
+840|mutig|adj|brave|B1
+841|der Mut|n|courage|B1
+842|die Prüfung|n|exam, test|A2
+843|bestehen|v|to pass; consist of|B1
+844|der Anruf|n|phone call|B1
+845|die Menge|n|a lot; crowd|B1
+846|der Termin|n|appointment|A2
+847|wetten|v|to bet|B1
+848|ungefähr|adv|approximately|B1
+849|deswegen|adv|that's why|B1
+850|bitten|v|to ask (for), request|B1
+851|seltsam|adj|strange, odd|B1
+852|die Bank|n|bank; bench|A2
+853|träumen|v|to dream|B1
+854|klappen|v|to work out|B1
+855|reich|adj|rich|A2
+856|etwa|adv|about, roughly|B1
+857|der Baum|n|tree|A2
+858|arm|adj|poor|A2
+859|darüber|adv|about it|B1
+860|wunderschön|adj|gorgeous|B1
+861|das Messer|n|knife|A2
+862|diesmal|adv|this time|B1
+863|funktionieren|v|to work, function|B1
+864|der Sport|n|sport(s)|A1
+865|furchtbar|adj|terrible, awful|B1
+866|bestellen|v|to order|A2
+867|schwach|adj|weak|B1
+868|das Alter|n|age|B1
+869|nachdem|conj|after|B1
+870|drehen|v|to turn; shoot a film|B1
+871|gemein|adj|mean, nasty|B1
+872|darauf|adv|on it|B1
+873|das Restaurant|n|restaurant|A1
+874|verliebt|adj|in love|B1
+875|stecken|v|to put; be stuck|B1
+876|außerdem|adv|besides|B1
+877|das Fahrrad|n|bicycle|A1
+878|hängen|v|to hang|B1
+879|einsam|adj|lonely|B1
+880|zerstören|v|to destroy|B2
+881|berühmt|adj|famous|B1
+882|der Engel|n|angel|B1
+883|nachher|adv|afterwards|B1
+884|hell|adj|bright, light|A2
+885|der Geist|n|ghost; spirit|B2
+886|schwören|v|to swear|B2
+887|jedenfalls|adv|in any case|B1
+888|vorbereiten|v|to prepare|B1
+889|der Polizist|n|police officer|A2
+890|außer|prep|except (for)|B1
+891|lächeln|v|to smile|B1
+892|die Erfahrung|n|experience|B1
+893|der Strand|n|beach|A2
+894|vorhin|adv|a moment ago|B1
+895|hungrig|adj|hungry|A2
+896|die Liste|n|list|B1
+897|darum|adv|that's why|B1
+898|das Weihnachten|n|Christmas|A1
+899|zugeben|v|to admit|B1
+900|der Ball|n|ball|?
+901|längst|adv|long since|B1
+902|das Ei|n|egg|A1
+903|sowieso|adv|anyway|B1
+904|der Urlaub|n|vacation|A1
+905|geschehen|v|to happen|B1
+906|die Haut|n|skin|B1
+907|waschen|v|to wash|A2
+908|dick|adj|thick; fat|A2
+909|die Träne|n|tear|B2
+910|entweder|conj|either|B1
+911|die Seele|n|soul|B2
+912|peinlich|adj|embarrassing|B1
+913|stehlen|v|to steal|B1
+914|der Alkohol|n|alcohol|B1
+915|erreichen|v|to reach|B1
+916|der Ehemann|n|husband|B1
+917|mitten|adv|in the middle|B1
+918|das Taxi|n|taxi|A2
+919|die Droge|n|drug|B2
+920|zweimal|adv|twice|A2
+921|die Zigarette|n|cigarette|B1
+922|erschießen|v|to shoot dead|B2
+923|die Blume|n|flower|A2
+924|klug|adj|clever|B1
+925|der Fußball|n|soccer|A1
+926|enttäuscht|adj|disappointed|B1
+927|das Verbrechen|n|crime|A1
+928|die Hose|n|trousers|B1
+929|bisher|adv|so far|B2
+930|der Richter|n|judge|A1
+931|übel|adj|nasty; sick|B1
+932|der Zeuge|n|witness|B2
+933|aufgeregt|adj|excited, nervous|B1
+934|die Maschine|n|machine|B1
+935|beten|v|to pray|B1
+936|der Koffer|n|suitcase|A2
+937|verfolgen|v|to pursue|B2
+938|die Brille|n|glasses|A2
+939|gelb|adj|yellow|A1
+940|nachts|adv|at night|B1
+941|verhaften|v|to arrest|B2
+942|das Interesse|n|interest|B1
+943|solange|conj|as long as|B1
+944|weitermachen|v|to carry on|B1
+945|die Rechnung|n|bill|A2
+946|der Schauspieler|n|actor|B1
+947|grau|adj|grey|A2
+948|besorgt|adj|worried|B2
+949|schweigen|v|to be silent|B2
+950|trotz|prep|despite|B2
+951|die Mitte|n|middle|B1
+952|loslassen|v|to let go|B1
+953|billig|adj|cheap|A1
+954|das Schloss|n|castle; lock|B1
+955|inzwischen|adv|meanwhile|B2
+956|drücken|v|to press|B1
+957|die Kamera|n|camera|B1
+958|sauber|adj|clean|A2
+959|geil|adj|awesome (slang)|B1
+960|der Wind|n|wind|A2
+961|sobald|conj|as soon as|B1
+962|der Teller|n|plate|A2
+963|fair|adj|fair|B1
+964|das Medikament|n|medicine|B1
+965|die Insel|n|island|B1
+966|dagegen|adv|against it|B1
+967|der Dieb|n|thief|B1
+968|anhalten|v|to stop|B1
+969|schmutzig|adj|dirty|A2
+970|der Fluss|n|river|B1
+971|daran|adv|on it|B1
+972|vorne|adv|in front|A2
+973|fliehen|v|to flee|B2
+974|die Ehefrau|n|wife|B1
+975|der Apfel|n|apple|A1
+976|gegenüber|prep|opposite|B2
+977|umdrehen|v|to turn around|B1
+978|das Salz|n|salt|A2
+979|aussteigen|v|to get out|B1
+980|die Wolke|n|cloud|B1
+981|satt|adj|full (after eating)|B1
+982|der See|n|lake|B1
+983|eng|adj|narrow; tight|B1
+984|erwachsen|adj|adult|B2
+985|der Zucker|n|sugar|A2
+986|empfehlen|v|to recommend|B1
+987|die Übung|n|exercise|A2
+988|dünn|adj|thin|B1
+989|nirgendwo|adv|nowhere|A2
+990|der Mantel|n|coat|A2
+991|seitdem|adv|since then|B1
+992|die Suppe|n|soup|A2
+993|der Käse|n|cheese|A1
+994|weder|conj|neither|B2
+995|das Konzert|n|concert|A2
+996|reparieren|v|to repair|B1
+997|der Künstler|n|artist|B1
+998|mittlerweile|adv|by now|B2
+999|einsteigen|v|to get in|B1
+1000|landen|v|to land|B1

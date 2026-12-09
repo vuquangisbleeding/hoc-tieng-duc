@@ -1,0 +1,90 @@
+601|die|—|In der [Nähe] ist ein Park.|There's a park nearby.|
+602|||[Verzeih] mir!|Forgive me!|
+603|die|Ecken|An der [Ecke] ist ein Laden.|There's a shop at the corner.|
+604|||Ich [wundere] mich.|I'm surprised.|
+605|die|Sprachen|Deutsch ist eine schwere [Sprache].|German is a difficult language.|
+606|||Das Wasser ist [tief].|The water is deep.|
+607|||[Einige] Leute kommen.|Some people are coming.|
+608|||Das Brot ist [hart].|The bread is hard.|
+609|das|Wochenenden|Am [Wochenende] schlafe ich.|At the weekend I sleep.|Woche (258) + Ende (276)
+610|||Das Kind [schreit].|The child is screaming.|
+611|die|Lüfte|Ich brauche frische [Luft].|I need fresh air.|
+612|||Ich muss [nachdenken].|I need to think it over.|
+613|die|—|Die [Erde] ist rund.|The earth is round.|
+614|der|Steine|Der [Stein] ist schwer.|The stone is heavy.|
+615|der|Wälder|Der [Wald] ist grün.|The forest is green.|
+616|||Gemüse ist [gesund].|Vegetables are healthy.|
+617|der|Winter|Im [Winter] schneit es.|In winter it snows.|
+618|der|Busse|Der [Bus] kommt.|The bus is coming.|
+619|||Ich möchte [dazu] etwas sagen.|I'd like to say something about that.|
+620|der|Anwälte|Mein [Anwalt] hilft mir.|My lawyer helps me.|
+621|der|Beweise|Das ist ein [Beweis].|That's a proof.|
+622|||[Während] ich koche, liest du.|While I cook, you read.|
+623|||Die Zitrone ist [sauer].|The lemon is sour.|
+624|das|Handys|Mein [Handy] ist kaputt.|My mobile is broken.|
+625|||Das ist [unmöglich].|That's impossible.|
+626|||Das ist mir [fremd].|That's strange to me.|
+627|||Er ist [wütend].|He's furious.|
+628|||Ich bin [stolz] auf dich.|I'm proud of you.|
+629|||Ich habe ihn [irgendwo] gesehen.|I've seen him somewhere.|
+630|||Das Gesicht ist [bekannt].|The face is familiar.|
+631|der|Morde|Der [Mord] war in Berlin.|The murder was in Berlin.|
+632|das|Frühstücke|Zum [Frühstück] esse ich Brot.|For breakfast I eat bread.|früh (312) + Stück (434)
+633|die|Krankheiten|Das ist eine schwere [Krankheit].|That's a serious illness.|krank (414) + -heit (Nomenbildung)
+634|das|Büros|Ich bin im [Büro].|I'm at the office.|
+635|||Ich [vertraue] dir.|I trust you.|
+636|das|Gespräche|Das [Gespräch] war nett.|The conversation was nice.|
+637|das|Fenster|Mach das [Fenster] auf!|Open the window!|
+638|||Ich [erlaube] es nicht.|I don't allow it.|
+639|die|Meinungen|Meine [Meinung] ist anders.|My opinion is different.|
+640|||Ich [wache] um sieben [auf].|I wake up at seven.|
+641|der|Briefe|Ich schreibe einen [Brief].|I'm writing a letter.|
+642|das|Gerichte|Das [Gericht] ist lecker.|The dish is delicious.|
+643|||Er [küsst] sie.|He kisses her.|
+644|die|Möglichkeiten|Das ist eine [Möglichkeit].|That's a possibility.|
+645|der|Lehrer|Der [Lehrer] ist nett.|The teacher is nice.|
+646|||Das Hotel ist [teuer].|The hotel is expensive.|
+647|||Mein Bein [tut] weh.|My leg hurts.|weh + tun (84)
+648|die|Entscheidungen|Das ist meine [Entscheidung].|That's my decision.|
+649|||Ich [entscheide] mich.|I decide.|
+650|die|Kirchen|Die [Kirche] ist alt.|The church is old.|
+651|die|Omas|Meine [Oma] kocht gut.|My grandma cooks well.|
+652|das|Beine|Mein [Bein] tut weh.|My leg hurts.|
+653|der|Feinde|Er ist mein [Feind].|He is my enemy.|
+654|||Ich habe den Bus [verpasst].|I missed the bus.|
+655|das|—|Das [Blut] ist rot.|The blood is red.|
+656|||Ich [störe] dich nicht.|I'm not disturbing you.|
+657|||Ich [öffne] die Tür.|I open the door.|
+658|der|Könige|Der [König] wohnt im Schloss.|The king lives in the castle.|
+659|die|Küchen|Die [Küche] ist sauber.|The kitchen is clean.|
+660|der|Füße|Mein [Fuß] tut weh.|My foot hurts.|
+661|das|Geschenke|Das [Geschenk] ist für dich.|The present is for you.|
+662|||Ich [bringe] Wein [mit].|I'll bring wine along.|
+663|der|Arme|Mein [Arm] ist kaputt.|My arm is broken.|
+664|der|Soldaten|Der [Soldat] ist müde.|The soldier is tired.|
+665|||Ich [fürchte] mich nicht.|I'm not afraid.|
+666|das|Themen|Das ist ein gutes [Thema].|That's a good topic.|
+667|das|Haare|Sie hat lange [Haare].|She has long hair.|
+668|||Ich [lade] dich ein.|I'm inviting you.|
+669|der|Berge|Der [Berg] ist hoch.|The mountain is high.|
+670|||Das kostet [hundert] Euro.|That costs one hundred euros.|
+671|der|—|Das ist [Quatsch]!|That's nonsense!|
+672|die|Kräfte|Ich habe keine [Kraft].|I have no strength.|
+673|||Der Kurs [beginnt] um acht.|The course begins at eight.|
+674|||Das [ärgert] mich.|That annoys me.|
+675|die|Firmen|Meine [Firma] ist groß.|My company is big.|
+676|||Die Hose ist [nass].|The trousers are wet.|
+677|||Ich [kaufe] ein.|I'm shopping.|
+678|||Ich [benutze] das Handy.|I use the mobile.|
+679|die|Karten|Hier ist meine [Karte].|Here is my card.|
+680|||Das ist [unglaublich]!|That's unbelievable!|
+681|das|Fotos|Das [Foto] ist schön.|The photo is nice.|
+682|das|Lieder|Ich singe ein [Lied].|I sing a song.|
+683|||Mach bitte die Tür [auf]!|Please open the door!|
+684|der|Nachbarn|Mein [Nachbar] ist nett.|My neighbour is nice.|
+685|||Sprich bitte [leise]!|Please speak quietly!|
+686|der|Opas|Mein [Opa] kommt heute.|My grandpa is coming today.|
+687|das|Kleider|Das [Kleid] ist schön.|The dress is nice.|
+688|die|Reisen|Die [Reise] war toll.|The trip was great.|
+689|die|Richtungen|In welche [Richtung] gehen wir?|Which direction are we going?|
+690|||Das ist [verschieden].|That's different.|

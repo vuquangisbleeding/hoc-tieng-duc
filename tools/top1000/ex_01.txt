@@ -1,0 +1,100 @@
+1|||[Ich] bin müde.|I am tired.|
+2|||Er [ist] mein Freund.|He is my friend.|
+3|||[Das] ist mein Buch.|That is my book.|
+4|||[Die] Frau kommt aus Wien.|The woman comes from Vienna.|
+5|||[Du] bist sehr nett.|You are very nice.|
+6|||[Der] Mann wohnt hier.|The man lives here.|
+7|||Ich verstehe [nicht].|I don't understand.|
+8|||Anna [und] Karim wohnen in Wien.|Anna and Karim live in Vienna.|
+9|||Wie geht [es] dir?|How are you?|
+10|||[Sie] wohnt in Berlin.|She lives in Berlin.|
+11|||Ich [habe] Zeit.|I have time.|
+12|||[Was] machst du?|What are you doing?|
+13|||[Wir] lernen Deutsch.|We are learning German.|
+14|||Ich fahre [zu] meiner Mutter.|I'm going to my mother's.|
+15|||Das ist [ein] Buch.|That is a book.|
+16|||[Er] kommt morgen.|He is coming tomorrow.|
+17|||Es [wird] kalt.|It is getting cold.|
+18|||Ich wohne [in] Wien.|I live in Vienna.|
+19|||Ich komme [mit] dir.|I'm coming with you.|
+20|||[Ja], gern!|Yes, gladly!|
+21|||[Wie] heißt du?|What is your name?|
+22|||Ich sehe [den] Mann.|I see the man.|
+23|||Hilfst du [mir]?|Will you help me?|
+24|||Ich [kann] schwimmen.|I can swim.|
+25|||Das Buch liegt [auf] dem Tisch.|The book is on the table.|
+26|||Er sieht [mich].|He sees me.|
+27|||Ich weiß, [dass] du kommst.|I know that you're coming.|
+28|||Das ist [so] schön.|That is so beautiful.|
+29|||Ich habe [eine] Katze.|I have a cat.|
+30|||Es ist kalt, [aber] schön.|It's cold, but nice.|
+31|||Ich wohne [hier].|I live here.|
+32|||Das Geschenk ist [für] dich.|The gift is for you.|
+33|||Das Buch [von] Goethe.|The book by Goethe.|
+34|||Ich [will] nach Hause.|I want to go home.|
+35|||Ich liebe [dich].|I love you.|
+36|||Ich bin [noch] hier.|I'm still here.|
+37|||Das Bild hängt [an] der Wand.|The picture hangs on the wall.|
+38|||Ich bin [da].|I'm here.|
+39|||Ich helfe [dir].|I'll help you.|
+40|||[Wenn] es regnet, bleibe ich zu Hause.|When it rains, I stay at home.|
+41|||Das ist [gut].|That's good.|
+42|||Hier spricht [man] Deutsch.|Here people speak German.|
+43|||Ich komme [auch].|I'm coming too.|
+44|||Ich habe [nur] zehn Euro.|I only have ten euros.|
+45|||Was [machst] du heute?|What are you doing today?|
+46|||Ich [weiß] es nicht.|I don't know.|
+47|||Wir [gehen] ins Kino.|We're going to the cinema.|
+48|||Ich komme [jetzt].|I'm coming now.|
+49|||[Mein] Name ist Anna.|My name is Anna.|
+50|||Das ist [doch] klar!|That's clear, after all!|
+51|||Woher [kommst] du?|Where are you from?|
+52|||Ich [muss] arbeiten.|I have to work.|
+53|||Was [sagst] du?|What do you say?|
+54|||Ich [sehe] einen Film.|I'm watching a film.|
+55|||[Nein], danke.|No, thank you.|
+56|||[Dann] gehen wir.|Then we go.|
+57|||Das ist [sehr] gut.|That's very good.|
+58|||Ich bin [im] Büro.|I'm in the office.|
+59|||Du [sollst] mehr lernen.|You should study more.|
+60|||Ich kenne [ihn].|I know him.|
+61|||Kommst du mit [uns]?|Are you coming with us?|
+62|||Ich bin [schon] fertig.|I'm already finished.|
+63|||Komm [mal] her!|Come here!|
+64|||Ich habe [keine] Zeit.|I have no time.|
+65|||Tee [oder] Kaffee?|Tea or coffee?|
+66|||Warum [denn] nicht?|Why not, then?|
+67|||Der Kurs beginnt [um] acht.|The course starts at eight.|
+68|||Ich möchte [mehr] Wasser.|I'd like more water.|
+69|||[Also], bis morgen!|So, see you tomorrow!|
+70|||Ich helfe [ihm].|I'm helping him.|
+71|||[Wo] wohnst du?|Where do you live?|
+72|||Er freut [sich].|He is glad.|
+73|||[Alles] klar.|Everything's clear.|
+74|||Ich fahre [nach] Berlin.|I'm going to Berlin.|
+75|||[Ihr] seid nett.|You (plural) are nice.|
+76|||Ich komme [aus] Vietnam.|I come from Vietnam.|
+77|||Ich wohne [bei] meiner Mutter.|I live with my mother.|
+78|||Es [gibt] viele Leute.|There are many people.|
+79|||Ich bin [immer] pünktlich.|I'm always on time.|
+80|||Ich möchte [etwas] trinken.|I'd like something to drink.|
+81|||[Warum] lernst du Deutsch?|Why are you learning German?|
+82|||Ich habe [nichts] gegessen.|I haven't eaten anything.|
+83|||Wir sehen uns [wieder].|We'll see each other again.|
+84|||Was kann ich [tun]?|What can I do?|
+85|||[Lass] mich in Ruhe!|Leave me alone!|
+86|||Ich [denke] an dich.|I'm thinking of you.|
+87|||Sie ist größer [als] ich.|She is taller than me.|
+88|||Ich helfe [dem] Kind.|I'm helping the child.|
+89|||Ich esse [gerade].|I'm eating right now.|
+90|||Das ist [wirklich] schön.|That is really beautiful.|
+91|||Ich [glaube] dir.|I believe you.|
+92|||Ich habe [viel] Arbeit.|I have a lot of work.|
+93|||Ich [brauche] Hilfe.|I need help.|
+94|||Ich lerne, [weil] ich reisen will.|I study because I want to travel.|
+95|||[Vielleicht] komme ich.|Maybe I'll come.|
+96|||[Wer] ist das?|Who is that?|
+97|||Ich trinke [gern] Tee.|I like drinking tea.|
+98|||Einen Kaffee, [bitte].|A coffee, please.|
+99|||Das ist [ganz] neu.|That's completely new.|
+100|||Komm, [los]!|Come on, let's go!|

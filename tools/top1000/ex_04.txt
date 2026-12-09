@@ -1,0 +1,100 @@
+301|||Das ist [leicht].|That's easy.|
+302|||Es ist schon [spät].|It's already late.|
+303|||Das [gefällt] mir.|I like that.|
+304|die|Lieben|Die [Liebe] ist schön.|Love is beautiful.|
+305|||Der Film [fängt] an.|The film starts.|
+306|die|Städte|Berlin ist eine große [Stadt].|Berlin is a big city.|
+307|||Der Schlüssel ist [verschwunden].|The key has disappeared.|
+308|der|Köpfe|Mein [Kopf] tut weh.|My head hurts.|
+309|||Das ist mir [egal].|I don't care.|
+310|das|Länder|Österreich ist ein schönes [Land].|Austria is a beautiful country.|
+311|||Ich bin [fast] fertig.|I'm almost finished.|
+312|||Ich stehe [früh] auf.|I get up early.|
+313|||Ich lerne, [damit] ich es verstehe.|I study so that I understand it.|
+314|die|—|Meine [Eltern] wohnen in Hamburg.|My parents live in Hamburg.|
+315|der|Brüder|Mein [Bruder] ist klein.|My brother is small.|
+316|||Ich bin sehr [glücklich].|I'm very happy.|
+317|die|Schwestern|Meine [Schwester] heißt Lena.|My sister is called Lena.|
+318|||Die Musik ist sehr [laut].|The music is very loud.|
+319|||[Sogar] mein Hund schläft.|Even my dog is sleeping.|
+320|das|Herzen|Mein [Herz] schlägt schnell.|My heart beats fast.|
+321|||[Na], wie geht's?|Well, how are you?|
+322|||Sei bitte [ruhig]!|Please be quiet!|
+323|||[Danach] gehen wir essen.|Afterwards we go and eat.|
+324|||Der Bus ist [vorbei].|The bus has gone past.|
+325|die|Hilfen|Danke für deine [Hilfe].|Thanks for your help.|
+326|||Wir gehen [durch] den Park.|We walk through the park.|
+327|das|Bücher|Das [Buch] ist interessant.|The book is interesting.|
+328|||Ich [lese] gern.|I like reading.|
+329|die|Arbeiten|Die [Arbeit] macht Spaß.|The work is fun.|
+330|||Ich [schreibe] einen Brief.|I'm writing a letter.|
+331|der|Filme|Der [Film] ist lustig.|The film is funny.|
+332|der|Späße|Das macht [Spaß]!|That's fun!|
+333|das|—|Viel [Glück]!|Good luck!|
+334|||Das Kleid ist [hübsch].|The dress is pretty.|
+335|||Wir [heiraten] im Juni.|We're getting married in June.|
+336|die|Freundinnen|Meine [Freundin] wohnt in München.|My girlfriend lives in Munich.|Freund (159) + -in (weibliche Endung)
+337|||Hörst du mir [zu]?|Are you listening to me?|
+338|||Hör bitte [auf]!|Please stop!|
+339|das|Zimmer|Das [Zimmer] ist groß.|The room is big.|
+340|||Ich [gucke] Fernsehen.|I'm watching TV.|
+341|||[Tschüss], bis morgen!|Bye, see you tomorrow!|
+342|der|Gründe|Das ist ein guter [Grund].|That's a good reason.|
+343|||Ich [lerne] Deutsch.|I'm learning German.|
+344|||Ich habe [zehn] Euro.|I have ten euros.|
+345|||Wir sind [vier] Personen.|There are four of us.|
+346|der|Söhne|Ihr [Sohn] heißt Felix.|Her son is called Felix.|
+347|||Der Kurs beginnt um [fünf].|The course starts at five.|
+348|die|Töchter|Unsere [Tochter] geht zur Schule.|Our daughter goes to school.|
+349|die|Familien|Meine [Familie] wohnt in Hanoi.|My family lives in Hanoi.|
+350|||Wir [lachen] viel.|We laugh a lot.|
+351|||Das Kind [weint].|The child is crying.|
+352|der|Tode|Der [Tod] ist traurig.|Death is sad.|
+353|||Er wollte ihn [töten].|He wanted to kill him.|
+354|der|Ärzte|Der [Arzt] hilft mir.|The doctor helps me.|
+355|||[Keiner] kommt.|No one is coming.|
+356|||Das Buch [fällt] auf den Boden.|The book falls to the floor.|
+357|||Wer [gewinnt]?|Who wins?|
+358|das|Augen|Ich habe blaue [Augen].|I have blue eyes.|
+359|||[Wegen] des Regens bleibe ich.|Because of the rain I'm staying.|
+360|das|Gesichter|Das [Gesicht] ist bekannt.|The face is familiar.|
+361|der|Fälle|Das ist ein komischer [Fall].|That's a strange case.|
+362|||Der Film ist sehr [lustig].|The film is very funny.|
+363|||Ich bin [traurig].|I'm sad.|
+364|die|Straßen|Ich wohne in der [Straße].|I live on the street.|
+365|der|Plätze|Der [Platz] ist frei.|The seat is free.|
+366|||Ich komme [bald].|I'm coming soon.|
+367|||Ich gehe [oft] ins Kino.|I often go to the cinema.|
+368|||[Plötzlich] regnet es.|Suddenly it's raining.|
+369|das|Wörter|Ein neues [Wort].|A new word.|
+370|||Er ist sehr [stark].|He's very strong.|
+371|||[Manchmal] bin ich müde.|Sometimes I'm tired.|
+372|der|Kriege|Der [Krieg] ist schrecklich.|War is terrible.|
+373|||Ich bin [bereit].|I'm ready.|
+374|das|Beispiele|Zum [Beispiel] ein Apfel.|For example, an apple.|
+375|||Das Wasser ist [kalt].|The water is cold.|
+376|die|—|Das ist doch [Scheiße]!|That's crap!|
+377|||Ich [hole] Brot.|I'll get bread.|
+378|die|Nummern|Wie ist deine [Nummer]?|What's your number?|
+379|||Der Tee ist [warm].|The tea is warm.|
+380|das|Telefone|Das [Telefon] klingelt.|The phone is ringing.|
+381|||Ich [stelle] die Tasse auf den Tisch.|I put the cup on the table.|
+382|das|Betten|Das [Bett] ist weich.|The bed is soft.|
+383|||Der Kaffee ist [heiß].|The coffee is hot.|
+384|der|Hunde|Der [Hund] bellt.|The dog barks.|
+385|||[Wohin] gehst du?|Where are you going?|
+386|||Das ist sehr [schlimm].|That's very bad.|
+387|||[Obwohl] es regnet, gehe ich.|Although it rains, I'm going.|
+388|die|Antworten|Die [Antwort] ist richtig.|The answer is correct.|
+389|||Ich [schicke] dir eine E-Mail.|I'll send you an email.|
+390|||Das ist [falsch].|That's wrong.|
+391|||Das Haus ist sehr [hoch].|The house is very tall.|
+392|die|Seiten|Die [Seite] fehlt.|The page is missing.|
+393|||Das ist [genug].|That's enough.|
+394|||Ich [wünsche] dir viel Glück.|I wish you good luck.|
+395|||Das ist [blöd].|That's stupid.|
+396|der|Träume|Das ist ein schöner [Traum].|That's a beautiful dream.|
+397|||Ich gehe [ins] Kino.|I'm going to the cinema.|
+398|die|Wahrheiten|Die [Wahrheit] ist wichtig.|The truth is important.|
+399|||[Wieso] kommst du nicht?|Why aren't you coming?|
+400|||Ich [verlasse] das Haus.|I leave the house.|
