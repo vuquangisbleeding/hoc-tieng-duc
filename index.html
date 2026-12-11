@@ -96,7 +96,7 @@ th{font-size:13px;color:var(--muted);font-weight:600}
 td.sym{font-family:"Noto Sans",system-ui,sans-serif;font-size:20px;white-space:nowrap}
 tr.play{cursor:pointer}
 .tabbar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:2px solid var(--ink);
-  display:grid;grid-template-columns:repeat(6,minmax(0,1fr));padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:5}
+  display:grid;grid-template-columns:repeat(7,minmax(0,1fr));padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:5}
 .tabbar button{border:0;background:none;padding:6px 2px;border-radius:12px;font-size:12px;color:var(--muted);display:grid;justify-items:center;gap:2px;min-height:52px}
 .tabbar button b{font-size:18px;color:var(--ink);font-weight:800;line-height:1.2}
 .tabbar button[aria-current=true]{background:var(--pink);color:var(--ink)}
@@ -179,7 +179,7 @@ input.right{border-color:var(--green);background:light-dark(#e7f6ec,#163322)}inp
 .mt.bad{border-color:var(--red);animation:shake .3s}.mt.gone{visibility:hidden}
 @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
 textarea{font:inherit;font-size:16px;width:100%;padding:12px 14px;border-radius:12px;border:2px solid var(--ink);background:var(--soft);color:var(--ink)}
-.tabbar{grid-template-columns:repeat(6,minmax(0,1fr))}
+.tabbar{grid-template-columns:repeat(7,minmax(0,1fr))}
 @media (max-width:400px){.tabbar button{font-size:10.5px;padding:6px 0}.tabbar button b{font-size:17px}}
 .tryread{border-top:1px dashed var(--line);padding-top:12px;margin-top:4px}
 .tryrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
@@ -613,7 +613,6 @@ input,select,textarea{background:var(--paper);border:2px solid var(--ink);border
 
   <!-- ===== Luyện nói: từ & câu dài ===== -->
   <div id="vTutor" class="hidden"></div>
-  <div id="openMgrRow" class="row hidden"><button class="ibtn" id="openMgr">📅 Manage words by month</button></div>
   <div id="vVocab" class="hidden"></div>
   <div id="vDict" class="hidden"></div>
   <div id="vMgr" class="hidden"></div>
@@ -716,6 +715,7 @@ input,select,textarea{background:var(--paper);border:2px solid var(--ink);border
   <button data-v="word"><b>🎤</b>Pronounce</button>
   <button data-v="stress"><b>ˈA</b>Stress</button>
   <button data-v="ipa"><b>ø</b>IPA</button>
+  <button data-v="mgr"><b>📅</b>Manage</button>
 </nav>
 
 <script>
@@ -1468,7 +1468,7 @@ function setView(v){
   $("vVocab").classList.toggle("hidden",v!=="vocab");
   $("vTutor").classList.toggle("hidden",v!=="tutor");
   $("vDict").classList.toggle("hidden",v!=="dict");
-  $("vMgr").classList.toggle("hidden",v!=="mgr");$("openMgrRow").classList.toggle("hidden",v!=="vocab");
+  $("vMgr").classList.toggle("hidden",v!=="mgr");
   $("btnList").classList.toggle("hidden",v==="vocab"||v==="tutor"||v==="dict"||v==="para"||v==="mgr");
   if(v==="vocab"&&window.vocabHome&&prevView==="vocab")window.vocabHome();
   if(v==="tutor"&&window.tutorHome&&prevView==="tutor")window.tutorHome();
@@ -1480,7 +1480,7 @@ function setView(v){
   $("vStress").classList.toggle("hidden",v!=="stress");
   $("vIpa").classList.toggle("hidden",v!=="ipa");
   $("listPanel").classList.add("hidden");$("setPanel").classList.add("hidden");
-  $("title").textContent={tutor:"German Tutor",vocab:"Vocabulary",mgr:"Manage words by month",dict:"Dictionary",word:"Pronounce",sent:"Read long sentences",para:"Read paragraphs",stress:"Stress exercise",ipa:"IPA vowel exercise"}[v];
+  $("title").textContent={tutor:"German Tutor",vocab:"Vocabulary",mgr:"Manage content",dict:"Dictionary",word:"Pronounce",sent:"Read long sentences",para:"Read paragraphs",stress:"Stress exercise",ipa:"IPA vowel exercise"}[v];
   if(v==="word"||v==="sent"){cat="All";list=data();idx=0;custom=null;renderCats();renderWord();
     $("customLabel").textContent=v==="sent"?"Type your own long sentence":"Type your own word or sentence";
     $("custom").placeholder=v==="sent"?"vd: Ich habe heute keine Zeit, weil ich arbeiten muss.":"vd: Ich möchte ein Brötchen"}
@@ -1491,7 +1491,6 @@ function setView(v){
 
 /* ================= SỰ KIỆN ================= */
 $("tabbar").onclick=e=>{const b=e.target.closest("[data-v]");if(b)setView(b.dataset.v)};
-$("openMgr").onclick=()=>setView("mgr");
 $("seg").onclick=e=>{const b=e.target.closest("[data-v]");if(b&&b.dataset.v!==view)setView(b.dataset.v)};
 window.appSpeak=speak;
 window.appSetView=setView;

@@ -58,6 +58,7 @@ const cedit=()=>{const e=store.get(CKEY,{});e.edits=e.edits||{};e.del=e.del||{};
 const maxWeek=()=>{let n=0;effMonths().forEach(m=>m.weeks.forEach(w=>{if(w.n>n)n=w.n}));return n};
 
 let view="months",M=1,tab="words",filter="all",q="",editKey=null,adding=false,sEdit=null,sAdd=false,wAdd=false,sErr="",sSure=null,root=null;
+let sDraft="",sRaw=false; // nội dung buổi đang sửa (dạng chữ) và chế độ form / raw
 
 function lvChips(key,cur){return `<div class="mgrLv">${["e","m","h"].map(l=>`<button class="chip" aria-pressed="${cur===l}" data-mg="lv" data-k="${esc(key)}" data-l="${l}">${LV[l]}</button>`).join("")}</div>`}
 function wformHtml(v){v=v||{};return `<div class="mgrForm">
@@ -85,20 +86,80 @@ function wordsHtml(){
     <div id="mgList">${shown.length?shown.map(wordRow).join(""):`<p class="small center">No words match this filter.</p>`}</div>
     ${adding?`<section class="card"><b>＋ Add a word to month ${M}</b>${wformHtml(null)}</section>`:`<div class="row"><button class="prim" data-mg="addOpen">＋ Add word</button></div>`}`}
 
+const WT={n:"Noun",v:"Verb",adj:"Adjective",adv:"Adverb",phr:"Phrase / expression",num:"Number",pron:"Pronoun",prep:"Preposition",qw:"Question word"};
+const ART=["","der","die","das"];
+/* Đọc buổi học thành: tiêu đề, mục tiêu, danh sách từ mới (+w), và các dòng khác giữ nguyên */
+function parseSessParts(text){
+  const L=String(text||"").split("\n").map(x=>x.trim());
+  const out={title:"",goal:"",rows:[],other:[]};
+  out.title=(L[0]||"").replace(/^##\s*\S*\s*/,"");
+  for(let i=1;i<L.length;i++){const l=L[i];if(!l)continue;
+    if(l.startsWith("goal:")){out.goal=l.slice(5).trim();continue}
+    if(l.startsWith("+w:")){const f=l.slice(3).split("|").map(x=>x.trim());
+      out.rows.push({t:f[0]||"n",a:f[1]&&f[1]!=="-"?f[1]:"",w:f[2]||"",pl:f[3]||"",m:f[4]||"",ex:f[5]||"",exv:f[6]||""});continue}
+    out.other.push(l)}
+  return out}
+function rowHtml(r){return `<div class="srow">
+  <label>Type<select class="sr-t">${Object.entries(WT).map(([k,v])=>`<option value="${k}"${k===r.t?" selected":""}>${v}</option>`).join("")}</select></label>
+  <label>Article<select class="sr-a">${ART.map(x=>`<option value="${x}"${x===r.a?" selected":""}>${x||"—"}</option>`).join("")}</select></label>
+  <label>German word<input class="sr-w" placeholder="e.g. Kaffee" value="${esc(r.w)}"></label>
+  <label>Plural<input class="sr-pl" placeholder="optional" value="${esc(r.pl)}"></label>
+  <label class="full">Meaning (English)<input class="sr-m" placeholder="e.g. coffee" value="${esc(r.m)}"></label>
+  <label class="full">Example sentence <span class="small">(put the word in [brackets])</span><input class="sr-ex" placeholder="e.g. Ich trinke [Kaffee]." value="${esc(r.ex)}"></label>
+  <label class="full">Example translation<input class="sr-exv" placeholder="e.g. I drink coffee." value="${esc(r.exv)}"></label>
+  <div class="srowEnd"><button class="ibtn mini" data-mg="srowdel" title="Remove this word">✕ Remove word</button></div></div>`}
+/* Đọc form trên màn hình thành văn bản buổi học. Trả về {err} hoặc {text}. */
+function readForm(card,id){
+  const title=card.querySelector(".sf-title").value.trim().replace(/\s+/g," ");
+  if(!title)return{err:"Give the session a title."};
+  const goal=card.querySelector(".sf-goal").value.trim().replace(/\s+/g," ");
+  const rows=[];
+  for(const r of card.querySelectorAll(".srow")){
+    const v={t:r.querySelector(".sr-t").value,a:r.querySelector(".sr-a").value,w:r.querySelector(".sr-w").value.trim(),pl:r.querySelector(".sr-pl").value.trim(),m:r.querySelector(".sr-m").value.trim(),ex:r.querySelector(".sr-ex").value.trim(),exv:r.querySelector(".sr-exv").value.trim()};
+    if(!v.w&&!v.m&&!v.pl&&!v.ex&&!v.exv)continue;
+    if(!v.w)return{err:"Each word needs its German spelling (or remove the empty row)."};
+    if(!v.m)return{err:`“${v.w}” needs a meaning in English.`};
+    if([v.w,v.pl,v.m,v.ex,v.exv].some(x=>x.includes("|")))return{err:"Please don't use the | character in words, examples or meanings."};
+    rows.push(v)}
+  const P=parseSessParts(sDraft);
+  const lines=[`## ${id} ${title}`];
+  if(goal)lines.push("goal: "+goal);
+  for(const v of rows)lines.push(`+w: ${v.t} | ${v.a||"-"} | ${v.w} | ${v.pl} | ${v.m} | ${v.ex} | ${v.exv}`);
+  lines.push(...P.other);
+  return{text:lines.join("\n")}}
+function saveSessText(id,text){const d=cedit(),addS=d.addSess.find(x=>x.id===id);if(addS)addS.text=text;else d.edits[id]=text;store.set(CKEY,d)}
 function sessRow(s){
-  if(sEdit===s.id)return `<div class="mgrItem"><b>${esc(s.id)}</b> <span class="small">editing the session content</span>
-    <textarea id="mgCode" class="mgrCode" rows="14" spellcheck="false">${esc(sEdit_text(s))}</textarea>
-    <div class="small mgrHelp">First line: <b>## id title</b>. Other lines: <b>goal</b> objective · <b>words</b> new words (separated by ;) · <b>+w</b> word with meaning (t | a | word | plural | meaning | example | translation) · <b>g</b> / <b>gt</b> grammar · <b>x</b> practice · <b>i</b>/<b>iq</b> opening · <b>l</b>/<b>r</b>/<b>w</b> listen, read, write.</div>
-    ${sErr?`<div class="tryerr">⚠️ ${esc(sErr)}</div>`:""}
-    <div class="row"><button class="prim mini" data-mg="ssave" data-id="${esc(s.id)}">💾 Save session</button><button class="ibtn mini" data-mg="scancel">Cancel</button></div></div>`;
-  return `<div class="mgrItem"><div class="mgrHead"><b>## ${esc(s.id)}</b> ${esc(s.title)}</div>
-    <div class="row"><button class="ibtn mini" data-mg="sedit" data-id="${esc(s.id)}">✏️ Edit content</button><button class="ibtn mini" data-mg="sdel" data-id="${esc(s.id)}">🗑 Delete session</button></div></div>`}
+  if(sEdit===s.id){
+    if(sRaw)return `<div class="mgrItem sedit"><div class="mgrHead"><b>## ${esc(s.id)}</b> <span class="small">advanced: raw text</span></div>
+      <textarea id="mgCode" class="mgrCode" rows="16" spellcheck="false">${esc(sDraft)}</textarea>
+      <div class="small mgrHelp">Advanced mode edits the lesson code directly. Mistakes here can break the session, so check the text before saving.</div>
+      ${sErr?`<div class="tryerr">⚠️ ${esc(sErr)}</div>`:""}
+      <div class="row"><button class="prim mini" data-mg="ssave" data-id="${esc(s.id)}">💾 Save session</button><button class="ibtn mini" data-mg="sform">← Back to easy editing</button><button class="ibtn mini" data-mg="scancel">Cancel</button></div></div>`;
+    const P=parseSessParts(sDraft);
+    return `<div class="mgrItem sedit"><div class="mgrHead"><b>## ${esc(s.id)}</b> <span class="small">editing this session</span></div>
+      <label>Session title<input class="sf-title" value="${esc(P.title)}"></label>
+      <label>Goal <span class="small">— what the learner can do after this session</span><textarea class="sf-goal" rows="2" placeholder="e.g. Greet people and say goodbye at the right time of day.">${esc(P.goal)}</textarea></label>
+      <div class="sfHead"><b>New words</b> <span class="small">${P.rows.length} in this session</span></div>
+      <div class="sfRows">${P.rows.map(rowHtml).join("")}</div>
+      <div class="row"><button class="ibtn mini" data-mg="srowadd">＋ Add word</button></div>
+      <details class="sfOther"><summary>Grammar, exercises and dialogue (${P.other.length} lines, kept as they are)</summary>
+        <pre class="mgrCode">${esc(P.other.join("\n")||"(none)")}</pre>
+        <p class="small">To change these lines, use “Advanced: raw text”.</p></details>
+      ${sErr?`<div class="tryerr">⚠️ ${esc(sErr)}</div>`:""}
+      <div class="row"><button class="prim mini" data-mg="sfsave" data-id="${esc(s.id)}">💾 Save session</button><button class="ibtn mini" data-mg="scancel">Cancel</button><button class="ibtn mini" data-mg="sraw">Advanced: raw text</button></div></div>`}
+  const P=parseSessParts(s.text);
+  const chips=P.rows.slice(0,8).map(r=>`<span class="wordTag">${esc((r.a?r.a+" ":"")+r.w)}</span>`).join("");
+  return `<div class="mgrItem sessCard"><div class="mgrHead"><b>## ${esc(s.id)}</b> ${esc(s.title)}</div>
+    ${P.goal?`<div class="small">🎯 ${esc(P.goal)}</div>`:""}
+    <div class="small">${P.rows.length} new word${P.rows.length===1?"":"s"}</div>
+    ${chips?`<div class="wordTags">${chips}${P.rows.length>8?`<span class="small">+${P.rows.length-8} more</span>`:""}</div>`:""}
+    <div class="row"><button class="prim mini" data-mg="sedit" data-id="${esc(s.id)}">✏️ Edit session</button><button class="ibtn mini" data-mg="sdel" data-id="${esc(s.id)}">🗑 Delete session</button></div></div>`}
 function sEdit_text(s){return s.text}
 function sessHtml(){
   const Mo=effMonths().find(x=>x.m===M)||{weeks:[]};const d=cedit();
   const deleted=Object.keys(d.del);
   const base=parseTxt(BASE());const bt={};base.forEach(m=>m.weeks.forEach(w=>w.sess.forEach(s=>bt[s.id]=s.title)));
-  return `<p class="small">Edit sessions, weeks and the content of each session. After saving, tap <b>🔄 Apply</b> to reload the course in the app.</p>
+  return `<p class="small">Each session has a title, a goal and a list of new words. Edit them here, then tap <b>🔄 Apply changes</b> to reload the course.</p>
   ${Mo.weeks.length?"":`<p class="small center">This month has no weeks yet.</p>`}
   ${Mo.weeks.map(w=>`<section class="card"><div class="mgrHead"><b>Week ${w.n} · ${esc(w.t)}</b></div><div class="small">${esc(w.out)}</div>
     ${w.sess.map(sessRow).join("")||`<p class="small">No sessions yet.</p>`}
@@ -106,7 +167,7 @@ function sessHtml(){
   </section>`).join("")}
   ${wAdd?`<section class="card"><b>＋ New week for month ${M}</b><div class="mgrForm"><input id="mgWt" placeholder="Week name"><input id="mgWo" placeholder="Week goal"><div class="row"><button class="prim mini" data-mg="wsave">Create week</button><button class="ibtn mini" data-mg="scancel">Cancel</button></div></div></section>`:`<div class="row"><button class="ibtn" data-mg="waddopen">＋ Add week</button></div>`}
   ${deleted.length?`<section class="card"><b>Deleted</b>${deleted.map(id=>`<div class="mgrItem"><b>## ${esc(id)}</b> ${esc(bt[id]||"")} <button class="ibtn mini" data-mg="restore" data-id="${esc(id)}">↩︎ Restore</button></div>`).join("")}</section>`:""}
-  <div class="row"><button class="prim" data-mg="apply">🔄 Apply (reload app)</button></div>`}
+  <div class="row"><button class="prim" data-mg="apply">🔄 Apply changes</button></div>`}
 
 function render(){
   if(!root)return;
@@ -142,8 +203,13 @@ function clickHandler(e){
     if(k){patchWord(k,p);editKey=null}else{addWord(p);adding=false}
     render();return}
   /* ----- buổi học ----- */
-  if(a==="sedit"){const s=findSess(b.dataset.id);if(!s)return;sEdit=s.id;sErr="";sAdd=false;wAdd=false;render();return}
-  if(a==="scancel"){sEdit=null;sAdd=false;wAdd=false;sErr="";render();return}
+  if(a==="sedit"){const s=findSess(b.dataset.id);if(!s)return;sEdit=s.id;sDraft=s.text;sRaw=false;sErr="";sAdd=false;wAdd=false;render();return}
+  if(a==="sfsave"){const card=b.closest(".sedit");const r=readForm(card,b.dataset.id);if(r.err)return fail(r.err);saveSessText(b.dataset.id,r.text);sEdit=null;sErr="";render();return}
+  if(a==="srowadd"){const c=root.querySelector(".sfRows");c.insertAdjacentHTML("beforeend",rowHtml({t:"n",a:"",w:"",pl:"",m:"",ex:"",exv:""}));c.lastElementChild.querySelector(".sr-w").focus();return}
+  if(a==="srowdel"){b.closest(".srow").remove();return}
+  if(a==="sraw"){const card=b.closest(".sedit");const r=readForm(card,sEdit);if(r.err)return fail(r.err);sDraft=r.text;sRaw=true;sErr="";render();return}
+  if(a==="sform"){const t=root.querySelector("#mgCode");if(t)sDraft=t.value;sRaw=false;sErr="";render();return}
+  if(a==="scancel"){sEdit=null;sRaw=false;sAdd=false;wAdd=false;sErr="";render();return}
   if(a==="ssave"){
     const id=b.dataset.id,text=(root.querySelector("#mgCode").value||"").replace(/\s+$/,"");
     const first=text.split("\n")[0].trim();
@@ -154,7 +220,7 @@ function clickHandler(e){
     const d=cedit(),addS=d.addSess.find(x=>x.id===id);
     if(addS){addS.id=nid;addS.wk=+nid.split(".")[0]||addS.wk;addS.text=text}
     else{d.edits[id]=text}
-    store.set(CKEY,d);sEdit=null;sErr="";render();return}
+    store.set(CKEY,d);sEdit=null;sRaw=false;sErr="";render();return}
   if(a==="sdel"){
     if(b.dataset.sure){const id=b.dataset.id,d=cedit(),i=d.addSess.findIndex(x=>x.id===id);
       if(i>=0)d.addSess.splice(i,1);else d.del[id]=true;store.set(CKEY,d);sSure=null;render();return}
@@ -193,7 +259,20 @@ function open(){
       .mgrLvWrap{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}
       .mgrLvWrap label.chip input{margin:0 4px 0 0;width:auto}
       .mgrForm{margin-top:6px}
-      .mgrHead{margin-bottom:2px}`;document.head.appendChild(st);
+      .mgrHead{margin-bottom:2px}
+      .sedit label{display:grid;gap:4px;margin:8px 0 2px;font-size:14px;color:var(--ink)}
+      .sfHead{margin:14px 0 6px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+      .sfRows{display:grid;gap:10px}
+      .srow{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px;padding:12px;border:2px solid var(--ink);border-radius:14px;background:var(--card)}
+      .srow label{display:grid;gap:4px;font-size:13px;color:var(--muted);margin:0}
+      .srow label.full{grid-column:1/-1}
+      .srow input,.srow select{margin:0}
+      .srowEnd{grid-column:1/-1;display:flex;justify-content:flex-end}
+      .sfOther{margin-top:12px;border:2px dashed var(--ink);border-radius:12px;padding:10px}
+      .sfOther summary{cursor:pointer;font-weight:600}
+      .wordTags{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px}
+      .wordTag{border:1.5px solid var(--ink);border-radius:999px;padding:2px 10px;background:#fff;font-size:13px;font-weight:600}
+      .sessCard .row{justify-content:flex-start}`;document.head.appendChild(st);
     root.onclick=clickHandler;
     root.oninput=e=>{if(e.target.id==="mgQ"){q=e.target.value;render_keepfocus()}};
   }
