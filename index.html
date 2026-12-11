@@ -502,6 +502,55 @@ body{background:radial-gradient(circle at 10% 6%,#ffe6d3 0,transparent 30%),radi
   .tabbar{width:min(1140px,calc(100% - 48px))}
 }
 @media (min-width:768px) and (orientation:portrait){.mgrid{grid-template-columns:repeat(3,1fr)}}
+
+/* ===== Giao diện kiểu sổ tay: nền kẻ ô, viền đen, bóng cứng, nhấn vàng ===== */
+:root{--paper:#fbf8f0;--sun:#ffd84d;--cream:#f5edd9}
+body{background-color:var(--cream) !important;
+  background-image:linear-gradient(rgba(29,27,34,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(29,27,34,.07) 1px,transparent 1px) !important;
+  background-size:32px 32px !important;font-family:Figtree,system-ui,-apple-system,sans-serif}
+.card,.win,.cweek,.sched,.dash .card,.setc,.mode,.wd,.tkit,.cmonth>summary,.pi,.li,.tryres:not(:empty){
+  background-color:var(--paper) !important;background-image:none !important;border:2px solid var(--ink) !important;
+  border-radius:16px !important;box-shadow:4px 4px 0 var(--ink) !important}
+.card{background-image:linear-gradient(rgba(29,27,34,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(29,27,34,.05) 1px,transparent 1px) !important;background-size:22px 22px !important}
+.chip,.ibtn,.cmonth>summary,.tkit{border:2px solid var(--ink) !important;box-shadow:2px 2px 0 var(--ink) !important;background:var(--paper) !important;border-radius:999px !important}
+.ibtn{border-radius:12px !important}
+.chip[aria-pressed=true],.seg button[aria-pressed=true]{background:var(--sun) !important;color:var(--ink) !important}
+.prim{background:var(--sun) !important;color:var(--ink) !important;border:2px solid var(--ink) !important;border-radius:999px !important;box-shadow:3px 3px 0 var(--ink) !important;font-weight:800}
+.prim:active{transform:translate(2px,2px) !important;box-shadow:1px 1px 0 var(--ink) !important}
+.mcard{border:2px solid var(--ink) !important;box-shadow:4px 4px 0 var(--ink) !important;border-radius:18px !important;background:var(--paper) !important}
+.mcard:hover{transform:translate(-1px,-2px) !important;box-shadow:5px 6px 0 var(--ink) !important}
+.mico{border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink) !important;border-radius:12px !important}
+.pbar,.mbar{background:var(--paper) !important;border:2px solid var(--ink);border-radius:999px !important}
+.pbar i,.mbar i{background:var(--sun) !important;border-right:2px solid var(--ink)}
+.tabbar{background:var(--paper) !important;border-top:2px solid var(--ink) !important;backdrop-filter:none}
+.tabbar button[aria-current=true]{background:var(--sun) !important;border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink)}
+.tabbar button[aria-current=true] b{color:var(--ink) !important}
+.wnote,.tip{border:2px solid var(--ink);background:#fff6cc !important}
+.hlive,.tryres:not(:empty),.wex,.syl,.mt,.opt,.mco,.gopt{border:2px solid var(--ink) !important}
+.streak,.vhero{border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink) !important;background:var(--sun) !important;color:var(--ink) !important}
+.vhero .prim{background:var(--paper) !important}
+.vhero .small,.vhero .big small{color:var(--ink);opacity:.8}
+.dhead h1,header h1,.vtitle{font-weight:800;letter-spacing:-.02em}
+.sechd,.sgh b{text-transform:none}
+kbd{border-width:2px}
+input,select,textarea{background:var(--paper);border:2px solid var(--ink);border-radius:12px}
+.opt.right,.mco.right,.gopt.right,.syl.right{box-shadow:2px 2px 0 var(--ink)}
+
+/* Máy tính / iPad ngang: thanh điều hướng thành cột bên trái, kiểu sidebar */
+@media (min-width:1024px){
+  .tabbar{top:0;bottom:0;left:0;right:auto;width:248px;height:100vh;transform:none !important;border-radius:0 !important;
+    border-top:0 !important;border-right:2px solid var(--ink) !important;display:flex !important;flex-direction:column;align-items:stretch;gap:6px;
+    padding:24px 14px calc(16px + env(safe-area-inset-bottom));overflow-y:auto}
+  .tabbar button{flex-direction:row !important;display:flex !important;align-items:center;justify-content:flex-start;gap:12px;text-align:left;
+    font-size:16px !important;padding:10px 14px !important;min-height:46px;border:2px solid transparent;border-radius:14px;color:var(--ink);font-weight:600}
+  .tabbar button b{font-size:19px;width:26px;text-align:center;line-height:1}
+  .tabbar button:hover{background:rgba(29,27,34,.06)}
+  .tabbar button[aria-current=true]{background:var(--sun) !important;border-color:var(--ink) !important;box-shadow:3px 3px 0 var(--ink)}
+  .wrap{margin:0 0 0 248px !important;max-width:none !important;width:auto;padding:32px 40px calc(40px + env(safe-area-inset-bottom))}
+  .wrap>*{max-width:900px}
+  .dgrid{grid-template-columns:1.25fr 1fr;gap:24px}
+}
+@media (min-width:1024px) and (min-width:1400px){.wrap{padding-left:56px;padding-right:56px}}
 </style>
 </head>
 <body>
