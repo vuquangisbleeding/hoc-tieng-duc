@@ -125,8 +125,60 @@ function readForm(card,id){
   const lines=[`## ${id} ${title}`];
   if(goal)lines.push("goal: "+goal);
   for(const v of rows)lines.push(`+w: ${v.t} | ${v.a||"-"} | ${v.w} | ${v.pl} | ${v.m} | ${v.ex} | ${v.exv}`);
-  lines.push(...P.other);
+  for(const row of card.querySelectorAll(".lnrow")){const r=readLine(row);if(r&&r.err)return{err:r.err};if(r&&r.text)lines.push(r.text)}
   return{text:lines.join("\n")}}
+/* ----- Dòng ngữ pháp / bài tập / hội thoại: mỗi dòng là một khối có ô nhập ----- */
+const LN={
+  words:{label:"Word list",f:["Words (separated by ;)"]},
+  ig:{label:"Dialogue heading",f:["Heading"]},
+  i:{label:"Dialogue line",f:["Speaker","German","English"]},
+  iq:{label:"Dialogue question",f:["Question (English)","Correct answer","Wrong answer","Wrong answer"]},
+  g:{label:"Grammar note",f:["Note (can use <b>…</b>)"]},
+  gt:{label:"Grammar table row",f:["Cell","Cell","Cell"]},
+  x:{label:"Exercise",f:["Prompt","Correct answer","Wrong answer","Wrong answer"]},
+  lt:{label:"Listening heading",f:["Heading"]},
+  l:{label:"Listening line",f:["Speaker","German","English"]},
+  lq:{label:"Listening question",f:["Question (English)","Correct answer","Wrong answer","Wrong answer"]},
+  rt:{label:"Reading heading",f:["Heading"]},
+  r:{label:"Reading text",f:["Title","German","English"]},
+  rq:{label:"Reading true/false",f:["Statement","R (true) or F (false)"]},
+  t:{label:"Speaking dialogue",f:["Speaker","German","English"]},
+  ans:{label:"Answer / task",f:["Task (English)","Model answer (German)","Note (English)"]},
+  ld:{label:"Listen and repeat",f:["Text"]}};
+function parseLine(line){
+  const m=String(line).match(/^([A-Za-z]+):\s*(.*)$/);
+  if(!m||!LN[m[1]])return{key:"raw",sub:"",fields:[String(line)]};
+  const key=m[1];let val=m[2],sub="";
+  if(key==="x"){const s=val.match(/^(fill|mc|ord|tr):\s*(.*)$/);if(s){sub=s[1];val=s[2]}}
+  return{key,sub,fields:val.split("|").map(x=>x.trim())}}
+function lineText(it){
+  if(it.key==="raw")return it.fields[0]||"";
+  const parts=[...it.fields];while(parts.length&&!parts[parts.length-1])parts.pop();
+  if(!parts.length)return"";
+  const body=parts.join(" | ");
+  return it.key==="x"&&it.sub?`x: ${it.sub}: ${body}`:`${it.key}: ${body}`}
+function lnActs(noPart){return `<div class="lnActs">${noPart?"":`<button class="ibtn mini" data-mg="lnpart">＋ Field</button>`}<button class="ibtn mini" data-mg="lnup" title="Move up">↑</button><button class="ibtn mini" data-mg="lndown" title="Move down">↓</button><button class="ibtn mini" data-mg="lnrem">✕ Remove line</button></div>`}
+function lnHtml(it){
+  const def=LN[it.key]||{f:[]};
+  const opts=Object.keys(LN).map(k=>`<option value="${k}"${k===it.key?" selected":""}>${k} · ${LN[k].label}</option>`).join("")+(it.key==="raw"?`<option value="raw" selected>other (raw)</option>`:"");
+  const head=`<label>Line type<select class="ln-type">${opts}</select></label>`;
+  if(it.key==="raw")return `<div class="lnrow">${head}<div class="lnFields"><label>Raw line<input class="ln-f" value="${esc(it.fields[0]||"")}"></label></div>${lnActs(true)}</div>`;
+  const sub=it.key==="x"?`<label>Exercise kind<select class="ln-sub">${["","fill","mc","ord","tr"].map(x=>`<option value="${x}"${x===it.sub?" selected":""}>${x||"(none)"}</option>`).join("")}</select></label>`:"";
+  const n=Math.max(def.f.length,it.fields.length,1);
+  let fields="";
+  for(let j=0;j<n;j++){
+    const label=def.f[j]||`Part ${j+1}`,v=it.fields[j]||"";
+    if(it.key==="rq"&&j===1)fields+=`<label>${label}<select class="ln-f"><option value=""></option><option value="R"${v==="R"?" selected":""}>R · true</option><option value="F"${v==="F"?" selected":""}>F · false</option></select></label>`;
+    else fields+=`<label>${label}<input class="ln-f" value="${esc(v)}"></label>`}
+  return `<div class="lnrow">${head}${sub}<div class="lnFields">${fields}</div>${lnActs()}</div>`}
+function readLine(row){
+  const key=row.querySelector(".ln-type").value;
+  if(key==="raw"){const t=((row.querySelector(".ln-f")||{}).value||"").trim();return t?{text:t}:null}
+  const sEl=row.querySelector(".ln-sub");
+  const fields=[...row.querySelectorAll(".ln-f")].map(e=>e.value.trim());
+  if(fields.some(f=>f.includes("|")))return{err:"Please don't use the | character inside a field."};
+  const text=lineText({key,sub:sEl?sEl.value:"",fields});
+  return text?{text}:null}
 function saveSessText(id,text){const d=cedit(),addS=d.addSess.find(x=>x.id===id);if(addS)addS.text=text;else d.edits[id]=text;store.set(CKEY,d)}
 function sessRow(s){
   if(sEdit===s.id){
@@ -142,9 +194,9 @@ function sessRow(s){
       <div class="sfHead"><b>New words</b> <span class="small">${P.rows.length} in this session</span></div>
       <div class="sfRows">${P.rows.map(rowHtml).join("")}</div>
       <div class="row"><button class="ibtn mini" data-mg="srowadd">＋ Add word</button></div>
-      <details class="sfOther"><summary>Grammar, exercises and dialogue (${P.other.length} lines, kept as they are)</summary>
-        <pre class="mgrCode">${esc(P.other.join("\n")||"(none)")}</pre>
-        <p class="small">To change these lines, use “Advanced: raw text”.</p></details>
+      <div class="sfHead"><b>Grammar, exercises & dialogue</b> <span class="small">${P.other.length} lines · one line per step</span></div>
+      <div class="lnList">${P.other.map(l=>lnHtml(parseLine(l))).join("")}</div>
+      <div class="lnAdd"><select class="ln-new" aria-label="Line type">${Object.keys(LN).map(k=>`<option value="${k}">${k} · ${LN[k].label}</option>`).join("")}</select><button class="ibtn mini" data-mg="lnadd">＋ Add line</button></div>
       ${sErr?`<div class="tryerr">⚠️ ${esc(sErr)}</div>`:""}
       <div class="row"><button class="prim mini" data-mg="sfsave" data-id="${esc(s.id)}">💾 Save session</button><button class="ibtn mini" data-mg="scancel">Cancel</button><button class="ibtn mini" data-mg="sraw">Advanced: raw text</button></div></div>`}
   const P=parseSessParts(s.text);
@@ -207,6 +259,11 @@ function clickHandler(e){
   if(a==="sfsave"){const card=b.closest(".sedit");const r=readForm(card,b.dataset.id);if(r.err)return fail(r.err);saveSessText(b.dataset.id,r.text);sEdit=null;sErr="";render();return}
   if(a==="srowadd"){const c=root.querySelector(".sfRows");c.insertAdjacentHTML("beforeend",rowHtml({t:"n",a:"",w:"",pl:"",m:"",ex:"",exv:""}));c.lastElementChild.querySelector(".sr-w").focus();return}
   if(a==="srowdel"){b.closest(".srow").remove();return}
+  if(a==="lnadd"){const card=b.closest(".sedit");const key=card.querySelector(".ln-new").value;const list=card.querySelector(".lnList");list.insertAdjacentHTML("beforeend",lnHtml({key,sub:"",fields:[]}));const row=list.lastElementChild;row.scrollIntoView({block:"nearest"});const f=row.querySelector(".ln-f");if(f)f.focus();return}
+  if(a==="lnrem"){b.closest(".lnrow").remove();return}
+  if(a==="lnup"){const row=b.closest(".lnrow");const pr=row.previousElementSibling;if(pr)pr.before(row);return}
+  if(a==="lndown"){const row=b.closest(".lnrow");const nx=row.nextElementSibling;if(nx)nx.after(row);return}
+  if(a==="lnpart"){const box=b.closest(".lnrow").querySelector(".lnFields");const n=box.querySelectorAll("label").length;box.insertAdjacentHTML("beforeend",`<label>Part ${n+1}<input class="ln-f"></label>`);return}
   if(a==="sraw"){const card=b.closest(".sedit");const r=readForm(card,sEdit);if(r.err)return fail(r.err);sDraft=r.text;sRaw=true;sErr="";render();return}
   if(a==="sform"){const t=root.querySelector("#mgCode");if(t)sDraft=t.value;sRaw=false;sErr="";render();return}
   if(a==="scancel"){sEdit=null;sRaw=false;sAdd=false;wAdd=false;sErr="";render();return}
@@ -272,8 +329,17 @@ function open(){
       .sfOther summary{cursor:pointer;font-weight:600}
       .wordTags{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px}
       .wordTag{border:1.5px solid var(--ink);border-radius:999px;padding:2px 10px;background:#fff;font-size:13px;font-weight:600}
-      .sessCard .row{justify-content:flex-start}`;document.head.appendChild(st);
+      .sessCard .row{justify-content:flex-start}
+      .lnList{display:grid;gap:10px}
+      .lnrow{display:grid;gap:8px;padding:12px;border:2px solid var(--ink);border-radius:14px;background:var(--card)}
+      .lnrow>label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
+      .lnFields{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+      .lnFields label{display:grid;gap:4px;font-size:13px;color:var(--muted)}
+      .lnActs{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+      .lnAdd{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}
+      .lnAdd select{width:auto;flex:1;min-width:200px}`;document.head.appendChild(st);
     root.onclick=clickHandler;
+    root.onchange=e=>{if(!e.target.classList.contains("ln-type"))return;const row=e.target.closest(".lnrow");const fields=[...row.querySelectorAll(".ln-f")].map(x=>x.value.trim());row.outerHTML=lnHtml({key:e.target.value,sub:"",fields})};
     root.oninput=e=>{if(e.target.id==="mgQ"){q=e.target.value;render_keepfocus()}};
   }
   view="months";render()}
