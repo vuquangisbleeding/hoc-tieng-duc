@@ -4,7 +4,6 @@
 N|Rooms: <b>die Küche</b> (kitchen), <b>das Bad</b> (bathroom), <b>das Wohnzimmer</b> (living room), <b>das Schlafzimmer</b> (bedroom), <b>der Flur</b> (hallway), <b>der Keller</b> (basement). Compound: <b>Wohn-</b> (living) + <b>Zimmer</b> (room) = living room.
 N|<b>Memory tip for compounds:</b> German joins short words to make long ones. Split them up and the meaning is clear: <b>Schlaf-</b> (sleep) + <b>Zimmer</b> = bedroom; <b>Erd-</b> (earth) + <b>geschoss</b> (floor) = ground floor.
 N|<b>es gibt</b> (there is / there are): <i>Es gibt eine Küche.</i> The same form is used for singular and plural. Do not confuse it with <b>Ich habe</b> (I have), which is for things a person owns.
-P|Tính từ chỉ tính chất phòng|groß, klein, hell, dunkel, ruhig, laut
 C|hell (bright)|hell|dunkel (dark)|dunkel
 D|Anna|Wohnst du allein?|Do you live alone?
 D|Tom|Nein, ich wohne mit einer Freundin. Es gibt drei Zimmer.|No, I live with a girlfriend. There are three rooms.
@@ -14,8 +13,6 @@ D|Anna|Gibt es einen Balkon?|Is there a balcony?
 D|Tom|Ja, und einen schönen Garten im Erdgeschoss!|Yes, and a lovely garden on the ground floor!
 L|How many rooms does Tom's flat have?|Drei Zimmer.|Zwei Zimmer.|Vier Zimmer.
 R|What is Tom's kitchen like?|Klein, aber hell.|Groß und dunkel.|Laut.
-S|Describe your home.|Meine Wohnung ist klein, aber hell.|wohnung, klein, hell|Describe your home.
-S|Ask whether there is a balcony.|Gibt es einen Balkon?|gibt es, balkon|Ask about features.
 W|Write 3 sentences about your home: number of rooms, favourite room and one adjective.|Es gibt zwei Zimmer. Mein Lieblingszimmer ist die Küche. Sie ist hell.|es gibt, zimmer, küche, hell
 G|pl
 G|art
@@ -30,7 +27,6 @@ F|Der ___ ist im Erdgeschoss. (bathroom)|Bad||||Schlüssel|Balkon
 N|Furniture: <b>der Tisch</b> (table), <b>der Stuhl</b> (chair), <b>das Sofa</b> (sofa), <b>das Bett</b> (bed), <b>der Schrank</b> (wardrobe), <b>das Regal</b> (shelf). Adjectives: <b>gemütlich</b> (cosy), <b>bequem</b> (comfortable), <b>neu</b> (new), <b>schön</b> (beautiful).
 N|<b>Memory tip:</b> "Stuhl" and "Sofa": picture yourself sitting on a chair (Stuhl) or lying on a sofa (Sofa). Vivid images help you remember longer.
 N|Renting: <b>die Miete</b> (rent), <b>mieten</b> (to rent), <b>der Vermieter</b> (landlord), <b>seit</b> (since / for), <b>umziehen</b> (to move house). <i>Ich wohne seit zwei Jahren hier.</i> (I've lived here for two years.)
-P|Âm “ü” và “ö”|gemütlich, schön, Möbel, bequem
 C|Stuhl (chair)|Stuhl|Sofa (sofa)|Sofa
 D|Landlord|Die Wohnung ist neu. Möchten Sie sie sehen?|The flat is new. Would you like to see it?
 D|Anna|Ja, gern. Wie viel ist die Miete?|Yes, please. How much is the rent?
@@ -39,8 +35,6 @@ D|Anna|Die Küche ist ziemlich klein, aber gemütlich.|The kitchen is quite smal
 D|Landlord|Ich zeige Ihnen das Bett im Schlafzimmer.|I'll show you the bed in the bedroom.
 L|What comes with the flat?|Das Sofa.|Das Auto.|Der Keller.
 R|What does Anna think of the kitchen?|Ziemlich klein, aber gemütlich.|Groß und laut.|Neu und teuer.
-S|Ask how much the rent is.|Wie viel ist die Miete?|miete, wie viel|Ask about the rent.
-S|Describe a chair you like.|Der Stuhl ist bequem.|stuhl, bequem|Describe furniture.
 W|Write a short advert for your flat.|Schöne Wohnung, neu, gemütlich. Miete 800 Euro.|wohnung, neu, miete
 G|dat:auf,unter
 G|art
@@ -55,7 +49,6 @@ F|Das Bild ___ an der Wand. (hangs)|hängt||||hängen|hängst
 N|Position prepositions take <b>Dativ</b> when something stays in one place: <b>auf</b> (on), <b>unter</b> (under), <b>neben</b> (next to), <b>zwischen</b> (between), <b>an</b> (at / on a vertical surface), <b>über</b> (above), <b>hinter</b> (behind). <i>Das Buch liegt auf dem Tisch.</i>
 N|<b>Memory tip with a picture:</b> draw a table. Put things on it (auf), under it (unter), beside it (neben), between two tables (zwischen). This is the most effective way to remember these prepositions.
 N|Position verbs: <b>liegen</b> (to lie / be lying), <b>stehen</b> (to stand), <b>sitzen</b> (to sit). Do not confuse them with <b>legen</b> (to lay down), <b>stellen</b> (to put upright), <b>setzen</b> (to set down / seat).
-P|Từ “legen” và “liegen”|liegen, legen, stehen, stellen
 C|liegen (lie)|liegen|stehen (stand)|stehen
 D|Anna|Wo ist mein Heft?|Where is my exercise book?
 D|Tom|Es liegt auf dem Schreibtisch, neben dem Kuli.|It's on the desk, next to the pen.
@@ -64,8 +57,6 @@ D|Tom|Nein, sie stehen zwischen dem Fernseher und der Lampe.|No, they're standin
 D|Anna|Danke! Ich lege die Tasche unter den Stuhl.|Thanks! I'll put the bag under the chair.
 L|Where is the exercise book?|Auf dem Schreibtisch.|Hinter dem Regal.|Zwischen den Büchern.
 R|Where are the books?|Zwischen dem Fernseher und der Lampe.|Auf dem Stuhl.|Unter dem Bett.
-S|Say the book is on the table.|Das Buch liegt auf dem Tisch.|buch, liegt, tisch|Describe where an object is.
-S|Say where the lamp is.|Die Lampe steht neben dem Sofa.|lampe, steht, neben|Describe a position.
 W|Write 3 sentences: where things are in your room.|Der Stuhl steht am Fenster. Das Buch liegt auf dem Tisch. Die Lampe hängt über dem Bett.|stuhl, buch, lampe, über
 G|dat:auf,unter,neben,zwischen
 G|art
@@ -80,7 +71,6 @@ F|Das Bild hängt ___ der Wand. (on)|an||||auf|in
 N|Places in town: <b>die Stadt</b> (city), <b>das Dorf</b> (village), <b>das Zentrum</b> (centre), <b>der Platz</b> (square), <b>das Kino</b> (cinema), <b>das Theater</b> (theatre), <b>das Museum</b>, <b>der Park</b>, <b>die Kirche</b> (church). Note: <b>die Stadt</b> is feminine, <b>das Dorf</b> is neuter.
 N|<b>Memory tip with a story:</b> tell a short outing: "Ich gehe ins Kino, dann in den Park." Putting places into a story helps you remember their gender and the prepositions that go with them.
 N|Use <b>dürfen</b> (to be allowed to): <i>Hier darf man nicht parken.</i> (You're not allowed to park here.) Conjugation: ich <b>darf</b>, du <b>darfst</b>, er <b>darf</b>. Pattern: person + darf + infinitive at the end.
-P|Âm “k” và “p”|Kino, Kirche, Post, Platz, Polizei
 C|Kino (cinema)|Kino|Kirche (church)|Kirche
 D|Anna|Entschuldigung, wo ist die Bank?|Excuse me, where is the bank?
 D|Felix|Die Bank ist im Zentrum, neben dem Rathaus.|The bank is in the centre, next to the town hall.
@@ -89,8 +79,6 @@ D|Felix|Nein, hier darf man nicht parken. Die Polizei kommt schnell!|No, you're 
 D|Anna|Danke! Ich gehe zu Fuß ins Kino.|Thanks! I'll walk to the cinema.
 L|Where is the bank?|Im Zentrum, neben dem Rathaus.|Im Park.|Im Kino.
 R|Is Anna allowed to park?|Nein, man darf nicht parken.|Ja, man darf parken.|Ja, im Park.
-S|Ask where the bank is.|Wo ist die Bank?|wo ist, bank|Ask for a location.
-S|Say where you are going today.|Ich gehe ins Kino.|gehe, kino|Say where you are going.
 W|Write 2 sentences about a city: what it has and what you are not allowed to do.|In der Stadt gibt es ein Museum. Hier darf man nicht laut sein.|museum, darf, nicht
 G|modal:dürfen
 G|art
@@ -105,7 +93,6 @@ F|Du ___ hier parken. (are allowed, du)|darfst||||darf|dürfen
 N|Asking the way: <b>Wie komme ich zum Bahnhof?</b> (How do I get to the station?). Giving directions: <b>links</b> (left), <b>rechts</b> (right), <b>geradeaus</b> (straight ahead), <b>an der Ampel</b> (at the traffic light), <b>an der Ecke</b> (at the corner).
 N|<b>zu + Dativ</b>: <i>zum</i> = zu dem, <i>zur</i> = zu der. Examples: <i>zum Bahnhof, zur Post</i>. And <b>bei + Dativ</b>: <i>beim Bäcker</i> (at the baker's). Asking "where to": <b>wohin</b>; asking "where": <b>wo</b>.
 N|<b>Memory tip:</b> <b>zu</b> = going to a destination, <b>bei</b> = being near a place. Learn "zum" and "zur" as a unit so you don't forget the m or r ending.
-P|Âm “z” và “s”|zu, Zentrum, Straße, Haltestelle
 C|links (left)|links|rechts (right)|rechts
 D|Tourist|Entschuldigung, wie komme ich zur Post?|Excuse me, how do I get to the post office?
 D|Anna|Gehen Sie geradeaus bis zur Ampel, dann links.|Go straight ahead to the traffic light, then left.
@@ -114,8 +101,6 @@ D|Anna|Nein, nur fünf Minuten zu Fuß. Die Post ist neben der Bank.|No, only fi
 D|Tourist|Danke! Ich fahre mit dem Bus, vielleicht ist das schneller.|Thanks! I'll take the bus, maybe that's quicker.
 L|How do you get to the post office?|Geradeaus, dann links.|Rechts, dann geradeaus.|Mit dem Taxi.
 R|How many minutes on foot is the post office?|Fünf Minuten.|Zehn Minuten.|Eine Stunde.
-S|Ask the way to the station.|Wie komme ich zum Bahnhof?|wie komme ich, bahnhof|Ask for directions.
-S|Give directions: straight, then left.|Gehen Sie geradeaus, dann links.|geradeaus, links|Give directions.
 W|Write how to get from your home to school in 3 steps.|Gehen Sie geradeaus. Dann links. Die Schule ist rechts.|geradeaus, links, rechts
 G|dat:zu,bei
 G|conj:fahren,gehen

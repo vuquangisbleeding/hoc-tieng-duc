@@ -4,7 +4,6 @@
 N|Colours: <b>grün</b> (green), <b>gelb</b> (yellow), <b>schwarz</b> (black), <b>weiß</b> (white), <b>grau</b> (grey), <b>braun</b> (brown), <b>rosa</b> (pink), <b>bunt</b> (colourful). Before a noun the colour takes an ending: <i>ein grünes Hemd</i> (a green shirt).
 N|<b>gefallen</b> (to like, to please): <i>Das Kleid gefällt mir.</i> (I like the dress.) The person who likes something is in the dative (<b>mir/dir</b>), and the thing liked is the subject. <b>passen</b> (to fit, to suit): <i>Die Hose passt mir.</i> (The trousers fit me.)
 N|<b>Memory tip for "gefallen":</b> think "Das gefällt MIR" = "That pleases ME". The thing you like becomes the subject; you go in "mir".
-P|Từ “grün” và “gelb”|grün, gelb, grau, braun
 C|grün (green)|grün|gelb (yellow)|gelb
 D|Anna|Gefällt dir die Jacke?|Do you like this jacket?
 D|Tom|Ja, sie ist toll! Die Farbe gefällt mir sehr.|Yes, it's great! I really like the colour.
@@ -13,8 +12,6 @@ D|Tom|Nein, sie passt gut. Ich glaube, sie ist wirklich schön.|No, it fits well
 D|Anna|Dann kaufen wir sie. Ich denke, sie ist für dich perfekt!|Then let's buy it. I think it's perfect for you!
 L|What does Tom think of the colour?|Die Farbe ist toll.|Die Farbe ist schwer.|Die Farbe ist lang.
 R|Does the jacket fit Tom?|Ja, sie passt gut.|Nein, sie ist zu groß.|Nein, sie ist zu teuer.
-S|Say which colour you like.|Mir gefällt Blau.|gefällt, blau|Name your favourite colour.
-S|Ask whether something fits.|Passt dir die Hose?|passt, hose|Ask about the size.
 W|Write 2 sentences: your favourite colour and what you think of an item.|Mir gefällt Grün. Ich glaube, das T-Shirt ist sehr schön.|gefällt, grün, glaube
 G|conj:gefallen,passen
 G|conj:glauben,denken
@@ -29,7 +26,6 @@ F|Das ist ___ Sie. (for you, formal)|für||||mit|zu
 N|Hobbies: <b>spielen</b> (to play), <b>schwimmen</b> (to swim), <b>tanzen</b> (to dance), <b>singen</b> (to sing), <b>wandern</b> (to hike), <b>fotografieren</b> (to take photos). Say you like doing something with <b>gern</b>: <i>Ich singe gern.</i> (I like singing.)
 N|<b>Perfekt (the past tense used in speech):</b> <b>haben/sein</b> + <b>Partizip II</b> at the end. Examples: <i>Ich habe Fußball gespielt.</i> <i>Ich bin gewandert.</i> Verbs ending in "-ieren" take no "ge-": <i>fotografiert</i>.
 N|<b>Memory tip for Partizip II:</b> regular verbs: ge + stem + t (machen → gemacht). Verbs ending in -ieren take no ge- (fotografiert). Learn them in patterns: <b>gespielt, geschwommen, getanzt</b>.
-P|Âm “ch” và “sch”|Musik, Hund, Katze, schwimmen, singen
 C|haben (have)|haben|sein (be)|sein
 D|Felix|Spielst du gern Fußball, Anna?|Do you like playing football, Anna?
 D|Anna|Nein, ich schwimme lieber. Am Wochenende bin ich gewandert.|No, I prefer swimming. At the weekend I went hiking.
@@ -38,8 +34,6 @@ D|Anna|Ja, viele! Mein Hund war auch dabei.|Yes, lots! My dog came along too.
 D|Felix|Ich habe eine Katze. Sie hört gern Musik.|I have a cat. It likes listening to music.
 L|What does Anna prefer doing?|Schwimmen.|Fußball.|Tanzen.
 R|What did Anna do at the weekend?|Sie ist gewandert.|Sie hat gesungen.|Sie hat geschwommen.
-S|Say what you like doing.|Ich tanze gern.|tanze, gern|Talk about hobbies.
-S|Say what you did at the weekend.|Am Wochenende habe ich Musik gehört.|habe, gehört, wochenende|Talk about past activities.
 W|Write 3 sentences: a hobby and something you did.|Ich spiele gern Tennis. Am Wochenende bin ich gewandert. Ich habe Fotos gemacht.|spiele, gewandert, fotos
 G|pf:machen,schicken,fotografieren,wandern
 G|pf:spielen,schwimmen,tanzen,singen
@@ -54,7 +48,6 @@ F|Am Wochenende ___ wir ___. (swam)|sind … geschwommen||haben … geschwommen|
 N|Parties: <b>die Party</b>, <b>das Fest</b> (festival, celebration), <b>feiern</b> (to celebrate). Inviting: <b>einladen</b> (to invite, separable verb), <b>die Einladung</b> (invitation). Bringing gifts: <b>mitbringen</b> (to bring along), <b>schenken</b> (to give as a gift), <b>bekommen</b> (to receive).
 N|<b>Memory tip for weather:</b> "Die Sonne scheint." (the sun shines), "Es regnet." (it rains), "Es schneit." (it snows). Sentences starting with "es" have no real subject: <i>Es ist kalt / warm / heiß.</i>
 N|<b>Perfekt with separable verbs:</b> <i>Ich habe ihn eingeladen.</i> (I invited him.) The Partizip II keeps the prefix at the front: <b>eingeladen</b> = "ein-" + "geladen".
-P|Âm “s” và “z”|Sonne, Sommer, Schnee, Regen, Wind
 C|regnen (to rain)|regnen|schneien (to snow)|schneien
 D|Anna|Wann ist die Party? Ich möchte dich einladen!|When is the party? I'd like to invite you!
 D|Tom|Am Samstag, bei mir. Ich feiere meinen Geburtstag.|On Saturday, at my place. I'm celebrating my birthday.
@@ -63,8 +56,6 @@ D|Tom|Gern! Das Wetter ist schön, die Sonne scheint.|Sure! The weather is lovel
 D|Anna|Ich schenke dir ein Buch. Es ist sehr interessant!|I'll give you a book. It's very interesting!
 L|When is the party?|Am Samstag.|Am Montag.|Am Sonntag.
 R|What is the weather like that day?|Sonnig.|Regnerisch.|Windig.
-S|Invite someone to a party.|Möchtest du zu meiner Party kommen?|möchtest, party, kommen|Invite someone.
-S|Describe today's weather.|Heute ist es warm und sonnig.|warm, sonnig|Describe the weather.
 W|Write an invitation to a party: the day, the time and the expected weather.|Liebe Anna, ich lade dich zu meiner Party am Samstag ein. Es wird sonnig.|einladen, samstag, sonnig
 G|sep:einladen,mitbringen,mitkommen
 G|pf:feiern,einladen
@@ -79,7 +70,6 @@ F|Es ___ im Winter. (snows)|schneit||||regnet|scheint
 N|Conjunctions that send the verb to the end of the clause: <b>weil</b> (because), <b>wenn</b> (when / if), <b>dass</b> (that). <i>Ich fahre nach Berlin, weil ich Urlaub habe.</i> <b>denn</b> (because) keeps normal word order: <i>Ich fahre, denn ich habe Urlaub.</i>
 N|<b>Memory tip:</b> after "weil" and "wenn" the verb is pushed down to the end, like something sinking. Remember: a comma comes before "weil", and the verb goes last. Read it aloud to get the rhythm.
 N|Travel: <b>der Urlaub</b> (holiday), <b>die Ferien</b> (school holidays), <b>das Meer</b> (sea), <b>der Strand</b> (beach), <b>der Berg</b> (mountain), <b>der See</b> (lake), <b>das Gepäck</b> (luggage), <b>der Koffer</b> (suitcase), <b>die Postkarte</b> (postcard), <b>reisen</b> (to travel), <b>buchen</b> (to book).
-P|Âm “r” và “ei”|Urlaub, Meer, Strand, reisen, Postkarte
 C|Meer (sea)|Meer|Berg (mountain)|Berg
 D|Anna|Wohin reist du im Urlaub?|Where are you travelling on holiday?
 D|Tom|Ans Meer, denn ich liebe den Strand!|To the sea, because I love the beach!
@@ -88,8 +78,6 @@ D|Tom|Ja, ein Doppelzimmer, weil ich meinen Freund mitbringe.|Yes, a double room
 D|Anna|Wenn du Zeit hast, schicke mir eine Postkarte!|If you have time, send me a postcard!
 L|Where is Tom going?|Ans Meer.|In die Berge.|Nach Berlin.
 R|What room has Tom booked?|Ein Doppelzimmer.|Ein Einzelzimmer.|Einen Koffer.
-S|Say where you are travelling.|Ich reise im Sommer ans Meer.|reise, meer, sommer|Talk about travel plans.
-S|Say why you like the sea.|Ich mag das Meer, weil es ruhig ist.|weil, meer, ruhig|Give a reason.
 W|Write 2 sentences: the holiday you want and why.|Ich möchte in die Berge reisen, weil ich wandern liebe. Im Urlaub bin ich froh.|weil, berge, reisen
 G|modal:dürfen
 G|conj:reisen,buchen
@@ -103,7 +91,6 @@ F|Wir ___ im Sommer nach Italien. (travel)|reisen||||reisst|reist
 =30|Mock A1 exam|**
 N|This mock exam covers listening, reading, speaking and writing, just like the real test. Work through it in order; afterwards, review the kits where you made the most mistakes.
 N|<b>How to revise before the exam:</b> reread the N notes of each kit, say 3 sentences aloud each day, and write one short email each week.
-P|Read these key sentences aloud|Guten Tag, ich heiße Anna. Ich komme aus Vietnam.
 D|Teacher|Guten Tag! Wie heißen Sie und woher kommen Sie?|Good day! What's your name and where are you from?
 D|Tom|Ich heiße Tom. Ich komme aus Deutschland und wohne in Köln.|My name is Tom. I'm from Germany and I live in Köln.
 D|Teacher|Wie alt sind Sie, Herr Schmidt?|How old are you, Mr Schmidt?
@@ -113,9 +100,6 @@ L|Where does Tom live?|In Köln.|In Berlin.|In Hanoi.
 L|How old is Tom?|Zweiundzwanzig.|Zwölf.|Zwanzig.
 R|Where is Tom from?|Aus Deutschland.|Aus Vietnam.|Aus Berlin.
 R|What is Tom's family like?|Er hat keine Geschwister.|Er hat zwei Brüder.|Er ist verheiratet.
-S|Introduce yourself: name, home country, where you live.|Ich heiße … Ich komme aus … Ich wohne in ….|heiße, komme aus, wohne in|Speaking task 1.
-S|Answer: what food do you like?|Ich esse gern Fisch.|esse, gern, fisch|Speaking task 2.
-S|Ask someone to open the window.|Können Sie bitte das Fenster öffnen?|können, fenster, öffnen|Speaking task 3.
 W|Fill in a course registration form: name, address, date of birth, course.|Name: Neumann. Vorname: Felix. Adresse: Goethestraße 12. Kurs: A1.|name, vorname, adresse, kurs
 W|Write a short email (about 30 words) to your teacher: you are ill and ask about homework.|Liebe Frau Schmidt, ich bin krank und komme morgen nicht. Was sind die Hausaufgaben? Viele Grüße.|krank, morgen, hausaufgaben
 G|conj:heißen,kommen,wohnen,sprechen

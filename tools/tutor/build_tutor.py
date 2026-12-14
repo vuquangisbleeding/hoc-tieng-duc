@@ -144,7 +144,7 @@ for k in kits:
         if not k["X"][0]["d"]: warns.append(f"kit {k['n']}: kit ôn tập chưa có bài đọc")
         continue
     if not (20 <= len(k["w"]) <= 30): warns.append(f"kit {k['n']}: {len(k['w'])} từ")
-    for need in ("nt", "S", "W"):
+    for need in ("nt", "W"):
         if not k[need]: errors.append(f"kit {k['n']}: thiếu {need}")
     x = k["X"][0]
     if not x["d"]: errors.append(f"kit {k['n']}: thiếu hội thoại")

@@ -5,7 +5,6 @@
 N|German has two words for "you": <b>du</b> (informal: friends, children, people of your own age) and <b>Sie</b> (polite: strangers, older people, superiors — always capitalised).
 N|<b>Memory tip:</b> <b>Sie</b> = "Sir" → polite with strangers. <b>du</b> = "do" → you do things together as friends. If you are unsure, use <b>Sie</b>; it is always the safe choice.
 N|Asking how someone is: <b>Wie geht es Ihnen?</b> (Sie) / <b>Wie geht es dir?</b> (du). Answering: <b>Mir geht es gut</b> (I'm fine), <b>sehr gut</b> (very well), <b>auch gut</b> (me too, fine).
-P|Âm “g” cuối và “ch”|gut, Tag, danke, Buch, ich
 C|Informal greeting|Hallo|Polite greeting|Guten Tag
 D|Frau Schmidt|Guten Tag, Herr Weber. Wie geht es Ihnen?|Good day, Mr Weber. How are you?
 D|Herr Weber|Danke, mir geht es gut. Und Ihnen?|Thank you, I'm fine. And you?
@@ -15,8 +14,6 @@ D|Frau Schmidt|Freut mich auch. Guten Appetit!|Nice to meet you too. Enjoy your 
 D|Herr Weber|Danke, bitte schön!|Thank you, you're welcome!
 L|How does Frau Schmidt ask Herr Weber how he is?|Wie geht es Ihnen?|Wie geht es dir?|Wie heißen Sie?
 R|How does Herr Weber answer?|Mir geht es gut, danke.|Nein, danke.|Ich komme aus Vietnam.
-S|Ask an older person politely how they are: Wie geht es Ihnen?|Wie geht es Ihnen?|wie geht es ihnen|Use Sie.
-S|You meet Frau Schmidt in the evening and greet her.|Guten Abend, Frau Schmidt!|guten abend|Greeting for the evening.
 W|Write 2 sentences: one asking how someone is (Sie) and one answer.|Wie geht es Ihnen? Mir geht es gut, danke.|wie geht es, gut, danke
 G|conj:heißen
 F|Wie geht es ___? (asking a stranger, polite)|Ihnen|||dir|euch
@@ -29,7 +26,6 @@ F|___! (goodbye, informal)|Tschüss
 N|When you don't understand: <b>Wie bitte?</b> (sorry, what?), <b>Noch einmal, bitte.</b> (once more, please), <b>Ich verstehe nicht.</b> (I don't understand), <b>langsam</b> (slowly), <b>Was bedeutet das?</b> (what does that mean?).
 N|<b>Memory tip, learn in chunks:</b> learn whole phrases, not single words. "Wie bitte?" is one reflex phrase; practise it aloud five times whenever someone speaks quickly.
 N|Thanks and replies: <b>danke</b> / <b>vielen Dank</b> → reply <b>kein Problem</b>. Wishes: <b>Viel Glück!</b>, <b>Schönes Wochenende!</b>, <b>Alles Gute!</b>. Goodbyes: <b>bis bald</b>, <b>bis morgen</b>, <b>später</b>.
-P|Âm “r” và “sch”|richtig, falsch, langsam, Schönes
 C|richtig (right)|richtig|wrong|falsch
 D|Anna|Wie bitte? Ich verstehe nicht.|Sorry? I don't understand.
 D|Tom|Moment, bitte. Ich bin Tom. Was bedeutet das auf Deutsch?|One moment, please. I'm Tom. How do you say this in German?
@@ -39,8 +35,6 @@ D|Anna|Gern. Bis morgen, Tom!|Of course. See you tomorrow, Tom!
 D|Tom|Schönes Wochenende, Anna!|Have a nice weekend, Anna!
 L|Which phrase does Tom not understand?|Wie bitte? Ich verstehe nicht.|Viel Glück!|Gute Nacht!
 R|What does Anna say when she leaves?|Bis morgen!|Herzlich willkommen!|Moment, bitte!
-S|You didn't hear clearly: ask the person to repeat.|Wie bitte? Noch einmal, bitte.|wie bitte, noch einmal|Ask the speaker to repeat.
-S|Wish a friend a nice weekend.|Schönes Wochenende!|schönes wochenende|A weekend wish.
 W|Write a goodbye message to a friend: say you'll see them again and wish them luck.|Bis bald! Viel Glück!|bis bald, viel glück
 G|conj:kommen
 F|___ Sie langsam, bitte. (speak)|Sprechen||||Sprechen Sie
@@ -55,7 +49,6 @@ N|<b>woher</b> (where from) → answer with <b>aus</b>: <i>Ich komme aus Vietnam
 N|The verb <b>sein</b> (to be): ich <b>bin</b>, du <b>bist</b>, er/sie/es <b>ist</b>, wir <b>sind</b>, ihr <b>seid</b>, sie/Sie <b>sind</b>. Learn it in groups: <b>bin – bist – ist</b> all have an "i" sound.
 N|<b>Memory tip:</b> W-questions always start with the question word (wer, was, wo, woher…) and the verb stays in position 2: <i>Woher kommst du?</i> <i>Wer bist du?</i>
 N|Learn the countries together: <b>Vietnam</b>, <b>Deutschland</b>, <b>Österreich</b>, <b>Schweiz</b> — look up each country's capital as you learn it.
-P|Âm “ei” và “ie”|ein, nein, sie, wie, Vietnam
 C|ei = “ai”|nein, mein, Wein|ie = long “i”|wie, sie, Vietnam
 D|Teacher|Woher kommen Sie?|Where are you from?
 D|Felix|Ich komme aus Deutschland. Und du, Anna?|I'm from Germany. And you, Anna?
@@ -65,8 +58,6 @@ D|Anna|Ja, ein bisschen. Ich lerne Deutsch.|Yes, a little. I'm learning German.
 D|Teacher|Wer ist das? Sind Sie Felix?|Who is that? Are you Felix?
 L|Where is Anna from?|Aus Vietnam.|In Berlin.|Aus Deutschland.
 R|Where does Felix live?|In Berlin.|Aus Berlin.|Aus Vietnam.
-S|Ask someone where they are from.|Woher kommst du?|woher kommst du, woher, kommst|Informal question.
-S|Say where you live.|Ich wohne in Hanoi.|wohne in|Talk about your own home town.
 W|Write 2 sentences: where you are from, and where you live.|Ich komme aus Vietnam. Ich wohne in Hanoi.|komme aus, wohne in
 G|conj:sprechen,wohnen
 G|conj:lernen
@@ -82,7 +73,6 @@ F|Woher ___ du? (come from)|kommst||komme|kommt
 N|<b>Der Student / die Studentin</b> (male / female student), <b>der Lehrer / die Lehrerin</b> (male / female teacher). Add <b>-in</b> to make the female form — very common: <b>Freundin, Lehrerin, Studentin</b>.
 N|<b>Memory tip for 0–12:</b> null, eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf. Group the tricky ones: <b>sechs / sieben</b> (both have an "s" sound), <b>acht</b> (ends in "ch"), <b>zwölf</b> (has ö).
 N|Word order: the verb sits in position 2. <i>Ich studiere Deutsch.</i> <i>Heute lerne ich.</i> Negate with <b>nicht</b> (not), placed at the end of the clause: <i>Ich verstehe nicht.</i>
-P|Đọc số|eins, zwei, drei, sechs, acht, zwölf
 C|sechs (6)|sechs|sechzehn (16)|zehn (10)
 D|Teacher|Hier ist der Kurs. Wer ist hier?|This is the class. Who is here?
 D|Teacher|Ich bin Lehrerin. Und Sie?|I'm the teacher. And you?
@@ -92,8 +82,6 @@ D|Tom|Ja, natürlich. Zusammen lernen wir Deutsch.|Yes, of course. We learn Germ
 D|Teacher|Zählen wir: eins, zwei, drei … zwölf!|Let's count: one, two, three … twelve!
 L|What is Tom?|Student.|Lehrer.|Lehrerin.
 R|Does the speaker understand?|Ja, natürlich.|Nein, nicht.|Null.
-S|Count from 1 to 12.|eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf|eins zwölf|Count out loud.
-S|Are you a student or a teacher?|Ich bin Student.|student, ich bin|Say what your job is.
 W|Write the numbers 3, 7, 9 and 11 in words.|drei, sieben, neun, elf|drei, sieben, neun, elf
 G|conj:studieren,verstehen
 G|num:0-12
@@ -109,7 +97,6 @@ N|Numbers: 13 = dreizehn, 16 = sechzehn, 17 = siebzehn (note: no full "-zehn" en
 N|<b>Memory tip:</b> read the tens backwards: 21 = "one and twenty" → <b>einundzwanzig</b>. Practise with examples: 45 = fünfundvierzig, 98 = achtundneunzig.
 N|Age: <b>Ich bin 22 Jahre alt.</b> Asking an adult: <b>Wie alt sind Sie?</b> Asking a friend: <b>Wie alt bist du?</b> The verb <b>haben</b> (to have): ich <b>habe</b>, du <b>hast</b>, er/sie/es <b>hat</b>.
 N|Read phone numbers one digit at a time: <i>0176 …</i> → null-eins-sieben-sechs. Useful words: <b>die Telefonnummer</b> (phone number), <b>die E-Mail</b> (email), <b>die Adresse</b> (address), <b>die Straße</b> (street).
-P|Đọc số dài|dreizehn, sechzehn, zwanzig, einundzwanzig, hundert
 C|-zehn ending (10–19)|zehn; dreizehn|-zig ending (tens)|zwanzig; dreißig
 D|Anna|Wie alt bist du, Tom?|How old are you, Tom?
 D|Tom|Ich bin einundzwanzig Jahre alt. Und du?|I'm 21 years old. And you?
@@ -119,8 +106,6 @@ D|Anna|Null, eins, sieben, sechs. Okay?|Zero, one, seven, six. Okay?
 D|Tom|Danke! Meine E-Mail ist tom@mail.de.|Thanks! My email is tom@mail.de.
 L|How old is Tom?|einundzwanzig|zwölf|zwanzig
 R|Which number does Anna say first?|null|zwei|hundert
-S|How old are you?|Ich bin dreiundzwanzig Jahre alt.|dreiundzwanzig, ich bin, jahre alt|Say your age.
-S|Read out your phone number.|Null, eins, fünf, …|null, eins|Say each digit.
 W|Write the numbers 13, 21, 30 and 100 in words.|dreizehn, einundzwanzig, dreißig, hundert|dreizehn, einundzwanzig, dreissig, hundert
 G|num:13-100
 G|conj:haben

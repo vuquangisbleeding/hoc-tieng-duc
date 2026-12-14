@@ -4,7 +4,6 @@
 N|Possessive words agree with the noun that follows: <b>mein Vater</b> (my father, masculine), <b>meine Mutter</b> (my mother, feminine), <b>mein Kind</b> (my child, neuter). <b>mein/dein</b> change their ending according to the gender of the noun.
 N|<b>Memory tip:</b> <b>mein</b> works like <b>ein</b>: der/die/das → mein/meine/mein. Practise with a sentence: <i>Das ist mein Bruder, das ist meine Schwester, das ist mein Kind.</i>
 N|Question: <b>Wie viele Geschwister hast du?</b> (How many siblings do you have?). <b>Geschwister</b> is plural only; there is no singular form.
-P|Âm “ei”, “ä”, “ü”|mein, Schwester, Mutter, Vater, Bruder
 C|-er and -ter endings|Vater, Bruder, Mutter|Singular / plural|Eltern, Geschwister
 D|Anna|Das ist mein Vater, das ist meine Mutter.|This is my father, this is my mother.
 D|Tom|Hast du Geschwister, Anna?|Do you have siblings, Anna?
@@ -13,8 +12,6 @@ D|Tom|Und dein Kind? Wie alt ist dein Sohn?|And your child? How old is your son?
 D|Anna|Mein Sohn ist drei Jahre alt. Meine Tochter ist fünf.|My son is three years old. My daughter is five.
 L|How many siblings does Anna have?|Eine Schwester und einen Bruder.|Zwei Schwestern.|Keine Geschwister.
 R|How old is Anna's son?|Drei Jahre alt.|Fünf Jahre alt.|Zwei Jahre alt.
-S|Introduce a family member: Das ist mein …|Das ist meine Mutter.|meine mutter, das ist|Introduce a relative.
-S|How many siblings do you have?|Ich habe eine Schwester.|habe, schwester, bruder|Say how many siblings you have.
 W|Write 3 sentences introducing your father, your mother and another family member.|Das ist mein Vater. Das ist meine Mutter. Das ist mein Bruder.|mein, meine, mutter, vater
 G|poss
 G|conj:haben
@@ -29,7 +26,6 @@ F|Das ist ___ Tochter. (your daughter)|deine||||dein|mein
 N|Relatives: <b>Großvater/Opa</b> (grandfather), <b>Großmutter/Oma</b> (grandmother), <b>Onkel</b> (uncle), <b>Tante</b> (aunt). <b>Großeltern</b> = grandparents (plural).
 N|<b>Memory tip:</b> Opa and Oma are the informal words. <b>unser</b> (our) and <b>Ihr</b> (your, formal, or their) follow the same ending pattern as mein: <i>unser Haus, unsere Wohnung, unser Kind</i>.
 N|Marital status: <b>ledig</b> (single), <b>verheiratet</b> (married), <b>geschieden</b> (divorced). Verbs: <b>heiraten</b> (to marry), <b>kennenlernen</b> (to get to know), <b>lieben</b> (to love).
-P|Từ ghép “Großeltern”|Großeltern, Großvater, Großmutter
 C|-ed ending|verheiratet|ledig|geschieden
 D|Felix|Bist du verheiratet, Anna?|Are you married, Anna?
 D|Anna|Nein, ich bin ledig. Mein Freund heißt Max.|No, I'm single. My boyfriend is called Max.
@@ -38,8 +34,6 @@ D|Anna|Auf einer Party. Unsere Familie kennt ihn sehr gut.|At a party. Our famil
 D|Felix|Meine Oma ist auch verheiratet. Sie ist sehr lieb.|My grandma is married too. She's very sweet.
 L|What is Anna's status?|Ledig.|Verheiratet.|Geschieden.
 R|Who is Felix's Opa?|Der Vater von meiner Mutter.|Mein Bruder.|Mein Onkel.
-S|Are you single?|Ja, ich bin ledig.|ledig, verheiratet|Say your marital status.
-S|Do you have grandparents?|Ja, meine Großeltern wohnen in Hanoi.|großeltern|Talk about your grandparents.
 W|Write 2 sentences: your marital status and one family member's.|Ich bin ledig. Meine Schwester ist verheiratet.|ledig, verheiratet, schwester
 G|poss
 G|conj:heiraten,lieben
@@ -54,7 +48,6 @@ F|Sie ___ ihren Mann. (loves)|liebt||||lieben|lieb
 N|Asking the time: <b>Wie spät ist es?</b> / <b>Wie viel Uhr ist es?</b> Answer: <b>Es ist acht Uhr.</b> Half past: <b>halb neun</b> = 8:30 (literally "half (way) to nine"). Quarter hours: <b>Viertel nach acht</b> (8:15), <b>Viertel vor neun</b> (8:45).
 N|<b>Memory tip for half past:</b> "halb neun" means "half way to nine", so it is 8:30. Germans count <b>towards</b> the next hour when they use "halb".
 N|Time expressions: <b>um</b> (at): <i>um acht Uhr</i>. <b>wann</b> (when). Parts of the day: <b>Morgen</b> (morning), <b>Vormittag</b> (late morning), <b>Mittag</b> (noon), <b>Nachmittag</b> (afternoon), <b>Abend</b> (evening), <b>Nacht</b> (night). Note <b>heute Morgen</b> (this morning), <b>morgen Früh</b> (tomorrow morning).
-P|Số giờ kèm từ “Uhr”|acht Uhr, halb neun, Viertel nach acht
 C|halb (half)|halb|Viertel (quarter)|Viertel
 D|Anna|Entschuldigung, wie spät ist es?|Excuse me, what time is it?
 D|Tom|Es ist halb neun. Der Kurs beginnt um neun.|It's half past eight. The class starts at nine.
@@ -63,8 +56,6 @@ D|Tom|Um elf Uhr. Am Vormittag haben wir eine Stunde.|At eleven o'clock. We have
 D|Anna|Danke! Und wann essen wir am Mittag?|Thanks! And when do we eat at noon?
 L|What time does the class start?|Um neun Uhr.|Um halb neun.|Um elf Uhr.
 R|What does "halb neun" mean?|8:30|9:30|8:00
-S|Ask a stranger the time.|Entschuldigung, wie spät ist es?|wie spät, entschuldigung|A polite way to ask the time.
-S|Say it is 7:15.|Es ist Viertel nach sieben.|viertel nach sieben|Read the time as 7:15.
 W|Write the times 8:30, 9:15 and 10:45 in words.|halb neun, Viertel nach neun, Viertel vor elf|halb neun, viertel nach neun, viertel vor elf
 G|time:full|halb|viertel
 G|conj:kochen
@@ -78,7 +69,6 @@ F|___ beginnt der Kurs? (when)|Wann||||Wo|Wie
 N|Frequency adverbs: <b>immer</b> (always) &gt; <b>oft</b> (often) &gt; <b>manchmal</b> (sometimes) &gt; <b>nie</b> (never). They go after the verb: <i>Ich arbeite oft.</i>
 N|<b>Memory tip for frequency:</b> think of a scale of 100%, 75%, 50%, 0%: immer → oft → manchmal → nie. Example: <i>Ich schlafe immer gut.</i>
 N|All days of the week are <b>der</b>: <b>der Montag</b>, <b>der Dienstag</b>… To say "on Monday": <b>am Montag</b> (am + day). Parts of the day: <b>morgens</b> (every morning), <b>abends</b> (every evening).
-P|Đuôi -tag và -ntag|Montag, Dienstag, Mittwoch, Donnerstag, Freitag
 C|morgen (tomorrow)|morgen|morgens (every morning)|morgens
 D|Tom|Was machst du heute?|What are you doing today?
 D|Anna|Ich arbeite heute nicht. Ich schlafe lange.|I'm not working today. I'm sleeping in.
@@ -87,8 +77,6 @@ D|Anna|Ja, am Dienstag bin ich frei. Von neun bis zwölf.|Yes, on Tuesday I'm fr
 D|Tom|Gut. Ich bin oft müde, aber am Dienstag nicht!|Good. I'm often tired, but not on Tuesday!
 L|Is Anna working today?|Nein, sie arbeitet nicht.|Ja, sie arbeitet immer.|Sie arbeitet morgens.
 R|On which day is Anna free?|Am Dienstag.|Am Montag.|Am Freitag.
-S|Say what you usually do in the morning.|Ich stehe morgens früh auf.|morgens, früh, aufstehen|Describe a morning routine.
-S|Do you often go to bed late?|Ich schlafe manchmal spät.|manchmal, spät|Answer with a frequency word.
 W|Write a weekly schedule: 3 days and what you do on them.|Am Montag arbeite ich. Am Dienstag bin ich frei.|am montag, am dienstag, arbeite, frei
 G|opp
 G|conj:arbeiten,schlafen
@@ -104,7 +92,6 @@ F|Am ___ gehe ich ins Kino. (Friday)|Freitag||Samstag|Sonntag
 N|All twelve months are <b>der</b>: <b>der Januar</b>… <b>der Dezember</b>. To say a month: <b>im Mai</b> (in May), <b>im Juli</b> (in July). Dates: <b>am 12. März</b> (on 12 March) — ordinal number + month.
 N|<b>Memory tip for seasons:</b> <b>der Frühling</b> (spring), <b>der Sommer</b> (summer), <b>der Herbst</b> (autumn), <b>der Winter</b> (winter). Hook: "Früh-" = early, "Sommer" = summer, "Herbst" = harvest, "Winter" = winter.
 N|Birthdays: <b>Ich bin am 3. Mai geboren.</b> Asking: <b>Wann hast du Geburtstag?</b> Place of birth: <b>Wo bist du geboren?</b> → <b>Ich bin in Hanoi geboren.</b>
-P|Tên tháng|Januar, Februar, März, April, Dezember
 C|März (March)|März|Mai (May)|Mai
 D|Anna|Wann hast du Geburtstag, Tom?|When is your birthday, Tom?
 D|Tom|Am 14. Juli. Im Sommer!|On 14 July. In summer!
@@ -114,8 +101,6 @@ D|Anna|In Hanoi. Und du?|In Hanoi. And you?
 D|Tom|In Berlin. Das Wetter ist im Winter kalt.|In Berlin. The weather is cold in winter.
 L|When is Tom's birthday?|Am 14. Juli.|Am 14. Juni.|Im Winter.
 R|In which season was Anna born?|Im Herbst.|Im Sommer.|Im Frühling.
-S|Say your date of birth.|Ich bin am 12. März geboren.|am, geboren, märz|Say your birthday.
-S|Say which season you like.|Ich mag den Sommer.|sommer, mag|Talk about your favourite season.
 W|Write 2 sentences: your birthday and your favourite season.|Ich bin am 5. Mai geboren. Ich mag den Frühling.|geboren, mai, frühling
 G|seq:months
 G|date
