@@ -394,7 +394,7 @@ R.mc=(it,box)=>{
   if(it.say){bindAudio(box,it.say);setTimeout(()=>it.say.lines?playLines(it.say.lines):speak(it.say.text),250)}
   box.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{if(it.answered)return;const o=opts[+b.dataset.o];b.classList.add(o.ok?"right":"wrong");
     if(!o.ok)box.querySelectorAll("[data-o]").forEach((x,i)=>{if(opts[i].ok)x.classList.add("right")});
-    answer(it,o.ok,it.after||"",{say:it.sayAfter,info:!!it.w&&!o.ok})})};
+    answer(it,o.ok,it.after||"",{say:it.sayAfter,info:!!it.w})})};
 R.type=(it,box)=>{
   box.innerHTML=`${it.q}${it.audio?audioBtns(it.say,true):""}<form class="ansf" id="tform"><input id="tans" data-kbd="1" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${esc(it.ph||(it.w&&it.w.w.a?"e.g. der Tisch":"Type your answer…"))}">${kbdHtml}
     <div class="row"><button type="button" class="ibtn" data-t="hint">Hint</button><button type="button" class="ibtn" data-t="idk">Don't know</button><button class="prim">Check</button></div></form><div class="small center" id="thint"></div>`;
