@@ -166,7 +166,7 @@ function genDrills(k,limit=8){
           out.push({type:"fill",sent:`${P} ___ heute ___.`,ans:[parts[0],parts.slice(1).join(" ")],hint:`(${v})`,say:`${P} ${parts[0]} heute ${parts.slice(1).join(" ")}.`});continue}
         if(type==="modal"){const PH=["heute arbeiten","gut schwimmen","Deutsch sprechen","hier parken","im Bett bleiben","eine Fahrkarte kaufen","das Fenster öffnen"];const P=pron[0].toUpperCase()+pron.slice(1),ph=pick(PH);
           out.push({type:"fill",sent:`${P} ___ ${ph}.`,ans:[f],hint:`(${v})`,say:`${P} ${f} ${ph}.`});continue}
-        out.push({type:"type",q:`<p class="qlabel">Conjugate the verb <b>${esc(v)}</b></p><div class="qbig"><span class="small" style="font-size:18px">${esc(pron)}</span> ___</div>`,ans:[f,f.replace(" ","…")],ph:"correct form…",
+        out.push({type:"type",q:`<p class="qlabel">Conjugate the verb <b>${esc(v)}</b></p><div class="qbig"><span class="small" style="font-size:18px">${esc(pron)}</span> ___</div>`,ans:[f,f.replace(" ","…")],ph:"correct form…",why:conjWhy(v,pi,f,pron),
           after:`${esc(pron)} <b>${esc(f)}</b>${parts.length>1?" — separable verb: the part “"+esc(parts.slice(1).join(" "))+"” goes to the end of the sentence.":""}`,sayAfter:`${pron} ${f}`,verb:v})}}
     if(type==="pf"){const verbs=arg.split(",").filter(v=>window.VERB_CONJ[v]&&!/\(/.test(window.VERB_CONJ[v].pf));
       const AUX={hat:["habe","hast","hat","haben","habt","haben"],ist:["bin","bist","ist","sind","seid","sind"]};
@@ -339,6 +339,12 @@ function renderItem(){
   const box=document.getElementById("tq");it.answered=false;
   (R[it.type]||R.intro)(it,box)}
 function nextItem(){RUN.ii++;if(RUN.ii<RUN.items.length)renderItem();else stepDone()}
+/* Giải thích quy tắc chia động từ theo ngôi (hiện sau khi trả lời) */
+function conjWhy(v,pi,f,pron){
+  const stem=v.replace(/en$/,"").replace(/n$/,""),inf=pi===3||pi===5;
+  const RULE={0:"stem + <b>-e</b>",1:"stem + <b>-st</b>",2:"stem + <b>-t</b>",3:"the infinitive (keep <b>-en</b>)",4:"stem + <b>-t</b>",5:"the infinitive (keep <b>-en</b>)"};
+  const regular=inf?f===v:f===stem+(pi===0?"e":pi===1?"st":"t");
+  return `Rule: <b>${esc(pron)}</b> takes ${RULE[pi]}. <i>${esc(v)}</i> → stem <b>${esc(stem)}</b>${regular?"":" — irregular verb, learn this form"}`}
 function nextBtn(label="Next →"){return `<div class="row stickynext"><button class="prim" id="tnext">${label}</button></div>`}
 /* Enter (khi không gõ chữ) = bấm nút Tiếp đang hiện */
 document.addEventListener("keydown",e=>{if(e.key!=="Enter"||e.shiftKey||e.isComposing)return;const t=e.target;
