@@ -46,13 +46,28 @@ function check(input,w,needArticle){
   if(d<=1&&fold(want).length>4)return{ok:false,near:true,msg:"Almost — one letter is wrong. Check the spelling."};
   return{ok:false,msg:""};
 }
+/* Quy tắc đuôi từ → giống (từ ảnh ghi chú). Trả về {suf, art, ok} hoặc null. */
+const GENDER_RULES=[["tum","das"],["ment","das"],["ismus","der"],["ant","der"],["ent","der"],["ich","der"],["ist","der"],["ast","der"],["ling","der"],
+  ["heit","die"],["keit","die"],["schaft","die"],["ung","die"],["ie","die"],["anz","die"],["enz","die"],
+  ["um","das"],["chen","das"],["ma","das"],["em","das"],["nis","das"]];
+function genderRule(w){
+  if(!w||!w.a||w.t!=="n")return null;
+  const x=String(w.w||"").toLowerCase().replace(/[^a-zäöüß]/g,"");
+  for(const [suf,art] of GENDER_RULES) if(x.endsWith(suf)) return{suf,art,ok:w.a===art};
+  return null}
+/* Gợi ý giống cho thẻ từ: đuôi nào, giống gì, và có đúng quy tắc không */
 function genderHint(w){
-  if(!w.a)return"";const x=w.w.toLowerCase();
-  if(/(ung|heit|keit|schaft|ion|tät|ie|ei)$/.test(x)&&w.a==="die")return"Tip: endings -ung, -heit, -keit, -schaft, -ion, -tät, -ie, -ei → almost always <b>die</b>.";
-  if(/(chen|lein)$/.test(x))return"Tip: endings -chen, -lein → always <b>das</b>.";
-  if(/(tag|woch)$/.test(x)&&w.a==="der")return"Tip: days of the week, months, seasons → <b>der</b>.";
-  if(/(er|el)$/.test(x)&&w.a==="der")return"Tip: many nouns ending in -er, -el are <b>der</b> (but there are exceptions: die Mutter, das Fenster).";
-  if(/e$/.test(x)&&w.a==="die")return"Tip: about 90% of nouns ending in -e are <b>die</b>.";
+  const g=genderRule(w);
+  if(g){
+    const name={der:"masculine",die:"feminine",das:"neuter"}[g.art];
+    if(g.ok)return `Ending <b>-${g.suf}</b> → <b>${g.art}</b> (${name}). ✓ This word follows the rule.`;
+    return `Ending <b>-${g.suf}</b> is usually <b>${g.art}</b> (${name}). ⚠ This word is an exception, so learn it as <b>${esc(w.a)} ${esc(w.w)}</b>.`}
+  if(!w.a)return"";
+  const x=w.w.toLowerCase();
+  if(/(chen|lein)$/.test(x))return"Ending -chen, -lein → always <b>das</b>.";
+  if(/(tag|woch)$/.test(x)&&w.a==="der")return"Days of the week, months, seasons → <b>der</b>.";
+  if(/(er|el)$/.test(x)&&w.a==="der")return"Many nouns ending in -er, -el are <b>der</b> (exceptions exist: die Mutter, das Fenster).";
+  if(/e$/.test(x)&&w.a==="die")return"About 90% of nouns ending in -e are <b>die</b>.";
   return"";
 }
 
@@ -249,6 +264,7 @@ function infoBlock(w,opts={}){ // phần giải nghĩa đầy đủ – dùng �
     ${w.n?`<div class="wnote"><b>🗣 Pronunciation & stress:</b> ${w.n}</div>`:""}
     ${w.lv?`<div class="wnote"><b>Level:</b> ${esc(w.lv)}${w.rk?` · Top 1000 rank ${w.rk}`:""}</div>`:""}
     ${w.c?`<div class="wnote"><b>🧩 Compound:</b> ${esc(w.c)}</div>`:""}
+    ${genderHint(w)?`<div class="wnote"><b>📐 Gender:</b> ${genderHint(w)}</div>`:""}
     ${notesBlock(w)}
     ${sylBlock(w)}
     ${ct}
@@ -557,6 +573,6 @@ window.vocabHome=home;
 window.__vocabTest={parseSyl,notesBlock,verbNotes,genderTrick,stressNote};
 /* API cho tab Gia sư & Tra từ */
 window.VocabAPI={ipaOf,esc,shuffle,fold,lev,check,term,termHtml,artHtml,TYPE,keyOf,pr,save,mark,mastered,allSets,conjOf,whichForm,explainForm,
-  infoBlock,infoClick,renderTry,kbd,PERS,genderHint,getP:()=>P};
+  infoBlock,infoClick,renderTry,kbd,PERS,genderHint,genderRule,getP:()=>P};
 home();
 })();
