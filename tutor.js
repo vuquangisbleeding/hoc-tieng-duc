@@ -32,8 +32,8 @@ const SPK_VI={"Frau Schmidt":"teacher","Herr Weber":"landlady",Kellner:"waiter",
   Aushang:"announcement",Schild:"sign",Einladung:"invitation",Postkarte:"postcard",SMS:"text message","E-Mail":"email",Speisekarte:"menu",Tourist:"tourist",Touristin:"tourist",
   Frau:"a woman",Mann:"a man",Rotkäppchen:"little girl",Wolf:"wolf",Telefon:"telephone",Mia:"colleague",Formular:"form"};
 const STEP={c_in:{i:"🎬",t:"Opening"},c_kt:{i:"📒",t:"Mistake notebook"},c_lt:{i:"🏋️",t:"Practice"},c_nd:{i:"👂",t:"Listen – Read"},c_nv:{i:"🗣",t:"Speak – Write"},c_ck:{i:"✅",t:"Final check"},c_rt:{i:"📝",t:"Weekly test"},c_tn:{i:"🧩",t:"Words & grammar"},on:{i:"🔁",t:"Review"},tu:{i:"🆕",t:"New words"},ngu:{i:"🧩",t:"Grammar"},nghe:{i:"👂",t:"Listen"},noi:{i:"🗣",t:"Speak"},doc:{i:"📖",t:"Read"},viet:{i:"✍️",t:"Write"}};
-const SKILL=[["nghe","👂 Listen"],["noi","🗣 Speak"],["doc","📖 Read"],["viet","✍️ Write"],["tu","🆕 Vocabulary"],["ngu","🧩 Grammar"]];
-const stepsOf=k=>k.rv===2?["nghe","doc","viet","noi"]:k.rv===1?["tu","ngu","nghe","doc","noi","viet"]:["on","tu","ngu","nghe","noi","doc","viet"];
+const SKILL=[["nghe","👂 Listen"],["doc","📖 Read"],["viet","✍️ Write"],["tu","🆕 Vocabulary"],["ngu","🧩 Grammar"]];
+const stepsOf=k=>k.rv===2?["nghe","doc","viet"]:k.rv===1?["tu","ngu","nghe","doc","viet"]:["on","tu","ngu","nghe","doc","viet"];
 
 /* ---------- Giọng đọc hội thoại (nam / nữ) ---------- */
 const GENDER={Felix:"m",Tom:"m",Lukas:"m","Herr Weber":"m",Kellner:"m",Mann:"m",Verkäufer:"m",Beamter:"m",Wolf:"m",Tourist:"m",
@@ -674,7 +674,7 @@ function finish(){
   if(allDone&&S.cur===k.n)S.cur=Math.min(KITS.length,k.n+1);
   saveS();
   const rows=RUN.steps.map(s=>{const r=RUN.res[s];const p=r?pct(r.r,r.n):null;return `<div class="tsum"><span>${STEP[s].i} ${STEP[s].t}</span><span class="tmeter"><i style="width:${p??100}%;background:${p==null?"var(--line)":p>=80?"var(--green)":p>=60?"var(--orange)":"var(--red)"}"></i></span><b>${p==null?"–":p+"%"}</b></div>`}).join("");
-  const F=ks.flu;const fluRow=F&&F.tries?`<div class="tsum"><span>🎯 Fluent whole-text speaking</span><b>${F.best?F.best+"%":"not passed yet"}${F.star?" ⭐ memorised":""}</b></div>`:"";
+  const F=ks.flu;const fluRow="";
   const tot=RUN.steps.reduce((a,s)=>a+(RUN.res[s]?RUN.res[s].r:0),0),n=RUN.steps.reduce((a,s)=>a+(RUN.res[s]?RUN.res[s].n:0),0),p=pct(tot,n);
   const nx=KITS[k.n];
   root.innerHTML=`<div class="vtop"><button class="ibtn" data-t="kit" data-n="${k.n}" aria-label="Back">‹</button><div class="vtitle">Summary of Kit ${k.n}</div><span></span></div>
@@ -708,7 +708,7 @@ function home(){
   root.innerHTML=`<div class="vhero thero"><div><div class="big">${done}<small>/${KITS.length}</small></div><div class="small">kits done</div></div>
       <div class="vhero-r"><span class="small">Next up · stage ${cur.s}</span><b>Kit ${cur.n}: ${esc(cur.t)}</b><button class="prim" data-t="go" data-n="${cur.n}">${S.kits[cur.n]?"Continue":"Start"} →</button></div></div>
     <div class="card tcoach"><div class="sgh" style="margin-top:0"><b>👩‍🏫 Your tutor says</b><span class="small">${stk?`🔥 ${stk} day streak`:"Study one kit every day!"}</span></div>
-      <p>${done?`You are at <b>stage ${cur.s}/6: ${esc(st.t)}</b>. Goal of the stage: ${esc(st.g)}`:`Hello! The course has <b>30 intensive kits</b> split into 6 stages, from zero to level <b>A1</b>. Each kit takes about 30–40 minutes and covers <b>listening, speaking, reading and writing</b>.`}</p>
+      <p>${done?`You are at <b>stage ${cur.s}/6: ${esc(st.t)}</b>. Goal of the stage: ${esc(st.g)}`:`Hello! The course has <b>30 intensive kits</b> split into 6 stages, from zero to level <b>A1</b>. Each kit takes about 30–40 minutes and covers <b>listening, reading and writing</b>.`}</p>
       ${weak&&known.length&&sk[weak]<85?`<p class="small">Skills to practise more: <b>${SKILL.find(s=>s[0]===weak)[1]} (${sk[weak]}%)</b>. ${TIPS[weak]}</p>`:""}
       <div class="row">${due?`<button class="ibtn" data-t="quick">🔁 Quick review: ${Math.min(10,due)} words to remember</button>`:""}<button class="ibtn" data-t="dict">🔍 Dictionary</button></div></div>
     ${known.length?`<div class="card"><div class="sgh" style="margin-top:0"><b>Skills</b><span class="small">average score of the kits done</span></div>${SKILL.map(([s,l])=>`<div class="tsum"><span>${l}</span><span class="tmeter"><i style="width:${sk[s]??0}%;background:${sk[s]==null?"var(--line)":sk[s]>=80?"var(--green)":sk[s]>=60?"var(--orange)":"var(--red)"}"></i></span><b>${sk[s]==null?"–":sk[s]+"%"}</b></div>`).join("")}</div>`:""}
@@ -730,7 +730,7 @@ function kitPage(n){
   const steps=stepsOf(k),firstTodo=steps.find(s=>ks.steps[s]==null&&!(s==="on"&&!dueWords(n,1).length));
   root.innerHTML=`<div class="vtop"><button class="ibtn" data-t="home" aria-label="Back">‹</button><div class="vtitle">Kit ${k.n}</div><span></span></div>
     <div class="card"><div class="small">stage ${k.s}: ${esc(STAGES[k.s-1].t)}</div><h2 class="tkh">${esc(k.t)}</h2>
-      ${ws.length?`<div class="tchips">${ws.slice(0,40).map(x=>`<button class="chip" data-lk2="${esc(x.w.w)}">${V.termHtml(x.w)}</button>`).join("")}${ws.length>40?`<span class="small">+${ws.length-40} words</span>`:""}</div>`:k.rv===2?"<p class='small'>Mock exam simulating the 4 parts of the A1 exam (Start Deutsch 1): Listening, Reading, Writing, Speaking.</p>":""}
+      ${ws.length?`<div class="tchips">${ws.slice(0,40).map(x=>`<button class="chip" data-lk2="${esc(x.w.w)}">${V.termHtml(x.w)}</button>`).join("")}${ws.length>40?`<span class="small">+${ws.length-40} words</span>`:""}</div>`:k.rv===2?"<p class='small'>Mock exam simulating the A1 exam (Start Deutsch 1): Listening, Reading, Writing.</p>":""}
       <div class="row"><button class="prim big2" data-t="start" data-n="${n}">${ks.done?"Redo the whole kit":firstTodo&&firstTodo!==steps[0]&&Object.keys(ks.steps).length?"Continue from "+STEP[firstTodo].t:"Start"} →</button></div></div>
     <div class="card"><div class="sgh" style="margin-top:0"><b>Steps</b><span class="small">tap to practise each step on its own</span></div>
       ${steps.map(s=>`<button class="tstrow" data-t="only" data-s="${s}" data-n="${n}"><span>${STEP[s].i} ${STEP[s].t}</span><span class="small">${ks.best[s]!=null?(ks.best[s]>=0?"best "+ks.best[s]+"%":""):s==="on"&&!dueWords(n,1).length?"no words to review yet":"not started"}</span></button>`).join("")}</div>
