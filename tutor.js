@@ -148,7 +148,7 @@ function genDrills(k,limit=8){
         opts:["kein","keine","keinen"].map(o=>({h:o,ok:o===ok})),w:x,after:`Das ${plOnly?"sind":"ist"} <b>${ok} ${esc(x.w.w)}</b>.`,sayAfter:`Das ${plOnly?"sind":"ist"} ${ok} ${x.w.w}.`})});
     if(type==="poss"){const P=[["mein","my"],["dein","your"],["unser","our"],["Ihr","your (formal)"],["sein","his"]];
       nounsFrom(x=>x.w.t==="n"&&!!x.w.a&&!x.w.w.includes(" "),4).forEach(x=>{const [p,vi]=pick(P),plOnly=/plural only/.test(x.w.pl||""),ok=plOnly||x.w.a==="die"?p+"e":p;
-        out.push({type:"mc",q:`<p class="qlabel">Choose the correct form</p><div class="tsent">Das ${plOnly?"sind":"ist"} <span class="tgap">___</span> ${esc(x.w.w)}.</div><div class="small center">(${vi} · ${x.w.a} ${esc(x.w.w)})</div>`,layout:"g3",fixed:true,
+        out.push({type:"mc",q:`<p class="qlabel">Choose the correct form</p><div class="tsent">Das ${plOnly?"sind":"ist"} <span class="tgap">___</span> ${esc(x.w.w)}.</div><div class="small center">(${vi} · ${esc(x.w.m)})</div>`,layout:"g3",fixed:true,
           opts:[p,p+"e",p+"en"].map(o=>({h:o,ok:o===ok})),w:x,after:`Das ${plOnly?"sind":"ist"} <b>${ok} ${esc(x.w.w)}</b>. ${ok.endsWith("e")?"Feminine / plural → add -e.":"Masculine / neuter → add nothing."}`})})}
     if(type==="dat"){const preps=arg.split(",");
       nounsFrom(x=>x.w.t==="n"&&!!x.w.a&&!x.w.w.includes(" ")&&!/plural only/.test(x.w.pl||""),4).forEach(x=>{const p=pick(preps),ok=x.w.a==="die"?"der":"dem";
