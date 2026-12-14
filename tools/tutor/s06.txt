@@ -1,124 +1,124 @@
-#|6|Sở thích, thời tiết & du lịch|Màu sắc, sở thích và hoạt động; Perfekt để kể chuyện đã qua; tiệc và lời mời; thời tiết; du lịch với weil/denn/wenn; ôn tập và thi thử A1.
+#|6|Hobbies, weather & travel|Colours and free-time activities; Perfekt to talk about the past; parties and invitations; weather; travel with weil/denn/wenn; final review and mock A1 exam.
 
-=26|Màu sắc & sở thích|grün; gelb; schwarz; weiß; grau; braun; gefallen; passen; wirklich; möglich; leicht; schwer; denken; glauben; sicher; nett; freundlich; für; bunt; rosa; Freizeit; Hobby; spielen; Spiel; Spaß; Sport
-N|Màu: <b>grün</b> (xanh lá), <b>gelb</b> (vàng), <b>schwarz</b> (đen), <b>weiß</b> (trắng), <b>grau</b> (xám), <b>braun</b> (nâu), <b>rosa</b> (hồng), <b>bunt</b> (nhiều màu). Đặt trước danh từ đổi đuôi: <i>ein grünes Hemd</i>.
-N|<b>gefallen</b> (thích, làm vừa ý): <i>Das Kleid gefällt mir.</i> Chủ thể ở cách 3 (<b>mir/dir</b>) và động từ theo chủ ngữ là vật. <b>passen</b> (vừa, hợp): <i>Die Hose passt mir.</i>
-N|<b>Cách nhớ “gefallen”:</b> nghĩ “Das gefällt MIR” = “Cái đó làm TÔI thích”. Thứ được thích làm chủ ngữ, người thích đứng sau ở “mir”.
+=26|Colours & hobbies|grün; gelb; schwarz; weiß; grau; braun; gefallen; passen; wirklich; möglich; leicht; schwer; denken; glauben; sicher; nett; freundlich; für; bunt; rosa; Freizeit; Hobby; spielen; Spiel; Spaß; Sport
+N|Colours: <b>grün</b> (green), <b>gelb</b> (yellow), <b>schwarz</b> (black), <b>weiß</b> (white), <b>grau</b> (grey), <b>braun</b> (brown), <b>rosa</b> (pink), <b>bunt</b> (colourful). Before a noun the colour takes an ending: <i>ein grünes Hemd</i> (a green shirt).
+N|<b>gefallen</b> (to like, to please): <i>Das Kleid gefällt mir.</i> (I like the dress.) The person who likes something is in the dative (<b>mir/dir</b>), and the thing liked is the subject. <b>passen</b> (to fit, to suit): <i>Die Hose passt mir.</i> (The trousers fit me.)
+N|<b>Memory tip for "gefallen":</b> think "Das gefällt MIR" = "That pleases ME". The thing you like becomes the subject; you go in "mir".
 P|Từ “grün” và “gelb”|grün, gelb, grau, braun
-C|grün (xanh lá)|grün|gelb (vàng)|gelb
-D|Anna|Gefällt dir die Jacke?|Bạn có thích cái áo khoác này không?
-D|Tom|Ja, sie ist toll! Die Farbe gefällt mir sehr.|Có, nó đẹp lắm! Màu này tôi rất thích.
-D|Anna|Passt sie dir? Sie ist ziemlich klein.|Vừa không? Nó hơi nhỏ đấy.
-D|Tom|Nein, sie passt gut. Ich glaube, sie ist wirklich schön.|Không, vừa lắm. Tôi nghĩ nó thật sự đẹp.
-D|Anna|Dann kaufen wir sie. Ich denke, sie ist für dich perfekt!|Vậy chúng ta mua đi. Tôi nghĩ nó hoàn hảo cho bạn!
-L|Tom thích màu gì?|Die Farbe ist toll.|Die Farbe ist schwer.|Die Farbe ist lang.
-R|Cái áo có vừa Tom không?|Ja, sie passt gut.|Nein, sie ist zu groß.|Nein, sie ist zu teuer.
-S|Nói bạn thích màu nào.|Mir gefällt Blau.|gefällt, blau|Nói màu yêu thích.
-S|Nói cái áo có vừa không.|Passt dir die Hose?|passt, hose|Hỏi về kích cỡ.
-W|Viết 2 câu: màu bạn thích và điều bạn nghĩ về một món đồ.|Mir gefällt Grün. Ich glaube, das T-Shirt ist sehr schön.|gefällt, grün, glaube
+C|grün (green)|grün|gelb (yellow)|gelb
+D|Anna|Gefällt dir die Jacke?|Do you like this jacket?
+D|Tom|Ja, sie ist toll! Die Farbe gefällt mir sehr.|Yes, it's great! I really like the colour.
+D|Anna|Passt sie dir? Sie ist ziemlich klein.|Does it fit you? It's quite small.
+D|Tom|Nein, sie passt gut. Ich glaube, sie ist wirklich schön.|No, it fits well. I think it's really nice.
+D|Anna|Dann kaufen wir sie. Ich denke, sie ist für dich perfekt!|Then let's buy it. I think it's perfect for you!
+L|What does Tom think of the colour?|Die Farbe ist toll.|Die Farbe ist schwer.|Die Farbe ist lang.
+R|Does the jacket fit Tom?|Ja, sie passt gut.|Nein, sie ist zu groß.|Nein, sie ist zu teuer.
+S|Say which colour you like.|Mir gefällt Blau.|gefällt, blau|Name your favourite colour.
+S|Ask whether something fits.|Passt dir die Hose?|passt, hose|Ask about the size.
+W|Write 2 sentences: your favourite colour and what you think of an item.|Mir gefällt Grün. Ich glaube, das T-Shirt ist sehr schön.|gefällt, grün, glaube
 G|conj:gefallen,passen
 G|conj:glauben,denken
-F|Das Kleid ___ mir sehr. (thích)|gefällt||||gefallen|gefällt dir
-F|Die Hose ___ dir nicht. (vừa)|passt||||passen|passt mir
-F|Ich ___, das ist richtig. (tin)|glaube||glaubst|glaubt
-F|Das T-Shirt ist ___. (màu đen)|schwarz||||schwarze|schwarzes
-F|Ich ___ oft an dich. (nghĩ)|denke||denkst|denken
-F|Das ist ___ Sie. (cho bà)|für||||mit|zu
+F|Das Kleid ___ mir sehr. (like)|gefällt||||gefallen|gefällt dir
+F|Die Hose ___ dir nicht. (fit)|passt||||passen|passt mir
+F|Ich ___, das ist richtig. (believe)|glaube||glaubst|glaubt
+F|Das T-Shirt ist ___. (black)|schwarz||||schwarze|schwarzes
+F|Ich ___ oft an dich. (think)|denke||denkst|denken
+F|Das ist ___ Sie. (for you, formal)|für||||mit|zu
 
-=27|Thể thao, âm nhạc & động vật|Fußball; schwimmen; tanzen; singen; Musik; hören; Radio; Konzert; toll; Film; fernsehen; interessant; langweilig; lustig; Tier; Hund; Katze; lachen; Foto; fotografieren; schicken; wandern; spazieren gehen; Lust; treffen; mitkommen; wunderbar
-N|Sở thích: <b>spielen</b> (chơi), <b>schwimmen</b> (bơi), <b>tanzen</b> (nhảy), <b>singen</b> (hát), <b>wandern</b> (đi bộ đường dài), <b>fotografieren</b> (chụp ảnh). Dùng <b>gern</b> để nói thích: <i>Ich singe gern.</i>
-N|<b>Perfekt (quá khứ hay dùng):</b> <b>haben/sein</b> + <b>Partizip II</b> ở cuối. Ví dụ: <i>Ich habe Fußball gespielt.</i> <i>Ich bin gewandert.</i> Động từ có “ieren” không có “ge-”: <i>fotografiert</i>.
-N|<b>Cách nhớ Partizip II:</b> với động từ có quy tắc: ge + gốc + t (machen → gemacht). Với động từ kết thúc bằng -ieren: không có ge- (fotografiert). Học theo mẫu: <b>gespielt, geschwommen, getanzt</b>.
+=27|Sports, music & animals|Fußball; schwimmen; tanzen; singen; Musik; hören; Radio; Konzert; toll; Film; fernsehen; interessant; langweilig; lustig; Tier; Hund; Katze; lachen; Foto; fotografieren; schicken; wandern; spazieren gehen; Lust; treffen; mitkommen; wunderbar
+N|Hobbies: <b>spielen</b> (to play), <b>schwimmen</b> (to swim), <b>tanzen</b> (to dance), <b>singen</b> (to sing), <b>wandern</b> (to hike), <b>fotografieren</b> (to take photos). Say you like doing something with <b>gern</b>: <i>Ich singe gern.</i> (I like singing.)
+N|<b>Perfekt (the past tense used in speech):</b> <b>haben/sein</b> + <b>Partizip II</b> at the end. Examples: <i>Ich habe Fußball gespielt.</i> <i>Ich bin gewandert.</i> Verbs ending in "-ieren" take no "ge-": <i>fotografiert</i>.
+N|<b>Memory tip for Partizip II:</b> regular verbs: ge + stem + t (machen → gemacht). Verbs ending in -ieren take no ge- (fotografiert). Learn them in patterns: <b>gespielt, geschwommen, getanzt</b>.
 P|Âm “ch” và “sch”|Musik, Hund, Katze, schwimmen, singen
-C|haben (có)|haben|sein (là)|sein
-D|Felix|Spielst du gern Fußball, Anna?|Bạn có thích chơi bóng đá không, Anna?
-D|Anna|Nein, ich schwimme lieber. Am Wochenende bin ich gewandert.|Không, tôi thích bơi hơn. Cuối tuần tôi đã đi bộ đường dài.
-D|Felix|Toll! Hast du Fotos gemacht?|Tuyệt! Bạn có chụp ảnh không?
-D|Anna|Ja, viele! Mein Hund war auch dabei.|Có, nhiều lắm! Chó của tôi cũng đi cùng.
-D|Felix|Ich habe eine Katze. Sie hört gern Musik.|Tôi có một con mèo. Nó thích nghe nhạc.
-L|Anna thích làm gì hơn?|Schwimmen.|Fußball.|Tanzen.
-R|Cuối tuần Anna đã làm gì?|Sie ist gewandert.|Sie hat gesungen.|Sie hat geschwommen.
-S|Nói bạn thích làm gì.|Ich tanze gern.|tanze, gern|Nói sở thích.
-S|Kể cuối tuần bạn đã làm gì.|Am Wochenende habe ich Musik gehört.|habe, gehört, wochenende|Kể việc đã làm.
-W|Viết 3 câu về sở thích và một việc đã làm.|Ich spiele gern Tennis. Am Wochenende bin ich gewandert. Ich habe Fotos gemacht.|spiele, gewandert, fotos
+C|haben (have)|haben|sein (be)|sein
+D|Felix|Spielst du gern Fußball, Anna?|Do you like playing football, Anna?
+D|Anna|Nein, ich schwimme lieber. Am Wochenende bin ich gewandert.|No, I prefer swimming. At the weekend I went hiking.
+D|Felix|Toll! Hast du Fotos gemacht?|Great! Did you take photos?
+D|Anna|Ja, viele! Mein Hund war auch dabei.|Yes, lots! My dog came along too.
+D|Felix|Ich habe eine Katze. Sie hört gern Musik.|I have a cat. It likes listening to music.
+L|What does Anna prefer doing?|Schwimmen.|Fußball.|Tanzen.
+R|What did Anna do at the weekend?|Sie ist gewandert.|Sie hat gesungen.|Sie hat geschwommen.
+S|Say what you like doing.|Ich tanze gern.|tanze, gern|Talk about hobbies.
+S|Say what you did at the weekend.|Am Wochenende habe ich Musik gehört.|habe, gehört, wochenende|Talk about past activities.
+W|Write 3 sentences: a hobby and something you did.|Ich spiele gern Tennis. Am Wochenende bin ich gewandert. Ich habe Fotos gemacht.|spiele, gewandert, fotos
 G|pf:machen,schicken,fotografieren,wandern
 G|pf:spielen,schwimmen,tanzen,singen
-F|Ich habe Fußball ___. (chơi)|gespielt||||gespielen|spielt
-F|Wir sind ___. (đi bộ đường dài)|gewandert||||gewanderten|wandert
-F|Er hat ___ Fotos ___. (chụp)|viele … fotografiert||machen … fotografiert|viele … geschickt
-F|Ich ___ gern Musik. (nghe)|höre||||hört|hören
-F|Die ___ mag Mäuse. (mèo)|Katze||||Hund|Vogel
-F|Am Wochenende ___ wir ___. (bơi)|sind … geschwommen||haben … geschwommen|sind … getanzt
+F|Ich habe Fußball ___. (played)|gespielt||||gespielen|spielt
+F|Wir sind ___. (hiked)|gewandert||||gewanderten|wandert
+F|Er hat ___ Fotos ___. (took many)|viele … fotografiert||machen … fotografiert|viele … geschickt
+F|Ich ___ gern Musik. (listen)|höre||||hört|hören
+F|Die ___ mag Mäuse. (cat)|Katze||||Hund|Vogel
+F|Am Wochenende ___ wir ___. (swam)|sind … geschwommen||haben … geschwommen|sind … getanzt
 
-=28|Tiệc, lời mời & thời tiết|Party; feiern; Fest; einladen; Einladung; mitbringen; schenken; bekommen; glücklich; traurig; froh; Wetter; Sonne; scheinen; sonnig; warm; Regen; regnen; Wolke; Himmel; Schnee; schneien; kalt; Grad; heiß; Wind
-N|Tiệc: <b>die Party</b>, <b>das Fest</b>, <b>feiern</b> (ăn mừng). Mời: <b>einladen</b> (mời, động từ tách), <b>die Einladung</b> (thiệp mời). Đem quà: <b>mitbringen</b>, <b>schenken</b> (tặng), <b>bekommen</b> (nhận).
-N|<b>Cách nhớ thời tiết:</b> “Die Sonne scheint.” (nắng), “Es regnet.” (mưa), “Es schneit.” (tuyết). Những câu có “es” là câu không chủ ngữ rõ ràng: <i>Es ist kalt / warm / heiß.</i>
-N|<b>Perfekt với động từ tách:</b> <i>Ich habe ihn eingeladen.</i> (tôi đã mời anh ấy). Partizip II của động từ tách: vẫn giữ tiền tố ở đầu: <b>eingeladen</b>. Nhớ ghép: “ein-” + “geladen”.
+=28|Parties, invitations & weather|Party; feiern; Fest; einladen; Einladung; mitbringen; schenken; bekommen; glücklich; traurig; froh; Wetter; Sonne; scheinen; sonnig; warm; Regen; regnen; Wolke; Himmel; Schnee; schneien; kalt; Grad; heiß; Wind
+N|Parties: <b>die Party</b>, <b>das Fest</b> (festival, celebration), <b>feiern</b> (to celebrate). Inviting: <b>einladen</b> (to invite, separable verb), <b>die Einladung</b> (invitation). Bringing gifts: <b>mitbringen</b> (to bring along), <b>schenken</b> (to give as a gift), <b>bekommen</b> (to receive).
+N|<b>Memory tip for weather:</b> "Die Sonne scheint." (the sun shines), "Es regnet." (it rains), "Es schneit." (it snows). Sentences starting with "es" have no real subject: <i>Es ist kalt / warm / heiß.</i>
+N|<b>Perfekt with separable verbs:</b> <i>Ich habe ihn eingeladen.</i> (I invited him.) The Partizip II keeps the prefix at the front: <b>eingeladen</b> = "ein-" + "geladen".
 P|Âm “s” và “z”|Sonne, Sommer, Schnee, Regen, Wind
-C|regnen (mưa)|regnen|schneien (tuyết)|schneien
-D|Anna|Wann ist die Party? Ich möchte dich einladen!|Khi nào có tiệc? Tôi muốn mời bạn!
-D|Tom|Am Samstag, bei mir. Ich feiere meinen Geburtstag.|Thứ bảy, ở nhà tôi. Tôi tổ chức sinh nhật.
-D|Anna|Super! Was soll ich mitbringen? Eine Torte?|Tuyệt! Tôi nên mang gì? Một cái bánh kem à?
-D|Tom|Gern! Das Wetter ist schön, die Sonne scheint.|Được! Thời tiết đẹp, nắng đẹp lắm.
-D|Anna|Ich schenke dir ein Buch. Es ist sehr interessant!|Tôi tặng bạn một quyển sách. Nó rất thú vị!
-L|Tiệc tổ chức vào ngày nào?|Am Samstag.|Am Montag.|Am Sonntag.
-R|Thời tiết hôm đó thế nào?|Sonnig.|Regnerisch.|Windig.
-S|Mời bạn đi dự tiệc.|Möchtest du zu meiner Party kommen?|möchtest, party, kommen|Mời bạn.
-S|Tả thời tiết hôm nay.|Heute ist es warm und sonnig.|warm, sonnig|Tả thời tiết.
-W|Viết lời mời bạn đi tiệc: ngày, giờ và thời tiết dự kiến.|Liebe Anna, ich lade dich zu meiner Party am Samstag ein. Es wird sonnig.|einladen, samstag, sonnig
+C|regnen (to rain)|regnen|schneien (to snow)|schneien
+D|Anna|Wann ist die Party? Ich möchte dich einladen!|When is the party? I'd like to invite you!
+D|Tom|Am Samstag, bei mir. Ich feiere meinen Geburtstag.|On Saturday, at my place. I'm celebrating my birthday.
+D|Anna|Super! Was soll ich mitbringen? Eine Torte?|Great! What should I bring? A cake?
+D|Tom|Gern! Das Wetter ist schön, die Sonne scheint.|Sure! The weather is lovely, the sun is shining.
+D|Anna|Ich schenke dir ein Buch. Es ist sehr interessant!|I'll give you a book. It's very interesting!
+L|When is the party?|Am Samstag.|Am Montag.|Am Sonntag.
+R|What is the weather like that day?|Sonnig.|Regnerisch.|Windig.
+S|Invite someone to a party.|Möchtest du zu meiner Party kommen?|möchtest, party, kommen|Invite someone.
+S|Describe today's weather.|Heute ist es warm und sonnig.|warm, sonnig|Describe the weather.
+W|Write an invitation to a party: the day, the time and the expected weather.|Liebe Anna, ich lade dich zu meiner Party am Samstag ein. Es wird sonnig.|einladen, samstag, sonnig
 G|sep:einladen,mitbringen,mitkommen
 G|pf:feiern,einladen
-F|Ich ___ dich zur Party ___. (mời)|lade … ein||ladest … ein|lade … einladen
-F|Die Sonne ___. (chiếu sáng)|scheint||||schneit|regnet
-F|Heute ___ es warm. (trời ấm)|ist||||wird|bin
-F|Ich habe ein Geschenk ___. (mua được, mang)|bekommen||||geschenkt|schenken
-F|Du ___ eine Torte mit. (mang)|bringst||bringe|bringt
-F|Es ___ im Winter. (tuyết rơi)|schneit||||regnet|scheint
+F|Ich ___ dich zur Party ___. (invite)|lade … ein||ladest … ein|lade … einladen
+F|Die Sonne ___. (shines)|scheint||||schneit|regnet
+F|Heute ___ es warm. (it is)|ist||||wird|bin
+F|Ich habe ein Geschenk ___. (received)|bekommen||||geschenkt|schenken
+F|Du ___ eine Torte mit. (bring)|bringst||bringe|bringt
+F|Es ___ im Winter. (snows)|schneit||||regnet|scheint
 
-=29|Du lịch, weil/denn/wenn & kỳ nghỉ|windig; kühl; man; wenn; Urlaub; Ferien; Ausland; warum; weil; Meer; Strand; Berg; See; denn; Reise; reisen; Koffer; Gepäck; Gute Reise!; buchen; Einzelzimmer; Doppelzimmer; Tourist; Ausflug; Postkarte; dass; werden
-N|Liên từ làm động từ về cuối câu: <b>weil</b> (vì), <b>wenn</b> (khi/nếu), <b>dass</b> (rằng). <i>Ich fahre nach Berlin, weil ich Urlaub habe.</i> <b>denn</b> (vì) thì giữ thứ tự bình thường: <i>Ich fahre, denn ich habe Urlaub.</i>
-N|<b>Cách nhớ:</b> “weil” và “wenn” đẩy động từ ra cuối như bị “đẩy” xuống dưới. Mẹo: sau “weil” luôn kèm dấu phẩy và động từ nằm cuối; đọc to để cảm nhận.
-N|Du lịch: <b>der Urlaub</b> (kỳ nghỉ), <b>die Ferien</b>, <b>das Meer</b> (biển), <b>der Strand</b> (bãi biển), <b>der Berg</b> (núi), <b>der See</b> (hồ), <b>das Gepäck</b> (hành lý), <b>der Koffer</b> (vali), <b>die Postkarte</b> (bưu thiếp), <b>reisen</b> (du lịch), <b>buchen</b> (đặt).
+=29|Travel, weil/denn/wenn & holidays|windig; kühl; man; wenn; Urlaub; Ferien; Ausland; warum; weil; Meer; Strand; Berg; See; denn; Reise; reisen; Koffer; Gepäck; Gute Reise!; buchen; Einzelzimmer; Doppelzimmer; Tourist; Ausflug; Postkarte; dass; werden
+N|Conjunctions that send the verb to the end of the clause: <b>weil</b> (because), <b>wenn</b> (when / if), <b>dass</b> (that). <i>Ich fahre nach Berlin, weil ich Urlaub habe.</i> <b>denn</b> (because) keeps normal word order: <i>Ich fahre, denn ich habe Urlaub.</i>
+N|<b>Memory tip:</b> after "weil" and "wenn" the verb is pushed down to the end, like something sinking. Remember: a comma comes before "weil", and the verb goes last. Read it aloud to get the rhythm.
+N|Travel: <b>der Urlaub</b> (holiday), <b>die Ferien</b> (school holidays), <b>das Meer</b> (sea), <b>der Strand</b> (beach), <b>der Berg</b> (mountain), <b>der See</b> (lake), <b>das Gepäck</b> (luggage), <b>der Koffer</b> (suitcase), <b>die Postkarte</b> (postcard), <b>reisen</b> (to travel), <b>buchen</b> (to book).
 P|Âm “r” và “ei”|Urlaub, Meer, Strand, reisen, Postkarte
-C|Meer (biển)|Meer|Berg (núi)|Berg
-D|Anna|Wohin reist du im Urlaub?|Kỳ nghỉ bạn đi đâu?
-D|Tom|Ans Meer, denn ich liebe den Strand!|Ra biển, vì tôi yêu bãi biển!
-D|Anna|Gute Reise! Hast du schon ein Hotel gebucht?|Chúc đi vui vẻ! Bạn đặt khách sạn chưa?
-D|Tom|Ja, ein Doppelzimmer, weil ich meinen Freund mitbringe.|Rồi, phòng đôi, vì tôi đi cùng bạn trai.
-D|Anna|Wenn du Zeit hast, schicke mir eine Postkarte!|Nếu có thời gian, gửi tôi một tấm bưu thiếp nhé!
-L|Tom đi đâu?|Ans Meer.|In die Berge.|Nach Berlin.
-R|Tom đặt phòng gì?|Ein Doppelzimmer.|Ein Einzelzimmer.|Einen Koffer.
-S|Nói bạn đi du lịch đâu.|Ich reise im Sommer ans Meer.|reise, meer, sommer|Nói kế hoạch du lịch.
-S|Nói vì sao bạn thích đi biển.|Ich mag das Meer, weil es ruhig ist.|weil, meer, ruhig|Nói lý do.
-W|Viết 2 câu: kỳ nghỉ bạn muốn và lý do.|Ich möchte in die Berge reisen, weil ich wandern liebe. Im Urlaub bin ich froh.|weil, berge, reisen
+C|Meer (sea)|Meer|Berg (mountain)|Berg
+D|Anna|Wohin reist du im Urlaub?|Where are you travelling on holiday?
+D|Tom|Ans Meer, denn ich liebe den Strand!|To the sea, because I love the beach!
+D|Anna|Gute Reise! Hast du schon ein Hotel gebucht?|Have a good trip! Have you booked a hotel yet?
+D|Tom|Ja, ein Doppelzimmer, weil ich meinen Freund mitbringe.|Yes, a double room, because I'm bringing my boyfriend.
+D|Anna|Wenn du Zeit hast, schicke mir eine Postkarte!|If you have time, send me a postcard!
+L|Where is Tom going?|Ans Meer.|In die Berge.|Nach Berlin.
+R|What room has Tom booked?|Ein Doppelzimmer.|Ein Einzelzimmer.|Einen Koffer.
+S|Say where you are travelling.|Ich reise im Sommer ans Meer.|reise, meer, sommer|Talk about travel plans.
+S|Say why you like the sea.|Ich mag das Meer, weil es ruhig ist.|weil, meer, ruhig|Give a reason.
+W|Write 2 sentences: the holiday you want and why.|Ich möchte in die Berge reisen, weil ich wandern liebe. Im Urlaub bin ich froh.|weil, berge, reisen
 G|modal:dürfen
 G|conj:reisen,buchen
-F|Ich fahre nach Hause, ___ ich müde bin. (vì)|weil||||wenn|dass
-F|Ich mag Berge, ___ ich gern wandere. (vì)|denn||||wenn|dass
-F|Wenn ich Zeit ___, schreibe ich. (có)|habe||||habt|hat
-F|Ich ___ ein Zimmer im Hotel. (đặt)|buche||||buchst|bucht
-F|Der ___ ist voll. (hành lý, vali)|Koffer||||Strand|See
-F|Wir ___ im Sommer nach Italien. (du lịch)|reisen||||reisst|reist
+F|Ich fahre nach Hause, ___ ich müde bin. (because)|weil||||wenn|dass
+F|Ich mag Berge, ___ ich gern wandere. (because)|denn||||wenn|dass
+F|Wenn ich Zeit ___, schreibe ich. (have)|habe||||habt|hat
+F|Ich ___ ein Zimmer im Hotel. (book)|buche||||buchst|bucht
+F|Der ___ ist voll. (luggage, suitcase)|Koffer||||Strand|See
+F|Wir ___ im Sommer nach Italien. (travel)|reisen||||reisst|reist
 
-=30|Thi thử A1|**
-N|Bài thi thử gồm nghe, đọc, nói và viết như bài thi thật. Làm lần lượt; sau đó xem lại các kit đã sai nhiều nhất.
-N|<b>Cách ôn trước khi thi:</b> đọc lại các câu N của mỗi kit, nói to 3 câu mỗi ngày, và viết mỗi tuần 1 email ngắn.
-P|Đọc to các câu quan trọng|Guten Tag, ich heiße Anna. Ich komme aus Vietnam.
-D|Lehrerin|Guten Tag! Wie heißen Sie und woher kommen Sie?|Chào bạn! Bạn tên gì và đến từ đâu?
-D|Tom|Ich heiße Tom. Ich komme aus Deutschland und wohne in Köln.|Tôi tên Tom. Tôi đến từ Đức và sống ở Köln.
-D|Lehrerin|Wie alt sind Sie, Herr Schmidt?|Ông bao nhiêu tuổi, ông Schmidt?
-D|Tom|Ich bin zweiundzwanzig Jahre alt.|Tôi 22 tuổi.
-D|Lehrerin|Danke! Haben Sie Geschwister?|Cảm ơn! Ông có anh chị em không?
-L|Tom sống ở đâu?|In Köln.|In Berlin.|In Hanoi.
-L|Tom bao nhiêu tuổi?|Zweiundzwanzig.|Zwölf.|Zwanzig.
-R|Tom đến từ đâu?|Aus Deutschland.|Aus Vietnam.|Aus Berlin.
-R|Gia đình Tom thế nào?|Er hat keine Geschwister.|Er hat zwei Brüder.|Er ist verheiratet.
-S|Giới thiệu bản thân: tên, quê quán, nơi ở.|Ich heiße … Ich komme aus … Ich wohne in ….|heiße, komme aus, wohne in|Phần nói 1.
-S|Trả lời: bạn thích ăn gì?|Ich esse gern Fisch.|esse, gern, fisch|Phần nói 2.
-S|Nhờ ai đó mở cửa sổ.|Können Sie bitte das Fenster öffnen?|können, fenster, öffnen|Phần nói 3.
-W|Điền phiếu đăng ký khoá học: tên, địa chỉ, ngày sinh, khoá học.|Name: Neumann. Vorname: Felix. Adresse: Goethestraße 12. Kurs: A1.|name, vorname, adresse, kurs
-W|Viết email ngắn (khoảng 30 từ) cho cô giáo: bạn bị ốm, hỏi bài tập.|Liebe Frau Schmidt, ich bin krank und komme morgen nicht. Was sind die Hausaufgaben? Viele Grüße.|krank, morgen, hausaufgaben
+=30|Mock A1 exam|**
+N|This mock exam covers listening, reading, speaking and writing, just like the real test. Work through it in order; afterwards, review the kits where you made the most mistakes.
+N|<b>How to revise before the exam:</b> reread the N notes of each kit, say 3 sentences aloud each day, and write one short email each week.
+P|Read these key sentences aloud|Guten Tag, ich heiße Anna. Ich komme aus Vietnam.
+D|Teacher|Guten Tag! Wie heißen Sie und woher kommen Sie?|Good day! What's your name and where are you from?
+D|Tom|Ich heiße Tom. Ich komme aus Deutschland und wohne in Köln.|My name is Tom. I'm from Germany and I live in Köln.
+D|Teacher|Wie alt sind Sie, Herr Schmidt?|How old are you, Mr Schmidt?
+D|Tom|Ich bin zweiundzwanzig Jahre alt.|I'm twenty-two years old.
+D|Teacher|Danke! Haben Sie Geschwister?|Thank you! Do you have any siblings?
+L|Where does Tom live?|In Köln.|In Berlin.|In Hanoi.
+L|How old is Tom?|Zweiundzwanzig.|Zwölf.|Zwanzig.
+R|Where is Tom from?|Aus Deutschland.|Aus Vietnam.|Aus Berlin.
+R|What is Tom's family like?|Er hat keine Geschwister.|Er hat zwei Brüder.|Er ist verheiratet.
+S|Introduce yourself: name, home country, where you live.|Ich heiße … Ich komme aus … Ich wohne in ….|heiße, komme aus, wohne in|Speaking task 1.
+S|Answer: what food do you like?|Ich esse gern Fisch.|esse, gern, fisch|Speaking task 2.
+S|Ask someone to open the window.|Können Sie bitte das Fenster öffnen?|können, fenster, öffnen|Speaking task 3.
+W|Fill in a course registration form: name, address, date of birth, course.|Name: Neumann. Vorname: Felix. Adresse: Goethestraße 12. Kurs: A1.|name, vorname, adresse, kurs
+W|Write a short email (about 30 words) to your teacher: you are ill and ask about homework.|Liebe Frau Schmidt, ich bin krank und komme morgen nicht. Was sind die Hausaufgaben? Viele Grüße.|krank, morgen, hausaufgaben
 G|conj:heißen,kommen,wohnen,sprechen
-F|Ich ___ aus Vietnam. (đến từ)|komme||||kommst|kommt
-F|Wir ___ zusammen. (học)|lernen||||lernt|lerne
-F|Er ___ Felix. (là)|ist||||bist|sind
+F|Ich ___ aus Vietnam. (come from)|komme||||kommst|kommt
+F|Wir ___ zusammen. (learn)|lernen||||lernt|lerne
+F|Er ___ Felix. (is)|ist||||bist|sind

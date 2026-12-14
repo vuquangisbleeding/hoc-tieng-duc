@@ -1,128 +1,128 @@
-#|2|Gia đình, giờ giấc & thời gian|Nói về gia đình và tình trạng hôn nhân; đại từ sở hữu mein/dein/unser/Ihr; hỏi và nói giờ; các ngày, tháng, mùa, ngày sinh.
+#|2|Family, time & dates|Talking about family and marital status; possessives mein/dein/unser/Ihr; telling the time; days, months, seasons and birthdays.
 
-=6|Gia đình & mein / dein|Hausnummer; Postleitzahl; Wohnort; buchstabieren; erste; zweite; dritte; einmal; Mal; Familie; Vater; Mutter; Eltern; mein; Bruder; Schwester; Geschwister; dein; kein; Kind; Sohn; Tochter; Baby; sein@a1-dai-tu; Großvater; Großmutter
-N|Đại từ sở hữu đi với danh từ giống: <b>mein Vater</b> (bố tôi, giống đực), <b>meine Mutter</b> (mẹ tôi, giống cái), <b>mein Kind</b> (con tôi, giống trung). Quy tắc: <b>mein/dein</b> thay đổi theo giống của danh từ sau nó.
-N|<b>Cách nhớ:</b> <b>mein</b> → “m” + “ein” = “một cái của tôi”: der/die/das → mein/meine/mein. Nhắc lại bằng câu: <i>Das ist mein Bruder, das ist meine Schwester, das ist mein Kind.</i>
-N|Hỏi: <b>Wie viele Geschwister hast du?</b> (bạn có mấy anh chị em?). <b>Geschwister</b> là số nhiều, không có số ít.
+=6|Family & mein / dein|Hausnummer; Postleitzahl; Wohnort; buchstabieren; erste; zweite; dritte; einmal; Mal; Familie; Vater; Mutter; Eltern; mein; Bruder; Schwester; Geschwister; dein; kein; Kind; Sohn; Tochter; Baby; sein@a1-dai-tu; Großvater; Großmutter
+N|Possessive words agree with the noun that follows: <b>mein Vater</b> (my father, masculine), <b>meine Mutter</b> (my mother, feminine), <b>mein Kind</b> (my child, neuter). <b>mein/dein</b> change their ending according to the gender of the noun.
+N|<b>Memory tip:</b> <b>mein</b> works like <b>ein</b>: der/die/das → mein/meine/mein. Practise with a sentence: <i>Das ist mein Bruder, das ist meine Schwester, das ist mein Kind.</i>
+N|Question: <b>Wie viele Geschwister hast du?</b> (How many siblings do you have?). <b>Geschwister</b> is plural only; there is no singular form.
 P|Âm “ei”, “ä”, “ü”|mein, Schwester, Mutter, Vater, Bruder
-C|Đuôi -er và -ter|Vater, Bruder, Mutter|Số ít/số nhiều|Eltern, Geschwister
-D|Anna|Das ist mein Vater, das ist meine Mutter.|Đây là bố tôi, đây là mẹ tôi.
-D|Tom|Hast du Geschwister, Anna?|Bạn có anh chị em không, Anna?
-D|Anna|Ja, ich habe eine Schwester und einen Bruder.|Có, tôi có một chị gái và một anh trai.
-D|Tom|Und dein Kind? Wie alt ist dein Sohn?|Còn con của bạn? Con trai bạn bao nhiêu tuổi?
-D|Anna|Mein Sohn ist drei Jahre alt. Meine Tochter ist fünf.|Con trai tôi 3 tuổi. Con gái tôi 5 tuổi.
-L|Anna có mấy anh chị em?|Eine Schwester und einen Bruder.|Zwei Schwestern.|Keine Geschwister.
-R|Con trai của Anna mấy tuổi?|Drei Jahre alt.|Fünf Jahre alt.|Zwei Jahre alt.
-S|Giới thiệu gia đình bạn: Das ist mein …|Das ist meine Mutter.|meine mutter, das ist|Giới thiệu một người thân.
-S|Bạn có mấy anh chị em?|Ich habe eine Schwester.|habe, schwester, bruder|Nói số anh chị em của bạn.
-W|Viết 3 câu giới thiệu: bố, mẹ, và một người trong gia đình.|Das ist mein Vater. Das ist meine Mutter. Das ist mein Bruder.|mein, meine, mutter, vater
+C|-er and -ter endings|Vater, Bruder, Mutter|Singular / plural|Eltern, Geschwister
+D|Anna|Das ist mein Vater, das ist meine Mutter.|This is my father, this is my mother.
+D|Tom|Hast du Geschwister, Anna?|Do you have siblings, Anna?
+D|Anna|Ja, ich habe eine Schwester und einen Bruder.|Yes, I have one sister and one brother.
+D|Tom|Und dein Kind? Wie alt ist dein Sohn?|And your child? How old is your son?
+D|Anna|Mein Sohn ist drei Jahre alt. Meine Tochter ist fünf.|My son is three years old. My daughter is five.
+L|How many siblings does Anna have?|Eine Schwester und einen Bruder.|Zwei Schwestern.|Keine Geschwister.
+R|How old is Anna's son?|Drei Jahre alt.|Fünf Jahre alt.|Zwei Jahre alt.
+S|Introduce a family member: Das ist mein …|Das ist meine Mutter.|meine mutter, das ist|Introduce a relative.
+S|How many siblings do you have?|Ich habe eine Schwester.|habe, schwester, bruder|Say how many siblings you have.
+W|Write 3 sentences introducing your father, your mother and another family member.|Das ist mein Vater. Das ist meine Mutter. Das ist mein Bruder.|mein, meine, mutter, vater
 G|poss
 G|conj:haben
-F|Das ist ___ Vater. (bố tôi)|mein||||meine|dein
-F|Das ist ___ Mutter. (mẹ tôi)|meine||||mein|dein
-F|Das ist ___ Kind. (con tôi)|mein||||meine|dein
-F|Hast du ___ Schwester? (bạn có)|eine||||ein|keine
-F|Ich ___ einen Bruder. (có)|habe||||hast|hat
-F|Das ist ___ Tochter. (con gái bạn)|deine||||dein|mein
+F|Das ist ___ Vater. (my father)|mein||||meine|dein
+F|Das ist ___ Mutter. (my mother)|meine||||mein|dein
+F|Das ist ___ Kind. (my child)|mein||||meine|dein
+F|Hast du ___ Schwester? (do you have a)|eine||||ein|keine
+F|Ich ___ einen Bruder. (have)|habe||||hast|hat
+F|Das ist ___ Tochter. (your daughter)|deine||||dein|mein
 
-=7|Họ hàng & tình trạng hôn nhân|Großeltern; Opa; Oma; Onkel; Tante; unser; Ihr; Mann; Partner; ledig; verheiratet; geschieden; Familienstand; Freund; Freundin; lieben; heiraten; kennenlernen; Junge; Mädchen; Mensch; Leute; Dame; Nachbar; Gast; besuchen; alle
-N|Họ hàng: <b>Großvater/Opa</b> (ông), <b>Großmutter/Oma</b> (bà), <b>Onkel</b> (chú/bác/cậu), <b>Tante</b> (cô/dì). <b>Großeltern</b> = ông bà (số nhiều).
-N|<b>Cách nhớ:</b> Opa và Oma là cách gọi thân mật. Dùng <b>unser</b> (của chúng tôi) và <b>Ihr</b> (của các bạn/của họ) với cùng quy tắc đuôi như mein: <i>unser Haus, unsere Wohnung, unser Kind</i>.
-N|Tình trạng hôn nhân: <b>ledig</b> (độc thân), <b>verheiratet</b> (đã kết hôn), <b>geschieden</b> (đã ly hôn). Động từ: <b>heiraten</b> (kết hôn), <b>kennenlernen</b> (làm quen), <b>lieben</b> (yêu).
+=7|Relatives & marital status|Großeltern; Opa; Oma; Onkel; Tante; unser; Ihr; Mann; Partner; ledig; verheiratet; geschieden; Familienstand; Freund; Freundin; lieben; heiraten; kennenlernen; Junge; Mädchen; Mensch; Leute; Dame; Nachbar; Gast; besuchen; alle
+N|Relatives: <b>Großvater/Opa</b> (grandfather), <b>Großmutter/Oma</b> (grandmother), <b>Onkel</b> (uncle), <b>Tante</b> (aunt). <b>Großeltern</b> = grandparents (plural).
+N|<b>Memory tip:</b> Opa and Oma are the informal words. <b>unser</b> (our) and <b>Ihr</b> (your, formal, or their) follow the same ending pattern as mein: <i>unser Haus, unsere Wohnung, unser Kind</i>.
+N|Marital status: <b>ledig</b> (single), <b>verheiratet</b> (married), <b>geschieden</b> (divorced). Verbs: <b>heiraten</b> (to marry), <b>kennenlernen</b> (to get to know), <b>lieben</b> (to love).
 P|Từ ghép “Großeltern”|Großeltern, Großvater, Großmutter
-C|Đuôi -ed|verheiratet|ledig|geschieden
-D|Felix|Bist du verheiratet, Anna?|Bạn kết hôn chưa, Anna?
-D|Anna|Nein, ich bin ledig. Mein Freund heißt Max.|Chưa, tôi độc thân. Bạn trai tôi tên Max.
-D|Felix|Wie habt ihr euch kennengelernt?|Hai bạn làm quen nhau thế nào?
-D|Anna|Auf einer Party. Unsere Familie kennt ihn sehr gut.|Ở một bữa tiệc. Gia đình chúng tôi biết anh ấy rất rõ.
-D|Felix|Meine Oma ist auch verheiratet. Sie ist sehr lieb.|Bà tôi cũng đã kết hôn. Bà rất dễ thương.
-L|Anna đang ở tình trạng nào?|Ledig.|Verheiratet.|Geschieden.
-R|Ai là Opa của Felix?|Der Vater von meiner Mutter.|Mein Bruder.|Mein Onkel.
-S|Bạn có độc thân không?|Ja, ich bin ledig.|ledig, verheiratet|Nói tình trạng của bạn.
-S|Bạn có ông bà không?|Ja, meine Großeltern wohnen in Hanoi.|großeltern|Nói về ông bà.
-W|Viết 2 câu: tình trạng hôn nhân của bạn và một người trong gia đình bạn.|Ich bin ledig. Meine Schwester ist verheiratet.|ledig, verheiratet, schwester
+C|-ed ending|verheiratet|ledig|geschieden
+D|Felix|Bist du verheiratet, Anna?|Are you married, Anna?
+D|Anna|Nein, ich bin ledig. Mein Freund heißt Max.|No, I'm single. My boyfriend is called Max.
+D|Felix|Wie habt ihr euch kennengelernt?|How did you two meet?
+D|Anna|Auf einer Party. Unsere Familie kennt ihn sehr gut.|At a party. Our family knows him very well.
+D|Felix|Meine Oma ist auch verheiratet. Sie ist sehr lieb.|My grandma is married too. She's very sweet.
+L|What is Anna's status?|Ledig.|Verheiratet.|Geschieden.
+R|Who is Felix's Opa?|Der Vater von meiner Mutter.|Mein Bruder.|Mein Onkel.
+S|Are you single?|Ja, ich bin ledig.|ledig, verheiratet|Say your marital status.
+S|Do you have grandparents?|Ja, meine Großeltern wohnen in Hanoi.|großeltern|Talk about your grandparents.
+W|Write 2 sentences: your marital status and one family member's.|Ich bin ledig. Meine Schwester ist verheiratet.|ledig, verheiratet, schwester
 G|poss
 G|conj:heiraten,lieben
-F|Ich bin ___. (độc thân)|ledig||||verheiratet|geschieden
-F|Das ist ___ Haus. (của chúng tôi)|unser||||unsere|unseren
-F|Das ist ___ Wohnung. (của các bạn)|eure||||euer|unsere
-F|Mein ___ wohnt in Berlin. (bà)|Großvater||||Großmutter|Oma
-F|Wir haben uns in der Schule ___. (làm quen)|kennengelernt||||kennen|kennenlernen
-F|Sie ___ ihren Mann. (yêu)|liebt||||lieben|lieb
+F|Ich bin ___. (single)|ledig||||verheiratet|geschieden
+F|Das ist ___ Haus. (our)|unser||||unsere|unseren
+F|Das ist ___ Wohnung. (your, plural)|eure||||euer|unsere
+F|Mein ___ wohnt in Berlin. (grandmother)|Großvater||||Großmutter|Oma
+F|Wir haben uns in der Schule ___. (met)|kennengelernt||||kennen|kennenlernen
+F|Sie ___ ihren Mann. (loves)|liebt||||lieben|lieb
 
-=8|Mấy giờ rồi? – Giờ & người|Wie spät ist es?; Uhr; Zeit; wann; um; Stunde; Minute; Sekunde; halb; Viertel; vor; nach; gleich; Morgen; Vormittag; Mittag; Nachmittag; Abend; Nacht; heute; morgen; gestern; übermorgen; Tag; morgens; abends
-N|Hỏi giờ: <b>Wie spät ist es?</b> / <b>Wie viel Uhr ist es?</b> Trả lời: <b>Es ist acht Uhr.</b> Giờ rưỡi: <b>halb neun</b> = 8:30 (nghĩa đen: “nửa tới chín”). Mười lăm phút: <b>Viertel nach acht</b> (8:15), <b>Viertel vor neun</b> (8:45).
-N|<b>Cách nhớ giờ rưỡi:</b> “halb neun” = còn nửa tiếng nữa là chín giờ, nên là 8:30. Nhớ quy tắc: người Đức đếm <b>tới</b> giờ tiếp theo khi dùng “halb”.
-N|Từ chỉ thời điểm: <b>um</b> (lúc): <i>um acht Uhr</i>. <b>wann</b> (khi nào). Thời gian trong ngày: <b>Morgen</b> (sáng), <b>Vormittag</b>, <b>Mittag</b>, <b>Nachmittag</b>, <b>Abend</b>, <b>Nacht</b>. Lưu ý <b>heute Morgen</b> (sáng nay), <b>morgen Früh</b> (sáng mai).
+=8|What time is it? – Hours & people|Wie spät ist es?; Uhr; Zeit; wann; um; Stunde; Minute; Sekunde; halb; Viertel; vor; nach; gleich; Morgen; Vormittag; Mittag; Nachmittag; Abend; Nacht; heute; morgen; gestern; übermorgen; Tag; morgens; abends
+N|Asking the time: <b>Wie spät ist es?</b> / <b>Wie viel Uhr ist es?</b> Answer: <b>Es ist acht Uhr.</b> Half past: <b>halb neun</b> = 8:30 (literally "half (way) to nine"). Quarter hours: <b>Viertel nach acht</b> (8:15), <b>Viertel vor neun</b> (8:45).
+N|<b>Memory tip for half past:</b> "halb neun" means "half way to nine", so it is 8:30. Germans count <b>towards</b> the next hour when they use "halb".
+N|Time expressions: <b>um</b> (at): <i>um acht Uhr</i>. <b>wann</b> (when). Parts of the day: <b>Morgen</b> (morning), <b>Vormittag</b> (late morning), <b>Mittag</b> (noon), <b>Nachmittag</b> (afternoon), <b>Abend</b> (evening), <b>Nacht</b> (night). Note <b>heute Morgen</b> (this morning), <b>morgen Früh</b> (tomorrow morning).
 P|Số giờ kèm từ “Uhr”|acht Uhr, halb neun, Viertel nach acht
-C|halb (nửa)|halb|Viertel (một phần tư)|Viertel
-D|Anna|Entschuldigung, wie spät ist es?|Xin lỗi, mấy giờ rồi?
-D|Tom|Es ist halb neun. Der Kurs beginnt um neun.|Bây giờ là 8 giờ rưỡi. Lớp bắt đầu lúc 9 giờ.
-D|Anna|Oh, ich bin spät! Wann beginnt die Pause?|Ồ, tôi đến muộn! Khi nào nghỉ giải lao?
-D|Tom|Um elf Uhr. Am Vormittag haben wir eine Stunde.|Lúc 11 giờ. Buổi sáng chúng ta có một tiếng.
-D|Anna|Danke! Und wann essen wir am Mittag?|Cảm ơn! Còn trưa thì khi nào mình ăn?
-L|Lớp bắt đầu lúc mấy giờ?|Um neun Uhr.|Um halb neun.|Um elf Uhr.
-R|“Halb neun” nghĩa là mấy giờ?|8:30|9:30|8:00
-S|Hỏi giờ một người lạ.|Entschuldigung, wie spät ist es?|wie spät, entschuldigung|Hỏi giờ lịch sự.
-S|Nói bây giờ là 7 giờ 15.|Es ist Viertel nach sieben.|viertel nach sieben|Đọc giờ 7:15.
-W|Viết giờ: 8:30, 9:15, 10:45 bằng chữ.|halb neun, Viertel nach neun, Viertel vor elf|halb neun, viertel nach neun, viertel vor elf
+C|halb (half)|halb|Viertel (quarter)|Viertel
+D|Anna|Entschuldigung, wie spät ist es?|Excuse me, what time is it?
+D|Tom|Es ist halb neun. Der Kurs beginnt um neun.|It's half past eight. The class starts at nine.
+D|Anna|Oh, ich bin spät! Wann beginnt die Pause?|Oh, I'm late! When does the break start?
+D|Tom|Um elf Uhr. Am Vormittag haben wir eine Stunde.|At eleven o'clock. We have one hour in the late morning.
+D|Anna|Danke! Und wann essen wir am Mittag?|Thanks! And when do we eat at noon?
+L|What time does the class start?|Um neun Uhr.|Um halb neun.|Um elf Uhr.
+R|What does "halb neun" mean?|8:30|9:30|8:00
+S|Ask a stranger the time.|Entschuldigung, wie spät ist es?|wie spät, entschuldigung|A polite way to ask the time.
+S|Say it is 7:15.|Es ist Viertel nach sieben.|viertel nach sieben|Read the time as 7:15.
+W|Write the times 8:30, 9:15 and 10:45 in words.|halb neun, Viertel nach neun, Viertel vor elf|halb neun, viertel nach neun, viertel vor elf
 G|time:full|halb|viertel
 G|conj:kochen
-F|Es ist acht ___. (giờ)|Uhr
-F|Wir treffen uns ___ zehn Uhr. (lúc)|um
-F|Es ist halb ___. (chín, giờ rưỡi = 8:30)|neun
-F|Es ist ___ nach acht. (một phần tư)|Viertel||||halb|Uhr
-F|___ beginnt der Kurs? (khi nào)|Wann||||Wo|Wie
+F|Es ist acht ___. (o'clock)|Uhr
+F|Wir treffen uns ___ zehn Uhr. (at)|um
+F|Es ist halb ___. (8:30, the hour after)|neun
+F|Es ist ___ nach acht. (quarter)|Viertel||||halb|Uhr
+F|___ beginnt der Kurs? (when)|Wann||||Wo|Wie
 
-=9|Ngày trong tuần & thói quen|früh; spät; immer; oft; manchmal; nie; dauern; von; bis; sofort; bald; machen; arbeiten; schlafen; müde; Montag; Dienstag; Mittwoch; Donnerstag; Woche; Freitag; Samstag; Sonntag; Wochenende; frei; Januar; Februar
-N|Trạng từ tần suất: <b>immer</b> (luôn) &gt; <b>oft</b> (thường) &gt; <b>manchmal</b> (đôi khi) &gt; <b>nie</b> (không bao giờ). Đặt sau động từ: <i>Ich arbeite oft.</i>
-N|<b>Cách nhớ thứ tự tần suất:</b> hãy học như thang điểm 100%, 75%, 50%, 0%: immer → oft → manchmal → nie. Đặt câu: <i>Ich schlafe immer gut.</i>
-N|Ngày trong tuần đều là <b>der</b>: <b>der Montag</b>, <b>der Dienstag</b>… Nói “vào thứ mấy”: <b>am Montag</b> (am + ngày). Buổi trong ngày: <b>morgens</b> (buổi sáng hằng ngày), <b>abends</b> (buổi tối hằng ngày).
+=9|Days of the week & habits|früh; spät; immer; oft; manchmal; nie; dauern; von; bis; sofort; bald; machen; arbeiten; schlafen; müde; Montag; Dienstag; Mittwoch; Donnerstag; Woche; Freitag; Samstag; Sonntag; Wochenende; frei; Januar; Februar
+N|Frequency adverbs: <b>immer</b> (always) &gt; <b>oft</b> (often) &gt; <b>manchmal</b> (sometimes) &gt; <b>nie</b> (never). They go after the verb: <i>Ich arbeite oft.</i>
+N|<b>Memory tip for frequency:</b> think of a scale of 100%, 75%, 50%, 0%: immer → oft → manchmal → nie. Example: <i>Ich schlafe immer gut.</i>
+N|All days of the week are <b>der</b>: <b>der Montag</b>, <b>der Dienstag</b>… To say "on Monday": <b>am Montag</b> (am + day). Parts of the day: <b>morgens</b> (every morning), <b>abends</b> (every evening).
 P|Đuôi -tag và -ntag|Montag, Dienstag, Mittwoch, Donnerstag, Freitag
-C|morgen (mai)|morgen|morgens (buổi sáng hằng ngày)|morgens
-D|Tom|Was machst du heute?|Hôm nay bạn làm gì?
-D|Anna|Ich arbeite heute nicht. Ich schlafe lange.|Hôm nay tôi không làm việc. Tôi ngủ lâu.
-D|Tom|Und morgen? Hast du Zeit am Dienstag?|Còn mai? Thứ ba bạn có rảnh không?
-D|Anna|Ja, am Dienstag bin ich frei. Von neun bis zwölf.|Có, thứ ba tôi rảnh. Từ 9 đến 12 giờ.
-D|Tom|Gut. Ich bin oft müde, aber am Dienstag nicht!|Tốt. Tôi thường mệt, nhưng thứ ba thì không!
-L|Anna làm việc hôm nay không?|Nein, sie arbeitet nicht.|Ja, sie arbeitet immer.|Sie arbeitet morgens.
-R|Anna rảnh thứ mấy?|Am Dienstag.|Am Montag.|Am Freitag.
-S|Nói bạn hay làm gì vào buổi sáng.|Ich stehe morgens früh auf.|morgens, früh, aufstehen|Nói thói quen buổi sáng.
-S|Bạn có hay đi ngủ muộn không?|Ich schlafe manchmal spät.|manchmal, spät|Trả lời về tần suất.
-W|Viết lịch tuần: 3 ngày và điều bạn làm.|Am Montag arbeite ich. Am Dienstag bin ich frei.|am montag, am dienstag, arbeite, frei
+C|morgen (tomorrow)|morgen|morgens (every morning)|morgens
+D|Tom|Was machst du heute?|What are you doing today?
+D|Anna|Ich arbeite heute nicht. Ich schlafe lange.|I'm not working today. I'm sleeping in.
+D|Tom|Und morgen? Hast du Zeit am Dienstag?|And tomorrow? Are you free on Tuesday?
+D|Anna|Ja, am Dienstag bin ich frei. Von neun bis zwölf.|Yes, on Tuesday I'm free. From nine to twelve.
+D|Tom|Gut. Ich bin oft müde, aber am Dienstag nicht!|Good. I'm often tired, but not on Tuesday!
+L|Is Anna working today?|Nein, sie arbeitet nicht.|Ja, sie arbeitet immer.|Sie arbeitet morgens.
+R|On which day is Anna free?|Am Dienstag.|Am Montag.|Am Freitag.
+S|Say what you usually do in the morning.|Ich stehe morgens früh auf.|morgens, früh, aufstehen|Describe a morning routine.
+S|Do you often go to bed late?|Ich schlafe manchmal spät.|manchmal, spät|Answer with a frequency word.
+W|Write a weekly schedule: 3 days and what you do on them.|Am Montag arbeite ich. Am Dienstag bin ich frei.|am montag, am dienstag, arbeite, frei
 G|opp
 G|conj:arbeiten,schlafen
 G|seq:days
-F|Ich ___ heute nicht. (làm việc)|arbeite||arbeitest|arbeitet
-F|Wir ___ spät. (ngủ)|schlafen||schläft|schlafe
-F|Am ___ habe ich frei. (thứ hai)|Montag
-F|Ich bin ___ müde. (thường)|oft||nie|immer
-F|Ich trinke ___ Kaffee. (không bao giờ)|nie||immer|manchmal
-F|Am ___ gehe ich ins Kino. (thứ sáu)|Freitag||Samstag|Sonntag
+F|Ich ___ heute nicht. (work)|arbeite||arbeitest|arbeitet
+F|Wir ___ spät. (sleep)|schlafen||schläft|schlafe
+F|Am ___ habe ich frei. (Monday)|Montag
+F|Ich bin ___ müde. (often)|oft||nie|immer
+F|Ich trinke ___ Kaffee. (never)|nie||immer|manchmal
+F|Am ___ gehe ich ins Kino. (Friday)|Freitag||Samstag|Sonntag
 
-=10|Tháng, mùa & ngày sinh|März; April; Mai; Juni; Juli; August; September; Oktober; November; Dezember; Jahreszeit; Frühling; Sommer; Herbst; Winter; Monat; Datum; Kalender; Feiertag; Weihnachten; Geburtstag; geboren; Geburtsdatum; Geburtsort; aufstehen; zuerst; dann
-N|12 tháng đều là <b>der</b>: <b>der Januar</b>… <b>der Dezember</b>. Nói tháng: <b>im Mai</b> (vào tháng 5), <b>im Juli</b>. Ngày tháng: <b>am 12. März</b> (ngày 12 tháng 3) — số thứ tự + tháng.
-N|<b>Cách nhớ các mùa:</b> <b>der Frühling</b> (xuân), <b>der Sommer</b> (hè), <b>der Herbst</b> (thu), <b>der Winter</b> (đông). Mẹo: “Früh-” = sớm, “Sommer” = hè dài, “Herbst” = thu hoạch, “Winter” = đông.
-N|Ngày sinh: <b>Ich bin am 3. Mai geboren.</b> Hỏi: <b>Wann hast du Geburtstag?</b> Nơi sinh: <b>Wo bist du geboren?</b> → <b>Ich bin in Hanoi geboren.</b>
+=10|Months, seasons & birthdays|März; April; Mai; Juni; Juli; August; September; Oktober; November; Dezember; Jahreszeit; Frühling; Sommer; Herbst; Winter; Monat; Datum; Kalender; Feiertag; Weihnachten; Geburtstag; geboren; Geburtsdatum; Geburtsort; aufstehen; zuerst; dann
+N|All twelve months are <b>der</b>: <b>der Januar</b>… <b>der Dezember</b>. To say a month: <b>im Mai</b> (in May), <b>im Juli</b> (in July). Dates: <b>am 12. März</b> (on 12 March) — ordinal number + month.
+N|<b>Memory tip for seasons:</b> <b>der Frühling</b> (spring), <b>der Sommer</b> (summer), <b>der Herbst</b> (autumn), <b>der Winter</b> (winter). Hook: "Früh-" = early, "Sommer" = summer, "Herbst" = harvest, "Winter" = winter.
+N|Birthdays: <b>Ich bin am 3. Mai geboren.</b> Asking: <b>Wann hast du Geburtstag?</b> Place of birth: <b>Wo bist du geboren?</b> → <b>Ich bin in Hanoi geboren.</b>
 P|Tên tháng|Januar, Februar, März, April, Dezember
-C|März (tháng 3)|März|Mai (tháng 5)|Mai
-D|Anna|Wann hast du Geburtstag, Tom?|Sinh nhật bạn khi nào, Tom?
-D|Tom|Am 14. Juli. Im Sommer!|Ngày 14 tháng 7. Vào mùa hè!
-D|Anna|Oh, schön! Ich bin im Oktober geboren.|Ồ, hay quá! Tôi sinh vào tháng 10.
-D|Tom|Im Herbst also. Wo bist du geboren?|Vậy là mùa thu. Bạn sinh ở đâu?
-D|Anna|In Hanoi. Und du?|Ở Hà Nội. Còn bạn?
-D|Tom|In Berlin. Das Wetter ist im Winter kalt.|Ở Berlin. Thời tiết mùa đông lạnh.
-L|Sinh nhật Tom khi nào?|Am 14. Juli.|Am 14. Juni.|Im Winter.
-R|Anna sinh vào mùa nào?|Im Herbst.|Im Sommer.|Im Frühling.
-S|Nói ngày sinh của bạn.|Ich bin am 12. März geboren.|am, geboren, märz|Nói ngày sinh.
-S|Nói bạn thích mùa nào.|Ich mag den Sommer.|sommer, mag|Nói về mùa yêu thích.
-W|Viết 2 câu: ngày sinh và mùa bạn thích.|Ich bin am 5. Mai geboren. Ich mag den Frühling.|geboren, mai, frühling
+C|März (March)|März|Mai (May)|Mai
+D|Anna|Wann hast du Geburtstag, Tom?|When is your birthday, Tom?
+D|Tom|Am 14. Juli. Im Sommer!|On 14 July. In summer!
+D|Anna|Oh, schön! Ich bin im Oktober geboren.|Oh, nice! I was born in October.
+D|Tom|Im Herbst also. Wo bist du geboren?|So in autumn. Where were you born?
+D|Anna|In Hanoi. Und du?|In Hanoi. And you?
+D|Tom|In Berlin. Das Wetter ist im Winter kalt.|In Berlin. The weather is cold in winter.
+L|When is Tom's birthday?|Am 14. Juli.|Am 14. Juni.|Im Winter.
+R|In which season was Anna born?|Im Herbst.|Im Sommer.|Im Frühling.
+S|Say your date of birth.|Ich bin am 12. März geboren.|am, geboren, märz|Say your birthday.
+S|Say which season you like.|Ich mag den Sommer.|sommer, mag|Talk about your favourite season.
+W|Write 2 sentences: your birthday and your favourite season.|Ich bin am 5. Mai geboren. Ich mag den Frühling.|geboren, mai, frühling
 G|seq:months
 G|date
 G|ord
-F|Ich bin im ___ geboren. (tháng 7)|Juli||Juni|Mai
-F|Wir feiern im ___. (mùa đông)|Winter||Sommer|Frühling
-F|Am ___ habe ich Geburtstag. (ngày 12 tháng 3)|12. März||12. Mai|3. Dezember
-F|Das ist mein ___ Geburtstag. (thứ nhất)|erster||erste|ersten
-F|Wann hast du ___? (sinh nhật)|Geburtstag||Geburt|geboren
-F|Ich bin in Hanoi ___. (sinh ra)|geboren||geborene|Geburt
+F|Ich bin im ___ geboren. (July)|Juli||Juni|Mai
+F|Wir feiern im ___. (winter)|Winter||Sommer|Frühling
+F|Am ___ habe ich Geburtstag. (12 March)|12. März||12. Mai|3. Dezember
+F|Das ist mein ___ Geburtstag. (first)|erster||erste|ersten
+F|Wann hast du ___? (birthday)|Geburtstag||Geburt|geboren
+F|Ich bin in Hanoi ___. (born)|geboren||geborene|Geburt

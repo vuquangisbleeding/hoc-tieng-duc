@@ -1,127 +1,127 @@
-#|4|Nhà ở & thành phố|Mô tả nhà và phòng, đồ đạc và vị trí (giới từ + Dativ), hỏi đường trong thành phố; es gibt, wo/wohin, modal dürfen.
+#|4|Home & the city|Describing a home and its rooms, furniture and positions (prepositions + Dativ), asking for directions in town; es gibt, wo/wohin, modal dürfen.
 
-=16|Nhà & các phòng|Haus; Zimmer; leben; allein; Küche; Bad; Toilette; Wohnzimmer; Schlafzimmer; es gibt; Flur; Keller; Erdgeschoss; Stock; Treppe; Aufzug; Tür; Fenster; Schlüssel; Balkon; Garten; groß; klein; hell; dunkel; ruhig; laut
-N|Các phòng: <b>die Küche</b> (bếp), <b>das Bad</b> (phòng tắm), <b>das Wohnzimmer</b> (phòng khách), <b>das Schlafzimmer</b> (phòng ngủ), <b>der Flur</b> (hành lang), <b>der Keller</b> (tầng hầm). Ghép từ: <b>Wohn-</b> (ở) + <b>Zimmer</b> (phòng) = phòng khách.
-N|<b>Cách nhớ từ ghép:</b> Tiếng Đức ghép từ dài bằng cách nối từ đơn. Tách ra là đoán được nghĩa: <b>Schlaf-</b> (ngủ) + <b>Zimmer</b> = phòng ngủ; <b>Erd-</b> (đất) + <b>geschoss</b> (tầng) = tầng trệt.
-N|<b>es gibt</b> (có …): <i>Es gibt eine Küche.</i> Với số ít và số nhiều dùng chung <b>es gibt</b>. Ngược với <b>Ich habe</b> (tôi có, chỉ người).
+=16|House & rooms|Haus; Zimmer; leben; allein; Küche; Bad; Toilette; Wohnzimmer; Schlafzimmer; es gibt; Flur; Keller; Erdgeschoss; Stock; Treppe; Aufzug; Tür; Fenster; Schlüssel; Balkon; Garten; groß; klein; hell; dunkel; ruhig; laut
+N|Rooms: <b>die Küche</b> (kitchen), <b>das Bad</b> (bathroom), <b>das Wohnzimmer</b> (living room), <b>das Schlafzimmer</b> (bedroom), <b>der Flur</b> (hallway), <b>der Keller</b> (basement). Compound: <b>Wohn-</b> (living) + <b>Zimmer</b> (room) = living room.
+N|<b>Memory tip for compounds:</b> German joins short words to make long ones. Split them up and the meaning is clear: <b>Schlaf-</b> (sleep) + <b>Zimmer</b> = bedroom; <b>Erd-</b> (earth) + <b>geschoss</b> (floor) = ground floor.
+N|<b>es gibt</b> (there is / there are): <i>Es gibt eine Küche.</i> The same form is used for singular and plural. Do not confuse it with <b>Ich habe</b> (I have), which is for things a person owns.
 P|Tính từ chỉ tính chất phòng|groß, klein, hell, dunkel, ruhig, laut
-C|hell (sáng)|hell|dunkel (tối)|dunkel
-D|Anna|Wohnst du allein?|Bạn ở một mình à?
-D|Tom|Nein, ich wohne mit einer Freundin. Es gibt drei Zimmer.|Không, tôi ở với một bạn gái. Có ba phòng.
-D|Anna|Wie groß ist die Küche?|Bếp to không?
-D|Tom|Sie ist klein, aber hell. Das Wohnzimmer ist sehr groß.|Nó nhỏ nhưng sáng. Phòng khách rất rộng.
-D|Anna|Gibt es einen Balkon?|Có ban công không?
-D|Tom|Ja, und einen schönen Garten im Erdgeschoss!|Có, và một khu vườn đẹp ở tầng trệt!
-L|Nhà Tom có mấy phòng?|Drei Zimmer.|Zwei Zimmer.|Vier Zimmer.
-R|Bếp nhà Tom thế nào?|Klein, aber hell.|Groß und dunkel.|Laut.
-S|Mô tả nhà của bạn.|Meine Wohnung ist klein, aber hell.|wohnung, klein, hell|Mô tả nhà.
-S|Hỏi có ban công không.|Gibt es einen Balkon?|gibt es, balkon|Hỏi về nội thất.
-W|Viết 3 câu tả nhà: số phòng, phòng yêu thích, và một tính từ.|Es gibt zwei Zimmer. Mein Lieblingszimmer ist die Küche. Sie ist hell.|es gibt, zimmer, küche, hell
+C|hell (bright)|hell|dunkel (dark)|dunkel
+D|Anna|Wohnst du allein?|Do you live alone?
+D|Tom|Nein, ich wohne mit einer Freundin. Es gibt drei Zimmer.|No, I live with a girlfriend. There are three rooms.
+D|Anna|Wie groß ist die Küche?|How big is the kitchen?
+D|Tom|Sie ist klein, aber hell. Das Wohnzimmer ist sehr groß.|It's small but bright. The living room is very big.
+D|Anna|Gibt es einen Balkon?|Is there a balcony?
+D|Tom|Ja, und einen schönen Garten im Erdgeschoss!|Yes, and a lovely garden on the ground floor!
+L|How many rooms does Tom's flat have?|Drei Zimmer.|Zwei Zimmer.|Vier Zimmer.
+R|What is Tom's kitchen like?|Klein, aber hell.|Groß und dunkel.|Laut.
+S|Describe your home.|Meine Wohnung ist klein, aber hell.|wohnung, klein, hell|Describe your home.
+S|Ask whether there is a balcony.|Gibt es einen Balkon?|gibt es, balkon|Ask about features.
+W|Write 3 sentences about your home: number of rooms, favourite room and one adjective.|Es gibt zwei Zimmer. Mein Lieblingszimmer ist die Küche. Sie ist hell.|es gibt, zimmer, küche, hell
 G|pl
 G|art
-F|Es ___ eine Küche. (có)|gibt||||gibt es|habe
-F|Ich wohne ___ meiner Familie. (cùng)|mit||||ohne|bei
-F|Das Wohnzimmer ist ___. (lớn)|groß||||klein|lang
-F|Der Flur ist ___. (tối)|dunkel||||hell|laut
-F|Ich wohne ___. (một mình)|allein||||zusammen|nur
-F|Der ___ ist im Erdgeschoss. (phòng tắm)|Bad||||Schlüssel|Balkon
+F|Es ___ eine Küche. (there is)|gibt||||gibt es|habe
+F|Ich wohne ___ meiner Familie. (with)|mit||||ohne|bei
+F|Das Wohnzimmer ist ___. (big)|groß||||klein|lang
+F|Der Flur ist ___. (dark)|dunkel||||hell|laut
+F|Ich wohne ___. (alone)|allein||||zusammen|nur
+F|Der ___ ist im Erdgeschoss. (bathroom)|Bad||||Schlüssel|Balkon
 
-=17|Căn hộ, đồ đạc & thuê nhà|leise; gemütlich; ziemlich; Miete; mieten; Vermieter; seit; ganz; umziehen; zeigen; schön; neu; Möbel; Tisch; Stuhl; Sofa; bequem; Bett; Schrank; Regal; Lampe; auf; unter; liegen; Buch; Papier
-N|Đồ đạc: <b>der Tisch</b>, <b>der Stuhl</b>, <b>das Sofa</b>, <b>das Bett</b>, <b>der Schrank</b>, <b>das Regal</b>. Tính từ: <b>gemütlich</b> (ấm cúng), <b>bequem</b> (thoải mái), <b>neu</b> (mới), <b>schön</b> (đẹp).
-N|<b>Cách nhớ:</b> “Stuhl” và “Sofa”: tưởng tượng bạn ngồi (Stuhl = ghế) hay nằm ngủ trên (Sofa = ghế dài). Hình ảnh giúp nhớ lâu.
-N|Thuê nhà: <b>die Miete</b> (tiền thuê), <b>mieten</b> (thuê), <b>der Vermieter</b> (chủ nhà), <b>seit</b> (từ … đến nay), <b>umziehen</b> (chuyển nhà). <i>Ich wohne seit zwei Jahren hier.</i>
+=17|Flat, furniture & renting|leise; gemütlich; ziemlich; Miete; mieten; Vermieter; seit; ganz; umziehen; zeigen; schön; neu; Möbel; Tisch; Stuhl; Sofa; bequem; Bett; Schrank; Regal; Lampe; auf; unter; liegen; Buch; Papier
+N|Furniture: <b>der Tisch</b> (table), <b>der Stuhl</b> (chair), <b>das Sofa</b> (sofa), <b>das Bett</b> (bed), <b>der Schrank</b> (wardrobe), <b>das Regal</b> (shelf). Adjectives: <b>gemütlich</b> (cosy), <b>bequem</b> (comfortable), <b>neu</b> (new), <b>schön</b> (beautiful).
+N|<b>Memory tip:</b> "Stuhl" and "Sofa": picture yourself sitting on a chair (Stuhl) or lying on a sofa (Sofa). Vivid images help you remember longer.
+N|Renting: <b>die Miete</b> (rent), <b>mieten</b> (to rent), <b>der Vermieter</b> (landlord), <b>seit</b> (since / for), <b>umziehen</b> (to move house). <i>Ich wohne seit zwei Jahren hier.</i> (I've lived here for two years.)
 P|Âm “ü” và “ö”|gemütlich, schön, Möbel, bequem
-C|Stuhl (ghế)|Stuhl|Sofa (ghế dài)|Sofa
-D|Vermieter|Die Wohnung ist neu. Möchten Sie sie sehen?|Căn hộ mới. Bạn có muốn xem không?
-D|Anna|Ja, gern. Wie viel ist die Miete?|Có, tôi muốn xem. Tiền thuê bao nhiêu?
-D|Vermieter|Achthundert Euro im Monat. Das Sofa gehört dazu.|Tám trăm euro một tháng. Đã có sẵn sofa.
-D|Anna|Die Küche ist ziemlich klein, aber gemütlich.|Bếp khá nhỏ, nhưng ấm cúng.
-D|Vermieter|Ich zeige Ihnen das Bett im Schlafzimmer.|Tôi chỉ cho bạn cái giường trong phòng ngủ.
-L|Căn hộ có gì sẵn?|Das Sofa.|Das Auto.|Der Keller.
-R|Anna nghĩ bếp thế nào?|Ziemlich klein, aber gemütlich.|Groß und laut.|Neu und teuer.
-S|Hỏi tiền thuê nhà.|Wie viel ist die Miete?|miete, wie viel|Hỏi tiền thuê.
-S|Mô tả một chiếc ghế bạn thích.|Der Stuhl ist bequem.|stuhl, bequem|Tả đồ đạc.
-W|Viết tin quảng cáo ngắn cho căn hộ của bạn.|Schöne Wohnung, neu, gemütlich. Miete 800 Euro.|wohnung, neu, miete
+C|Stuhl (chair)|Stuhl|Sofa (sofa)|Sofa
+D|Landlord|Die Wohnung ist neu. Möchten Sie sie sehen?|The flat is new. Would you like to see it?
+D|Anna|Ja, gern. Wie viel ist die Miete?|Yes, please. How much is the rent?
+D|Landlord|Achthundert Euro im Monat. Das Sofa gehört dazu.|800 euros a month. The sofa is included.
+D|Anna|Die Küche ist ziemlich klein, aber gemütlich.|The kitchen is quite small, but cosy.
+D|Landlord|Ich zeige Ihnen das Bett im Schlafzimmer.|I'll show you the bed in the bedroom.
+L|What comes with the flat?|Das Sofa.|Das Auto.|Der Keller.
+R|What does Anna think of the kitchen?|Ziemlich klein, aber gemütlich.|Groß und laut.|Neu und teuer.
+S|Ask how much the rent is.|Wie viel ist die Miete?|miete, wie viel|Ask about the rent.
+S|Describe a chair you like.|Der Stuhl ist bequem.|stuhl, bequem|Describe furniture.
+W|Write a short advert for your flat.|Schöne Wohnung, neu, gemütlich. Miete 800 Euro.|wohnung, neu, miete
 G|dat:auf,unter
 G|art
-F|Die Lampe steht ___ dem Tisch. (trên)|auf||||unter|neben
-F|Ich ___ seit zwei Jahren hier. (sống)|wohne||||wohnst|wohnt
-F|Das ___ ist bequem. (ghế dài)|Sofa||||Bett|Regal
-F|Wir ___ eine neue Wohnung. (thuê)|mieten||||mietest|mietet
-F|Wir ___ nächste Woche um. (chuyển nhà)|ziehen||||zieht|umziehen
-F|Das Bild ___ an der Wand. (treo, ở)|hängt||||hängen|hängst
+F|Die Lampe steht ___ dem Tisch. (on)|auf||||unter|neben
+F|Ich ___ seit zwei Jahren hier. (live)|wohne||||wohnst|wohnt
+F|Das ___ ist bequem. (sofa)|Sofa||||Bett|Regal
+F|Wir ___ eine neue Wohnung. (rent)|mieten||||mietest|mietet
+F|Wir ___ nächste Woche um. (move house)|ziehen||||zieht|umziehen
+F|Das Bild ___ an der Wand. (hangs)|hängt||||hängen|hängst
 
-=18|Đặt đồ vật & giới từ vị trí|neben; zwischen; stehen; Kühlschrank; Herd; an; über; hinter; Wand; Bild; legen; stellen; Heft; Kuli; Bleistift; sitzen; Fernseher; sehen; holen; Dusche; Waschmaschine; waschen; Heizung; kaputt; putzen; gehören; benutzen
-N|Giới từ vị trí đi với <b>Dativ</b> khi chỉ vị trí đứng yên: <b>auf</b> (trên), <b>unter</b> (dưới), <b>neben</b> (bên cạnh), <b>zwischen</b> (giữa), <b>an</b> (ở cạnh/trên tường), <b>über</b> (phía trên), <b>hinter</b> (phía sau). <i>Das Buch liegt auf dem Tisch.</i>
-N|<b>Cách nhớ bằng hình:</b> vẽ một cái bàn; đặt đồ trên bàn (auf), dưới bàn (unter), cạnh bàn (neben), giữa hai cái bàn (zwischen). Đây là cách nhớ hiệu quả nhất cho giới từ.
-N|Động từ theo vị trí: <b>liegen</b> (nằm, đặt nằm), <b>stehen</b> (đứng), <b>sitzen</b> (ngồi). Phân biệt với <b>legen</b> (đặt xuống), <b>stellen</b> (đặt đứng), <b>setzen</b> (đặt ngồi).
+=18|Placing objects & position words|neben; zwischen; stehen; Kühlschrank; Herd; an; über; hinter; Wand; Bild; legen; stellen; Heft; Kuli; Bleistift; sitzen; Fernseher; sehen; holen; Dusche; Waschmaschine; waschen; Heizung; kaputt; putzen; gehören; benutzen
+N|Position prepositions take <b>Dativ</b> when something stays in one place: <b>auf</b> (on), <b>unter</b> (under), <b>neben</b> (next to), <b>zwischen</b> (between), <b>an</b> (at / on a vertical surface), <b>über</b> (above), <b>hinter</b> (behind). <i>Das Buch liegt auf dem Tisch.</i>
+N|<b>Memory tip with a picture:</b> draw a table. Put things on it (auf), under it (unter), beside it (neben), between two tables (zwischen). This is the most effective way to remember these prepositions.
+N|Position verbs: <b>liegen</b> (to lie / be lying), <b>stehen</b> (to stand), <b>sitzen</b> (to sit). Do not confuse them with <b>legen</b> (to lay down), <b>stellen</b> (to put upright), <b>setzen</b> (to set down / seat).
 P|Từ “legen” và “liegen”|liegen, legen, stehen, stellen
-C|liegen (nằm)|liegen|stehen (đứng)|stehen
-D|Anna|Wo ist mein Heft?|Vở của tôi ở đâu?
-D|Tom|Es liegt auf dem Schreibtisch, neben dem Kuli.|Nó nằm trên bàn học, bên cạnh cây bút.
-D|Anna|Und die Bücher? Stehen sie hinter dem Regal?|Còn sách? Chúng đứng sau kệ à?
-D|Tom|Nein, sie stehen zwischen dem Fernseher und der Lampe.|Không, chúng đứng giữa tivi và cái đèn.
-D|Anna|Danke! Ich lege die Tasche unter den Stuhl.|Cảm ơn! Tôi để túi dưới ghế.
-L|Vở nằm ở đâu?|Auf dem Schreibtisch.|Hinter dem Regal.|Zwischen den Büchern.
-R|Sách đứng ở đâu?|Zwischen dem Fernseher und der Lampe.|Auf dem Stuhl.|Unter dem Bett.
-S|Nói quyển sách nằm trên bàn.|Das Buch liegt auf dem Tisch.|buch, liegt, tisch|Tả vị trí đồ vật.
-S|Nói cái đèn ở đâu.|Die Lampe steht neben dem Sofa.|lampe, steht, neben|Tả vị trí.
-W|Viết 3 câu: đồ vật ở đâu trong phòng bạn.|Der Stuhl steht am Fenster. Das Buch liegt auf dem Tisch. Die Lampe hängt über dem Bett.|stuhl, buch, lampe, über
+C|liegen (lie)|liegen|stehen (stand)|stehen
+D|Anna|Wo ist mein Heft?|Where is my exercise book?
+D|Tom|Es liegt auf dem Schreibtisch, neben dem Kuli.|It's on the desk, next to the pen.
+D|Anna|Und die Bücher? Stehen sie hinter dem Regal?|And the books? Are they standing behind the shelf?
+D|Tom|Nein, sie stehen zwischen dem Fernseher und der Lampe.|No, they're standing between the TV and the lamp.
+D|Anna|Danke! Ich lege die Tasche unter den Stuhl.|Thanks! I'll put the bag under the chair.
+L|Where is the exercise book?|Auf dem Schreibtisch.|Hinter dem Regal.|Zwischen den Büchern.
+R|Where are the books?|Zwischen dem Fernseher und der Lampe.|Auf dem Stuhl.|Unter dem Bett.
+S|Say the book is on the table.|Das Buch liegt auf dem Tisch.|buch, liegt, tisch|Describe where an object is.
+S|Say where the lamp is.|Die Lampe steht neben dem Sofa.|lampe, steht, neben|Describe a position.
+W|Write 3 sentences: where things are in your room.|Der Stuhl steht am Fenster. Das Buch liegt auf dem Tisch. Die Lampe hängt über dem Bett.|stuhl, buch, lampe, über
 G|dat:auf,unter,neben,zwischen
 G|art
-F|Das Buch liegt ___ dem Tisch. (trên)|auf||||unter|über
-F|Der Stuhl steht ___ dem Fenster. (cạnh)|neben||||hinter|zwischen
-F|Die Katze sitzt ___ dem Sofa. (phía sau)|hinter||||unter|zwischen
-F|Ich ___ das Heft auf den Tisch. (đặt xuống)|lege||||liege|stelle
-F|Die Flasche ___ im Kühlschrank. (ở đó, đứng)|steht||||liegt|stellt
-F|Das Bild hängt ___ der Wand. (trên)|an||||auf|in
+F|Das Buch liegt ___ dem Tisch. (on)|auf||||unter|über
+F|Der Stuhl steht ___ dem Fenster. (next to)|neben||||hinter|zwischen
+F|Die Katze sitzt ___ dem Sofa. (behind)|hinter||||unter|zwischen
+F|Ich ___ das Heft auf den Tisch. (put down)|lege||||liege|stelle
+F|Die Flasche ___ im Kühlschrank. (stands)|steht||||liegt|stellt
+F|Das Bild hängt ___ der Wand. (on)|an||||auf|in
 
-=19|Thành phố & các địa điểm|dürfen; Stadt; Dorf; Zentrum; Platz; Kino; Theater; Museum; Park; Kirche; Post; Bank; Apotheke; Krankenhaus; Polizei; Hotel; Bibliothek; Rathaus; Pass; Ausweis; Wie komme ich zum …?; links; rechts; geradeaus; Ampel; Kreuzung
-N|Địa điểm trong thành phố: <b>die Stadt</b> (thành phố), <b>das Dorf</b> (làng), <b>das Zentrum</b>, <b>der Platz</b> (quảng trường), <b>das Kino</b>, <b>das Theater</b>, <b>das Museum</b>, <b>der Park</b>, <b>die Kirche</b>. Hai ghi chú: <b>die Stadt</b> giống cái, <b>das Dorf</b> giống trung.
-N|<b>Cách nhớ bằng câu chuyện:</b> hãy kể một buổi đi chơi: “Ich gehe ins Kino, dann in den Park.” Đặt địa điểm vào câu chuyện giúp nhớ giống và đi kèm giới từ.
-N|Dùng <b>dürfen</b> (được phép): <i>Hier darf man nicht parken.</i> (ở đây không được đỗ xe). Chia: ich <b>darf</b>, du <b>darfst</b>, er <b>darf</b>. Cấu trúc: người + darf + động từ nguyên mẫu ở cuối.
+=19|Town & places|dürfen; Stadt; Dorf; Zentrum; Platz; Kino; Theater; Museum; Park; Kirche; Post; Bank; Apotheke; Krankenhaus; Polizei; Hotel; Bibliothek; Rathaus; Pass; Ausweis; Wie komme ich zum …?; links; rechts; geradeaus; Ampel; Kreuzung
+N|Places in town: <b>die Stadt</b> (city), <b>das Dorf</b> (village), <b>das Zentrum</b> (centre), <b>der Platz</b> (square), <b>das Kino</b> (cinema), <b>das Theater</b> (theatre), <b>das Museum</b>, <b>der Park</b>, <b>die Kirche</b> (church). Note: <b>die Stadt</b> is feminine, <b>das Dorf</b> is neuter.
+N|<b>Memory tip with a story:</b> tell a short outing: "Ich gehe ins Kino, dann in den Park." Putting places into a story helps you remember their gender and the prepositions that go with them.
+N|Use <b>dürfen</b> (to be allowed to): <i>Hier darf man nicht parken.</i> (You're not allowed to park here.) Conjugation: ich <b>darf</b>, du <b>darfst</b>, er <b>darf</b>. Pattern: person + darf + infinitive at the end.
 P|Âm “k” và “p”|Kino, Kirche, Post, Platz, Polizei
-C|Kino (rạp chiếu phim)|Kino|Kirche (nhà thờ)|Kirche
-D|Anna|Entschuldigung, wo ist die Bank?|Xin lỗi, ngân hàng ở đâu?
-D|Felix|Die Bank ist im Zentrum, neben dem Rathaus.|Ngân hàng ở trung tâm, cạnh toà thị chính.
-D|Anna|Darf man hier parken?|Ở đây được phép đỗ xe không?
-D|Felix|Nein, hier darf man nicht parken. Die Polizei kommt schnell!|Không, ở đây không được đỗ. Cảnh sát đến nhanh lắm!
-D|Anna|Danke! Ich gehe zu Fuß ins Kino.|Cảm ơn! Tôi đi bộ đến rạp chiếu phim.
-L|Ngân hàng ở đâu?|Im Zentrum, neben dem Rathaus.|Im Park.|Im Kino.
-R|Anna có được phép đỗ xe không?|Nein, man darf nicht parken.|Ja, man darf parken.|Ja, im Park.
-S|Hỏi ngân hàng ở đâu.|Wo ist die Bank?|wo ist, bank|Hỏi vị trí.
-S|Nói hôm nay bạn đi đâu.|Ich gehe ins Kino.|gehe, kino|Nói nơi đi.
-W|Viết 2 câu về một thành phố: có gì và không được làm gì.|In der Stadt gibt es ein Museum. Hier darf man nicht laut sein.|museum, darf, nicht
+C|Kino (cinema)|Kino|Kirche (church)|Kirche
+D|Anna|Entschuldigung, wo ist die Bank?|Excuse me, where is the bank?
+D|Felix|Die Bank ist im Zentrum, neben dem Rathaus.|The bank is in the centre, next to the town hall.
+D|Anna|Darf man hier parken?|Is it allowed to park here?
+D|Felix|Nein, hier darf man nicht parken. Die Polizei kommt schnell!|No, you're not allowed to park here. The police come quickly!
+D|Anna|Danke! Ich gehe zu Fuß ins Kino.|Thanks! I'll walk to the cinema.
+L|Where is the bank?|Im Zentrum, neben dem Rathaus.|Im Park.|Im Kino.
+R|Is Anna allowed to park?|Nein, man darf nicht parken.|Ja, man darf parken.|Ja, im Park.
+S|Ask where the bank is.|Wo ist die Bank?|wo ist, bank|Ask for a location.
+S|Say where you are going today.|Ich gehe ins Kino.|gehe, kino|Say where you are going.
+W|Write 2 sentences about a city: what it has and what you are not allowed to do.|In der Stadt gibt es ein Museum. Hier darf man nicht laut sein.|museum, darf, nicht
 G|modal:dürfen
 G|art
-F|Man ___ hier nicht rauchen. (không được phép)|darf||||kann|muss
-F|Ich gehe in den ___. (công viên)|Park||||Kino|Platz
-F|Die Kirche ist ___ dem Rathaus. (cạnh)|neben||||bei|zu
-F|Wo ist das ___? (rạp chiếu phim)|Kino||||Dorf|Platz
-F|Die ___ ist im Zentrum. (thành phố)|Stadt||||Kirche|Post
-F|Du ___ hier parken. (được phép, du)|darfst||||darf|dürfen
+F|Man ___ hier nicht rauchen. (not allowed)|darf||||kann|muss
+F|Ich gehe in den ___. (park)|Park||||Kino|Platz
+F|Die Kirche ist ___ dem Rathaus. (next to)|neben||||bei|zu
+F|Wo ist das ___? (cinema)|Kino||||Dorf|Platz
+F|Die ___ ist im Zentrum. (city)|Stadt||||Kirche|Post
+F|Du ___ hier parken. (are allowed, du)|darfst||||darf|dürfen
 
-=20|Hỏi đường & phương tiện|Ecke; Weg; wohin; zu@a1-gioi-tu; bei; da; weit; nah; dort; Stadtplan; vielleicht; kennen; wissen; sagen; Richtung; fahren; gehen; zu Fuß; Auto; Fahrrad; Bus; Haltestelle; Linie; warten; U-Bahn; S-Bahn; Straßenbahn
-N|Hỏi đường: <b>Wie komme ich zum Bahnhof?</b> (đến ga bằng cách nào?). Chỉ đường: <b>links</b> (trái), <b>rechts</b> (phải), <b>geradeaus</b> (thẳng), <b>an der Ampel</b> (ở đèn giao thông), <b>an der Ecke</b> (ở góc đường).
-N|<b>zu + Dativ</b>: <i>zum</i> = zu dem, <i>zur</i> = zu der. Ví dụ: <i>zum Bahnhof, zur Post</i>. Và <b>bei + Dativ</b>: <i>beim Bäcker</i> (ở tiệm bánh). Hỏi “đi đâu”: <b>wohin</b>; hỏi “ở đâu”: <b>wo</b>.
-N|<b>Cách nhớ mẹo:</b> <b>zu</b> = đi đến (đích), <b>bei</b> = ở gần (vị trí). Viết nhanh “zum” và “zur” như cùng một cụm để không quên chữ m/r.
+=20|Asking the way & getting around|Ecke; Weg; wohin; zu@a1-gioi-tu; bei; da; weit; nah; dort; Stadtplan; vielleicht; kennen; wissen; sagen; Richtung; fahren; gehen; zu Fuß; Auto; Fahrrad; Bus; Haltestelle; Linie; warten; U-Bahn; S-Bahn; Straßenbahn
+N|Asking the way: <b>Wie komme ich zum Bahnhof?</b> (How do I get to the station?). Giving directions: <b>links</b> (left), <b>rechts</b> (right), <b>geradeaus</b> (straight ahead), <b>an der Ampel</b> (at the traffic light), <b>an der Ecke</b> (at the corner).
+N|<b>zu + Dativ</b>: <i>zum</i> = zu dem, <i>zur</i> = zu der. Examples: <i>zum Bahnhof, zur Post</i>. And <b>bei + Dativ</b>: <i>beim Bäcker</i> (at the baker's). Asking "where to": <b>wohin</b>; asking "where": <b>wo</b>.
+N|<b>Memory tip:</b> <b>zu</b> = going to a destination, <b>bei</b> = being near a place. Learn "zum" and "zur" as a unit so you don't forget the m or r ending.
 P|Âm “z” và “s”|zu, Zentrum, Straße, Haltestelle
-C|links (trái)|links|rechts (phải)|rechts
-D|Tourist|Entschuldigung, wie komme ich zur Post?|Xin lỗi, đến bưu điện đi thế nào?
-D|Anna|Gehen Sie geradeaus bis zur Ampel, dann links.|Đi thẳng đến đèn giao thông, rồi rẽ trái.
-D|Tourist|Und ist es weit?|Có xa không?
-D|Anna|Nein, nur fünf Minuten zu Fuß. Die Post ist neben der Bank.|Không, chỉ năm phút đi bộ. Bưu điện cạnh ngân hàng.
-D|Tourist|Danke! Ich fahre mit dem Bus, vielleicht ist das schneller.|Cảm ơn! Tôi đi xe buýt, có lẽ nhanh hơn.
-L|Bưu điện đi đường nào?|Geradeaus, dann links.|Rechts, dann geradeaus.|Mit dem Taxi.
-R|Bưu điện cách mấy phút đi bộ?|Fünf Minuten.|Zehn Minuten.|Eine Stunde.
-S|Hỏi đường đến ga.|Wie komme ich zum Bahnhof?|wie komme ich, bahnhof|Hỏi đường.
-S|Chỉ đường: đi thẳng, rẽ trái.|Gehen Sie geradeaus, dann links.|geradeaus, links|Chỉ đường.
-W|Viết cách đi từ nhà đến trường (3 bước).|Gehen Sie geradeaus. Dann links. Die Schule ist rechts.|geradeaus, links, rechts
+C|links (left)|links|rechts (right)|rechts
+D|Tourist|Entschuldigung, wie komme ich zur Post?|Excuse me, how do I get to the post office?
+D|Anna|Gehen Sie geradeaus bis zur Ampel, dann links.|Go straight ahead to the traffic light, then left.
+D|Tourist|Und ist es weit?|And is it far?
+D|Anna|Nein, nur fünf Minuten zu Fuß. Die Post ist neben der Bank.|No, only five minutes on foot. The post office is next to the bank.
+D|Tourist|Danke! Ich fahre mit dem Bus, vielleicht ist das schneller.|Thanks! I'll take the bus, maybe that's quicker.
+L|How do you get to the post office?|Geradeaus, dann links.|Rechts, dann geradeaus.|Mit dem Taxi.
+R|How many minutes on foot is the post office?|Fünf Minuten.|Zehn Minuten.|Eine Stunde.
+S|Ask the way to the station.|Wie komme ich zum Bahnhof?|wie komme ich, bahnhof|Ask for directions.
+S|Give directions: straight, then left.|Gehen Sie geradeaus, dann links.|geradeaus, links|Give directions.
+W|Write how to get from your home to school in 3 steps.|Gehen Sie geradeaus. Dann links. Die Schule ist rechts.|geradeaus, links, rechts
 G|dat:zu,bei
 G|conj:fahren,gehen
-F|Wie komme ich ___ Bahnhof? (đến)|zum||||zu dem|zur
-F|Ich gehe ___ Bäcker. (ở tiệm)|beim||||zum|im
-F|Gehen Sie ___, dann links. (thẳng)|geradeaus||||rechts|links
-F|Ich fahre ___ dem Bus. (bằng)|mit||||zu|bei
-F|Die Post ist ___ der Ampel. (cạnh)|neben||||links|zu
-F|Wohin ___ du? (đi)|gehst||gehe|geht
+F|Wie komme ich ___ Bahnhof? (to the)|zum||||zu dem|zur
+F|Ich gehe ___ Bäcker. (to the baker's)|beim||||zum|im
+F|Gehen Sie ___, dann links. (straight ahead)|geradeaus||||rechts|links
+F|Ich fahre ___ dem Bus. (by)|mit||||zu|bei
+F|Die Post ist ___ der Ampel. (next to)|neben||||links|zu
+F|Wohin ___ du? (go)|gehst||gehe|geht

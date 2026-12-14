@@ -1,28 +1,28 @@
-# Từ xuất hiện trong bài kit nhưng không nằm trong bộ A1 (để Tra từ tra được mọi từ trong tài liệu).
-# từ|nghĩa|loại|số nhiều (danh từ)        ~dạng|từ gốc|ghi chú
-# ---- Mạo từ & dạng rút gọn ----
-der|mạo từ xác định giống đực (cũng là cách 3 của giống cái: mit der Frau)|art
-die|mạo từ xác định giống cái và số nhiều|art
-das|mạo từ xác định giống trung; “đây / đó là” (Das ist …)|art
-~den|der|mạo từ cách 4 giống đực (den Tisch) / cách 3 số nhiều (den Kindern)
-~dem|der|mạo từ cách 3 của der / das (dem Tisch)
-~des|der|mạo từ cách 2 (sở hữu)
-ein|mạo từ không xác định: một (ein Tisch, eine Lampe)|art
-~eine|ein|giống cái
-~einen|ein|cách 4 giống đực
-~einem|ein|cách 3 giống đực / trung
-~einer|ein|cách 3 giống cái
-~eines|ein|cách 2
-dieser|này, đó (dieser, diese, dieses)|pron
-~diese|dieser|giống cái / số nhiều
-~dieses|dieser|giống trung
-~diesem|dieser|cách 3
-~diesen|dieser|cách 4 giống đực / cách 3 số nhiều
-jeder|mỗi (jeder, jede, jedes)|pron
-~jede|jeder|giống cái
-~jedes|jeder|giống trung
-~jeden|jeder|cách 4 giống đực (jeden Tag = mỗi ngày)
-~jedem|jeder|cách 3
+# Words that appear in the kits but are not in the A1 set (so the dictionary can look up every word in the course).
+# word|meaning|type|plural (nouns)        ~form|base word|note
+# ---- Articles & short forms ----
+der|definite article, masculine (also the dative of the feminine: mit der Frau)|art
+die|definite article, feminine and plural|art
+das|definite article, neuter; "this / that is" (Das ist …)|art
+~den|der|accusative masculine (den Tisch) / dative plural (den Kindern)
+~dem|der|dative of der / das (dem Tisch)
+~des|der|genitive (possessive)
+ein|indefinite article: a / an (ein Tisch, eine Lampe)|art
+~eine|ein|feminine
+~einen|ein|accusative masculine
+~einem|ein|dative masculine / neuter
+~einer|ein|dative feminine
+~eines|ein|genitive
+dieser|this, that (dieser, diese, dieses)|pron
+~diese|dieser|feminine / plural
+~dieses|dieser|neuter
+~diesem|dieser|dative
+~diesen|dieser|accusative masculine / dative plural
+jeder|each, every (jeder, jede, jedes)|pron
+~jede|jeder|feminine
+~jedes|jeder|neuter
+~jeden|jeder|accusative masculine (jeden Tag = every day)
+~jedem|jeder|dative
 ~im|in|= in dem
 ~ins|in|= in das
 ~am|an|= an dem
@@ -31,267 +31,267 @@ jeder|mỗi (jeder, jede, jedes)|pron
 ~zur|zu@a1-gioi-tu|= zu der
 ~beim|bei|= bei dem
 ~vom|von|= von dem
-# ---- Đại từ ----
-~mich|ich|cách 4 của ich (tôi)
-~dich|du|cách 4 của du (bạn)
-~ihn|er|cách 4 của er (anh ấy / nó)
-~ihm|er|cách 3 của er (cho anh ấy)
-~uns|wir|cách 3/4 của wir (chúng tôi)
-~euch|ihr|cách 3/4 của ihr (các bạn)
-~Ihnen|Sie|cách 3 của Sie (ông/bà – lịch sự)
-~ihnen|sie|cách 3 của sie (họ)
-~Wen|wer|cách 4 của wer (ai)
-~wen|wer|cách 4 của wer (ai)
-~wem|wer|cách 3 của wer (cho ai)
-sich|mình, bản thân (đại từ phản thân: sich vorstellen = tự giới thiệu)|pron
-niemand|không ai|pron
-jemand|ai đó|pron
-worauf|cái gì (warten auf → Worauf wartest du?)|qw
-viel|nhiều|adj
-mehr|hơn, thêm nữa (nicht mehr = không còn nữa)|adv
-# ---- Thán từ ----
-oh|ồ, ôi|phr
-ah|à|phr
-ach|à, ồ (ach ja = à đúng rồi)|phr
-hm|hừm|phr
-haha|ha ha|phr
-wow|chà, ồ|phr
-brr|brr (lạnh quá)|phr
-na|à thì (na ja = ừ thì)|phr
-okay|được, OK|phr
-super|tuyệt|adj
-klar|rõ; chắc chắn rồi! (Klar!)|adj
-schade|tiếc quá|adj
-# ---- Trạng từ, liên từ, giới từ ----
-so|như thế, thật là (so groß = to thế)|adv
-bisschen|(ein bisschen) một chút|adv
-als|hơn (so sánh: lieber Tee als Kaffee); với tư cách là (als Ingenieur)|conj
-also|vậy thì, tức là|adv
-dabei|mang theo người; đồng thời (lerne dabei = học luôn)|adv
-danach|sau đó|adv
-darum|vì vậy|adv
-dazu|kèm theo, ăn kèm|adv
-damit|để mà; với cái đó|conj
-erst|mới (đến lúc đó mới); đầu tiên|adv
-gar|(gar nicht) hoàn toàn không|adv
-hin|(hin und zurück) đi và về|adv
-zurück|trở lại, quay về|adv
-sondern|mà (là) – dùng sau phủ định: nicht um sieben, sondern um acht|conj
-sonst|ngoài ra; nếu không thì|adv
-gegen|chống lại (Medikament gegen Schmerzen = thuốc giảm đau)|prep
-gegenüber|đối diện|prep
-nebenan|ngay bên cạnh|adv
-unten|ở dưới|adv
-draußen|ở ngoài (trời)|adv
-hoffentlich|hy vọng là|adv
-besonders|đặc biệt là, nhất là|adv
-bestimmt|chắc chắn|adv
-plus|cộng|conj
-minus|trừ; âm (nhiệt độ)|adv
-ab|từ (thời điểm: ab 18 Uhr); khởi hành (fährt ab)|prep
-nächst|tiếp theo, kế tiếp (nächste Woche, der nächste Bus)|adj
-letzt|vừa rồi, cuối cùng (letztes Mal = lần trước)|adj
-recht|bên phải (auf der rechten Seite)|adj
-geehrt|kính gửi (Sehr geehrte Frau …, Sehr geehrter Herr …)|adj
-~weh|wehtun|“… tut weh” = … đau
-~wehtut|wehtun|dạng chia của wehtun
-~fern|fernsehen|“sehe … fern” = xem TV
-~spazieren|spazieren gehen|đi dạo
-~mit|mitkommen|(Kommst du mit?) đi cùng
-~besser|gut|so sánh hơn của gut: tốt hơn
-~bessere|gut|so sánh hơn của gut: tốt hơn
-~besten|gut|am besten = tốt nhất
-~liebsten|gern|am liebsten = thích nhất
-~Felix'|Felix|của Felix
-~mail|E-Mail|(trong địa chỉ email)
-# ---- Động từ ----
-hängen|treo (đang treo)|v
-hoffen|hy vọng|v
-abholen|đón (ai)|v
-anmelden|(sich anmelden) đăng ký (cư trú, khoá học)|v
-interessieren|(sich interessieren für) quan tâm đến|v
-~interessiere|interessieren|ich interessiere mich für … = tôi quan tâm đến …
-bewegen|cử động|v
-fressen|ăn (dùng cho động vật)|v
-malen|vẽ|v
-passieren|xảy ra|v
-funktionieren|hoạt động, chạy (máy móc)|v
-fehlen|thiếu; Was fehlt Ihnen? = Anh/chị bị làm sao?|v
-brechen|gãy, làm gãy|v
-~gebrochen|brechen|bị gãy (phân từ II)
-freuen|(sich freuen auf) mong chờ, vui mừng|v
-schauen|nhìn, xem|v
-~zu|zuschauen|schau zu = xem (trận đấu)
-zuschauen|xem, đứng xem|v
-setzen|(sich setzen) ngồi xuống|v
-einpacken|xếp vào, đóng gói|v
-~eingepackt|einpacken|đã xếp vào (phân từ II)
-beschreiben|mô tả|v
-erzählen|kể|v
-landen|hạ cánh|v
-halten|dừng (xe, tàu); cầm|v
-~hält|halten|dừng (er hält)
-erkältet|bị cảm lạnh|adj
-ausziehen|cởi ra (quần áo, giày)|v
-~aus|ausziehen|(Ziehen Sie die Schuhe aus) cởi ra
-aussehen|trông có vẻ|v
-~siehst|aussehen|du siehst … aus = trông bạn …
-~aus|aussehen|(siehst … aus) trông có vẻ
-nachdenken|suy nghĩ kỹ|v
-# ---- Danh từ ----
-die E-Mail-Adresse|địa chỉ email|n|die E-Mail-Adressen
-der Punkt|dấu chấm; điểm|n|die Punkte
-das Telefon|điện thoại|n|die Telefone
-der Schal|khăn quàng cổ|n|die Schals
-das Geschenk|món quà|n|die Geschenke
-die Gitarre|đàn ghi-ta|n|die Gitarren
-die Flagge|lá cờ|n|die Flaggen
-die Lieblingsfarbe|màu yêu thích|n|die Lieblingsfarben
-der Lieblingspullover|áo len yêu thích|n|die Lieblingspullover
-die Lederjacke|áo khoác da|n|die Lederjacken
-die Regenjacke|áo mưa|n|die Regenjacken
-das Paar|đôi, cặp (ein Paar Schuhe)|n|die Paare
-der Ingenieur|kỹ sư|n|die Ingenieure
-die Jeans|quần jeans|n|die Jeans
-der Jazz|nhạc jazz|n
-der Pop|nhạc pop|n
-der Volleyball|bóng chuyền|n
-das Tennis|quần vợt|n
-die Salsa|điệu nhảy salsa|n
-der Chor|dàn hợp xướng|n|die Chöre
-der Honig|mật ong|n
-die Frisur|kiểu tóc|n|die Frisuren
-das Boot|thuyền|n|die Boote
-die Briefmarke|tem thư|n|die Briefmarken
-der Briefkasten|hộp thư|n|die Briefkästen
-die Einheit|sự thống nhất (Tag der Deutschen Einheit = Quốc khánh Đức, 3/10)|n
-der Abschluss|lễ tốt nghiệp; bằng tốt nghiệp|n|die Abschlüsse
-die Anmeldung|việc đăng ký (cư trú)|n|die Anmeldungen
-der Alkohol|rượu, đồ uống có cồn|n
-die Gesundheit|sức khoẻ|n
-das Geschlecht|giới tính|n|die Geschlechter
-der Grund|lý do|n|die Gründe
-das Gras|cỏ|n
-der Wald|rừng|n|die Wälder
-das Gold|vàng (kim loại); màu vàng kim|n
-die Idee|ý tưởng|n|die Ideen
-die Information|thông tin|n|die Informationen
-der Kilometer|ki-lô-mét|n|die Kilometer
-km|ki-lô-mét (Kilometer)|
-kg|ki-lô-gam (Kilo)|
-der Kunde|khách hàng|n|die Kunden
-die Mathe|môn toán (nói tắt của Mathematik)|n
-die Nachricht|tin tức; tin nhắn|n|die Nachrichten
-der Ort|nơi, địa điểm|n|die Orte
-das Prozent|phần trăm|n|die Prozent
-der Quadratmeter|mét vuông|n|die Quadratmeter
-der Raum|phòng|n|die Räume
-der Regenschirm|cái ô (dù)|n|die Regenschirme
-der Reisende|hành khách (Reisende = những người đi tàu)|n|die Reisenden
-der Rest|phần còn lại|n|die Reste
-die Sprechzeit|giờ khám bệnh, giờ tiếp khách|n|die Sprechzeiten
-der Techniker|thợ kỹ thuật|n|die Techniker
-der Test|bài kiểm tra|n|die Tests
-der Text|bài, văn bản|n|die Texte
-das Thema|chủ đề|n|die Themen
-der Unfall|tai nạn|n|die Unfälle
-die Uni|trường đại học (nói tắt của Universität)|n|die Unis
-der Unterschied|sự khác nhau|n|die Unterschiede
-der Verkäufer|người bán hàng|n|die Verkäufer
-die Versichertenkarte|thẻ bảo hiểm y tế|n|die Versichertenkarten
+# ---- Pronouns ----
+~mich|ich|accusative of ich (me)
+~dich|du|accusative of du (you)
+~ihn|er|accusative of er (him / it)
+~ihm|er|dative of er (to him)
+~uns|wir|dative / accusative of wir (us)
+~euch|ihr|dative / accusative of ihr (you, plural)
+~Ihnen|Sie|dative of Sie (to you, formal)
+~ihnen|sie|dative of sie (to them)
+~Wen|wer|accusative of wer (who)
+~wen|wer|accusative of wer (who)
+~wem|wer|dative of wer (to whom)
+sich|oneself (reflexive: sich vorstellen = to introduce oneself)|pron
+niemand|nobody|pron
+jemand|somebody|pron
+worauf|what (warten auf → Worauf wartest du?)|qw
+viel|much, a lot|adj
+mehr|more (nicht mehr = no longer)|adv
+# ---- Interjections ----
+oh|oh!|phr
+ah|ah|phr
+ach|oh; well (ach ja = oh yes)|phr
+hm|hmm|phr
+haha|haha|phr
+wow|wow|phr
+brr|brr (it's cold)|phr
+na|well (na ja = well, yes)|phr
+okay|okay|phr
+super|great|adj
+klar|clear; of course! (Klar!)|adj
+schade|what a pity|adj
+# ---- Adverbs, conjunctions, prepositions ----
+so|so, like this; so (so groß = so big)|adv
+bisschen|(ein bisschen) a little|adv
+als|than (comparison: lieber Tee als Kaffee); as (als Ingenieur)|conj
+also|so, therefore|adv
+dabei|with you; at the same time (lerne dabei = learn at the same time)|adv
+danach|afterwards|adv
+darum|that is why|adv
+dazu|in addition, to go with it|adv
+damit|so that; with that|conj
+erst|only; first (only then); at first|adv
+gar|(gar nicht) not at all|adv
+hin|(hin und zurück) there and back|adv
+zurück|back, returning|adv
+sondern|but rather – used after a negation: nicht um sieben, sondern um acht|conj
+sonst|otherwise; apart from that|adv
+gegen|against (Medikament gegen Schmerzen = painkiller)|prep
+gegenüber|opposite|prep
+nebenan|next door|adv
+unten|below, downstairs|adv
+draußen|outside|adv
+hoffentlich|hopefully|adv
+besonders|especially|adv
+bestimmt|certainly|adv
+plus|plus|conj
+minus|minus; below zero (temperature)|adv
+ab|from (time: ab 18 Uhr); departs (fährt ab)|prep
+nächst|next (nächste Woche, der nächste Bus)|adj
+letzt|last (letztes Mal = last time)|adj
+recht|right (auf der rechten Seite)|adj
+geehrt|dear (formal letter: Sehr geehrte Frau …, Sehr geehrter Herr …)|adj
+~weh|wehtun|"… tut weh" = … hurts
+~wehtut|wehtun|conjugated form of wehtun
+~fern|fernsehen|"sehe … fern" = watch TV
+~spazieren|spazieren gehen|to go for a walk
+~mit|mitkommen|(Kommst du mit?) come along
+~besser|gut|comparative of gut: better
+~bessere|gut|comparative of gut: better
+~besten|gut|am besten = best
+~liebsten|gern|am liebsten = favourite
+~Felix'|Felix|Felix's
+~mail|E-Mail|(in an email address)
+# ---- Verbs ----
+hängen|to hang (to be hanging)|v
+hoffen|to hope|v
+abholen|to pick up (someone)|v
+anmelden|(sich anmelden) to register (residence, course)|v
+interessieren|(sich interessieren für) to be interested in|v
+~interessiere|interessieren|ich interessiere mich für … = I'm interested in …
+bewegen|to move|v
+fressen|to eat (used for animals)|v
+malen|to paint|v
+passieren|to happen|v
+funktionieren|to work, to function (machines)|v
+fehlen|to be missing; Was fehlt Ihnen? = What's wrong with you?|v
+brechen|to break|v
+~gebrochen|brechen|broken (past participle)
+freuen|(sich freuen auf) to look forward to; to be glad|v
+schauen|to look, to watch|v
+~zu|zuschauen|schau zu = watch (a match)
+zuschauen|to watch, to look on|v
+setzen|(sich setzen) to sit down|v
+einpacken|to pack|v
+~eingepackt|einpacken|packed (past participle)
+beschreiben|to describe|v
+erzählen|to tell (a story)|v
+landen|to land|v
+halten|to stop (a car, train); to hold|v
+~hält|halten|stops (er hält)
+erkältet|having a cold|adj
+ausziehen|to take off (clothes, shoes)|v
+~aus|ausziehen|(Ziehen Sie die Schuhe aus) take off
+aussehen|to look (appear)|v
+~siehst|aussehen|du siehst … aus = you look …
+~aus|aussehen|(siehst … aus) look
+nachdenken|to think carefully|v
+# ---- Nouns ----
+die E-Mail-Adresse|email address|n|die E-Mail-Adressen
+der Punkt|dot, full stop; point, score|n|die Punkte
+das Telefon|telephone|n|die Telefone
+der Schal|scarf|n|die Schals
+das Geschenk|present, gift|n|die Geschenke
+die Gitarre|guitar|n|die Gitarren
+die Flagge|flag|n|die Flaggen
+die Lieblingsfarbe|favourite colour|n|die Lieblingsfarben
+der Lieblingspullover|favourite jumper|n|die Lieblingspullover
+die Lederjacke|leather jacket|n|die Lederjacken
+die Regenjacke|raincoat|n|die Regenjacken
+das Paar|pair, couple (ein Paar Schuhe = a pair of shoes)|n|die Paare
+der Ingenieur|engineer|n|die Ingenieure
+die Jeans|jeans|n|die Jeans
+der Jazz|jazz|n
+der Pop|pop music|n
+der Volleyball|volleyball|n
+das Tennis|tennis|n
+die Salsa|salsa (dance)|n
+der Chor|choir|n|die Chöre
+der Honig|honey|n
+die Frisur|hairstyle|n|die Frisuren
+das Boot|boat|n|die Boote
+die Briefmarke|stamp|n|die Briefmarken
+der Briefkasten|letterbox|n|die Briefkästen
+die Einheit|unity (Tag der Deutschen Einheit = German Unity Day, 3 October)|n
+der Abschluss|graduation; diploma|n|die Abschlüsse
+die Anmeldung|registration (residence)|n|die Anmeldungen
+der Alkohol|alcohol|n
+die Gesundheit|health|n
+das Geschlecht|gender; sex|n|die Geschlechter
+der Grund|reason|n|die Gründe
+das Gras|grass|n
+der Wald|forest|n|die Wälder
+das Gold|gold (metal); gold colour|n
+die Idee|idea|n|die Ideen
+die Information|information|n|die Informationen
+der Kilometer|kilometre|n|die Kilometer
+km|kilometre (Kilometer)|
+kg|kilogram (Kilo)|
+der Kunde|customer|n|die Kunden
+die Mathe|maths (short for Mathematik)|n
+die Nachricht|news; message|n|die Nachrichten
+der Ort|place, location|n|die Orte
+das Prozent|per cent|n|die Prozent
+der Quadratmeter|square metre|n|die Quadratmeter
+der Raum|room|n|die Räume
+der Regenschirm|umbrella|n|die Regenschirme
+der Reisende|passenger (Reisende = people travelling)|n|die Reisenden
+der Rest|remainder|n|die Reste
+die Sprechzeit|consultation hours, office hours|n|die Sprechzeiten
+der Techniker|technician|n|die Techniker
+der Test|test|n|die Tests
+der Text|text|n|die Texte
+das Thema|topic|n|die Themen
+der Unfall|accident|n|die Unfälle
+die Uni|university (short for Universität)|n|die Unis
+der Unterschied|difference|n|die Unterschiede
+der Verkäufer|salesperson|n|die Verkäufer
+die Versichertenkarte|health insurance card|n|die Versichertenkarten
 das Video|video|n|die Videos
-die Vorspeise|món khai vị|n|die Vorspeisen
-das Vorstellungsgespräch|buổi phỏng vấn xin việc|n|die Vorstellungsgespräche
-die WG|căn hộ ở chung (Wohngemeinschaft)|n|die WGs
-der Winterschlussverkauf|đợt đại hạ giá cuối mùa đông|n
-die Mitte|giữa, trung tâm|n
-die Mode|thời trang|n
-der Norden|phía bắc, miền Bắc|n
-der Halt|trạm dừng; sự dừng lại|n
-der ICE|tàu cao tốc ICE của Đức|n
-die Achtung|chú ý!|n
-der IT-Service|bộ phận hỗ trợ máy tính (IT)|n
-der Doktor|bác sĩ; tiến sĩ (viết tắt Dr.)|n|die Doktoren
-~Dr|Doktor|viết tắt của Doktor
-der Bingo|trò chơi bingo|n
-der Wolf|con sói|n|die Wölfe
-das Haustier|thú cưng|n|die Haustiere
-das Phở|phở (món ăn Việt Nam)|n
-das Rotkäppchen|cô bé quàng khăn đỏ (truyện cổ Grimm)|n
-das Bargeld|tiền mặt|n
-das Stockwerk|tầng (nhà)|n|die Stockwerke
-der Kleiderschrank|tủ quần áo|n|die Kleiderschränke
-der Schreibtisch|bàn học, bàn làm việc|n|die Schreibtische
-der Nachtisch|món tráng miệng|n|die Nachtische
-der Deutschkurs|lớp tiếng Đức|n|die Deutschkurse
-die Arbeitszeit|giờ làm việc|n|die Arbeitszeiten
-# ---- Tính từ ----
-perfekt|hoàn hảo|adj
-praktisch|tiện lợi, thực tế|adj
-sauber|sạch|adj
-komisch|kỳ lạ; buồn cười|adj
-kostenlos|miễn phí|adj
-fit|khoẻ khoắn, sung sức|adj
-hoch|cao|adj
-sportlich|khoẻ khoắn, thể thao|adj
-vietnamesisch|thuộc Việt Nam; tiếng Việt (Vietnamesisch)|adj
-getrennt|riêng, tách rời (trả tiền riêng)|adj
-deutsch|thuộc nước Đức (die deutsche Sprache)|adj
-# ---- Tên riêng ----
-Felix|Felix – nhân vật chính, người Việt học tiếng Đức ở Berlin|name
-Anna|Anna – bạn, hàng xóm của Felix (sinh viên)|name
-Lena|Lena – bạn của Anna|name
-Tom|Tom – bạn cùng lớp của Felix, người Áo|name
-Sara|Sara – bạn cùng lớp, người Thuỵ Sĩ|name
-Lukas|Lukas – anh trai của Anna|name
-Schmidt|cô Schmidt – giáo viên tiếng Đức|name
-Weber|ông Weber – chủ nhà, hàng xóm|name
-Neumann|Neumann – họ của Felix|name
-Hung|Hùng – chú của Felix|name
-Max|Max – tên người|name
-Mia|Mia – tên người|name
-Jonas|Jonas – tên người|name
-Peter|Peter – tên người|name
-Mimi|Mimi – tên con mèo của Lena|name
-Kaya|ông Kaya – tên người|name
-Kaiser|bà Kaiser – tên người|name
-Schulz|bà Schulz – hàng xóm|name
-Becker|bác sĩ Becker – tên người|name
-Müller|Müller – họ phổ biến ở Đức|name
-Goethe|Goethe – nhà thơ Đức nổi tiếng (tên đường: Goethestraße)|name
-Berlin|Berlin – thủ đô nước Đức|name
-Hamburg|Hamburg – thành phố cảng ở miền Bắc nước Đức|name
-München|München (Munich) – thành phố ở miền Nam nước Đức|name
-Köln|Köln (Cologne) – thành phố bên sông Rhein|name
-Leipzig|Leipzig – thành phố ở miền Đông nước Đức|name
-Potsdam|Potsdam – thành phố gần Berlin|name
-Nürnberg|Nürnberg – thành phố ở bang Bayern|name
-Bayern|Bayern (Bavaria) – bang ở miền Nam nước Đức|name
-Norddeutschland|miền Bắc nước Đức|name
-Wien|Wien (Viên) – thủ đô nước Áo|name
-Zürich|Zürich – thành phố ở Thuỵ Sĩ|name
-Italien|nước Ý|name
-Venedig|Venice – thành phố ở Ý|name
-Rom|Rome – thủ đô nước Ý|name
-China|Trung Quốc|name
-Hanoi|Hà Nội|name
-Saigon|Sài Gòn|name
+die Vorspeise|starter, appetiser|n|die Vorspeisen
+das Vorstellungsgespräch|job interview|n|die Vorstellungsgespräche
+die WG|flat share (Wohngemeinschaft)|n|die WGs
+der Winterschlussverkauf|end-of-winter sale|n
+die Mitte|middle, centre|n
+die Mode|fashion|n
+der Norden|north|n
+der Halt|stop; a halt|n
+der ICE|ICE, Germany's high-speed train|n
+die Achtung|attention!|n
+der IT-Service|IT support desk|n
+der Doktor|doctor; PhD (abbreviated Dr.)|n|die Doktoren
+~Dr|Doktor|abbreviation of Doktor
+der Bingo|bingo (game)|n
+der Wolf|wolf|n|die Wölfe
+das Haustier|pet|n|die Haustiere
+das Phở|pho (Vietnamese noodle soup)|n
+das Rotkäppchen|Little Red Riding Hood (Grimm fairy tale)|n
+das Bargeld|cash|n
+das Stockwerk|floor (storey of a building)|n|die Stockwerke
+der Kleiderschrank|wardrobe|n|die Kleiderschränke
+der Schreibtisch|desk|n|die Schreibtische
+der Nachtisch|dessert|n|die Nachtische
+der Deutschkurs|German class|n|die Deutschkurse
+die Arbeitszeit|working hours|n|die Arbeitszeiten
+# ---- Adjectives ----
+perfekt|perfect|adj
+praktisch|practical, handy|adj
+sauber|clean|adj
+komisch|strange; funny|adj
+kostenlos|free of charge|adj
+fit|fit, in good shape|adj
+hoch|high, tall|adj
+sportlich|sporty|adj
+vietnamesisch|Vietnamese (adjective, e.g. Vietnamesisch = the Vietnamese language)|adj
+getrennt|separate (pay separately)|adj
+deutsch|German (adjective: die deutsche Sprache)|adj
+# ---- Proper nouns ----
+Felix|Felix – main character, a Vietnamese learner of German in Berlin|name
+Anna|Anna – Felix's friend and neighbour (a student)|name
+Lena|Lena – Anna's friend|name
+Tom|Tom – Felix's classmate, from Austria|name
+Sara|Sara – classmate, from Switzerland|name
+Lukas|Lukas – Anna's older brother|name
+Schmidt|Ms Schmidt – German teacher|name
+Weber|Mr Weber – landlord and neighbour|name
+Neumann|Neumann – Felix's surname|name
+Hung|Hung – Felix's uncle|name
+Max|Max – a first name|name
+Mia|Mia – a first name|name
+Jonas|Jonas – a first name|name
+Peter|Peter – a first name|name
+Mimi|Mimi – Lena's cat|name
+Kaya|Mr Kaya – a surname|name
+Kaiser|Ms Kaiser – a surname|name
+Schulz|Ms Schulz – neighbour|name
+Becker|Dr Becker – a surname|name
+Müller|Müller – a very common German surname|name
+Goethe|Goethe – famous German poet (street name: Goethestraße)|name
+Berlin|Berlin – capital of Germany|name
+Hamburg|Hamburg – port city in northern Germany|name
+München|München (Munich) – city in southern Germany|name
+Köln|Köln (Cologne) – city on the Rhine|name
+Leipzig|Leipzig – city in eastern Germany|name
+Potsdam|Potsdam – city near Berlin|name
+Nürnberg|Nürnberg – city in the state of Bavaria|name
+Bayern|Bavaria – state in southern Germany|name
+Norddeutschland|northern Germany|name
+Wien|Vienna – capital of Austria|name
+Zürich|Zürich – city in Switzerland|name
+Italien|Italy|name
+Venedig|Venice – city in Italy|name
+Rom|Rome – capital of Italy|name
+China|China|name
+Hanoi|Hanoi|name
+Saigon|Saigon|name
 London|London|name
-Alexanderplatz|quảng trường Alexander ở Berlin|name
-Sonnenschein|ánh nắng (tên tiệm bánh)|name
-ät|ký hiệu @ trong email (đọc là „ät“)|
-de|.de – đuôi tên miền của nước Đức|
-vorbei|qua rồi, kết thúc (Die Party ist vorbei.)|adv
-zahlen|trả tiền (= bezahlen)|v
-~Hause|Haus|zu Hause = ở nhà · nach Hause = về nhà
-~montags|Montag|vào các ngày thứ Hai (thói quen)
-~dienstags|Dienstag|vào các ngày thứ Ba
-~mittwochs|Mittwoch|vào các ngày thứ Tư
-~donnerstags|Donnerstag|vào các ngày thứ Năm
-~freitags|Freitag|vào các ngày thứ Sáu
-~samstags|Samstag|vào các ngày thứ Bảy
-~sonntags|Sonntag|vào các ngày Chủ nhật
-~mittags|Mittag|vào buổi trưa (thói quen)
-~vormittags|Vormittag|vào buổi sáng (thói quen)
-~nachmittags|Nachmittag|vào buổi chiều (thói quen)
-~nachts|Nacht|vào ban đêm (thói quen)
+Alexanderplatz|Alexanderplatz – square in Berlin|name
+Sonnenschein|Sonnenschein (sunshine) – name of a bakery|name
+ät|the @ sign in email addresses (read "ät")|
+de|.de – the domain suffix for Germany|
+vorbei|over, finished (Die Party ist vorbei. = The party is over.)|adv
+zahlen|to pay (= bezahlen)|v
+~Hause|Haus|zu Hause = at home · nach Hause = home (going home)
+~montags|Montag|on Mondays (habit)
+~dienstags|Dienstag|on Tuesdays
+~mittwochs|Mittwoch|on Wednesdays
+~donnerstags|Donnerstag|on Thursdays
+~freitags|Freitag|on Fridays
+~samstags|Samstag|on Saturdays
+~sonntags|Sonntag|on Sundays
+~mittags|Mittag|at noon (habit)
+~vormittags|Vormittag|in the late morning (habit)
+~nachmittags|Nachmittag|in the afternoon (habit)
+~nachts|Nacht|at night (habit)

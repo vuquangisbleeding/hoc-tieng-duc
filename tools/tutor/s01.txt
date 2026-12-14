@@ -1,132 +1,132 @@
-# Định dạng: xem build_tutor.py. Chặng 1: kit 1–5. Từ của mỗi kit được điền tự động (@@Kn@@) bởi fill_words.py.
-#|1|Làm quen & chào hỏi|Chào hỏi lịch sự và thân mật, hỏi thăm, nói tên và quê quán, đếm 0–100, hỏi lại khi không hiểu.
+# Format: see build_tutor.py. Stage 1: kits 1–5. Each kit's word list is filled in automatically (@@Kn@@ placeholders).
+#|1|Getting started: greetings|Polite and informal greetings, asking how someone is, saying your name and where you are from, counting 0–100, asking someone to repeat.
 
-=1|Chào hỏi: du hay Sie?|Hallo; Guten Tag; Tschüss; ja; nein; Guten Morgen; Guten Abend; Gute Nacht; Auf Wiedersehen; Herr; Frau; danke; vielen Dank; bitte; bitte schön; Guten Appetit!; Prost!; Wie geht es Ihnen?; Wie geht es dir?; Mir geht es gut.; gut; sehr; und; Freut mich.; auch; Entschuldigung; Es tut mir leid.
-N|Tiếng Đức có hai cách “bạn”: <b>du</b> (thân mật: bạn bè, trẻ em, người cùng tuổi) và <b>Sie</b> (lịch sự: người lạ, người lớn tuổi, cấp trên — luôn viết hoa).
-N|<b>Cách nhớ:</b> <b>Sie</b> = “Sir” (ngài) → lịch sự với người lạ. <b>du</b> = “do” → làm bạn với nhau. Chưa chắc thì cứ dùng <b>Sie</b>, an toàn hơn.
-N|Hỏi thăm: <b>Wie geht es Ihnen?</b> (Sie) / <b>Wie geht es dir?</b> (du). Trả lời: <b>Mir geht es gut</b> (khoẻ), <b>sehr gut</b> (rất khoẻ), <b>auch gut</b> (cũng khoẻ).
+=1|Greetings: du or Sie?|Hallo; Guten Tag; Tschüss; ja; nein; Guten Morgen; Guten Abend; Gute Nacht; Auf Wiedersehen; Herr; Frau; danke; vielen Dank; bitte; bitte schön; Guten Appetit!; Prost!; Wie geht es Ihnen?; Wie geht es dir?; Mir geht es gut.; gut; sehr; und; Freut mich.; auch; Entschuldigung; Es tut mir leid.
+N|German has two words for "you": <b>du</b> (informal: friends, children, people of your own age) and <b>Sie</b> (polite: strangers, older people, superiors — always capitalised).
+N|<b>Memory tip:</b> <b>Sie</b> = "Sir" → polite with strangers. <b>du</b> = "do" → you do things together as friends. If you are unsure, use <b>Sie</b>; it is always the safe choice.
+N|Asking how someone is: <b>Wie geht es Ihnen?</b> (Sie) / <b>Wie geht es dir?</b> (du). Answering: <b>Mir geht es gut</b> (I'm fine), <b>sehr gut</b> (very well), <b>auch gut</b> (me too, fine).
 P|Âm “g” cuối và “ch”|gut, Tag, danke, Buch, ich
-C|Chào thân mật|Hallo|Chào lịch sự|Guten Tag
-D|Frau Schmidt|Guten Tag, Herr Weber. Wie geht es Ihnen?|Chào ông Weber. Ông khoẻ không?
-D|Herr Weber|Danke, mir geht es gut. Und Ihnen?|Cảm ơn, tôi khoẻ. Còn bà?
-D|Frau Schmidt|Auch gut, danke. Entschuldigung, sind Sie Herr Weber?|Tôi cũng khoẻ, cảm ơn. Xin lỗi, ông là ông Weber phải không?
-D|Herr Weber|Ja, das bin ich. Freut mich!|Vâng, đúng là tôi. Rất vui được gặp!
-D|Frau Schmidt|Freut mich auch. Guten Appetit!|Tôi cũng vui. Chúc ngon miệng!
-D|Herr Weber|Danke, bitte schön!|Cảm ơn, mời bà!
-L|Frau Schmidt hỏi ông Weber thế nào?|Wie geht es Ihnen?|Wie geht es dir?|Wie heißen Sie?
-R|Ông Weber trả lời thế nào?|Mir geht es gut, danke.|Nein, danke.|Ich komme aus Vietnam.
-S|Hỏi thăm một người lớn tuổi, lịch sự: Wie geht es Ihnen?|Wie geht es Ihnen?|wie geht es ihnen|Hỏi bằng Sie.
-S|Bạn gặp cô Schmidt buổi tối và chào.|Guten Abend, Frau Schmidt!|guten abend|Chào buổi tối.
-W|Viết 2 câu: một câu hỏi thăm (Sie) và một câu trả lời.|Wie geht es Ihnen? Mir geht es gut, danke.|wie geht es, gut, danke
+C|Informal greeting|Hallo|Polite greeting|Guten Tag
+D|Frau Schmidt|Guten Tag, Herr Weber. Wie geht es Ihnen?|Good day, Mr Weber. How are you?
+D|Herr Weber|Danke, mir geht es gut. Und Ihnen?|Thank you, I'm fine. And you?
+D|Frau Schmidt|Auch gut, danke. Entschuldigung, sind Sie Herr Weber?|Also fine, thanks. Excuse me, are you Mr Weber?
+D|Herr Weber|Ja, das bin ich. Freut mich!|Yes, that's me. Nice to meet you!
+D|Frau Schmidt|Freut mich auch. Guten Appetit!|Nice to meet you too. Enjoy your meal!
+D|Herr Weber|Danke, bitte schön!|Thank you, you're welcome!
+L|How does Frau Schmidt ask Herr Weber how he is?|Wie geht es Ihnen?|Wie geht es dir?|Wie heißen Sie?
+R|How does Herr Weber answer?|Mir geht es gut, danke.|Nein, danke.|Ich komme aus Vietnam.
+S|Ask an older person politely how they are: Wie geht es Ihnen?|Wie geht es Ihnen?|wie geht es ihnen|Use Sie.
+S|You meet Frau Schmidt in the evening and greet her.|Guten Abend, Frau Schmidt!|guten abend|Greeting for the evening.
+W|Write 2 sentences: one asking how someone is (Sie) and one answer.|Wie geht es Ihnen? Mir geht es gut, danke.|wie geht es, gut, danke
 G|conj:heißen
-F|Wie geht es ___? (hỏi người lạ, lịch sự)|Ihnen|||dir|euch
-F|Wie geht es ___? (hỏi bạn bè)|dir|||Ihnen|dich
-F|Mir geht es ___. (khoẻ)|gut
-F|___ Morgen! (chào buổi sáng)|Guten
-F|___! (tạm biệt, thân mật)|Tschüss
+F|Wie geht es ___? (asking a stranger, polite)|Ihnen|||dir|euch
+F|Wie geht es ___? (asking a friend)|dir|||Ihnen|dich
+F|Mir geht es ___. (fine)|gut
+F|___ Morgen! (good morning)|Guten
+F|___! (goodbye, informal)|Tschüss
 
-=2|Hỏi lại, cảm ơn & tạm biệt|kein Problem; Wie bitte?; noch einmal; Ich verstehe nicht.; Moment, bitte.; Wie heißt das auf Deutsch?; Was bedeutet das?; langsam; richtig; falsch; Herzlich willkommen!; Herzlichen Glückwunsch!; Alles Gute!; Viel Glück!; Schönes Wochenende!; bis bald; bis morgen; später; Gruß; ich; du; Sie; heißen; Name; wie; kommen
-N|Khi không hiểu: <b>Wie bitte?</b> (xin lỗi, nói lại?), <b>Noch einmal, bitte.</b> (nói lại lần nữa), <b>Ich verstehe nicht.</b> (tôi không hiểu), <b>langsam</b> (chậm), <b>Was bedeutet das?</b> (cái này nghĩa là gì?).
-N|<b>Cách nhớ theo cụm:</b> học cả câu thay vì từng từ. Ví dụ “Wie bitte?” là một cụm phản xạ; nhớ bằng cách lặp to 5 lần khi gặp người nói nhanh.
-N|Khi cảm ơn: <b>danke</b> / <b>vielen Dank</b> → đáp <b>kein Problem</b>. Chúc: <b>Viel Glück!</b>, <b>Schönes Wochenende!</b>, <b>Alles Gute!</b>. Tạm biệt hẹn gặp: <b>bis bald</b>, <b>bis morgen</b>, <b>später</b>.
+=2|Asking again, thanks & goodbye|kein Problem; Wie bitte?; noch einmal; Ich verstehe nicht.; Moment, bitte.; Wie heißt das auf Deutsch?; Was bedeutet das?; langsam; richtig; falsch; Herzlich willkommen!; Herzlichen Glückwunsch!; Alles Gute!; Viel Glück!; Schönes Wochenende!; bis bald; bis morgen; später; Gruß; ich; du; Sie; heißen; Name; wie; kommen
+N|When you don't understand: <b>Wie bitte?</b> (sorry, what?), <b>Noch einmal, bitte.</b> (once more, please), <b>Ich verstehe nicht.</b> (I don't understand), <b>langsam</b> (slowly), <b>Was bedeutet das?</b> (what does that mean?).
+N|<b>Memory tip, learn in chunks:</b> learn whole phrases, not single words. "Wie bitte?" is one reflex phrase; practise it aloud five times whenever someone speaks quickly.
+N|Thanks and replies: <b>danke</b> / <b>vielen Dank</b> → reply <b>kein Problem</b>. Wishes: <b>Viel Glück!</b>, <b>Schönes Wochenende!</b>, <b>Alles Gute!</b>. Goodbyes: <b>bis bald</b>, <b>bis morgen</b>, <b>später</b>.
 P|Âm “r” và “sch”|richtig, falsch, langsam, Schönes
-C|richtig (đúng)|richtig|sai|falsch
-D|Anna|Wie bitte? Ich verstehe nicht.|Xin lỗi? Tôi không hiểu.
-D|Tom|Moment, bitte. Ich bin Tom. Was bedeutet das auf Deutsch?|Chờ chút nhé. Tôi là Tom. Câu này tiếng Đức nói thế nào?
-D|Anna|Das heißt: „Du hast recht.“ Kein Problem!|Nghĩa là: “Bạn nói đúng.” Không sao đâu!
-D|Tom|Danke! Sprechen Sie langsam, bitte.|Cảm ơn! Làm ơn nói chậm lại.
-D|Anna|Gern. Bis morgen, Tom!|Được thôi. Hẹn mai gặp lại nhé, Tom!
-D|Tom|Schönes Wochenende, Anna!|Chúc cuối tuần vui vẻ, Anna!
-L|Tom không hiểu câu gì?|Wie bitte? Ich verstehe nicht.|Viel Glück!|Gute Nacht!
-R|Anna nói gì khi đi?|Bis morgen!|Herzlich willkommen!|Moment, bitte!
-S|Bạn không nghe rõ: hãy nói lại.|Wie bitte? Noch einmal, bitte.|wie bitte, noch einmal|Hỏi lại người vừa nói.
-S|Chúc bạn bè cuối tuần vui.|Schönes Wochenende!|schönes wochenende|Lời chúc cuối tuần.
-W|Viết lời tạm biệt cho bạn: hẹn gặp lại và chúc may mắn.|Bis bald! Viel Glück!|bis bald, viel glück
+C|richtig (right)|richtig|wrong|falsch
+D|Anna|Wie bitte? Ich verstehe nicht.|Sorry? I don't understand.
+D|Tom|Moment, bitte. Ich bin Tom. Was bedeutet das auf Deutsch?|One moment, please. I'm Tom. How do you say this in German?
+D|Anna|Das heißt: „Du hast recht.“ Kein Problem!|It means: "You're right." No problem!
+D|Tom|Danke! Sprechen Sie langsam, bitte.|Thanks! Please speak slowly.
+D|Anna|Gern. Bis morgen, Tom!|Of course. See you tomorrow, Tom!
+D|Tom|Schönes Wochenende, Anna!|Have a nice weekend, Anna!
+L|Which phrase does Tom not understand?|Wie bitte? Ich verstehe nicht.|Viel Glück!|Gute Nacht!
+R|What does Anna say when she leaves?|Bis morgen!|Herzlich willkommen!|Moment, bitte!
+S|You didn't hear clearly: ask the person to repeat.|Wie bitte? Noch einmal, bitte.|wie bitte, noch einmal|Ask the speaker to repeat.
+S|Wish a friend a nice weekend.|Schönes Wochenende!|schönes wochenende|A weekend wish.
+W|Write a goodbye message to a friend: say you'll see them again and wish them luck.|Bis bald! Viel Glück!|bis bald, viel glück
 G|conj:kommen
-F|___ Sie langsam, bitte. (nói)|Sprechen||||Sprechen Sie
-F|Ich ___ nicht. (hiểu)|verstehe|||verstehst|verstehen
-F|Schönes ___! (cuối tuần)|Wochenende
-F|Vielen ___! (cảm ơn)|Dank
-F|Das ist ___. (đúng)|richtig||falsch
-F|Bis ___! (hẹn mai gặp)|morgen
+F|___ Sie langsam, bitte. (speak)|Sprechen||||Sprechen Sie
+F|Ich ___ nicht. (understand)|verstehe|||verstehst|verstehen
+F|Schönes ___! (weekend)|Wochenende
+F|Vielen ___! (thanks)|Dank
+F|Das ist ___. (right)|richtig||falsch
+F|Bis ___! (see you tomorrow)|morgen
 
-=3|Từ đâu đến? – sein & câu hỏi W|woher; aus; Vietnam; Deutschland; Land; wohnen; wo; in; Österreich; Schweiz; sein@a1-dong-tu-1; er; sie; es; wer; wir; ihr; Vorname; Familienname; was; sprechen; Sprache; Deutsch; Englisch; lernen; nicht; doch
-N|<b>woher</b> (từ đâu) → trả lời với <b>aus</b>: <i>Ich komme aus Vietnam.</i> <b>wo</b> (ở đâu) → trả lời với <b>in</b>: <i>Ich wohne in Berlin.</i> Đừng nhầm: <b>aus</b> = nguồn gốc, <b>in</b> = nơi ở.
-N|Động từ <b>sein</b> (là, thì): ich <b>bin</b>, du <b>bist</b>, er/sie/es <b>ist</b>, wir <b>sind</b>, ihr <b>seid</b>, sie/Sie <b>sind</b>. Học theo nhóm: <b>bin – bist – ist</b> có âm “i”.
-N|<b>Cách nhớ:</b> câu hỏi W luôn bắt đầu bằng từ hỏi (wer, was, wo, woher…), động từ đứng vị trí 2: <i>Woher kommst du?</i> <i>Wer bist du?</i>
-N|Đọc ghép để nhớ quốc gia: <b>Vietnam</b>, <b>Deutschland</b>, <b>Österreich</b>, <b>Schweiz</b> — tìm tên thủ đô của từng nước khi học.
+=3|Where are you from? – sein & W-questions|woher; aus; Vietnam; Deutschland; Land; wohnen; wo; in; Österreich; Schweiz; sein@a1-dong-tu-1; er; sie; es; wer; wir; ihr; Vorname; Familienname; was; sprechen; Sprache; Deutsch; Englisch; lernen; nicht; doch
+N|<b>woher</b> (where from) → answer with <b>aus</b>: <i>Ich komme aus Vietnam.</i> <b>wo</b> (where) → answer with <b>in</b>: <i>Ich wohne in Berlin.</i> Don't mix them up: <b>aus</b> = origin, <b>in</b> = place of residence.
+N|The verb <b>sein</b> (to be): ich <b>bin</b>, du <b>bist</b>, er/sie/es <b>ist</b>, wir <b>sind</b>, ihr <b>seid</b>, sie/Sie <b>sind</b>. Learn it in groups: <b>bin – bist – ist</b> all have an "i" sound.
+N|<b>Memory tip:</b> W-questions always start with the question word (wer, was, wo, woher…) and the verb stays in position 2: <i>Woher kommst du?</i> <i>Wer bist du?</i>
+N|Learn the countries together: <b>Vietnam</b>, <b>Deutschland</b>, <b>Österreich</b>, <b>Schweiz</b> — look up each country's capital as you learn it.
 P|Âm “ei” và “ie”|ein, nein, sie, wie, Vietnam
-C|ei = “ai”|nein, mein, Wein|ie = “i” dài|wie, sie, Vietnam
-D|Lehrerin|Woher kommen Sie?|Bà từ đâu đến?
-D|Felix|Ich komme aus Deutschland. Und du, Anna?|Tôi đến từ Đức. Còn bạn, Anna?
-D|Anna|Ich komme aus Vietnam. Wo wohnst du?|Tôi đến từ Việt Nam. Bạn sống ở đâu?
-D|Felix|Ich wohne in Berlin. Sprichst du Deutsch?|Tôi sống ở Berlin. Bạn có nói tiếng Đức không?
-D|Anna|Ja, ein bisschen. Ich lerne Deutsch.|Có, một chút. Tôi đang học tiếng Đức.
-D|Lehrerin|Wer ist das? Sind Sie Felix?|Đó là ai? Em là Felix à?
-L|Anna đến từ đâu?|Aus Vietnam.|In Berlin.|Aus Deutschland.
-R|Felix sống ở đâu?|In Berlin.|Aus Berlin.|Aus Vietnam.
-S|Hỏi bạn từ đâu đến.|Woher kommst du?|woher kommst du, woher, kommst|Hỏi thân mật.
-S|Nói bạn sống ở đâu.|Ich wohne in Hanoi.|wohne in|Bạn tự nói về nơi ở của mình.
-W|Viết 2 câu: bạn đến từ đâu, và bạn sống ở đâu.|Ich komme aus Vietnam. Ich wohne in Hanoi.|komme aus, wohne in
+C|ei = “ai”|nein, mein, Wein|ie = long “i”|wie, sie, Vietnam
+D|Teacher|Woher kommen Sie?|Where are you from?
+D|Felix|Ich komme aus Deutschland. Und du, Anna?|I'm from Germany. And you, Anna?
+D|Anna|Ich komme aus Vietnam. Wo wohnst du?|I'm from Vietnam. Where do you live?
+D|Felix|Ich wohne in Berlin. Sprichst du Deutsch?|I live in Berlin. Do you speak German?
+D|Anna|Ja, ein bisschen. Ich lerne Deutsch.|Yes, a little. I'm learning German.
+D|Teacher|Wer ist das? Sind Sie Felix?|Who is that? Are you Felix?
+L|Where is Anna from?|Aus Vietnam.|In Berlin.|Aus Deutschland.
+R|Where does Felix live?|In Berlin.|Aus Berlin.|Aus Vietnam.
+S|Ask someone where they are from.|Woher kommst du?|woher kommst du, woher, kommst|Informal question.
+S|Say where you live.|Ich wohne in Hanoi.|wohne in|Talk about your own home town.
+W|Write 2 sentences: where you are from, and where you live.|Ich komme aus Vietnam. Ich wohne in Hanoi.|komme aus, wohne in
 G|conj:sprechen,wohnen
 G|conj:lernen
-F|Ich ___ aus Vietnam. (đến từ)|komme||||komm|kommst
-F|Wo ___ du? (sống)|wohnst||wohnen|wohne
-F|___ kommst du? (từ đâu)|Woher
-F|Ich ___ Anna. (là)|bin||bist|ist
-F|Er ___ Felix. (là)|ist||bin|sind
-F|Wir ___ aus Österreich. (là)|sind||seid|bin
-F|Woher ___ du? (đến từ)|kommst||komme|kommt
+F|Ich ___ aus Vietnam. (come from)|komme||||komm|kommst
+F|Wo ___ du? (live)|wohnst||wohnen|wohne
+F|___ kommst du? (where from)|Woher
+F|Ich ___ Anna. (am)|bin||bist|ist
+F|Er ___ Felix. (is)|ist||bin|sind
+F|Wir ___ aus Österreich. (are)|sind||seid|bin
+F|Woher ___ du? (come from)|kommst||komme|kommt
 
-=4|Học & đếm 0–12|Student; studieren; verstehen; Kurs; Lehrer; Lehrerin; zusammen; hier; aber; oder; jetzt; natürlich; null; eins; zwei; drei; vier; fünf; sechs; sieben; acht; neun; zehn; Zahl; elf; zwölf
-N|<b>Der Student / die Studentin</b> (sinh viên nam/nữ), <b>der Lehrer / die Lehrerin</b> (giáo viên nam/nữ). Đuôi <b>-in</b> thêm vào để chỉ nữ — rất hay gặp: <b>Freundin, Lehrerin, Studentin</b>.
-N|<b>Cách nhớ số 0–12:</b> null, eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf. Học các số “lệch” theo nhóm: <b>sechs / sieben</b> (có âm “s”), <b>acht</b> (chữ “ch” ở cuối), <b>zwölf</b> (có ö).
-N|Trật tự từ: động từ đứng vị trí 2. <i>Ich studiere Deutsch.</i> <i>Heute lerne ich.</i> Phủ định với <b>nicht</b> (không) đặt cuối mệnh đề: <i>Ich verstehe nicht.</i>
+=4|Learning & counting 0–12|Student; studieren; verstehen; Kurs; Lehrer; Lehrerin; zusammen; hier; aber; oder; jetzt; natürlich; null; eins; zwei; drei; vier; fünf; sechs; sieben; acht; neun; zehn; Zahl; elf; zwölf
+N|<b>Der Student / die Studentin</b> (male / female student), <b>der Lehrer / die Lehrerin</b> (male / female teacher). Add <b>-in</b> to make the female form — very common: <b>Freundin, Lehrerin, Studentin</b>.
+N|<b>Memory tip for 0–12:</b> null, eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf. Group the tricky ones: <b>sechs / sieben</b> (both have an "s" sound), <b>acht</b> (ends in "ch"), <b>zwölf</b> (has ö).
+N|Word order: the verb sits in position 2. <i>Ich studiere Deutsch.</i> <i>Heute lerne ich.</i> Negate with <b>nicht</b> (not), placed at the end of the clause: <i>Ich verstehe nicht.</i>
 P|Đọc số|eins, zwei, drei, sechs, acht, zwölf
 C|sechs (6)|sechs|sechzehn (16)|zehn (10)
-D|Lehrer|Hier ist der Kurs. Wer ist hier?|Đây là lớp học. Ai ở đây?
-D|Lehrerin|Ich bin Lehrerin. Und Sie?|Tôi là giáo viên. Còn bạn?
-D|Tom|Ich bin Student. Ich studiere hier.|Tôi là sinh viên. Tôi học ở đây.
-D|Lehrerin|Gut! Verstehen Sie das?|Tốt! Bạn có hiểu không?
-D|Tom|Ja, natürlich. Zusammen lernen wir Deutsch.|Có, tất nhiên. Chúng ta cùng học tiếng Đức.
-D|Lehrerin|Zählen wir: eins, zwei, drei … zwölf!|Chúng ta đếm nhé: một, hai, ba… mười hai!
-L|Tom là gì?|Student.|Lehrer.|Lehrerin.
-R|Người nói có hiểu không?|Ja, natürlich.|Nein, nicht.|Null.
-S|Đếm từ 1 đến 12.|eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf|eins zwölf|Đếm lớn tiếng.
-S|Bạn là sinh viên hay giáo viên?|Ich bin Student.|student, ich bin|Nói nghề của mình.
-W|Viết các số 3, 7, 9, 11 bằng chữ.|drei, sieben, neun, elf|drei, sieben, neun, elf
+D|Teacher|Hier ist der Kurs. Wer ist hier?|This is the class. Who is here?
+D|Teacher|Ich bin Lehrerin. Und Sie?|I'm the teacher. And you?
+D|Tom|Ich bin Student. Ich studiere hier.|I'm a student. I study here.
+D|Teacher|Gut! Verstehen Sie das?|Good! Do you understand that?
+D|Tom|Ja, natürlich. Zusammen lernen wir Deutsch.|Yes, of course. We learn German together.
+D|Teacher|Zählen wir: eins, zwei, drei … zwölf!|Let's count: one, two, three … twelve!
+L|What is Tom?|Student.|Lehrer.|Lehrerin.
+R|Does the speaker understand?|Ja, natürlich.|Nein, nicht.|Null.
+S|Count from 1 to 12.|eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf|eins zwölf|Count out loud.
+S|Are you a student or a teacher?|Ich bin Student.|student, ich bin|Say what your job is.
+W|Write the numbers 3, 7, 9 and 11 in words.|drei, sieben, neun, elf|drei, sieben, neun, elf
 G|conj:studieren,verstehen
 G|num:0-12
-F|Ich ___ Deutsch. (học, sinh viên)|studiere||studierst|studieren
-F|Ich ___ das nicht. (hiểu)|verstehe||versteht|verstehst
-F|Das ist ___ Student. (một, giống đực)|ein
-F|Sie ___ Lehrerin. (là)|ist||bist|sind
+F|Ich ___ Deutsch. (study, as a student)|studiere||studierst|studieren
+F|Ich ___ das nicht. (understand)|verstehe||versteht|verstehst
+F|Das ist ___ Student. (one, masculine)|ein
+F|Sie ___ Lehrerin. (is)|ist||bist|sind
 F|Sieben plus fünf ist ___. (12)|zwölf
-F|Wir ___ zusammen. (học)|lernen||lerne|lernt
+F|Wir ___ zusammen. (learn)|lernen||lerne|lernt
 
-=5|Số lớn, tuổi & điện thoại|dreizehn; sechzehn; siebzehn; zählen; zwanzig; einundzwanzig; dreißig; vierzig; fünfzig; sechzig; siebzig; achtzig; neunzig; hundert; tausend; Million; Alter; alt; jung; Jahr; haben; Handy; Telefonnummer; E-Mail; Nummer; Adresse; Straße
-N|Số: 13 = dreizehn, 16 = sechzehn, 17 = siebzehn (chú ý: không có “-zehn” đầy đủ), 20 = zwanzig, 21 = einundzwanzig (<b>số đơn trước, số chục sau</b>: ein-und-zwanzig), 30 = dreißig, 100 = hundert, 1000 = tausend.
-N|<b>Cách nhớ:</b> chục đơn vị đọc ngược: 21 = “một và hai mươi” → <b>einundzwanzig</b>. Nhớ bằng ví dụ: 45 = fünfundvierzig, 98 = achtundneunzig.
-N|Tuổi: <b>Ich bin 22 Jahre alt.</b> Hỏi tuổi người lớn: <b>Wie alt sind Sie?</b> Bạn bè: <b>Wie alt bist du?</b> Động từ <b>haben</b> (có): ich <b>habe</b>, du <b>hast</b>, er/sie/es <b>hat</b>.
-N|Số điện thoại đọc từng chữ số: <i>0176 …</i> → null-eins-sieben-sechs. <b>die Telefonnummer</b>, <b>die E-Mail</b>, <b>die Adresse</b>, <b>die Straße</b>.
+=5|Big numbers, age & phone|dreizehn; sechzehn; siebzehn; zählen; zwanzig; einundzwanzig; dreißig; vierzig; fünfzig; sechzig; siebzig; achtzig; neunzig; hundert; tausend; Million; Alter; alt; jung; Jahr; haben; Handy; Telefonnummer; E-Mail; Nummer; Adresse; Straße
+N|Numbers: 13 = dreizehn, 16 = sechzehn, 17 = siebzehn (note: no full "-zehn" ending), 20 = zwanzig, 21 = einundzwanzig (<b>the unit comes before the tens</b>: ein-und-zwanzig), 30 = dreißig, 100 = hundert, 1000 = tausend.
+N|<b>Memory tip:</b> read the tens backwards: 21 = "one and twenty" → <b>einundzwanzig</b>. Practise with examples: 45 = fünfundvierzig, 98 = achtundneunzig.
+N|Age: <b>Ich bin 22 Jahre alt.</b> Asking an adult: <b>Wie alt sind Sie?</b> Asking a friend: <b>Wie alt bist du?</b> The verb <b>haben</b> (to have): ich <b>habe</b>, du <b>hast</b>, er/sie/es <b>hat</b>.
+N|Read phone numbers one digit at a time: <i>0176 …</i> → null-eins-sieben-sechs. Useful words: <b>die Telefonnummer</b> (phone number), <b>die E-Mail</b> (email), <b>die Adresse</b> (address), <b>die Straße</b> (street).
 P|Đọc số dài|dreizehn, sechzehn, zwanzig, einundzwanzig, hundert
-C|Đuôi -zehn (10–19)|zehn; dreizehn|Đuôi -zig (chục)|zwanzig; dreißig
-D|Anna|Wie alt bist du, Tom?|Bạn bao nhiêu tuổi, Tom?
-D|Tom|Ich bin einundzwanzig Jahre alt. Und du?|Tôi 21 tuổi. Còn bạn?
-D|Anna|Ich habe eine neue Handynummer. Sie ist 0176 …|Tôi có số điện thoại mới. Số là 0176…
-D|Tom|Wie bitte? Buchstabieren Sie bitte!|Xin lỗi? Làm ơn đọc từng chữ số!
-D|Anna|Null, eins, sieben, sechs. Okay?|Không, một, bảy, sáu. Được chưa?
-D|Tom|Danke! Meine E-Mail ist tom@mail.de.|Cảm ơn! Email của tôi là tom@mail.de.
-L|Tom bao nhiêu tuổi?|einundzwanzig|zwölf|zwanzig
-R|Anna đọc số nào đầu tiên?|null|zwei|hundert
-S|Bạn bao nhiêu tuổi?|Ich bin dreiundzwanzig Jahre alt.|dreiundzwanzig, ich bin, jahre alt|Nói tuổi của bạn.
-S|Đọc số điện thoại của bạn.|Null, eins, fünf, …|null, eins|Đọc từng chữ số.
-W|Viết số 13, 21, 30, 100 bằng chữ.|dreizehn, einundzwanzig, dreißig, hundert|dreizehn, einundzwanzig, dreissig, hundert
+C|-zehn ending (10–19)|zehn; dreizehn|-zig ending (tens)|zwanzig; dreißig
+D|Anna|Wie alt bist du, Tom?|How old are you, Tom?
+D|Tom|Ich bin einundzwanzig Jahre alt. Und du?|I'm 21 years old. And you?
+D|Anna|Ich habe eine neue Handynummer. Sie ist 0176 …|I have a new mobile number. It's 0176 …
+D|Tom|Wie bitte? Buchstabieren Sie bitte!|Sorry? Please spell it out!
+D|Anna|Null, eins, sieben, sechs. Okay?|Zero, one, seven, six. Okay?
+D|Tom|Danke! Meine E-Mail ist tom@mail.de.|Thanks! My email is tom@mail.de.
+L|How old is Tom?|einundzwanzig|zwölf|zwanzig
+R|Which number does Anna say first?|null|zwei|hundert
+S|How old are you?|Ich bin dreiundzwanzig Jahre alt.|dreiundzwanzig, ich bin, jahre alt|Say your age.
+S|Read out your phone number.|Null, eins, fünf, …|null, eins|Say each digit.
+W|Write the numbers 13, 21, 30 and 100 in words.|dreizehn, einundzwanzig, dreißig, hundert|dreizehn, einundzwanzig, dreissig, hundert
 G|num:13-100
 G|conj:haben
-F|Ich ___ 19 Jahre alt. (là, tuổi)|bin||habe|bist
-F|Ich ___ eine Frage. (có)|habe||hast|hat
-F|Er ___ eine Schwester. (có)|hat||habe|haben
-F|Die Zahl 21 heißt ___. (einundzwanzig)|einundzwanzig||zwanzigeins
-F|Meine Telefonnummer ist ___ (0 1 7 6 …). (chữ số)|null
-F|Die ___ von Berlin ist Berlin-Mitte. (địa chỉ)|Adresse||Straße|Nummer
+F|Ich ___ 19 Jahre alt. (am, age)|bin||habe|bist
+F|Ich ___ eine Frage. (have)|habe||hast|hat
+F|Er ___ eine Schwester. (has)|hat||habe|haben
+F|Die Zahl 21 heißt ___. (twenty-one)|einundzwanzig||zwanzigeins
+F|Meine Telefonnummer ist ___ (0 1 7 6 …). (digits)|null
+F|Die ___ von Berlin ist Berlin-Mitte. (address)|Adresse||Straße|Nummer
