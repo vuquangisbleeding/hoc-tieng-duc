@@ -10,6 +10,8 @@ const speak=(t,s)=>window.appSpeak&&window.appSpeak(t,s);
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let S=Object.assign({v:1,cur:1,kits:{},days:{}},store.get("deTutor",{}));
 const saveS=()=>store.set("deTutor",S);
+/* Reset một lần: xoá tiến độ lộ trình cũ (180 kit), bắt đầu lại từ kit 1 của lộ trình 30 kit. */
+if(!store.get("deTutor30Reset",false)){S={v:1,cur:1,kits:{},days:{}};saveS();store.set("deTutor30Reset",true)}
 const pick=a=>a[Math.floor(Math.random()*a.length)];
 const day=(d=new Date())=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 const pct=(r,n)=>n?Math.round(100*r/n):null;
@@ -693,7 +695,6 @@ const TIPS={nghe:"Listen to each dialogue twice: the first time for the gist, th
   ngu:"Read the grammar notes carefully, then write 3 sentences following the model before the exercises."};
 function home(){
   RUN=null;stopPlay();
-  if(window.CourseApp&&window.TutorAPI&&!(window.appCfg&&appCfg().kits==="on")){CourseApp.open(root);return}   // mặc định: Course 0 → A2; 180 kit chỉ hiện khi bật trong ⚙
   const done=KITS.filter(k=>S.kits[k.n]&&S.kits[k.n].done).length,cur=KITS[(S.cur||1)-1],st=STAGES[cur.s-1],sk=skillAvg(),stk=streak();
   const known=Object.values(sk).filter(v=>v!=null);let weak=null;for(const [s] of SKILL)if(sk[s]!=null&&(weak==null||sk[s]<sk[weak]))weak=s;
   const P=V.getP(),due=allW().filter(x=>{const k=kitOfKey.get(x.s.id+"|"+x.w.w);const p=P[V.keyOf(x.s,x.w)];return k&&S.kits[k]&&p&&p.lv<3}).length;
@@ -704,7 +705,6 @@ function home(){
       <p>${done?`You are at <b>stage ${cur.s}/6: ${esc(st.t)}</b>. Goal of the stage: ${esc(st.g)}`:`Hello! The course has <b>30 intensive kits</b> split into 6 stages, from zero to level <b>A1</b>. Each kit takes about 30–40 minutes and covers <b>listening, speaking, reading and writing</b>.`}</p>
       ${weak&&known.length&&sk[weak]<85?`<p class="small">Skills to practise more: <b>${SKILL.find(s=>s[0]===weak)[1]} (${sk[weak]}%)</b>. ${TIPS[weak]}</p>`:""}
       <div class="row">${due?`<button class="ibtn" data-t="quick">🔁 Quick review: ${Math.min(10,due)} words to remember</button>`:""}<button class="ibtn" data-t="dict">🔍 Dictionary</button></div></div>
-    ${window.CourseApp?CourseApp.card():""}
     ${known.length?`<div class="card"><div class="sgh" style="margin-top:0"><b>Skills</b><span class="small">average score of the kits done</span></div>${SKILL.map(([s,l])=>`<div class="tsum"><span>${l}</span><span class="tmeter"><i style="width:${sk[s]??0}%;background:${sk[s]==null?"var(--line)":sk[s]>=80?"var(--green)":sk[s]>=60?"var(--orange)":"var(--red)"}"></i></span><b>${sk[s]==null?"–":sk[s]+"%"}</b></div>`).join("")}</div>`:""}
     <div class="sgh"><b>Course 18 stage</b><span class="small">tap a stage to see its kits</span></div>
     ${STAGES.map(s=>{const ks=KITS.filter(k=>k.s===s.n),nd=ks.filter(k=>S.kits[k.n]&&S.kits[k.n].done).length;

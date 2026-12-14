@@ -592,7 +592,6 @@ input,select,textarea{background:var(--paper);border:2px solid var(--ink);border
       <div class="cday"><div><b>Mon – Thu</b><span>55′ new lesson · 15′ mistake notebook · 20′ re-listen</span></div><div><b>Fri</b><span>60′ weekly review / test</span></div><div><b>Sat</b><span>30′ redo mistake notebook, say the output paragraph again</span></div><div><b>Sun</b><span>15′ light review or rest</span></div></div>
       <p class="small">A session is passed when the speaking part reaches the level chosen above; a week is passed when the weekly test is ≥ 75% and you can say the output paragraph.</p></details>
     <label class="chk"><input type="checkbox" id="sfx" checked> 🔔 Sound effects (correct · wrong · button press)</label>
-    <label class="chk"><input type="checkbox" id="kits"> 🧩 Show the intensive "30 kits · 6 stages" roadmap in the Tutor tab (by default only the 0 → A2 course is shown)</label>
     <label class="chk"><input type="checkbox" id="azStrict" checked> 🎯 Strict scoring (Azure doesn't know the answer in advance → wrong speech is marked wrong)</label>
     <label class="chk"><input type="checkbox" id="azTts"> 🔊 Model voice uses Azure (more natural, needs internet and an Azure key)</label>
     <select id="azVoice">
@@ -1531,7 +1530,7 @@ window.SFX=(()=>{let ctx=null,busy=false,last=0;
 document.addEventListener("pointerdown",e=>{const b=e.target.closest("button,.chip,.tkit,summary");if(!b||b.disabled)return;
   if(b.closest(".mco,.gopt")||b.matches('[data-t="mic"],.trybtn,.prmic,[data-pa="mic"],[data-pa="wmic"],#mic,.mic,.mco,.gopt,.tile'))return;SFX.click()},true);
 
-$("saveSet").onclick=()=>{cfg={rate:$("rate").value,level:$("level").value,key:cleanKey($("azKey").value),reg:cleanReg($("azReg").value),tts:$("azTts").checked?"azure":"",voice:$("azVoice").value,strict:$("azStrict").checked?"":"off",sfx:$("sfx").checked?"":"off",kits:$("kits").checked?"on":"",sayPass:$("sayPass").value,nospeak:$("nospeak").checked?"on":""};setTimeout(()=>{window.TutorAPI&&!TutorAPI.running()&&TutorAPI.home()},0);
+$("saveSet").onclick=()=>{cfg={rate:$("rate").value,level:$("level").value,key:cleanKey($("azKey").value),reg:cleanReg($("azReg").value),tts:$("azTts").checked?"azure":"",voice:$("azVoice").value,strict:$("azStrict").checked?"":"off",sfx:$("sfx").checked?"":"off",kits:"",sayPass:$("sayPass").value,nospeak:$("nospeak").checked?"on":""};setTimeout(()=>{window.TutorAPI&&!TutorAPI.running()&&TutorAPI.home()},0);
   $("azKey").value=cfg.key;$("azReg").value=cfg.reg;store.set("deCfg",cfg);modeInfo();$("azTest").textContent="";$("setPanel").classList.add("hidden")};
 $("testAz").onclick=testAzureKey;
 $("resetProg").onclick=()=>{prog={};store.set("deProg",prog);renderList();if(view==="word"||view==="sent")renderWord()};
@@ -1548,7 +1547,7 @@ $("vTable").onclick=e=>{const r=e.target.closest("[data-ex]");if(r)speak(r.datas
 const modeChips=()=>{const no=$("nospeak").checked;$("modeSay").setAttribute("aria-pressed",String(!no));$("modeNo").setAttribute("aria-pressed",String(no))};
 $("modeSay").onclick=()=>{appSetCfg("nospeak","");modeChips()};
 $("modeNo").onclick=()=>{appSetCfg("nospeak","on");modeChips()};
-$("rate").value=cfg.rate;$("level").value=cfg.level||"0.9";$("azKey").value=cfg.key||"";$("azReg").value=cfg.reg||"";$("azTts").checked=cfg.tts==="azure";$("azStrict").checked=cfg.strict!=="off";$("sfx").checked=cfg.sfx!=="off";$("kits").checked=cfg.kits==="on";$("sayPass").value=cfg.sayPass||"75";$("nospeak").checked=cfg.nospeak==="on";$("azVoice").value=cfg.voice||"de-DE-KatjaNeural";modeInfo();modeChips();
+$("rate").value=cfg.rate;$("level").value=cfg.level||"0.9";$("azKey").value=cfg.key||"";$("azReg").value=cfg.reg||"";$("azTts").checked=cfg.tts==="azure";$("azStrict").checked=cfg.strict!=="off";$("sfx").checked=cfg.sfx!=="off";$("sayPass").value=cfg.sayPass||"75";$("nospeak").checked=cfg.nospeak==="on";$("azVoice").value=cfg.voice||"de-DE-KatjaNeural";modeInfo();modeChips();
 setView("tutor");
 if(!window.isSecureContext)$("err").textContent="Open via an https:// link for the microphone to work.";
 }
@@ -1567,7 +1566,7 @@ if(!window.isSecureContext)$("err").textContent="Open via an https:// link for t
 <script src="course-schritte.js?v=1"></script>
 <script src="course-overlay.js?v=1"></script>
 <script src="course.js?v=34"></script>
-<script src="tutor.js?v=31"></script>
+<script src="tutor.js?v=32"></script>
 <script src="kbd.js?v=5"></script>
 <script src="para.js?v=12"></script>
 <script src="manage.js?v=6"></script>
