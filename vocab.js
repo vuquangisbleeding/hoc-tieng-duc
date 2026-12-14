@@ -347,7 +347,7 @@ function home(){
 }
 
 /* ---------- Trang bộ từ ---------- */
-const MODES=[["cards","🃏","Flashcards","Flip cards, rate yourself"],["learn","🧠","Learn","Multiple choice → writing, until learned"],["mc","✅","Multiple choice","Choose the correct meaning"],["write","✍️","Write words","See the meaning, write the German word"],
+const MODES=[["cards","🃏","Flashcards","Flip cards, rate yourself"],["srs","🔁","Spaced repeat","Mochi-style: flip, grade Again / Hard / Good / Easy"],["learn","🧠","Learn","Multiple choice → writing, until learned"],["mc","✅","Multiple choice","Choose the correct meaning"],["write","✍️","Write words","See the meaning, write the German word"],
  ["cloze","🧩","Gap fill","Fill the gap in the example sentence"],["dict","🎧","Listen & write","Listen and write it"],["gender","🎨","der · die · das","Choose the correct gender"],["match","⏱","Match cards","Match words with meanings, timed"],["test","📝","Test","10 mixed questions, scored"]];
 function setPage(i){
   if(i!=null)curSet=allSets()[i];const s=curSet,n=s.words.length,d=s.words.filter(w=>mastered(s,w)).length;
@@ -363,6 +363,30 @@ function setPage(i){
 }
 
 /* ---------- 1. Thẻ ghi nhớ ---------- */
+/* ---------- Ôn lặp ngắt quãng (kiểu Mochi): lật thẻ, chấm Again / Hard / Good / Easy ---------- */
+let srsQ=null;
+const srsAll=()=>store.get("deSrs",{});
+function srs(){
+  const now=Date.now(),db=srsAll(),ws=wordsOf(curSet);
+  const due=ws.filter(w=>{const e=db[keyOf(curSet,w)];return e&&e.d<=now}),fresh=ws.filter(w=>!db[keyOf(curSet,w)]);
+  srsQ={list:shuffle(due).concat(shuffle(fresh)).slice(0,20),i:0,back:false,done:0};
+  srsDraw()}
+function srsDraw(){
+  if(srsQ.i>=srsQ.list.length)return screen(`${topbar("Ôn lặp","set")}<div class="card center"><div class="big">🎉</div><p>Session done. Reviewed <b>${srsQ.done}</b> cards.</p><div class="row"><button class="prim" data-mode="srs">Next session</button><button class="ibtn" data-act="set">Back to sets</button></div></div>`);
+  const w=srsQ.list[srsQ.i],e=srsAll()[keyOf(curSet,w)];
+  const front=`<div class="fterm">${termHtml(w)}</div>${ipaOf(w)?`<div class="wipa">/${esc(ipaOf(w))}/</div>`:""}`;
+  screen(`${topbar("Ôn lặp","set")}
+    <div class="small center">${srsQ.i+1} / ${srsQ.list.length} · ${e?"due for review":"new word"}</div>
+    <div class="card center">${front}${srsQ.back?`<div class="face back">${infoBlock(w)}</div>`:`<p class="small">Say the meaning in your head, then show the answer.</p>`}</div>
+    <div class="row">${srsQ.back?`<button class="ibtn" data-act="srsGrade" data-g="0">Again <small>(10 min)</small></button><button class="ibtn" data-act="srsGrade" data-g="1">Hard</button><button class="prim" data-act="srsGrade" data-g="2">Good</button><button class="ibtn" data-act="srsGrade" data-g="3">Easy</button>`:`<button class="prim" data-act="srsShow">Show answer</button>`}</div>`);
+  if(!srsQ.back)speak(term(w))}
+function srsGrade(g){
+  const w=srsQ.list[srsQ.i],k=keyOf(curSet,w),db=srsAll(),e=db[k]||{i:0,n:0},now=Date.now();
+  const ni=g===0?0:g===1?Math.max(1,e.i*1.2):g===2?(e.i?e.i*2.5:1):(e.i?e.i*4:4);
+  db[k]={i:ni,n:(e.n||0)+1,d:g===0?now+10*60*1000:now+Math.round(ni*86400000)};
+  store.set("deSrs",db);
+  if(g===0)srsQ.list.push(w);   // Again: quay lại cuối phiên
+  srsQ.done++;srsQ.i++;srsQ.back=false;srsDraw()}
 let fc=null;
 function cards(){fc={list:shuffle(wordsOf(curSet)),i:0,flip:false,dir:fc?.dir||"de",known:[],learning:[]};drawCard()}
 function drawCard(){
@@ -550,7 +574,7 @@ root.addEventListener("click",e=>{
   if(t.tagName==="BUTTON"&&infoClick(e))return;
   if(t.dataset.set!=null){starOnly=false;setPage(+t.dataset.set);return}
   if(t.dataset.star!=null){const w=curSet.words[+t.dataset.star],p=pr(keyOf(curSet,w));p.star=!p.star;save();t.classList.toggle("on",p.star);return}
-  if(t.dataset.mode){const m=t.dataset.mode;({cards,learn:()=>learn(),match}[m]||(()=>series(m)))();return}
+  if(t.dataset.mode){const m=t.dataset.mode;({cards,srs,learn:()=>learn(),match}[m]||(()=>series(m)))();return}
   if(t.dataset.t!=null){tapTile(+t.dataset.t,t);return}
   const a=t.dataset.act;
   if(a==="home")home();else if(a==="set")setPage();
@@ -561,6 +585,8 @@ root.addEventListener("click",e=>{
     // tiến độ vẫn ghi vào bộ gốc
     curSet.words.forEach(w=>{const s=allSets().find(s=>s.words.includes(w));w._k=s.id});learn(items)}
   else if(a==="cardYes"||a==="cardNo"){const w=fc.list[fc.i],p=pr(keyOf(curSet,w));if(a==="cardYes"){p.lv=Math.max(p.lv,3);fc.known.push(w)}else{p.lv=Math.min(p.lv,1);fc.learning.push(w)}save();fc.i++;fc.flip=false;drawCard()}
+  else if(a==="srsShow"){srsQ.back=true;srsDraw()}
+  else if(a==="srsGrade"){srsGrade(+t.dataset.g)}
   else if(a==="cardsAgain"){fc={...fc,list:shuffle(fc.learning),i:0,flip:false,known:[],learning:[]};drawCard()}
   else if(a==="dir"){fc.dir=fc.dir==="de"?"vi":"de";fc.flip=false;drawCard()}
   else if(a==="replay")speak(term(curQ().w));else if(a==="replaySlow")speak(term(curQ().w),true);

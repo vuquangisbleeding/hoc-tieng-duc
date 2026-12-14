@@ -226,7 +226,11 @@ function buildStep(k,st){
     if(k.rv){items.push({type:"intro",html:`<div class="tintro"><div class="big">🧠</div><p>Review vocabulary for the whole stage ${k.s}: ${ws.length} random words.</p></div>`,btn:"Start"});items.push(...reviewItems(shuffle(ws),pool));return items}
     items.push({type:"intro",html:`<div class="tintro"><div class="big">🆕</div><p>This kit has <b>${ws.length} new words</b>. Go through each card: listen 🔊, try saying it 🎤, read the example. Then do a quick ${ws.length}-question check.</p><div class="tchips">${ws.map(x=>`<span class="chip">${V.termHtml(x.w)}</span>`).join("")}</div></div>`,btn:"See word cards"});
     ws.forEach((x,i)=>items.push({type:"card",w:x,idx:i+1,of:ws.length}));
-    ws.forEach((x,i)=>items.push(mcWord(x,pool.length>4?pool:allW(),i%2?"vi":"de")));return items}
+    ws.forEach((x,i)=>items.push(mcWord(x,pool.length>4?pool:allW(),i%2?"vi":"de")));
+    ws.filter(x=>x.w.a).forEach(x=>items.push({type:"mc",q:`<p class="qlabel">Which article? der · die · das</p><div class="qbig">${V.termHtml(x.w)}</div>`,layout:"g3",fixed:true,
+      opts:["der","die","das"].map(a=>({h:`<span class="g-${a}">${a}</span>`,ok:a===x.w.a})),w:x,after:`<b>${V.termHtml(x.w)}</b> ${V.genderHint(x.w)?"<br>"+V.genderHint(x.w):""}`,sayAfter:V.term(x.w)}));
+    items.push({type:"intro",html:`<div class="tintro"><div class="big">🔁</div><p>Repeat round: every word comes back in a different question type (meaning, listening, typing, Vietnamese → German).</p></div>`,btn:"Start repeat round"});
+    items.push(...reviewItems(shuffle(ws),pool));return items}
   if(st==="ngu"){
     if(k.rv){const kits=stageKits(k.s);
       items.push({type:"intro",html:`<div class="tnote"><b>Grammar review for stage ${k.s}: ${esc(STAGES[k.s-1].t)}</b><ul>${kits.map(x=>`<li>Kit ${x.n}: ${esc(x.t)}</li>`).join("")}</ul></div>`,btn:"Do the exercises"});
