@@ -551,6 +551,34 @@ input,select,textarea{background:var(--paper);border:2px solid var(--ink);border
   .dgrid{grid-template-columns:1.25fr 1fr;gap:24px}
 }
 @media (min-width:1024px) and (min-width:1400px){.wrap{padding-left:56px;padding-right:56px}}
+
+/* ---- Manage (quản lý nội dung) ---- */
+.mg-wrap{padding:6px 2px 40px}.mg-title{margin:4px 0 10px}
+.mg-tabs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.mg-spacer{flex:1}
+.mg-btn{display:inline-block;padding:8px 12px;border:2px solid var(--ink,#2b2b3a);border-radius:999px;background:var(--card,#fffdf9);font:inherit;font-size:14px;cursor:pointer;box-shadow:2px 2px 0 var(--ink,#2b2b3a)}
+.mg-btn.prim{background:#ffe066}
+.mg-in{width:100%;box-sizing:border-box;padding:7px 9px;border:2px solid var(--ink,#2b2b3a);border-radius:10px;font:inherit;font-size:15px;background:#fff}
+textarea.mg-in{resize:vertical}.mg-in.bad{border-color:#d33}
+.mg-f{display:block;margin:10px 0;border:0;padding:0;min-width:0}
+.mg-f>span,.mg-f legend{display:block;font-weight:700;font-size:13px;margin-bottom:4px;color:#555}
+.mg-f legend{padding:0}
+.mg-row,.mg-tr{display:flex;gap:6px;align-items:flex-start;margin-bottom:6px}
+.mg-row .mg-in,.mg-tr .mg-in{flex:1;min-width:0}
+.mg-tr .mg-in{flex:1 1 0}
+.mg-x{border:0;background:transparent;font-size:16px;cursor:pointer;padding:4px}
+.mg-add{display:flex;gap:6px;margin-top:6px}.mg-add .mg-new{flex:1}
+.mg-bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.mg-badge{font-size:12px;background:#ffe066;border:1.5px solid var(--ink,#2b2b3a);border-radius:999px;padding:1px 8px}
+.mg-kitrow{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:2px solid var(--ink,#2b2b3a);border-radius:12px;background:var(--card,#fffdf9);font:inherit;cursor:pointer}
+.mg-kitrow small{color:#777}
+.mg-msg{background:#e8f7ea;border:2px solid #2e9d4d;border-radius:10px;padding:8px 10px;margin:8px 0}
+.mg-note{font-size:14px;color:#555}
+.mg-wcard{border:2px solid var(--ink,#2b2b3a);border-radius:12px;padding:10px;margin:10px 0;background:var(--card,#fffdf9)}
+.mg-wh{display:flex;justify-content:space-between;align-items:center;font-size:17px}
+.mg-add-w{border:2px dashed var(--ink,#2b2b3a);border-radius:12px;padding:10px;margin-top:12px}
+.mg-add-w summary{cursor:pointer;font-weight:700}
+@media (min-width:1024px){.mg-f{max-width:720px}}
 </style>
 </head>
 <body>
@@ -713,6 +741,7 @@ input,select,textarea{background:var(--paper);border:2px solid var(--ink);border
   <button data-v="dict"><b>🔍</b>Dictionary</button>
   <button data-v="stress"><b>ˈA</b>Stress</button>
   <button data-v="ipa"><b>ø</b>IPA</button>
+  <button data-v="mgr"><b>📅</b>Manage</button>
 </nav>
 
 <script>
@@ -1551,13 +1580,14 @@ if(!window.isSecureContext)$("err").textContent="Open via an https:// link for t
 <script src="vocab-a1.js?v=5"></script>
 <script src="vocab-top1000.js?v=2"></script>
 <script src="tutor-data.js?v=3"></script>
+<script src="content-edit.js?v=1"></script>
 <script src="vocab.js?v=t12"></script>
 <script src="dict.js?v=2"></script>
 <script src="videos.js?v=1"></script>
 <script src="tutor.js?v=32"></script>
 <script src="kbd.js?v=5"></script>
 <script src="para.js?v=12"></script>
-<script src="manage.js?v=6"></script>
+<script src="manage.js?v=7"></script>
 <script src="sync.js?v=t6"></script>
 </body>
 </html>
