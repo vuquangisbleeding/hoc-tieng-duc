@@ -46,26 +46,31 @@ function check(input,w,needArticle){
   if(d<=1&&fold(want).length>4)return{ok:false,near:true,msg:"Almost — one letter is wrong. Check the spelling."};
   return{ok:false,msg:""};
 }
-/* Quy tắc đuôi từ → giống (từ ảnh ghi chú). Trả về {suf, art, ok} hoặc null. */
+/* Quy tắc giống của danh từ (từ ảnh ghi chú): theo nhóm từ, rồi theo đuôi. */
+const GENDER_GROUPS=[
+  {art:"der",why:"days, months, seasons, directions, weather",set:new Set("montag dienstag mittwoch donnerstag freitag samstag sonnabend sonntag januar februar märz april mai juni juli august september oktober november dezember frühling sommer herbst winter norden süden osten westen wind regen schnee nebel sturm hagel donner blitz".split(" "))},
+  {art:"die",why:"trees and flowers",set:new Set("tanne eiche buche birke linde pappel fichte weide esche erle rose tulpe lilie nelke orchidee sonnenblume blume".split(" "))},
+  {art:"der",why:"masculine chemical elements",set:new Set("schwefel phosphor stickstoff wasserstoff sauerstoff kohlenstoff zink".split(" "))},
+  {art:"das",why:"most chemical elements",set:new Set("eisen kupfer gold silber zinn blei platin helium neon argon chlor brom iod uran kalium natrium magnesium aluminium calcium silizium silicium lithium titan nickel chrom mangan kobalt quecksilber".split(" "))}];
 const GENDER_RULES=[["tum","das"],["ment","das"],["ismus","der"],["ant","der"],["ent","der"],["ich","der"],["ist","der"],["ast","der"],["ling","der"],
   ["heit","die"],["keit","die"],["schaft","die"],["ung","die"],["ie","die"],["anz","die"],["enz","die"],
-  ["um","das"],["chen","das"],["ma","das"],["em","das"],["nis","das"]];
+  ["um","das"],["chen","das"],["ma","das"],["em","das"],["nis","das"],["in","die"]];
 function genderRule(w){
   if(!w||!w.a||w.t!=="n")return null;
   const x=String(w.w||"").toLowerCase().replace(/[^a-zäöüß]/g,"");
-  for(const [suf,art] of GENDER_RULES) if(x.endsWith(suf)) return{suf,art,ok:w.a===art};
+  for(const g of GENDER_GROUPS) if(g.set.has(x)) return{why:g.why,art:g.art,ok:w.a===g.art};
+  for(const [suf,art] of GENDER_RULES) if(x.endsWith(suf)) return{why:`ending -${suf}`,art,ok:w.a===art};
   return null}
-/* Gợi ý giống cho thẻ từ: đuôi nào, giống gì, và có đúng quy tắc không */
+/* Gợi ý giống cho thẻ từ: nhóm/đuôi nào, giống gì, và có đúng quy tắc không */
 function genderHint(w){
   const g=genderRule(w);
   if(g){
     const name={der:"masculine",die:"feminine",das:"neuter"}[g.art];
-    if(g.ok)return `Ending <b>-${g.suf}</b> → <b>${g.art}</b> (${name}). ✓ This word follows the rule.`;
-    return `Ending <b>-${g.suf}</b> is usually <b>${g.art}</b> (${name}). ⚠ This word is an exception, so learn it as <b>${esc(w.a)} ${esc(w.w)}</b>.`}
+    if(g.ok)return `${g.why[0].toUpperCase()+g.why.slice(1)} → <b>${g.art}</b> (${name}). ✓ This word follows the rule.`;
+    return `${g.why[0].toUpperCase()+g.why.slice(1)} → usually <b>${g.art}</b> (${name}). ⚠ This word is an exception, so learn it as <b>${esc(w.a)} ${esc(w.w)}</b>.`}
   if(!w.a)return"";
   const x=w.w.toLowerCase();
   if(/(chen|lein)$/.test(x))return"Ending -chen, -lein → always <b>das</b>.";
-  if(/(tag|woch)$/.test(x)&&w.a==="der")return"Days of the week, months, seasons → <b>der</b>.";
   if(/(er|el)$/.test(x)&&w.a==="der")return"Many nouns ending in -er, -el are <b>der</b> (exceptions exist: die Mutter, das Fenster).";
   if(/e$/.test(x)&&w.a==="die")return"About 90% of nouns ending in -e are <b>die</b>.";
   return"";
