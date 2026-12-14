@@ -711,7 +711,6 @@ input,select,textarea{background:var(--paper);border:2px solid var(--ink);border
   <button data-v="tutor" aria-current="true"><b>🎓</b>Tutor</button>
   <button data-v="vocab"><b>🗂</b>Vocabulary</button>
   <button data-v="dict"><b>🔍</b>Dictionary</button>
-  <button data-v="word"><b>🎤</b>Pronounce</button>
   <button data-v="stress"><b>ˈA</b>Stress</button>
   <button data-v="ipa"><b>ø</b>IPA</button>
 </nav>
@@ -1045,10 +1044,9 @@ function ipaMap(){if(IPAM)return IPAM;IPAM=new Map();
   const NAMES={Berlin:"bɛʁˈliːn",Deutschland:"ˈdɔɪ̯tʃlant",Vietnam:"viɛtˈnam",München:"ˈmʏnçn̩",Hamburg:"ˈhambʊʁk",Köln:"kœln",Wien:"viːn",
     Anna:"ˈana",Lena:"ˈleːna",Tom:"tɔm",Sara:"ˈzaːʁa",Lukas:"ˈluːkas",Schmidt:"ʃmɪt",Weber:"ˈveːbɐ",Felix:"ˈfeːlɪks",Neumann:"ˈnɔɪ̯man",Mia:"ˈmiːa",Lan:"lan",Herr:"hɛʁ",Frau:"fʁaʊ̯"};
   for(const k in NAMES)put(k,NAMES[k]);
-  try{const CI=window.COURSE_IPA||{};for(const k in CI)put(k,CI[k])}catch(e){}
   // lượt 2: tách cụm thành từ lẻ (chỉ thêm từ còn thiếu)
   try{(window.APP_WORDS||[]).concat(window.APP_SENTS||[]).forEach(x=>x&&x.w&&x.i&&split(x.w,x.i));for(const s of (window.VOCAB_SETS||[]))(s.words||[]).forEach(x=>x.i&&split(x.w,x.i));
-    const CI=window.COURSE_IPA||{};for(const k in CI)split(k,CI[k])}catch(e){}
+  }catch(e){}
   for(const a in ART_IPA)put(a,ART_IPA[a]);return IPAM}
 /* ---------- Kiểm tra chính tả đoạn tự viết: từ không có trong dữ liệu học → gợi ý từ gần nhất; danh từ phải viết hoa ---------- */
 let SPW=null;
@@ -1061,9 +1059,7 @@ function spellWords(){if(SPW)return SPW;SPW=new Map();
   try{for(const s of (window.VOCAB_SETS||[]))for(const w of s.words||[]){if(w.t==="n"||w.a){noun(w.w);if(w.pl&&w.pl[0]!=="(")noun(w.pl.replace(/^die /,""))}addAll(w.w);addAll(String(w.ex||"").replace(/[\[\]]/g,""));if(w.pl&&w.pl[0]!=="(")addAll(w.pl)}}catch(e){}
   try{(window.APP_WORDS||[]).concat(window.APP_SENTS||[]).forEach(x=>x&&addAll(x.w))}catch(e){}
   try{const C=window.VERB_CONJ||{};for(const v in C){add(v);const c=C[v];for(const fi of [...String(c.p||"").split(";"),c.prt,c.pf])if(fi)addAll(String(fi).replace(/^\*/,"").split("|")[0])}}catch(e){}
-  try{for(const k in (window.COURSE_IPA||{}))addAll(k);for(const s of (window.CourseApp?CourseApp.SESS:[]))for(const l of [...s.t,...s.i,...s.l,...s.r])addAll(l[1])}catch(e){}
   const NM=["Felix","Lena","Anna","Tom","Lukas","Mia","Sara","Schmidt","Weber","Berlin","Hamburg","München","Wien","Hanoi","Vietnam","Deutschland","Neumann","Lan","Nam","Hoa","Bao","Vy","Tuan","Sie","Ihr","Ihnen"];NM.forEach(add);NM.forEach(noun);
-  try{for(const s of (window.CourseApp?CourseApp.SESS:[]))for(const x of CourseApp.sessWords(s))if(x.w.t==="n"||x.w.a)noun(x.w.w)}catch(e){}
   return SPW}
 function levD(a,b){if(Math.abs(a.length-b.length)>2)return 9;const d=Array.from({length:a.length+1},(_,i)=>[i]);for(let j=1;j<=b.length;j++)d[0][j]=j;
   for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[a.length][b.length]}
@@ -1558,13 +1554,6 @@ if(!window.isSecureContext)$("err").textContent="Open via an https:// link for t
 <script src="vocab.js?v=t12"></script>
 <script src="dict.js?v=2"></script>
 <script src="videos.js?v=1"></script>
-<script src="course-data.js?v=8"></script>
-<script src="course-data-m2.js?v=3"></script>
-<script src="course-data-m3.js?v=5"></script>
-<script src="course-ipa.js?v=1"></script>
-<script src="course-schritte.js?v=1"></script>
-<script src="course-overlay.js?v=1"></script>
-<script src="course.js?v=34"></script>
 <script src="tutor.js?v=32"></script>
 <script src="kbd.js?v=5"></script>
 <script src="para.js?v=12"></script>

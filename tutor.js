@@ -706,7 +706,7 @@ function home(){
       ${weak&&known.length&&sk[weak]<85?`<p class="small">Skills to practise more: <b>${SKILL.find(s=>s[0]===weak)[1]} (${sk[weak]}%)</b>. ${TIPS[weak]}</p>`:""}
       <div class="row">${due?`<button class="ibtn" data-t="quick">🔁 Quick review: ${Math.min(10,due)} words to remember</button>`:""}<button class="ibtn" data-t="dict">🔍 Dictionary</button></div></div>
     ${known.length?`<div class="card"><div class="sgh" style="margin-top:0"><b>Skills</b><span class="small">average score of the kits done</span></div>${SKILL.map(([s,l])=>`<div class="tsum"><span>${l}</span><span class="tmeter"><i style="width:${sk[s]??0}%;background:${sk[s]==null?"var(--line)":sk[s]>=80?"var(--green)":sk[s]>=60?"var(--orange)":"var(--red)"}"></i></span><b>${sk[s]==null?"–":sk[s]+"%"}</b></div>`).join("")}</div>`:""}
-    <div class="sgh"><b>Course 18 stage</b><span class="small">tap a stage to see its kits</span></div>
+    <div class="sgh"><b>Stages</b><span class="small">tap a stage to see its kits</span></div>
     ${STAGES.map(s=>{const ks=KITS.filter(k=>k.s===s.n),nd=ks.filter(k=>S.kits[k.n]&&S.kits[k.n].done).length;
       return `<div class="card tstage${open===s.n?" open":""}"><button class="tsh" data-t="stage" data-s="${s.n}"><span class="tsn">${s.n}</span><span class="tst"><b>${esc(s.t)}</b><span class="small">Kit ${ks[0].n}–${ks[ks.length-1].n} · ${nd}/10 xong</span></span><span class="pbar tsp"><i style="width:${nd*10}%"></i></span></button>
         ${open===s.n?`<p class="small">${esc(s.g)}</p><div class="tkits">${ks.map(k=>{const kk=S.kits[k.n],b=kk&&kk.best?Object.values(kk.best).filter(v=>v>=0):[],avg=b.length?Math.round(b.reduce((a,c)=>a+c,0)/b.length):null;
@@ -743,7 +743,6 @@ root.addEventListener("click",e=>{
   if(a==="exit"&&RUN&&RUN.course){const c=RUN.course;stopPlay();if(busyMic&&window.appScoreStop)appScoreStop();RUN=null;c.onExit();return}
   if(a==="exit"){const n=RUN&&!RUN.quick?RUN.k.n:null;stopPlay();if(busyMic&&window.appScoreStop)appScoreStop();RUN=null;n?kitPage(n):home();return}
   if(a==="home"){home();return}
-  if(a==="course"){window.CourseApp&&CourseApp.open(root,t.dataset.id||"");return}
   if(a==="go"){const n=+t.dataset.n;S.kits[n]?resume(n):startKit(n);return}
   if(a==="kit"){kitPage(+t.dataset.n);return}
   if(a==="start"){resume(+t.dataset.n);return}
