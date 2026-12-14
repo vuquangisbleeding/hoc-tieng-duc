@@ -1,158 +1,126 @@
-#|3|Số đếm & thông tin liên lạc|Đếm từ 0 đến hàng triệu; nói tuổi, số điện thoại, địa chỉ; đánh vần; động từ haben.
+#|3|Ăn uống & mua sắm|Gọi món, nói món yêu thích, mua đồ, hỏi giá, đếm tiền và đơn vị; động từ bestellen, nehmen, möchten; đại từ tân ngữ với einen/eine.
 
-=21|Số 0–5|null; eins; zwei; drei; vier; fünf
-N|0 <b>null</b>, 1 <b>eins</b>, 2 <b>zwei</b>, 3 <b>drei</b>, 4 <b>vier</b>, 5 <b>fünf</b>.
-N|Qua điện thoại người Đức hay nói <b>zwo</b> thay cho zwei (để khỏi nhầm với drei).
-N|Phát âm: <b>z</b> = [ts] (zwei = “tsvai”), <b>v</b> = [f] (vier = “fia”), <b>ü</b> trong fünf.
-P|Số 0–5|null, eins, zwei, drei, vier, fünf
-D|Anna|Felix, wie ist deine Nummer?|Felix, số của bạn là gì?
-D|Felix|Null – eins – fünf – zwei – drei – vier – eins.|0 – 1 – 5 – 2 – 3 – 4 – 1.
-D|Anna|Wie bitte? Noch einmal, bitte!|Gì cơ? Nói lại lần nữa nhé!
-D|Felix|Null, eins, fünf, zwei, drei, vier, eins.|0, 1, 5, 2, 3, 4, 1.
-D|Anna|Danke!|Cảm ơn!
-L|Số của Felix là gì?|0152341|0152431|0125341
-R|Anna nói gì khi chưa nghe rõ?|Wie bitte? Noch einmal, bitte!|Danke!|Wie ist deine Nummer?
-S|Wie viel ist zwei plus drei?|Fünf.|fuenf/5|Hai cộng ba bằng mấy? (zwei plus drei)
-W|Viết bằng chữ: 4, 2, 5|vier, zwei, fünf|vier, zwei, fuenf
-G|num:0-5
-
-=22|Số 6–10|sechs; sieben; acht; neun; zehn; Zahl
-N|6 <b>sechs</b> [zɛks], 7 <b>sieben</b>, 8 <b>acht</b>, 9 <b>neun</b>, 10 <b>zehn</b>.
-N|<b>die Zahl</b> = con số: <i>Sieben ist meine Glückszahl.</i>
-N|Phát âm: <b>chs</b> = [ks] (sechs), <b>ch</b> sau a = [x] (acht), <b>eu</b> = “oi” (neun), <b>eh</b> = e dài (zehn).
-D|Frau Schmidt|Schreiben Sie die Zahlen: sieben, drei, zehn.|Hãy viết các số: bảy, ba, mười.
-D|Felix|Sieben, drei, zehn. Und dann?|Bảy, ba, mười. Rồi sao nữa ạ?
-D|Frau Schmidt|Acht, sechs, neun.|Tám, sáu, chín.
-D|Felix|Acht, sechs … wie bitte?|Tám, sáu… gì cơ ạ?
-D|Frau Schmidt|Neun. Neun ist die Zahl nach acht.|Chín. Chín là số đứng sau tám.
-L|Cô giáo đọc ba số đầu tiên nào?|7, 3, 10|7, 8, 10|6, 3, 9
-R|Số nào đứng sau số 8?|9 (neun)|7 (sieben)|10 (zehn)
-S|Wie viel ist vier plus vier?|Acht.|acht/8|Bốn cộng bốn bằng mấy?
-W|Viết bằng chữ: 6, 9, 10|sechs, neun, zehn|sechs, neun, zehn
-G|num:0-10
-
-=23|Số 11–19|elf; zwölf; dreizehn; sechzehn; siebzehn; zählen
-N|11 <b>elf</b>, 12 <b>zwölf</b> (học riêng). 13–19 = số đơn vị + <b>zehn</b>: drei<b>zehn</b>, vier<b>zehn</b>, fünf<b>zehn</b>, acht<b>zehn</b>, neun<b>zehn</b>.
-N|Chú ý: 16 = <b>sechzehn</b> (bỏ s), 17 = <b>siebzehn</b> (bỏ en).
-N|<b>zählen</b> = đếm: <i>Zählen Sie bis zwanzig!</i>
-D|Frau Schmidt|Felix, zählen Sie bitte von elf bis neunzehn.|Felix, anh đếm từ mười một đến mười chín nhé.
-D|Felix|Elf, zwölf, dreizehn, vierzehn, fünfzehn, sechzehn, siebzehn, achtzehn, neunzehn.|11, 12, 13, 14, 15, 16, 17, 18, 19.
-D|Frau Schmidt|Sehr gut! Und wie viele Personen sind im Kurs?|Rất tốt! Lớp mình có bao nhiêu người?
-D|Felix|Eins, zwei, drei … sechzehn! Wir sind sechzehn.|Một, hai, ba… mười sáu! Chúng ta có mười sáu người.
-D|Frau Schmidt|Nein, siebzehn – ich bin auch hier!|Không, mười bảy chứ – cô cũng ở đây mà!
-L|Lớp học có bao nhiêu người (tính cả cô giáo)?|17|16|7
-R|Felix đếm từ số mấy đến số mấy?|von elf bis neunzehn (11–19)|von eins bis zehn (1–10)|von zwölf bis zwanzig (12–20)
-S|Zählen Sie bitte von zehn bis fünfzehn.|Zehn, elf, zwölf, dreizehn, vierzehn, fünfzehn.|zehn, elf, zwoelf, dreizehn, vierzehn, fuenfzehn|Đếm từ 10 đến 15.
-W|Viết bằng chữ: 12, 16, 17|zwölf, sechzehn, siebzehn|zwoelf, sechzehn, siebzehn
-G|num:10-19
-
-=24|Hai mươi đến sáu mươi|zwanzig; einundzwanzig; dreißig; vierzig; fünfzig; sechzig
-N|Hàng chục: 20 <b>zwanzig</b>, 30 <b>dreißig</b> (ß!), 40 vierzig, 50 fünfzig, 60 <b>sechzig</b> (bỏ s).
-N|Số 21–99 đọc <b>đơn vị trước, chục sau</b>, nối bằng <b>und</b>: 21 = <b>einundzwanzig</b> (một-và-hai mươi), 35 = fünfunddreißig, 48 = achtundvierzig.
-N|Chú ý: số 1 trong số ghép là <b>ein</b>- (einundzwanzig), không phải eins.
-D|Anna|Wir spielen Bingo! Die erste Zahl ist … einundzwanzig!|Chúng ta chơi bingo! Số đầu tiên là… hai mươi mốt!
-D|Felix|Einundzwanzig – ja, hier!|Hai mươi mốt – có, đây!
-D|Anna|Dann: vierzig … dreißig … fünfundfünfzig!|Tiếp theo: bốn mươi… ba mươi… năm mươi lăm!
-D|Felix|Dreißig habe ich auch! Und fünfzig?|Mình cũng có ba mươi! Còn năm mươi?
-D|Anna|Nein, nicht fünfzig – fünfundfünfzig.|Không, không phải năm mươi – năm mươi lăm.
-D|Felix|Schade! Und sechzig?|Tiếc quá! Còn sáu mươi?
-D|Anna|Sechzig … Bingo für Lena!|Sáu mươi… Lena bingo rồi!
-L|Số đầu tiên Anna đọc là số nào?|21|12|20
-R|Anna đọc số nào (không phải 50)?|55 (fünfundfünfzig)|15 (fünfzehn)|45 (fünfundvierzig)
-S|Wie viel ist zwanzig plus zwanzig?|Vierzig.|vierzig/40|20 + 20 = ?
-W|Viết bằng chữ: 21, 30, 46|einundzwanzig, dreißig, sechsundvierzig|einundzwanzig, dreissig, sechsundvierzig
-G|num:20-69
-
-=25|Đến một triệu|siebzig; achtzig; neunzig; hundert; tausend; Million
-N|70 <b>siebzig</b> (bỏ en), 80 <b>achtzig</b>, 90 <b>neunzig</b>, 100 <b>(ein)hundert</b>, 1000 <b>(ein)tausend</b>, 1 000 000 <b>eine Million</b>.
-N|Số lớn viết liền một từ: 125 = <b>hundertfünfundzwanzig</b>, 2026 = <b>zweitausendsechsundzwanzig</b>.
-N|Năm trước 2000 đọc theo trăm: 1999 = <b>neunzehnhundertneunundneunzig</b>.
-D|Lena|Wie viele Menschen wohnen in Berlin?|Có bao nhiêu người sống ở Berlin?
-D|Anna|Fast vier Millionen!|Gần bốn triệu!
-D|Lena|Und in Hanoi, Felix?|Còn ở Hà Nội, Felix?
-D|Felix|In Hanoi wohnen über acht Millionen Menschen.|Ở Hà Nội có hơn tám triệu người.
-D|Lena|Wow! Und in meinem Dorf wohnen nur neunhundert.|Chà! Còn ở làng của mình chỉ có chín trăm người.
-L|Có bao nhiêu người sống ở Berlin?|gần 4 triệu|hơn 8 triệu|900
-R|Bao nhiêu người sống ở làng của Lena?|900|9000|90
-S|Wie viel ist fünfzig plus fünfzig?|Hundert.|hundert/100|50 + 50 = ?
-W|Viết bằng chữ: 70, 99, 1000|siebzig, neunundneunzig, tausend|siebzig, neunundneunzig, tausend
-G|num:60-1000
-
-=26|Bạn bao nhiêu tuổi?|Alter; alt; jung; Jahr
-N|Hỏi tuổi: <b>Wie alt bist du?</b> / <b>Wie alt sind Sie?</b> — <b>Ich bin 25 (Jahre alt).</b>
-N|<b>das Jahr</b> (số nhiều: die Jahre) = năm. <b>das Alter</b> = tuổi (trong biểu mẫu: <i>Alter: 25</i>).
-N|<b>alt</b> = già / cũ ↔ <b>jung</b> = trẻ.
-D|Tom|Felix, wie alt bist du?|Felix, bạn bao nhiêu tuổi?
-D|Felix|Ich bin vierundzwanzig Jahre alt. Und du?|Mình hai mươi bốn tuổi. Còn bạn?
-D|Tom|Ich bin dreißig.|Mình ba mươi.
-D|Felix|Und Frau Schmidt? Wie alt ist sie?|Còn cô Schmidt? Cô ấy bao nhiêu tuổi?
-D|Tom|Ich weiß es nicht. Aber sie ist noch jung!|Mình không biết. Nhưng cô ấy vẫn còn trẻ!
-L|Felix bao nhiêu tuổi?|24|34|42
-R|Tom bao nhiêu tuổi?|30|13|24
-S|Wie alt sind Sie?|Ich bin … Jahre alt.|bin|Hãy nói tuổi của bạn.
-W|Viết câu hỏi tuổi thân mật và câu trả lời: 25 tuổi.|Wie alt bist du? – Ich bin fünfundzwanzig Jahre alt.|wie alt bist du, fuenfundzwanzig/25
-G|num:13-99; opp
-
-=27|Số điện thoại & động từ haben|haben; Handy; Telefonnummer; E-Mail; Nummer
-N|<b>haben</b> (có) hơi bất quy tắc: ich <b>habe</b>, du <b>hast</b>, er/sie <b>hat</b>, wir haben, ihr habt, sie/Sie haben.
-N|<b>Wie ist Ihre Telefonnummer?</b> / <b>Hast du ein Handy?</b> — Số điện thoại đọc từng số hoặc từng cặp: 0176 = null-eins-sieben-sechs.
-N|<b>das Handy</b> = điện thoại di động (người Đức không nói “mobile”!). <b>die E-Mail</b>; @ đọc là <b>„ät“</b>, dấu chấm là <b>„Punkt“</b>.
-D|Anna|Felix, hast du ein Handy?|Felix, bạn có điện thoại di động không?
-D|Felix|Ja, natürlich.|Có, tất nhiên.
-D|Anna|Wie ist deine Telefonnummer?|Số điện thoại của bạn là gì?
-D|Felix|Null-eins-sieben-sechs, vierunddreißig, fünfundfünfzig, einundzwanzig.|0176 – 34 – 55 – 21.
-D|Anna|Danke. Und hast du auch eine E-Mail-Adresse?|Cảm ơn. Thế bạn có địa chỉ email không?
-D|Felix|Ja: felix Punkt neumann ät mail Punkt de.|Có: felix.neumann@mail.de
-L|Số điện thoại của Felix là gì?|0176 34 55 21|0176 43 55 21|0167 34 55 12
-R|Trong địa chỉ email, “ät” là ký hiệu nào?|@|.|-
-S|Haben Sie ein Handy?|Ja, ich habe ein Handy.|habe|Bạn có điện thoại di động không? Trả lời câu đầy đủ.
-W|Viết câu hỏi lịch sự: “Ông/bà có điện thoại di động không?”|Haben Sie ein Handy?|haben sie, handy
-G|conj:haben
-
-=28|Địa chỉ|Adresse; Straße; Hausnummer; Postleitzahl; Wohnort
-N|Địa chỉ ở Đức: <b>tên đường + số nhà</b>, rồi <b>mã bưu chính + thành phố</b>: <i>Goethestraße 12, 10115 Berlin</i>.
-N|<b>Wie ist Ihre Adresse?</b> — <b>Ich wohne in der</b> Goethestraße 12. (die Straße → in der Straße)
-N|Trong biểu mẫu: <b>Straße, Hausnummer, Postleitzahl (PLZ), Wohnort</b> (nơi ở).
-D|Sekretärin|Wie ist Ihre Adresse, bitte?|Xin cho biết địa chỉ của anh?
-D|Felix|Ich wohne in der Goethestraße.|Tôi sống ở phố Goethe.
-D|Sekretärin|Und die Hausnummer?|Còn số nhà?
-D|Felix|Zwölf.|Mười hai.
-D|Sekretärin|Wie ist die Postleitzahl?|Mã bưu chính là gì?
-D|Felix|Eins-null-eins-eins-fünf. Mein Wohnort ist Berlin.|1-0-1-1-5. Nơi ở của tôi là Berlin.
-L|Số nhà của Felix là bao nhiêu?|12|20|2
-R|Mã bưu chính của Felix là gì?|10115|10151|11015
-S|Wie ist Ihre Adresse?|Ich wohne in der …straße …|wohne/strasse|Hãy nói địa chỉ của bạn (có thể bịa).
-W|Viết địa chỉ: phố Goethe số 12, mã 10115, Berlin.|Goethestraße 12, 10115 Berlin|goethestrasse 12, 10115 berlin
+=11|Bữa sáng & món yêu thích|anfangen; Termin; beginnen; aufhören; schon; noch; Essen; Frühstück; Mittagessen; Abendessen; frühstücken; essen; Brot; Brötchen; Butter; Marmelade; Käse; Wurst; Ei; Hunger; gern; Fleisch; Hähnchen; Fisch; Reis; Nudel
+N|Ba bữa chính: <b>das Frühstück</b> (sáng), <b>das Mittagessen</b> (trưa), <b>das Abendessen</b> (tối). Động từ tương ứng: <b>frühstücken</b>, <b>essen</b>. Nói về bữa ăn: <i>Ich frühstücke um sieben.</i>
+N|<b>Cách nhớ “gern”:</b> <b>Ich esse gern Brot</b> = tôi thích ăn bánh mì. Càng <b>gern</b> thì càng thích; <b>lieber</b> (thích hơn) và <b>am liebsten</b> (thích nhất). Nhớ bằng bậc thang: gern → lieber → am liebsten.
+N|Danh từ: <b>das Brot</b>, <b>das Brötchen</b> (bánh mì nhỏ). Đuôi <b>-chen</b> luôn là <b>das</b> (đã học ở kit 5 của chặng này).
+P|Âm “ö” và “ü”|Brötchen, Frühstück, Mittagessen
+C|Brot (bánh mì)|Brot|Brötchen (bánh nhỏ)|Brötchen
+D|Anna|Was frühstückst du gern, Tom?|Bạn thích ăn gì vào bữa sáng, Tom?
+D|Tom|Ich esse gern Brötchen mit Butter und Marmelade.|Tôi thích ăn bánh nhỏ với bơ và mứt.
+D|Anna|Ich habe Hunger! Ich esse Käse oder Wurst.|Tôi đói quá! Tôi ăn phô mai hoặc xúc xích.
+D|Tom|Und Eier? Essen Sie gern Eier?|Còn trứng? Bạn có thích ăn trứng không?
+D|Anna|Ja, am liebsten Fisch. Aber Fleisch esse ich nicht oft.|Có, thích nhất là cá. Nhưng thịt thì tôi ít ăn.
+L|Anna thích ăn gì nhất?|Fisch.|Brötchen.|Marmelade.
+R|Tom thích ăn gì với bánh?|Butter und Marmelade.|Käse und Wurst.|Eier.
+S|Nói món bạn thích ăn sáng.|Ich esse gern Brot.|gern, esse|Nói món yêu thích.
+S|Hỏi người khác có đói không.|Hast du Hunger?|hast du hunger, hunger|Hỏi bạn có đói không.
+W|Viết 2 câu: bữa sáng của bạn và món bạn thích nhất.|Ich frühstücke um sieben. Am liebsten esse ich Fisch.|frühstücke, am liebsten, fisch
+G|conj:essen,frühstücken
 G|art
+F|Ich esse ___ Brot. (thích, tính từ gern)|gern||||lieber|am liebsten
+F|Das ist ___ Brötchen. (một cái)|ein||||eine|einen
+F|Ich habe ___. (đói)|Hunger||||Durst|Kaffee
+F|Wir ___ um acht Uhr. (ăn sáng)|frühstücken||||frühstückst|frühstückt
+F|Ich esse ___ Fisch. (thích nhất)|am liebsten||lieber|gern
+F|Am Morgen esse ich ___ Eier. (thường)|oft||||nie|immer
 
-=29|Đánh vần & số thứ tự|buchstabieren; erste; zweite; dritte; einmal; Mal
-N|<b>Wie schreibt man das?</b> / <b>Können Sie das bitte buchstabieren?</b> — đánh vần theo bảng chữ cái: N–G–U–Y–E–N.
-N|Số thứ tự: <b>erste</b> (1.), <b>zweite</b> (2.), <b>dritte</b> (3.), vierte, fünfte, <b>siebte</b>, <b>achte</b>… từ 20 thêm <b>-ste</b>: zwanzigste.
-N|<b>einmal</b> = một lần, <b>das Mal</b> = lần: <i>zum ersten Mal</i> (lần đầu tiên), <i>noch einmal</i> (thêm lần nữa).
-P|Bảng chữ cái|A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z, Ä, Ö, Ü, ß
-D|Sekretärin|Wie ist Ihr Familienname?|Họ của anh là gì?
-D|Felix|Neumann.|Neumann.
-D|Sekretärin|Wie bitte? Buchstabieren Sie bitte.|Gì cơ? Anh đánh vần giúp tôi.
-D|Felix|N – G – U – Y – E – N.|N – G – U – Y – E – N.
-D|Sekretärin|Danke. Sind Sie zum ersten Mal in Deutschland?|Cảm ơn. Anh đến Đức lần đầu à?
-D|Felix|Ja, das erste Mal. Mein Bruder ist schon das zweite Mal hier.|Vâng, lần đầu tiên. Anh trai tôi thì đến đây lần thứ hai rồi.
-L|Chữ cái thứ ba Felix đánh vần là gì?|U|G|Y
-R|Felix đến Đức lần thứ mấy?|lần đầu tiên|lần thứ hai|lần thứ ba
-S|Buchstabieren Sie bitte Ihren Vornamen.|F – E – L – I – X.||Đánh vần tên của bạn bằng bảng chữ cái tiếng Đức.
-W|Viết bằng chữ: “lần đầu tiên”|das erste Mal|erste/ersten, mal
-G|ord
+=12|Rau củ, trái cây & nấu ăn|Gemüse; Kartoffel; Tomate; Salat; Zwiebel; Obst; Apfel; Banane; Orange; mögen; Kuchen; Schokolade; Zucker; süß; lecker; kochen; Suppe; Salz; scharf; frisch; schmecken; Pizza; lieber; etwas; Getränk; trinken; Wasser
+N|Tên rau củ và trái cây: <b>die Kartoffel</b> (khoai tây), <b>die Tomate</b>, <b>der Salat</b>, <b>die Zwiebel</b> (hành tây), <b>das Gemüse</b> (rau), <b>das Obst</b> (trái cây), <b>der Apfel</b> (táo), <b>die Banane</b>, <b>die Orange</b>.
+N|<b>Cách nhớ theo màu và hình dạng:</b> gắn từ với hình ảnh: Apfel = quả táo đỏ, Zwiebel = củ hành làm bạn khóc. Đặt câu với từ mới để ghi nhớ lâu hơn.
+N|Động từ <b>schmecken</b> (có vị): <i>Das schmeckt lecker!</i> (ngon quá!) → người Đức dùng khi khen món ăn. Hỏi: <b>Wie schmeckt das?</b>
+P|Âm “s” và “sch”|süß, scharf, Salat, Schokolade
+C|scharf (cay)|scharf|süß (ngọt)|süß
+D|Lehrer|Was kochst du heute, Anna?|Hôm nay bạn nấu gì, Anna?
+D|Anna|Ich koche Suppe mit Kartoffeln und Gemüse.|Tôi nấu súp khoai tây và rau củ.
+D|Lehrer|Mmm, das schmeckt sicher lecker! Hast du Zwiebeln?|Mm, chắc ngon lắm! Bạn có hành không?
+D|Anna|Ja, und ein bisschen Salz. Die Suppe ist nicht scharf.|Có, và một chút muối. Súp không cay đâu.
+D|Lehrer|Dann bringe ich einen Kuchen. Ich liebe Schokolade!|Vậy tôi mang một cái bánh. Tôi rất thích sô-cô-la!
+L|Anna nấu gì?|Suppe.|Kuchen.|Pizza.
+R|Lehrer mang gì?|Einen Kuchen.|Salz.|Eine Banane.
+S|Nói bạn thích món nào: rau, trái cây.|Ich esse gern Obst, besonders Äpfel.|obst, äpfel|Nói sở thích về trái cây.
+S|Bạn nghĩ món này có ngon không?|Das schmeckt lecker!|schmeckt, lecker|Khen món ăn.
+W|Viết danh sách mua rau: 3 loại rau.|Kartoffeln, Tomaten, Salat|kartoffeln, tomaten, salat
+G|conj:kochen,schmecken
+G|akk
+F|Ich koche eine ___. (súp)|Suppe||Salat|Pizza
+F|Das ___ lecker! (ngon, có vị)|schmeckt||schmeckst|schmecke
+F|Ich ___ eine Banane. (ăn)|esse||isst|essen
+F|Der Kuchen ist ___. (ngọt)|süß||scharf|frisch
+F|Ich mag ___ Tomaten. (một, mạo từ không xác định)|keine||eine|einen
+F|Das ist ___ Apfel. (một quả táo)|ein||einen|eine
 
-=30|Ôn tập chặng 3|*
-D|Sekretärin|Sprachschule Berlin, guten Tag!|Trường ngôn ngữ Berlin, xin chào!
-D|Lena|Guten Tag, mein Name ist Lena Klein. Ich möchte einen Kurs machen.|Xin chào, tôi tên là Lena Klein. Tôi muốn học một khoá.
-D|Sekretärin|Gern. Wie alt sind Sie?|Vâng. Chị bao nhiêu tuổi?
-D|Lena|Ich bin zweiundzwanzig.|Tôi hai mươi hai.
-D|Sekretärin|Und Ihre Telefonnummer?|Còn số điện thoại của chị?
-D|Lena|Null-eins-fünf-zwei, achtundsechzig, neunzehn, dreiunddreißig.|0152 – 68 – 19 – 33.
-D|Sekretärin|Und Ihre Adresse?|Còn địa chỉ?
-D|Lena|Bergstraße vierzehn, eins-null-vier-zwei-null Berlin.|Bergstraße 14, 10420 Berlin.
-L|Lena bao nhiêu tuổi?|22|32|21
-L|Số nhà của Lena là bao nhiêu?|14|40|4
-R|Số điện thoại của Lena là gì?|0152 68 19 33|0152 86 19 33|0152 68 90 33
-S|Wie ist Ihre Telefonnummer?|Meine Telefonnummer ist …|nummer/null|Nói số điện thoại của bạn (có thể bịa).
-W|Điền phiếu: viết họ, tên, tuổi, địa chỉ của bạn (mỗi mục một dòng).|Familienname: … / Vorname: … / Alter: … / Adresse: …|
+=13|Đồ uống & gọi món ở quán|Kaffee; Tee; möchten; Milch; Saft; Durst; Cola; Bier; Wein; Glas; Flasche; voll; Café; Tasse; mit; ohne; Restaurant; Person; besetzt; Speisekarte; bestellen; Ich hätte gern …; nehmen; Kellner; Teller; Messer
+N|Gọi đồ uống lịch sự: <b>Ich möchte einen Kaffee.</b> (tôi muốn một ly cà phê). <b>Ich hätte gern …</b> (tôi muốn … ), dùng khi gọi món. <b>ohne</b> (không có) và <b>mit</b> (có) đi với danh từ: <i>mit Milch, ohne Zucker</i>.
+N|<b>Cách nhớ “mit” và “ohne”:</b> hai từ đối nghĩa đi cặp: <b>mit</b> = “with”, <b>ohne</b> = “without”. Luyện bằng cặp: <i>Kaffee mit Milch / Kaffee ohne Milch</i>.
+N|Trong câu có <b>einen / eine / ein</b>: giống đực <b>einen Kaffee</b>, giống cái <b>eine Cola</b>, giống trung <b>ein Wasser</b>. Đây là cách 4 (Akkusativ).
+P|Âm “tr” và “tz”|trinken, Tee, Milch, Flasche
+C|Tee (trà)|Tee|Kaffee (cà phê)|Kaffee
+D|Kellner|Guten Tag! Was möchten Sie trinken?|Chào bạn! Bạn muốn uống gì?
+D|Anna|Ich hätte gern einen Kaffee mit Milch.|Tôi muốn một ly cà phê có sữa.
+D|Tom|Für mich bitte eine Cola ohne Eis.|Cho tôi một ly cô-ca không đá.
+D|Kellner|Gern. Möchten Sie auch etwas essen?|Vâng. Bạn có muốn ăn gì không?
+D|Tom|Nein, danke. Wir trinken nur etwas.|Không, cảm ơn. Chúng tôi chỉ uống thôi.
+L|Anna gọi gì?|Kaffee mit Milch.|Kaffee ohne Milch.|Tee mit Zucker.
+R|Tom muốn gì?|Eine Cola ohne Eis.|Ein Wasser mit Eis.|Einen Tee mit Milch.
+S|Gọi một ly cà phê có sữa.|Ich hätte gern einen Kaffee mit Milch.|hätte gern, kaffee, milch|Gọi đồ uống lịch sự.
+S|Bạn muốn uống gì?|Ich möchte ein Wasser.|möchte, wasser|Nói đồ uống bạn muốn.
+W|Viết một đơn gọi đồ: 2 đồ uống.|Ich hätte gern einen Tee und eine Cola.|hätte gern, tee, cola
+G|conj:trinken,möchten
+G|akk
+F|Ich ___ einen Tee. (muốn, lịch sự)|möchte||möchtest|möchten
+F|Ich trinke Kaffee ___ Milch. (có)|mit||ohne|und
+F|Ich trinke Wasser ___ Zucker. (không có)|ohne||mit|oder
+F|Ich hätte ___ Bier. (một, giống trung, cách 4)|ein||eine|einen
+F|Wir ___ eine Cola. (uống)|trinken||trinkt|trinke
+F|Der Kellner bringt ___ Kaffee. (một ly, giống đực)|einen||ein|eine
+
+=14|Ở nhà hàng & thanh toán|Gabel; Löffel; bringen; Rechnung; bezahlen; Stimmt so.; geben; Kantine; nichts; leer; Eis; einkaufen; kaufen; Supermarkt; brauchen; kosten; wie viel; Euro; Cent; Preis; billig; teuer; zu@a1-trang-tu; nur; Angebot; Geschäft; Laden
+N|Ở nhà hàng: <b>die Speisekarte</b> (thực đơn), <b>bestellen</b> (gọi món), <b>bringen</b> (mang tới), <b>die Rechnung</b> (hoá đơn), <b>bezahlen</b> (thanh toán). Gợi ý tiền boa: <b>Stimmt so.</b> (giữ tiền thừa).
+N|<b>Cách nhớ từ theo tình huống:</b> hãy tưởng tượng bạn đang ngồi ở nhà hàng và tự nói từng câu. Ví dụ: “Die Rechnung, bitte!” (làm ơn cho hoá đơn).
+N|Đồ dùng ăn: <b>der Teller</b>, <b>das Messer</b>, <b>die Gabel</b>, <b>der Löffel</b>. Ở quán tự phục vụ: <b>die Kantine</b>. Không có gì: <b>nichts</b>; bàn trống: <b>frei</b>; bàn đầy: <b>besetzt</b>.
+P|Từ “Speisekarte” và “bezahlen”|Speisekarte, bezahlen, Rechnung
+C|besetzt (có người)|besetzt|frei (trống)|frei
+D|Anna|Entschuldigung, ist hier noch frei?|Xin lỗi, chỗ này còn trống không?
+D|Kellner|Ja, bitte. Hier ist die Speisekarte.|Vâng, mời. Đây là thực đơn.
+D|Anna|Ich nehme die Suppe und einen Salat.|Tôi lấy súp và một đĩa salat.
+D|Kellner|Gern. Und zum Trinken?|Vâng. Còn đồ uống ạ?
+D|Anna|Danke, nichts mehr. Die Rechnung, bitte! Stimmt so.|Cảm ơn, không cần gì nữa. Cho tôi hoá đơn! Giữ tiền thừa nhé.
+L|Anna gọi món gì?|Suppe und Salat.|Kaffee und Kuchen.|Fisch.
+R|Anna trả tiền thế nào?|Stimmt so.|Ich bezahle nicht.|Die Speisekarte.
+S|Hỏi xem chỗ có còn trống không.|Ist hier noch frei?|ist hier noch frei, frei|Hỏi chỗ ngồi.
+S|Gọi món: súp và salat.|Ich nehme die Suppe und einen Salat.|nehme, suppe, salat|Gọi món.
+W|Viết một đoạn ngắn: gọi món và xin hoá đơn.|Ich nehme einen Salat. Die Rechnung, bitte!|nehme, salat, rechnung
+G|conj:bestellen,bezahlen
+G|akk
+F|Ich ___ die Suppe. (gọi, lấy)|nehme||nimmst|nimmt
+F|Die ___, bitte! (hoá đơn)|Rechnung||||Speisekarte|Gabel
+F|Wir ___ die Rechnung. (thanh toán)|bezahlen||bezahlt|bezahle
+F|Der Tisch ist ___. (có người)|besetzt||frei|leer
+F|Haben Sie ___ Tisch? (một, giống đực)|einen||eine|ein
+F|Ich möchte ___. (không gì, không)|nichts||nicht|nie
+
+=15|Mua sắm & giá tiền|Bäckerei; Markt; Kiosk; Kilo; Gramm; Liter; Stück; Packung; Geld; bar; Karte; Kasse; Tüte; geöffnet; geschlossen; öffnen; schließen; suchen; finden; welcher; Größe; Das ist alles.; verkaufen; genau; fast; Wohnung
+N|Hỏi giá: <b>Wie viel kostet das?</b> (cái này bao nhiêu?). Trả lời: <b>Das kostet zehn Euro.</b> Đơn vị: <b>der Euro</b> (€), <b>der Cent</b> (c). Ví dụ: 2,50 € = zwei Euro fünfzig.
+N|<b>Cách nhớ cách đọc tiền:</b> “2,50 €” = zwei Euro fünfzig: đọc phần nguyên trước, phần lẻ sau. Mua đồ theo đơn vị: <b>ein Kilo Äpfel</b>, <b>ein Liter Milch</b>, <b>eine Packung Eier</b>.
+N|Mua hàng: <b>billig</b> (rẻ), <b>teuer</b> (đắt), <b>das Angebot</b> (khuyến mãi). Ở cửa hàng: <b>Ich suche …</b> (tôi tìm …), <b>Ich brauche …</b> (tôi cần …). Thanh toán: <b>bar</b> (tiền mặt), <b>mit Karte</b> (thẻ), <b>die Kasse</b> (quầy thu ngân).
+P|Số có đơn vị|zwei Euro, ein Kilo, drei Liter, fünfzig Cent
+C|billig (rẻ)|billig|teuer (đắt)|teuer
+D|Verkäuferin|Guten Tag! Was brauchen Sie?|Chào bạn! Bạn cần gì?
+D|Anna|Ich brauche ein Kilo Äpfel und eine Packung Milch.|Tôi cần một kilo táo và một hộp sữa.
+D|Verkäuferin|Die Äpfel kosten drei Euro. Die Milch kostet einen Euro.|Táo giá 3 euro. Sữa giá 1 euro.
+D|Anna|Wie viel kostet die Tüte? Ist das billig?|Cái túi giá bao nhiêu? Có rẻ không?
+D|Verkäuferin|Zehn Cent. Zahlen Sie bar oder mit Karte?|Mười xu. Bạn trả tiền mặt hay thẻ?
+L|Anna mua mấy kilo táo?|Ein Kilo.|Zwei Kilo.|Drei Liter.
+R|Milch giá bao nhiêu?|Einen Euro.|Drei Euro.|Zehn Cent.
+S|Hỏi giá một món đồ.|Wie viel kostet das?|wie viel kostet, kostet|Hỏi giá.
+S|Nói bạn đang tìm gì.|Ich suche eine Tasche.|suche, tasche|Nói bạn đang tìm món đồ.
+W|Viết một danh sách mua sắm có số lượng và giá.|Ein Kilo Äpfel, zwei Euro. Eine Packung Milch, einen Euro.|kilo, packung, euro
+G|conj:kosten,kaufen
+G|num:price
+F|Das Brot kostet zwei ___. (euro)|Euro||Cent|Kilo
+F|Ich brauche ein ___ Milch. (lít)|Liter||Kilo|Stück
+F|Das ist ___ teuer. (rất đắt)|sehr||zu|nur
+F|Ich zahle mit ___. (thẻ)|Karte||Kasse|Angebot
+F|Wie ___ kostet das? (bao nhiêu)|viel||vielen|viele
+F|Ich ___ eine Tasche. (mua)|kaufe||kaufst|kauft

@@ -1,156 +1,128 @@
-#|2|Giới thiệu bản thân|Nói tên, quê quán, nơi ở, ngôn ngữ; chia động từ ở thì hiện tại; câu hỏi W và câu hỏi Có/Không.
+#|2|Gia đình, giờ giấc & thời gian|Nói về gia đình và tình trạng hôn nhân; đại từ sở hữu mein/dein/unser/Ihr; hỏi và nói giờ; các ngày, tháng, mùa, ngày sinh.
 
-=11|Tôi tên là…|ich; du; Sie@a1-dai-tu; heißen; Name; wie
-N|Đại từ: <b>ich</b> = tôi, <b>du</b> = bạn (thân mật), <b>Sie</b> = ông/bà/anh/chị (lịch sự).
-N|Động từ đổi đuôi theo người nói: <b>ich heiß<u>e</u></b>, <b>du heiß<u>t</u></b>, <b>Sie heiß<u>en</u></b>. (Gốc heiß- kết thúc bằng ß nên với du chỉ thêm -t.)
-N|Hỏi tên: <b>Wie heißen Sie?</b> / <b>Wie heißt du?</b> / <b>Wie ist Ihr Name?</b> — Trả lời: <b>Ich heiße …</b> / <b>Mein Name ist …</b>
-D|Frau Schmidt|Guten Tag! Ich heiße Schmidt. Wie heißen Sie?|Xin chào! Tôi tên là Schmidt. Anh tên là gì?
-D|Felix|Ich heiße Felix Neumann.|Tôi tên là Felix Neumann.
-D|Frau Schmidt|Wie bitte? Wie ist Ihr Name?|Gì cơ? Tên anh là gì?
-D|Felix|Mein Name ist Felix Neumann.|Tên tôi là Felix Neumann.
-D|Tom|Hallo! Ich bin Tom. Und wie heißt du?|Chào! Mình là Tom. Còn bạn tên gì?
-D|Felix|Ich heiße Felix.|Mình tên Felix.
-L|Cô giáo tên là gì?|Schmidt|Felix|Tom
-R|Tom hỏi Felix câu nào?|Wie heißt du?|Wie heißen Sie?|Wie geht es dir?
-S|Wie heißen Sie?|Ich heiße …|heisse/name ist/bin|Hãy nói tên của bạn.
-W|Viết câu hỏi tên một người bạn (thân mật).|Wie heißt du?|wie, heisst du
-G|conj:heißen
+=6|Gia đình & mein / dein|Hausnummer; Postleitzahl; Wohnort; buchstabieren; erste; zweite; dritte; einmal; Mal; Familie; Vater; Mutter; Eltern; mein; Bruder; Schwester; Geschwister; dein; kein; Kind; Sohn; Tochter; Baby; sein@a1-dai-tu; Großvater; Großmutter
+N|Đại từ sở hữu đi với danh từ giống: <b>mein Vater</b> (bố tôi, giống đực), <b>meine Mutter</b> (mẹ tôi, giống cái), <b>mein Kind</b> (con tôi, giống trung). Quy tắc: <b>mein/dein</b> thay đổi theo giống của danh từ sau nó.
+N|<b>Cách nhớ:</b> <b>mein</b> → “m” + “ein” = “một cái của tôi”: der/die/das → mein/meine/mein. Nhắc lại bằng câu: <i>Das ist mein Bruder, das ist meine Schwester, das ist mein Kind.</i>
+N|Hỏi: <b>Wie viele Geschwister hast du?</b> (bạn có mấy anh chị em?). <b>Geschwister</b> là số nhiều, không có số ít.
+P|Âm “ei”, “ä”, “ü”|mein, Schwester, Mutter, Vater, Bruder
+C|Đuôi -er và -ter|Vater, Bruder, Mutter|Số ít/số nhiều|Eltern, Geschwister
+D|Anna|Das ist mein Vater, das ist meine Mutter.|Đây là bố tôi, đây là mẹ tôi.
+D|Tom|Hast du Geschwister, Anna?|Bạn có anh chị em không, Anna?
+D|Anna|Ja, ich habe eine Schwester und einen Bruder.|Có, tôi có một chị gái và một anh trai.
+D|Tom|Und dein Kind? Wie alt ist dein Sohn?|Còn con của bạn? Con trai bạn bao nhiêu tuổi?
+D|Anna|Mein Sohn ist drei Jahre alt. Meine Tochter ist fünf.|Con trai tôi 3 tuổi. Con gái tôi 5 tuổi.
+L|Anna có mấy anh chị em?|Eine Schwester und einen Bruder.|Zwei Schwestern.|Keine Geschwister.
+R|Con trai của Anna mấy tuổi?|Drei Jahre alt.|Fünf Jahre alt.|Zwei Jahre alt.
+S|Giới thiệu gia đình bạn: Das ist mein …|Das ist meine Mutter.|meine mutter, das ist|Giới thiệu một người thân.
+S|Bạn có mấy anh chị em?|Ich habe eine Schwester.|habe, schwester, bruder|Nói số anh chị em của bạn.
+W|Viết 3 câu giới thiệu: bố, mẹ, và một người trong gia đình.|Das ist mein Vater. Das ist meine Mutter. Das ist mein Bruder.|mein, meine, mutter, vater
+G|poss
+G|conj:haben
+F|Das ist ___ Vater. (bố tôi)|mein||||meine|dein
+F|Das ist ___ Mutter. (mẹ tôi)|meine||||mein|dein
+F|Das ist ___ Kind. (con tôi)|mein||||meine|dein
+F|Hast du ___ Schwester? (bạn có)|eine||||ein|keine
+F|Ich ___ einen Bruder. (có)|habe||||hast|hat
+F|Das ist ___ Tochter. (con gái bạn)|deine||||dein|mein
 
-=12|Tôi đến từ…|kommen; woher; aus; Vietnam; Deutschland; Land
-N|<b>Woher kommen Sie?</b> / <b>Woher kommst du?</b> — <b>Ich komme aus</b> Vietnam / Deutschland.
-N|Chia: ich komm<b>e</b>, du komm<b>st</b>, er/sie komm<b>t</b>, Sie komm<b>en</b>. Đuôi động từ ở hiện tại: <b>-e, -st, -t, -en, -t, -en</b>.
-N|Phần lớn tên nước không có mạo từ (aus Vietnam, aus Deutschland). Một số có: <i>aus der Schweiz, aus der Türkei, aus den USA</i>. <b>das Land</b> = đất nước.
-D|Frau Schmidt|Felix, woher kommen Sie?|Felix, anh đến từ đâu?
-D|Felix|Ich komme aus Vietnam.|Tôi đến từ Việt Nam.
-D|Frau Schmidt|Und Sie, Tom? Aus welchem Land kommen Sie?|Còn anh, Tom? Anh đến từ nước nào?
-D|Tom|Ich komme aus Österreich.|Tôi đến từ Áo.
-D|Felix|Und Sie, Frau Schmidt?|Còn cô, cô Schmidt?
-D|Frau Schmidt|Ich komme aus Deutschland, aus Hamburg.|Tôi đến từ Đức, từ Hamburg.
-L|Tom đến từ đâu?|aus Österreich|aus Deutschland|aus Vietnam
-R|Cô Schmidt đến từ thành phố nào?|Hamburg|Berlin|Wien
-S|Woher kommen Sie?|Ich komme aus Vietnam.|komme aus|Hãy nói bạn đến từ đâu.
-W|Viết câu hỏi lịch sự: “Ông/bà đến từ đâu?”|Woher kommen Sie?|woher kommen sie
-G|conj:kommen
+=7|Họ hàng & tình trạng hôn nhân|Großeltern; Opa; Oma; Onkel; Tante; unser; Ihr; Mann; Partner; ledig; verheiratet; geschieden; Familienstand; Freund; Freundin; lieben; heiraten; kennenlernen; Junge; Mädchen; Mensch; Leute; Dame; Nachbar; Gast; besuchen; alle
+N|Họ hàng: <b>Großvater/Opa</b> (ông), <b>Großmutter/Oma</b> (bà), <b>Onkel</b> (chú/bác/cậu), <b>Tante</b> (cô/dì). <b>Großeltern</b> = ông bà (số nhiều).
+N|<b>Cách nhớ:</b> Opa và Oma là cách gọi thân mật. Dùng <b>unser</b> (của chúng tôi) và <b>Ihr</b> (của các bạn/của họ) với cùng quy tắc đuôi như mein: <i>unser Haus, unsere Wohnung, unser Kind</i>.
+N|Tình trạng hôn nhân: <b>ledig</b> (độc thân), <b>verheiratet</b> (đã kết hôn), <b>geschieden</b> (đã ly hôn). Động từ: <b>heiraten</b> (kết hôn), <b>kennenlernen</b> (làm quen), <b>lieben</b> (yêu).
+P|Từ ghép “Großeltern”|Großeltern, Großvater, Großmutter
+C|Đuôi -ed|verheiratet|ledig|geschieden
+D|Felix|Bist du verheiratet, Anna?|Bạn kết hôn chưa, Anna?
+D|Anna|Nein, ich bin ledig. Mein Freund heißt Max.|Chưa, tôi độc thân. Bạn trai tôi tên Max.
+D|Felix|Wie habt ihr euch kennengelernt?|Hai bạn làm quen nhau thế nào?
+D|Anna|Auf einer Party. Unsere Familie kennt ihn sehr gut.|Ở một bữa tiệc. Gia đình chúng tôi biết anh ấy rất rõ.
+D|Felix|Meine Oma ist auch verheiratet. Sie ist sehr lieb.|Bà tôi cũng đã kết hôn. Bà rất dễ thương.
+L|Anna đang ở tình trạng nào?|Ledig.|Verheiratet.|Geschieden.
+R|Ai là Opa của Felix?|Der Vater von meiner Mutter.|Mein Bruder.|Mein Onkel.
+S|Bạn có độc thân không?|Ja, ich bin ledig.|ledig, verheiratet|Nói tình trạng của bạn.
+S|Bạn có ông bà không?|Ja, meine Großeltern wohnen in Hanoi.|großeltern|Nói về ông bà.
+W|Viết 2 câu: tình trạng hôn nhân của bạn và một người trong gia đình bạn.|Ich bin ledig. Meine Schwester ist verheiratet.|ledig, verheiratet, schwester
+G|poss
+G|conj:heiraten,lieben
+F|Ich bin ___. (độc thân)|ledig||||verheiratet|geschieden
+F|Das ist ___ Haus. (của chúng tôi)|unser||||unsere|unseren
+F|Das ist ___ Wohnung. (của các bạn)|eure||||euer|unsere
+F|Mein ___ wohnt in Berlin. (bà)|Großvater||||Großmutter|Oma
+F|Wir haben uns in der Schule ___. (làm quen)|kennengelernt||||kennen|kennenlernen
+F|Sie ___ ihren Mann. (yêu)|liebt||||lieben|lieb
 
-=13|Tôi sống ở…|wohnen; wo; in; Österreich; Schweiz
-N|<b>Wo wohnen Sie?</b> / <b>Wo wohnst du?</b> — <b>Ich wohne in</b> Berlin.
-N|Phân biệt: <b>Woher?</b> (từ đâu) → <b>aus</b>; <b>Wo?</b> (ở đâu) → <b>in</b>: <i>Ich komme <b>aus</b> Vietnam, aber ich wohne <b>in</b> Berlin.</i>
-N|Nước có mạo từ: die Schweiz → <b>in der Schweiz</b> / <b>aus der Schweiz</b>. Österreich (Áo) không có mạo từ: in Österreich (thủ đô: Wien).
-D|Felix|Woher kommst du, Sara?|Sara đến từ đâu?
-D|Sara|Ich komme aus der Schweiz, aus Zürich.|Mình đến từ Thuỵ Sĩ, từ Zürich.
-D|Felix|Und wo wohnst du jetzt?|Thế bây giờ bạn sống ở đâu?
-D|Sara|Ich wohne in Berlin. Und du? Wo wohnst du?|Mình sống ở Berlin. Còn bạn? Bạn sống ở đâu?
-D|Felix|Ich wohne auch in Berlin.|Mình cũng sống ở Berlin.
-D|Sara|Und Tom? Er kommt aus Österreich, richtig?|Còn Tom? Bạn ấy đến từ Áo, đúng không?
-D|Felix|Ja, aus Wien.|Đúng, từ Viên.
-L|Sara đến từ đâu?|aus der Schweiz|aus Österreich|aus Deutschland
-R|Bây giờ Sara sống ở đâu?|in Berlin|in Zürich|in Wien
-S|Wo wohnen Sie?|Ich wohne in …|wohne in|Hãy nói bạn sống ở đâu.
-W|Viết 2 câu: bạn đến từ đâu và sống ở đâu.|Ich komme aus Vietnam. Ich wohne in London.|komme aus, wohne in
-G|conj:wohnen
+=8|Mấy giờ rồi? – Giờ & người|Wie spät ist es?; Uhr; Zeit; wann; um; Stunde; Minute; Sekunde; halb; Viertel; vor; nach; gleich; Morgen; Vormittag; Mittag; Nachmittag; Abend; Nacht; heute; morgen; gestern; übermorgen; Tag; morgens; abends
+N|Hỏi giờ: <b>Wie spät ist es?</b> / <b>Wie viel Uhr ist es?</b> Trả lời: <b>Es ist acht Uhr.</b> Giờ rưỡi: <b>halb neun</b> = 8:30 (nghĩa đen: “nửa tới chín”). Mười lăm phút: <b>Viertel nach acht</b> (8:15), <b>Viertel vor neun</b> (8:45).
+N|<b>Cách nhớ giờ rưỡi:</b> “halb neun” = còn nửa tiếng nữa là chín giờ, nên là 8:30. Nhớ quy tắc: người Đức đếm <b>tới</b> giờ tiếp theo khi dùng “halb”.
+N|Từ chỉ thời điểm: <b>um</b> (lúc): <i>um acht Uhr</i>. <b>wann</b> (khi nào). Thời gian trong ngày: <b>Morgen</b> (sáng), <b>Vormittag</b>, <b>Mittag</b>, <b>Nachmittag</b>, <b>Abend</b>, <b>Nacht</b>. Lưu ý <b>heute Morgen</b> (sáng nay), <b>morgen Früh</b> (sáng mai).
+P|Số giờ kèm từ “Uhr”|acht Uhr, halb neun, Viertel nach acht
+C|halb (nửa)|halb|Viertel (một phần tư)|Viertel
+D|Anna|Entschuldigung, wie spät ist es?|Xin lỗi, mấy giờ rồi?
+D|Tom|Es ist halb neun. Der Kurs beginnt um neun.|Bây giờ là 8 giờ rưỡi. Lớp bắt đầu lúc 9 giờ.
+D|Anna|Oh, ich bin spät! Wann beginnt die Pause?|Ồ, tôi đến muộn! Khi nào nghỉ giải lao?
+D|Tom|Um elf Uhr. Am Vormittag haben wir eine Stunde.|Lúc 11 giờ. Buổi sáng chúng ta có một tiếng.
+D|Anna|Danke! Und wann essen wir am Mittag?|Cảm ơn! Còn trưa thì khi nào mình ăn?
+L|Lớp bắt đầu lúc mấy giờ?|Um neun Uhr.|Um halb neun.|Um elf Uhr.
+R|“Halb neun” nghĩa là mấy giờ?|8:30|9:30|8:00
+S|Hỏi giờ một người lạ.|Entschuldigung, wie spät ist es?|wie spät, entschuldigung|Hỏi giờ lịch sự.
+S|Nói bây giờ là 7 giờ 15.|Es ist Viertel nach sieben.|viertel nach sieben|Đọc giờ 7:15.
+W|Viết giờ: 8:30, 9:15, 10:45 bằng chữ.|halb neun, Viertel nach neun, Viertel vor elf|halb neun, viertel nach neun, viertel vor elf
+G|time:full|halb|viertel
+G|conj:kochen
+F|Es ist acht ___. (giờ)|Uhr
+F|Wir treffen uns ___ zehn Uhr. (lúc)|um
+F|Es ist halb ___. (chín, giờ rưỡi = 8:30)|neun
+F|Es ist ___ nach acht. (một phần tư)|Viertel||||halb|Uhr
+F|___ beginnt der Kurs? (khi nào)|Wann||||Wo|Wie
 
-=14|Động từ sein – Ai đây?|sein@a1-dong-tu-1; er; sie; es; wer
-N|<b>sein</b> (là, thì, ở) bất quy tắc — học thuộc: <b>ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind</b>.
-N|<b>er</b> = anh ấy (giống đực), <b>sie</b> = cô ấy (và: họ), <b>es</b> = nó (giống trung). Hỏi người: <b>Wer ist das?</b> — <b>Das ist</b> Anna. <b>Sie ist</b> Studentin.
-D|Felix|Wer ist das?|Đó là ai?
-D|Anna|Das ist Lukas. Er ist mein Bruder.|Đó là Lukas. Anh ấy là anh trai mình.
-D|Felix|Und wer ist das?|Còn đây là ai?
-D|Anna|Das ist Lena. Sie ist sehr nett.|Đây là Lena. Cô ấy rất dễ mến.
-D|Felix|Und du? Bist du Studentin?|Còn bạn? Bạn là sinh viên à?
-D|Anna|Ja, ich bin Studentin.|Ừ, mình là sinh viên.
-L|Lukas là ai?|anh/em trai của Anna|bạn của Anna|thầy giáo
-R|Anna là gì?|Studentin (sinh viên)|Lehrerin (giáo viên)|Ärztin (bác sĩ)
-S|Sind Sie Student?|Ja, ich bin Student. / Nein, ich bin …|bin|Trả lời: bạn có phải là sinh viên không?
-W|Viết: “Đây là Anna. Cô ấy đến từ Đức.”|Das ist Anna. Sie kommt aus Deutschland.|das ist anna, sie kommt aus deutschland
-G|conj:sein
+=9|Ngày trong tuần & thói quen|früh; spät; immer; oft; manchmal; nie; dauern; von; bis; sofort; bald; machen; arbeiten; schlafen; müde; Montag; Dienstag; Mittwoch; Donnerstag; Woche; Freitag; Samstag; Sonntag; Wochenende; frei; Januar; Februar
+N|Trạng từ tần suất: <b>immer</b> (luôn) &gt; <b>oft</b> (thường) &gt; <b>manchmal</b> (đôi khi) &gt; <b>nie</b> (không bao giờ). Đặt sau động từ: <i>Ich arbeite oft.</i>
+N|<b>Cách nhớ thứ tự tần suất:</b> hãy học như thang điểm 100%, 75%, 50%, 0%: immer → oft → manchmal → nie. Đặt câu: <i>Ich schlafe immer gut.</i>
+N|Ngày trong tuần đều là <b>der</b>: <b>der Montag</b>, <b>der Dienstag</b>… Nói “vào thứ mấy”: <b>am Montag</b> (am + ngày). Buổi trong ngày: <b>morgens</b> (buổi sáng hằng ngày), <b>abends</b> (buổi tối hằng ngày).
+P|Đuôi -tag và -ntag|Montag, Dienstag, Mittwoch, Donnerstag, Freitag
+C|morgen (mai)|morgen|morgens (buổi sáng hằng ngày)|morgens
+D|Tom|Was machst du heute?|Hôm nay bạn làm gì?
+D|Anna|Ich arbeite heute nicht. Ich schlafe lange.|Hôm nay tôi không làm việc. Tôi ngủ lâu.
+D|Tom|Und morgen? Hast du Zeit am Dienstag?|Còn mai? Thứ ba bạn có rảnh không?
+D|Anna|Ja, am Dienstag bin ich frei. Von neun bis zwölf.|Có, thứ ba tôi rảnh. Từ 9 đến 12 giờ.
+D|Tom|Gut. Ich bin oft müde, aber am Dienstag nicht!|Tốt. Tôi thường mệt, nhưng thứ ba thì không!
+L|Anna làm việc hôm nay không?|Nein, sie arbeitet nicht.|Ja, sie arbeitet immer.|Sie arbeitet morgens.
+R|Anna rảnh thứ mấy?|Am Dienstag.|Am Montag.|Am Freitag.
+S|Nói bạn hay làm gì vào buổi sáng.|Ich stehe morgens früh auf.|morgens, früh, aufstehen|Nói thói quen buổi sáng.
+S|Bạn có hay đi ngủ muộn không?|Ich schlafe manchmal spät.|manchmal, spät|Trả lời về tần suất.
+W|Viết lịch tuần: 3 ngày và điều bạn làm.|Am Montag arbeite ich. Am Dienstag bin ich frei.|am montag, am dienstag, arbeite, frei
+G|opp
+G|conj:arbeiten,schlafen
+G|seq:days
+F|Ich ___ heute nicht. (làm việc)|arbeite||arbeitest|arbeitet
+F|Wir ___ spät. (ngủ)|schlafen||schläft|schlafe
+F|Am ___ habe ich frei. (thứ hai)|Montag
+F|Ich bin ___ müde. (thường)|oft||nie|immer
+F|Ich trinke ___ Kaffee. (không bao giờ)|nie||immer|manchmal
+F|Am ___ gehe ich ins Kino. (thứ sáu)|Freitag||Samstag|Sonntag
 
-=15|Chúng tôi & các bạn|wir; ihr@a1-dai-tu; Vorname; Familienname; was
-N|Bảng đại từ: <b>ich, du, er/sie/es, wir, ihr, sie/Sie</b>. Đuôi động từ: ich wohn<b>e</b>, du wohn<b>st</b>, er wohn<b>t</b>, wir wohn<b>en</b>, ihr wohn<b>t</b>, sie/Sie wohn<b>en</b>.
-N|<b>ihr</b> = các bạn (nhiều người, thân mật). <b>wir</b> = chúng tôi / chúng ta.
-N|<b>der Vorname</b> = tên (Felix), <b>der Familienname</b> = họ (Neumann). Người Đức nói tên trước, họ sau. <b>Was ist Ihr Vorname?</b>
-D|Frau Schmidt|Tom, Sara – woher kommt ihr?|Tom, Sara – các bạn đến từ đâu?
-D|Sara|Wir kommen aus Österreich und aus der Schweiz.|Chúng em đến từ Áo và Thuỵ Sĩ.
-D|Frau Schmidt|Und Sie, Felix? Was ist Ihr Familienname?|Còn anh, Felix? Họ của anh là gì?
-D|Felix|Mein Familienname ist Neumann.|Họ của tôi là Neumann.
-D|Frau Schmidt|Und Felix ist Ihr Vorname?|Và Felix là tên của anh?
-D|Felix|Ja, richtig.|Vâng, đúng vậy.
-L|Tom và Sara nói gì?|Wir kommen aus Österreich und aus der Schweiz.|Wir wohnen in Berlin.|Wir kommen aus Deutschland.
-R|Họ của Felix là gì?|Neumann|Felix|Schmidt
-S|Was ist Ihr Vorname?|Mein Vorname ist …|vorname ist/heisse|Hãy nói tên (không phải họ) của bạn.
-W|Viết câu hỏi cho 2 người bạn: “Các bạn sống ở đâu?”|Wo wohnt ihr?|wo wohnt ihr
-G|conj:wohnen,kommen
-
-=16|Ngôn ngữ|sprechen; Sprache; Deutsch; Englisch; lernen
-N|<b>sprechen</b> đổi nguyên âm ở du/er: ich spreche, <b>du sprichst, er spricht</b>, wir sprechen. <b>lernen</b> chia đều: ich lerne, du lernst, er lernt.
-N|<b>Sprechen Sie Deutsch?</b> — Ja, ein bisschen. / Nein, ich spreche Englisch. Tên ngôn ngữ viết hoa và không có mạo từ: Deutsch, Englisch, Vietnamesisch.
-N|<b>die Sprache</b> = ngôn ngữ: <i>Ich spreche zwei Sprachen.</i>
-D|Tom|Felix, welche Sprachen sprichst du?|Felix, bạn nói những ngôn ngữ nào?
-D|Felix|Ich spreche Vietnamesisch und Englisch.|Mình nói tiếng Việt và tiếng Anh.
-D|Tom|Und Deutsch?|Còn tiếng Đức?
-D|Felix|Ich lerne Deutsch. Deutsch ist schwer!|Mình đang học tiếng Đức. Tiếng Đức khó lắm!
-D|Tom|Nein, du sprichst schon gut!|Không đâu, bạn nói giỏi rồi!
-L|Felix nói những ngôn ngữ nào?|Vietnamesisch und Englisch|Deutsch und Englisch|nur Vietnamesisch
-R|Felix nói gì về tiếng Đức?|Deutsch ist schwer.|Deutsch ist leicht.|Ich spreche gut Deutsch.
-S|Welche Sprachen sprechen Sie?|Ich spreche Vietnamesisch und Englisch. Ich lerne Deutsch.|spreche|Hãy nói bạn nói những ngôn ngữ nào.
-W|Viết: “Tôi học tiếng Đức. Bạn có nói tiếng Anh không?” (thân mật)|Ich lerne Deutsch. Sprichst du Englisch?|lerne deutsch, sprichst du englisch
-G|conj:sprechen,lernen
-
-=17|Câu hỏi Có/Không & phủ định|nicht; doch; Student; studieren; verstehen
-N|Câu hỏi Có/Không: động từ đứng <b>đầu câu</b>: <b>Bist du Student?</b> <b>Verstehen Sie das?</b>
-N|Phủ định bằng <b>nicht</b>: <i>Ich verstehe das nicht.</i> <i>Ich bin nicht Lehrer.</i>
-N|<b>doch</b> = “có chứ” — trả lời “có” cho câu hỏi phủ định: <i>Studierst du nicht? — <b>Doch</b>, ich studiere Medizin.</i>
-N|<b>der Student</b> (nam) / <b>die Studentin</b> (nữ); <b>studieren</b> = học đại học.
-D|Lena|Felix, bist du Student?|Felix, bạn là sinh viên à?
-D|Felix|Nein, ich bin nicht Student. Ich lerne Deutsch im Kurs.|Không, mình không phải sinh viên. Mình học tiếng Đức ở lớp.
-D|Lena|Ich studiere hier in Berlin. Ich bin Studentin.|Mình học đại học ở Berlin. Mình là sinh viên.
-D|Felix|Und Anna? Studiert sie nicht?|Còn Anna? Cô ấy không học đại học à?
-D|Lena|Doch! Sie studiert auch. Verstehst du?|Có chứ! Cô ấy cũng học đại học. Bạn hiểu không?
-D|Felix|Ja, ich verstehe.|Ừ, mình hiểu.
-L|Felix có phải sinh viên không?|Nein (không)|Ja (có)|Doch (có chứ)
-R|Anna có học đại học không?|Ja, sie studiert auch.|Nein, sie studiert nicht.|Sie lernt Deutsch im Kurs.
-S|Sind Sie Lehrer?|Nein, ich bin nicht Lehrer. / Ja, ich bin Lehrer.|bin|Trả lời: bạn có phải giáo viên không? (thử dùng nicht)
-W|Viết câu hỏi “Bạn hiểu không?” và câu trả lời “Không, tôi không hiểu.”|Verstehst du? – Nein, ich verstehe nicht.|verstehst du, verstehe nicht
-G|conj:verstehen,studieren
-
-=18|Lớp học tiếng Đức|Kurs; Lehrer; Lehrerin; zusammen; hier
-N|<b>der Lehrer</b> (thầy) / <b>die Lehrerin</b> (cô) — đuôi <b>-in</b> tạo danh từ giống cái, luôn là <b>die</b>.
-N|<b>der Kurs</b> = khoá học, lớp: <i>Ich bin im Deutschkurs.</i> <b>zusammen</b> = cùng nhau. <b>hier</b> = ở đây.
-N|Mỗi danh từ có giống <b>der</b> (đực), <b>die</b> (cái) hoặc <b>das</b> (trung). Hãy luôn học danh từ <b>cùng mạo từ</b>!
-D|Frau Schmidt|Herzlich willkommen im Kurs! Ich bin Ihre Lehrerin.|Chào mừng các bạn đến với lớp! Tôi là giáo viên của các bạn.
-D|Tom|Lernen wir hier zusammen?|Chúng ta học cùng nhau ở đây ạ?
-D|Frau Schmidt|Ja, wir lernen hier zusammen, von Montag bis Freitag.|Đúng, chúng ta học cùng nhau ở đây, từ thứ Hai đến thứ Sáu.
-D|Felix|Ist Herr Weber auch Lehrer?|Ông Weber cũng là giáo viên ạ?
-D|Frau Schmidt|Nein, Herr Weber ist nicht Lehrer. Er wohnt hier.|Không, ông Weber không phải giáo viên. Ông ấy sống ở đây.
-L|Ai là giáo viên?|Frau Schmidt|Herr Weber|Tom
-R|Lớp học diễn ra khi nào?|von Montag bis Freitag|nur am Montag|am Wochenende
-S|Wer ist Ihr Lehrer oder Ihre Lehrerin?|Meine Lehrerin ist Frau Schmidt.|lehrer/lehrerin|Ai dạy bạn tiếng Đức? (có thể trả lời “Claude” 🙂)
-W|Viết: “Chúng tôi học tiếng Đức cùng nhau.”|Wir lernen zusammen Deutsch.|wir lernen, zusammen, deutsch
-G|art
-
-=19|Và, nhưng, hay – bây giờ|aber; oder; jetzt; natürlich
-N|Liên từ <b>und</b> (và), <b>aber</b> (nhưng), <b>oder</b> (hoặc, hay) nối hai câu mà <b>không đổi trật tự từ</b>: <i>Ich komme aus Vietnam, <b>aber</b> ich wohne jetzt in Berlin.</i>
-N|Câu hỏi lựa chọn: <i>Sprichst du Englisch <b>oder</b> Deutsch?</i>
-N|<b>jetzt</b> = bây giờ, <b>natürlich</b> = tất nhiên.
-D|Anna|Felix, kommst du aus Vietnam oder aus China?|Felix, bạn đến từ Việt Nam hay Trung Quốc?
-D|Felix|Aus Vietnam, aus Hanoi. Aber ich wohne jetzt hier in Berlin.|Từ Việt Nam, từ Hà Nội. Nhưng bây giờ mình sống ở Berlin.
-D|Anna|Sprichst du Deutsch oder Englisch?|Bạn nói tiếng Đức hay tiếng Anh?
-D|Felix|Natürlich Deutsch! Aber langsam, bitte.|Tất nhiên là tiếng Đức! Nhưng nói chậm thôi nhé.
-D|Anna|Kein Problem!|Không vấn đề gì!
-L|Felix đến từ thành phố nào?|Hanoi|Berlin|Saigon
-R|Bây giờ Felix sống ở đâu?|in Berlin|in Hanoi|in China
-S|Kommen Sie aus Vietnam oder aus Deutschland?|Ich komme aus Vietnam.|komme aus|Trả lời câu hỏi lựa chọn.
-W|Viết: “Tôi đến từ Việt Nam, nhưng bây giờ tôi sống ở London.”|Ich komme aus Vietnam, aber ich wohne jetzt in London.|komme aus, aber, wohne jetzt
-F|Ich komme aus Vietnam, ___ ich wohne jetzt in Berlin.|aber|nhưng|oder|und
-F|Kommst du aus Österreich ___ aus der Schweiz?|oder|hay|aber|und
-F|Ich spreche Englisch ___ Deutsch.|und|và|oder|aber
-
-=20|Ôn tập chặng 2|*
-D|Felix|Hallo! Ich heiße Felix Neumann. Mein Vorname ist Felix, mein Familienname ist Neumann.|Xin chào! Tôi tên là Felix Neumann. Tên tôi là Felix, họ tôi là Neumann.
-D|Felix|Ich komme aus Vietnam, aus Hanoi. Jetzt wohne ich in Berlin.|Tôi đến từ Việt Nam, từ Hà Nội. Bây giờ tôi sống ở Berlin.
-D|Felix|Ich spreche Vietnamesisch und Englisch. Ich lerne Deutsch im Kurs.|Tôi nói tiếng Việt và tiếng Anh. Tôi học tiếng Đức ở lớp.
-D|Felix|Meine Lehrerin heißt Frau Schmidt. Sie kommt aus Hamburg.|Cô giáo của tôi tên là Schmidt. Cô ấy đến từ Hamburg.
-D|Felix|Ich bin nicht Student, aber ich lerne jeden Tag Deutsch.|Tôi không phải sinh viên, nhưng ngày nào tôi cũng học tiếng Đức.
-L|Felix sống ở đâu?|in Berlin|in Hanoi|in Hamburg
-R|Ai đến từ Hamburg?|Frau Schmidt|Felix|Anna
-S|Stellen Sie sich bitte vor: Name, Land, Wohnort, Sprachen.|Ich heiße … Ich komme aus … Ich wohne in … Ich spreche …|heisse, komme aus, wohne, spreche|Giới thiệu bản thân: tên, quê, nơi ở, ngôn ngữ.
-W|Viết đoạn giới thiệu 4 câu (tên, đến từ đâu, sống ở đâu, nói tiếng gì).|Ich heiße … Ich komme aus … Ich wohne in … Ich spreche …|heisse/name, komme aus, wohne in, spreche
+=10|Tháng, mùa & ngày sinh|März; April; Mai; Juni; Juli; August; September; Oktober; November; Dezember; Jahreszeit; Frühling; Sommer; Herbst; Winter; Monat; Datum; Kalender; Feiertag; Weihnachten; Geburtstag; geboren; Geburtsdatum; Geburtsort; aufstehen; zuerst; dann
+N|12 tháng đều là <b>der</b>: <b>der Januar</b>… <b>der Dezember</b>. Nói tháng: <b>im Mai</b> (vào tháng 5), <b>im Juli</b>. Ngày tháng: <b>am 12. März</b> (ngày 12 tháng 3) — số thứ tự + tháng.
+N|<b>Cách nhớ các mùa:</b> <b>der Frühling</b> (xuân), <b>der Sommer</b> (hè), <b>der Herbst</b> (thu), <b>der Winter</b> (đông). Mẹo: “Früh-” = sớm, “Sommer” = hè dài, “Herbst” = thu hoạch, “Winter” = đông.
+N|Ngày sinh: <b>Ich bin am 3. Mai geboren.</b> Hỏi: <b>Wann hast du Geburtstag?</b> Nơi sinh: <b>Wo bist du geboren?</b> → <b>Ich bin in Hanoi geboren.</b>
+P|Tên tháng|Januar, Februar, März, April, Dezember
+C|März (tháng 3)|März|Mai (tháng 5)|Mai
+D|Anna|Wann hast du Geburtstag, Tom?|Sinh nhật bạn khi nào, Tom?
+D|Tom|Am 14. Juli. Im Sommer!|Ngày 14 tháng 7. Vào mùa hè!
+D|Anna|Oh, schön! Ich bin im Oktober geboren.|Ồ, hay quá! Tôi sinh vào tháng 10.
+D|Tom|Im Herbst also. Wo bist du geboren?|Vậy là mùa thu. Bạn sinh ở đâu?
+D|Anna|In Hanoi. Und du?|Ở Hà Nội. Còn bạn?
+D|Tom|In Berlin. Das Wetter ist im Winter kalt.|Ở Berlin. Thời tiết mùa đông lạnh.
+L|Sinh nhật Tom khi nào?|Am 14. Juli.|Am 14. Juni.|Im Winter.
+R|Anna sinh vào mùa nào?|Im Herbst.|Im Sommer.|Im Frühling.
+S|Nói ngày sinh của bạn.|Ich bin am 12. März geboren.|am, geboren, märz|Nói ngày sinh.
+S|Nói bạn thích mùa nào.|Ich mag den Sommer.|sommer, mag|Nói về mùa yêu thích.
+W|Viết 2 câu: ngày sinh và mùa bạn thích.|Ich bin am 5. Mai geboren. Ich mag den Frühling.|geboren, mai, frühling
+G|seq:months
+G|date
+G|ord
+F|Ich bin im ___ geboren. (tháng 7)|Juli||Juni|Mai
+F|Wir feiern im ___. (mùa đông)|Winter||Sommer|Frühling
+F|Am ___ habe ich Geburtstag. (ngày 12 tháng 3)|12. März||12. Mai|3. Dezember
+F|Das ist mein ___ Geburtstag. (thứ nhất)|erster||erste|ersten
+F|Wann hast du ___? (sinh nhật)|Geburtstag||Geburt|geboren
+F|Ich bin in Hanoi ___. (sinh ra)|geboren||geborene|Geburt

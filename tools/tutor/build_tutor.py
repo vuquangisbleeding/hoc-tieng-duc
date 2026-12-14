@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sinh tutor-data.js (lộ trình 180 kit) từ tools/tutor/s01..s18.txt + glossary.txt.
+"""Sinh tutor-data.js (lộ trình 30 kit, 6 chặng) từ tools/tutor/s01..s06.txt + glossary.txt.
 
 Chạy:  python3 tools/tutor/build_tutor.py      (từ thư mục gốc repo; cần node để đọc dữ liệu từ vựng)
 
@@ -55,7 +55,7 @@ def warn(f, ln, msg): warns.append(f"{f}:{ln}: {msg}")
 G_TYPES = {"conj", "art", "pl", "akk", "kein", "poss", "dat", "pf", "num", "time", "ord", "date", "seq", "opp", "sep", "modal"}
 
 stages, kits = [], []
-for i in range(1, 19):
+for i in range(1, 7):
     fn = f"s{i:02d}.txt"
     path = os.path.join(SRC, fn)
     stage = None; kit = None; text = None
@@ -72,7 +72,7 @@ for i in range(1, 19):
             n = int(tag[1:]); title = p[1]; ws = p[2] if len(p) > 2 else ""
             kit = {"n": n, "s": i, "t": title, "w": [], "rv": 0, "nt": [], "P": [], "C": [], "X": [], "S": [], "W": [], "G": [], "F": []}
             text = {"t": "", "d": [], "L": [], "R": []}; kit["X"].append(text)
-            if (n - 1) // 10 + 1 != i: err(fn, ln, f"kit {n} không thuộc chặng {i}")
+            if (n - 1) // 5 + 1 != i: err(fn, ln, f"kit {n} không thuộc chặng {i}")
             if ws == "**": kit["rv"] = 2
             elif ws == "*": kit["rv"] = 1
             else:
@@ -131,7 +131,7 @@ for i in range(1, 19):
 
 # ---- kiểm tra tổng thể ----
 nums = [k["n"] for k in kits]
-if nums != list(range(1, 181)): errors.append(f"số kit không liên tục 1..180 (có {len(nums)} kit)")
+if nums != list(range(1, 31)): errors.append(f"số kit không liên tục 1..30 (có {len(nums)} kit)")
 seen = {}
 for k in kits:
     for key in k["w"]:
@@ -143,7 +143,7 @@ for k in kits:
     if k["rv"]:
         if not k["X"][0]["d"]: warns.append(f"kit {k['n']}: kit ôn tập chưa có bài đọc")
         continue
-    if not (3 <= len(k["w"]) <= 7): warns.append(f"kit {k['n']}: {len(k['w'])} từ")
+    if not (20 <= len(k["w"]) <= 30): warns.append(f"kit {k['n']}: {len(k['w'])} từ")
     for need in ("nt", "S", "W"):
         if not k[need]: errors.append(f"kit {k['n']}: thiếu {need}")
     x = k["X"][0]
@@ -194,7 +194,7 @@ def compact(k):
 
 data = {"v": 1, "stages": stages, "kits": [compact(k) for k in kits]}
 with open(OUT, "w", encoding="utf-8") as f:
-    f.write("/* Lộ trình gia sư 180 kit – sinh tự động từ tools/tutor/*.txt bởi build_tutor.py. Đừng sửa tay. */\n")
+    f.write("/* Lộ trình gia sư 30 kit (6 chặng) – sinh tự động từ tools/tutor/*.txt bởi build_tutor.py. Đừng sửa tay. */\n")
     f.write("window.TUTOR=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n")
     f.write("window.TUTOR_GLOSS=" + json.dumps(gloss, ensure_ascii=False, separators=(",", ":")) + ";\n")
     f.write("window.TUTOR_ALIAS=" + json.dumps(alias, ensure_ascii=False, separators=(",", ":")) + ";\n")

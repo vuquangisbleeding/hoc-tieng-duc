@@ -1,160 +1,126 @@
-#|5|Thời gian trong ngày|Hỏi và nói giờ, các buổi trong ngày, hôm qua/hôm nay/ngày mai, tần suất; quy tắc động từ ở vị trí thứ 2.
+#|5|Đi lại, công việc, cơ thể & quần áo|Tàu, vé và đi lại; công việc và văn phòng; học tập và động từ đọc/viết; cơ thể, bệnh tật; quần áo; modal müssen, können, wollen, sollen.
 
-=41|Mấy giờ rồi?|Wie spät ist es?; Uhr; Zeit; wann; um
-N|Hỏi giờ: <b>Wie spät ist es?</b> hoặc <b>Wie viel Uhr ist es?</b> — <b>Es ist acht Uhr.</b>
-N|Hỏi lúc nào: <b>Wann …?</b> — <b>Um</b> neun Uhr. (<b>um</b> + giờ = vào lúc)
-N|<b>die Uhr</b> = đồng hồ / giờ; <b>die Zeit</b> = thời gian: <i>Hast du Zeit?</i> (Bạn có rảnh không?)
-N|Giờ chính thức (tàu, TV) dùng 24 giờ: 20:15 = <i>zwanzig Uhr fünfzehn</i>.
-D|Felix|Entschuldigung, wie spät ist es?|Xin lỗi, mấy giờ rồi ạ?
-D|Frau|Es ist acht Uhr.|Tám giờ.
-D|Felix|Oh nein! Der Kurs beginnt um acht!|Ôi không! Lớp học bắt đầu lúc tám giờ!
-D|Frau Schmidt|Guten Morgen, Felix! Haben Sie keine Uhr?|Chào Felix! Anh không có đồng hồ à?
-D|Felix|Entschuldigung! Wann ist die Pause?|Em xin lỗi! Khi nào giải lao ạ?
-D|Frau Schmidt|Um zehn Uhr. Jetzt haben wir keine Zeit – wir lernen!|Lúc mười giờ. Bây giờ không có thời gian – chúng ta học thôi!
-L|Lớp học bắt đầu lúc mấy giờ?|8 giờ|10 giờ|9 giờ
-R|Khi nào giải lao?|um zehn Uhr|um acht Uhr|um neun Uhr
-S|Wann beginnt Ihr Deutschkurs?|Mein Kurs beginnt um … Uhr.|um/uhr|Lớp tiếng Đức của bạn bắt đầu lúc mấy giờ?
-W|Viết câu hỏi “Mấy giờ rồi?” và câu trả lời “7 giờ”.|Wie spät ist es? – Es ist sieben Uhr.|wie spaet ist es, sieben uhr
-G|time:full
+=21|Tàu, vé & đi lại|Taxi; Bahnhof; Zug; Gleis; Fahrplan; Fahrkarte; Ticket; müssen; können; Abfahrt; Ankunft; abfahren; ankommen; einsteigen; aussteigen; umsteigen; leider; Flughafen; Flugzeug; fliegen; Verspätung; pünktlich; parken; Parkplatz; Autobahn; schnell; Arbeit
+N|Phương tiện: <b>das Taxi</b>, <b>der Zug</b>, <b>die U-Bahn</b>, <b>die S-Bahn</b>, <b>die Straßenbahn</b>, <b>das Flugzeug</b>. Vé: <b>die Fahrkarte</b> / <b>das Ticket</b>, lịch chạy <b>der Fahrplan</b>, <b>das Gleis</b> (sân ga).
+N|<b>Động từ tách (trennbare Verben):</b> <b>abfahren</b> (khởi hành), <b>ankommen</b> (đến nơi), <b>einsteigen</b> (lên tàu), <b>aussteigen</b> (xuống), <b>umsteigen</b> (đổi tàu). Trong câu, phần sau tách ra và đứng cuối: <i>Der Zug fährt um acht ab.</i>
+N|<b>Cách nhớ:</b> “ab”, “an”, “ein”, “aus”, “um” là các tiền tố chỉ hướng: ab = đi ra, an = đến, ein = vào, aus = ra, um = đổi. Nhớ theo chữ đầu của chuyến đi.
+N|Modal: <b>müssen</b> (phải), <b>können</b> (có thể): ich <b>muss</b>, du <b>musst</b>, ich <b>kann</b>, du <b>kannst</b>. Động từ chính đứng cuối câu: <i>Ich muss um sieben Uhr aufstehen.</i>
+P|Tên tàu và trạm|Bahnhof, Gleis, Abfahrt, Ankunft
+C|Abfahrt (khởi hành)|Abfahrt|Ankunft (đến nơi)|Ankunft
+D|Anna|Entschuldigung, wann fährt der Zug nach Berlin ab?|Xin lỗi, tàu đi Berlin khởi hành lúc mấy giờ?
+D|Bahnangestellter|Um 14.20 Uhr, von Gleis drei.|Lúc 14 giờ 20, từ sân ga số 3.
+D|Anna|Muss ich umsteigen?|Tôi có phải đổi tàu không?
+D|Bahnangestellter|Ja, in Leipzig. Leider gibt es eine Verspätung.|Có, ở Leipzig. Tiếc là có chuyến bị trễ.
+D|Anna|Kann ich eine Fahrkarte am Automaten kaufen?|Tôi có thể mua vé ở máy bán vé không?
+L|Tàu đi Berlin khởi hành lúc nào?|Um 14.20 Uhr.|Um 12.20 Uhr.|Um 14.02 Uhr.
+R|Anna phải làm gì ở Leipzig?|Umsteigen.|Aussteigen und bleiben.|Einsteigen.
+S|Hỏi tàu khởi hành lúc nào.|Wann fährt der Zug ab?|wann fährt, ab|Hỏi giờ tàu.
+S|Nói bạn phải đổi tàu.|Ich muss in Leipzig umsteigen.|muss, umsteigen|Nói về đổi tàu.
+W|Viết một tin nhắn: bạn đến ga lúc mấy giờ, và bạn phải đi đâu.|Ich komme um 15 Uhr am Bahnhof an. Ich muss in Köln umsteigen.|ankomme, muss, umsteigen
+G|modal:müssen,können
+G|sep:abfahren,ankommen,einsteigen,aussteigen,umsteigen
+F|Ich ___ um acht Uhr ab. (khởi hành, tàu)|fahre||fährt|fahren
+F|Der Zug ___ um 9 Uhr ___. (đến nơi)|kommt … an||ankommt … ab|fährt … ab
+F|Ich ___ in Berlin ___. (phải đổi tàu)|muss … umsteigen||einsteigen … muss|umsteigen … müssen
+F|Wir ___ das Ticket am Automaten ___. (mua được)|können … kaufen||kann … kaufen|können … verkaufen
+F|Der Bus ist ___. (trễ, không đúng giờ)|verspätet||pünktlich|schnell
+F|Der Zug fährt von ___ drei ab. (sân ga)|Gleis||Fahrplan|Bahnhof
 
-=42|Giờ rưỡi|Stunde; Minute; Sekunde; halb
-N|Cách nói thường ngày: <b>halb</b> + giờ <b>tiếp theo</b>: 8:30 = <b>halb neun</b> (còn nửa tiếng nữa là 9 giờ) — khác tiếng Việt!
-N|<b>die Stunde</b> = tiếng (60 phút), <b>die Minute</b> = phút, <b>die Sekunde</b> = giây: <i>Eine Stunde hat sechzig Minuten.</i>
-N|Phân biệt: <b>Uhr</b> = giờ trên đồng hồ (Es ist drei Uhr), <b>Stunde</b> = khoảng thời gian (drei Stunden = ba tiếng).
-D|Anna|Wann treffen wir uns?|Khi nào chúng ta gặp nhau?
-D|Felix|Um halb sieben?|Lúc sáu rưỡi nhé?
-D|Anna|Halb sieben, also 6:30. Okay!|Sáu rưỡi, tức là 6:30. Được!
-D|Felix|Anna, es ist schon sieben! Ich warte schon eine halbe Stunde!|Anna, bảy giờ rồi! Mình chờ nửa tiếng rồi đấy!
-D|Anna|Entschuldigung! Noch fünf Minuten!|Xin lỗi! Năm phút nữa thôi!
-D|Felix|Fünf Minuten … oder fünf Sekunden?|Năm phút… hay năm giây?
-L|Họ hẹn gặp lúc mấy giờ?|6:30|7:30|5:30
-R|Felix đã chờ bao lâu?|nửa tiếng|năm phút|một tiếng
-S|Wie viele Minuten hat eine Stunde?|Eine Stunde hat sechzig Minuten.|sechzig/60|Một giờ có bao nhiêu phút?
-W|Viết bằng chữ theo cách nói thường ngày: 9:30|halb zehn|halb zehn
-G|time:halb
+=22|Nghề nghiệp & văn phòng|Beruf; Job; wollen; Firma; Büro; Chef; Kollege; Kollegin; Pause; Computer; Internet; tun; Formular; ausfüllen; Nationalität; männlich; weiblich; unterschreiben; Unterschrift; wichtig; fertig; Schule; Schüler; Universität; Unterricht; schwierig
+N|Nghề nghiệp và công việc: <b>der Beruf</b> (nghề), <b>der Job</b>, <b>die Arbeit</b> (công việc, công việc làm), <b>die Firma</b> (công ty), <b>das Büro</b> (văn phòng), <b>der Chef / die Chefin</b> (sếp), <b>der Kollege / die Kollegin</b> (đồng nghiệp).
+N|<b>Cách nhớ theo giống nữ:</b> nhiều nghề có “-in” để chỉ nữ: <b>Kollegin, Chefin, Lehrerin, Ärztin</b>. Mẹo: thêm “-in” rồi nhớ luôn cả nam và nữ.
+N|Biểu mẫu: <b>das Formular</b> (đơn), <b>ausfüllen</b> (điền), <b>unterschreiben</b> (ký), <b>die Unterschrift</b> (chữ ký). Hỏi quốc tịch: <b>Welche Nationalität haben Sie?</b> Trả lời: <i>Ich bin Vietnamesin.</i>
+P|Đuôi -in và -ung|Kollegin, Unterschrift, Nationalität
+C|männlich (nam)|männlich|weiblich (nữ)|weiblich
+D|Chef|Frau Tran, Sie müssen das Formular ausfüllen.|Cô Trần, cô phải điền biểu mẫu này.
+D|Anna|Gern. Ich bin Anna, Kollegin im Büro. Was brauche ich?|Vâng. Tôi là Anna, đồng nghiệp trong văn phòng. Tôi cần gì?
+D|Chef|Ihren Namen, die Nationalität und Ihre Unterschrift.|Tên, quốc tịch và chữ ký của cô.
+D|Anna|Ich bin Vietnamesin. Wollen Sie die Arbeit heute fertig haben?|Tôi là người Việt Nam. Sếp muốn hôm nay xong việc à?
+D|Chef|Ja, das ist wichtig. Danke!|Vâng, việc này quan trọng. Cảm ơn!
+L|Anna cần làm gì?|Das Formular ausfüllen.|Eine Pause machen.|Das Büro putzen.
+R|Anna là người quốc tịch gì?|Vietnamesin.|Deutsche.|Österreicherin.
+S|Nói nghề của bạn.|Ich bin Ingenieurin von Beruf.|beruf, ingenieurin|Nói nghề nghiệp.
+S|Nói bạn muốn xong việc trước thứ sáu.|Ich will die Arbeit bis Freitag fertig haben.|will, fertig, freitag|Nói về kế hoạch công việc.
+W|Viết 2 câu: nghề của bạn và nơi làm việc.|Ich bin Lehrerin von Beruf. Ich arbeite in einem Büro.|beruf, arbeite, büro
+G|modal:wollen
+G|conj:arbeiten,ausfüllen
+F|Ich ___ das Formular ___. (điền)|fülle … aus||fülle … an|füllt … aus
+F|Bitte ___ Sie hier. (ký)|unterschreiben||schreiben|unterschrieben
+F|Wir ___ heute arbeiten. (muốn)|wollen||wollt|will
+F|Ich bin Ärztin ___ Beruf. (theo nghề, von)|von||mit|zu
+F|Das Büro ist ___ wichtig. (quan trọng)|sehr||zu|nicht
 
-=43|Kém mười lăm & hơn mười lăm|Viertel; vor; nach; gleich
-N|<b>Viertel nach</b> acht = 8:15; <b>Viertel vor</b> neun = 8:45. <b>fünf nach</b> acht = 8:05; <b>zehn vor</b> neun = 8:50.
-N|Phút 25–35 thường nói theo <b>halb</b>: 8:25 = fünf vor halb neun, 8:35 = fünf nach halb neun.
-N|<b>vor</b> còn nghĩa “trước” (vor dem Kino), “cách đây” (vor zwei Jahren); <b>nach</b>: “sau” (nach dem Kurs), “đến” thành phố/nước (nach Berlin). <b>gleich</b> = ngay, lát nữa.
-D|Felix|Wann fährt der Bus?|Mấy giờ xe buýt chạy?
-D|Tom|Um Viertel nach acht.|Lúc tám giờ mười lăm.
-D|Felix|Und jetzt ist es … zehn nach acht!|Bây giờ là… tám giờ mười!
-D|Tom|Dann kommt der Bus gleich!|Vậy xe buýt sắp đến rồi!
-D|Felix|Und wann sind wir im Kurs?|Thế khi nào chúng ta đến lớp?
-D|Tom|Um Viertel vor neun. Nach dem Kurs trinken wir einen Kaffee, okay?|Lúc chín giờ kém mười lăm. Sau giờ học chúng ta đi uống cà phê nhé?
-L|Xe buýt chạy lúc mấy giờ?|8:15|8:45|8:10
-R|Họ đến lớp lúc mấy giờ?|8:45|9:15|8:15
-S|Wie spät ist es? (7:15)|Es ist Viertel nach sieben.|viertel nach sieben|Đồng hồ chỉ 7:15. Hãy nói giờ theo cách thường ngày.
-W|Viết bằng chữ: 10:45|Viertel vor elf|viertel vor elf
-G|time:viertel
+=23|Học tập & động từ đọc viết|lesen; schreiben; Wort; Satz; Seite; fragen; antworten; Frage; Antwort; erklären; Prüfung; Hausaufgabe; wiederholen; üben; Fehler; einfach; Körper; Kopf; Haar; Gesicht; Auge; Ohr; Nase; Mund; Zahn; Hals; Arm
+N|Học tập: <b>die Schule</b>, <b>die Universität</b>, <b>der Unterricht</b> (giờ học), <b>die Prüfung</b> (kỳ thi), <b>die Hausaufgabe</b> (bài tập về nhà). Động từ: <b>lesen</b> (đọc), <b>schreiben</b> (viết), <b>fragen</b> (hỏi), <b>antworten</b> (trả lời), <b>erklären</b> (giải thích), <b>wiederholen</b> (ôn lại), <b>üben</b> (luyện tập).
+N|<b>Cách nhớ động từ bất quy tắc:</b> “lesen” → du <b>liest</b> (e → ie), “sehen” → du <b>siehst</b>. Hãy học các động từ này theo cặp với chủ ngữ: <i>Ich lese, du liest, er liest.</i>
+N|Từ vựng cơ thể (phần đầu): <b>der Kopf</b> (đầu), <b>das Haar</b> (tóc), <b>das Gesicht</b> (mặt), <b>das Auge</b> (mắt), <b>das Ohr</b> (tai), <b>die Nase</b> (mũi), <b>der Mund</b> (miệng), <b>der Zahn</b> (răng), <b>der Hals</b> (cổ), <b>der Arm</b> (cánh tay).
+P|Âm “ei”, “eu”, “au”|Auge, Ohr, Mund, Zahn, Haar
+C|lesen (đọc)|lesen|schreiben (viết)|schreiben
+D|Lehrer|Lesen Sie den Satz bitte laut vor.|Các bạn đọc to câu này nhé.
+D|Anna|Warum ist das Wort schwierig? Ich habe eine Frage.|Tại sao từ này khó? Tôi có một câu hỏi.
+D|Lehrer|Gute Frage! Ich erkläre es noch einmal.|Câu hỏi hay! Tôi giải thích lại nhé.
+D|Tom|Wir müssen die Hausaufgabe bis morgen schreiben.|Chúng ta phải viết bài tập về nhà đến mai.
+D|Anna|Ich übe jeden Tag. Das ist einfach, wenn man wiederholt.|Ngày nào tôi cũng luyện tập. Dễ thôi nếu ôn lại đều đặn.
+L|Anna hỏi về điều gì?|Ein schwieriges Wort.|Die Hausaufgabe.|Das Wetter.
+R|Tom phải làm gì?|Die Hausaufgabe schreiben.|Die Prüfung lesen.|Den Satz erklären.
+S|Hỏi giáo viên khi không hiểu.|Können Sie das bitte erklären?|erklären, können|Hỏi lại cách giải thích.
+S|Nói bạn luyện tập thế nào.|Ich übe jeden Tag Deutsch.|übe, jeden tag|Nói về thói quen học.
+W|Viết 3 câu về cách học của bạn.|Ich lese jeden Tag. Ich schreibe Wörter auf. Ich frage oft.|lese, schreibe, frage
+G|conj:lesen,schreiben,fragen,antworten,erklären
+G|conj:wiederholen,üben
+F|Anna ___ einen Satz. (đọc)|liest||lesst|lese
+F|Ich ___ dem Lehrer eine Frage. (hỏi)|frage||fragst|fragt
+F|Das ___ ich nicht. (không hiểu, verstehe nicht)|verstehe||verstehen|verstehst
+F|Du ___ viel Deutsch. (luyện tập)|übst||üben|übt
+F|Das ___ ist: Kopf, Haar, Gesicht. (cơ thể, nhóm)|Körper||Schule|Prüfung
+F|Er ___ die Hausaufgabe. (ôn lại)|wiederholt||wiederholen|wiederholst
 
-=44|Các buổi trong ngày|Morgen; Vormittag; Mittag; Nachmittag; Abend; Nacht
-N|<b>der Morgen</b> (sáng sớm), <b>der Vormittag</b> (buổi sáng, khoảng 9–12 giờ), <b>der Mittag</b> (trưa), <b>der Nachmittag</b> (chiều), <b>der Abend</b> (tối) — đều là <b>der</b>; chỉ <b>die Nacht</b> (đêm) là giống cái.
-N|Vào buổi…: <b>am</b> Morgen, <b>am</b> Vormittag, <b>am</b> Mittag, <b>am</b> Nachmittag, <b>am</b> Abend, nhưng <b>in der</b> Nacht.
-D|Felix|Was machst du heute, Lena?|Hôm nay bạn làm gì, Lena?
-D|Lena|Am Vormittag lerne ich und am Mittag esse ich mit Anna.|Buổi sáng mình học, buổi trưa mình ăn với Anna.
-D|Felix|Und am Nachmittag?|Còn buổi chiều?
-D|Lena|Am Nachmittag arbeite ich. Und am Abend? Hast du Zeit?|Buổi chiều mình đi làm. Còn buổi tối? Bạn có rảnh không?
-D|Felix|Ja! Am Abend habe ich Zeit. Aber nicht in der Nacht – am Morgen bin ich immer müde.|Có! Buổi tối mình rảnh. Nhưng ban đêm thì không – buổi sáng mình lúc nào cũng mệt.
-L|Buổi chiều Lena làm gì?|arbeiten (đi làm)|lernen (học)|essen (ăn)
-R|Khi nào Felix rảnh?|am Abend|am Nachmittag|in der Nacht
-S|Was machen Sie am Abend?|Am Abend lerne ich Deutsch.|am abend|Buổi tối bạn thường làm gì? (bắt đầu bằng “Am Abend …”)
-W|Viết: “Buổi sáng tôi học, buổi tối tôi làm việc.”|Am Vormittag lerne ich, am Abend arbeite ich.|lerne ich, arbeite ich
-G|art
+=24|Cơ thể & bệnh tật|Hand; Finger; Bauch; Rücken; Bein; Fuß; laufen; krank; gesund; schlecht; mir; dir; wehtun; Schmerz; Fieber; Erkältung; Arzt; Ärztin; Praxis; anrufen; telefonieren; Medikament; Tablette; Rezept; Krankenkasse; vergessen
+N|Cơ thể: <b>die Hand</b> (bàn tay), <b>der Finger</b>, <b>der Bauch</b> (bụng), <b>der Rücken</b> (lưng), <b>das Bein</b> (chân), <b>der Fuß</b> (bàn chân). Nói đau: <b>Mir tut der Kopf weh.</b> / <b>Ich habe Kopfschmerzen.</b>
+N|<b>Cách nhớ “wehtun”:</b> cấu trúc “Mir tut … weh” = “tôi bị đau …”. Chủ thể bị đau đứng ở <b>mir/dir</b> (cách 3). Ví dụ: <i>Mir tut der Fuß weh.</i> (chân tôi đau).
+N|Bệnh và khám bệnh: <b>das Fieber</b> (sốt), <b>die Erkältung</b> (cảm lạnh), <b>der Arzt / die Ärztin</b>, <b>die Praxis</b> (phòng khám), <b>das Medikament</b> (thuốc), <b>das Rezept</b> (đơn thuốc). Chúc sớm khoẻ: <b>Gute Besserung!</b>
+P|Âm “r” và “ch”|Rücken, Erkältung, Fieber, Krankenkasse
+C|krank (ốm)|krank|gesund (khoẻ)|gesund
+D|Anna|Du siehst krank aus, Tom. Was ist los?|Bạn trông ốm quá, Tom. Có chuyện gì vậy?
+D|Tom|Mir tut der Rücken weh. Ich habe auch Fieber.|Lưng tôi đau. Tôi cũng bị sốt.
+D|Anna|Du musst zum Arzt gehen. Soll ich dir helfen?|Bạn phải đi bác sĩ. Tôi giúp gì cho bạn không?
+D|Tom|Ja, bitte ruf die Praxis an. Hier ist meine Krankenkasse.|Ừ, làm ơn gọi phòng khám. Đây là bảo hiểm y tế của tôi.
+D|Anna|Gute Besserung, Tom! Bleib zu Hause.|Chúc bạn mau khỏe, Tom! Ở nhà nghỉ ngơi nhé.
+L|Tom bị đau ở đâu?|Am Rücken.|Am Bein.|Am Kopf.
+R|Anna làm gì cho Tom?|Sie ruft die Praxis an.|Sie geht zum Arzt.|Sie kauft Medikamente.
+S|Nói bạn đau đầu.|Mir tut der Kopf weh.|tut, kopf, weh|Nói đau đầu.
+S|Hỏi bạn có khoẻ không.|Bist du gesund?|gesund|Hỏi về sức khoẻ.
+W|Viết 2 câu: bạn đau ở đâu và bạn cần gì.|Mir tut der Hals weh. Ich brauche ein Medikament.|mir tut, weh, medikament
+G|conj:wehtun,anrufen
+G|conj:telefonieren
+F|Mir tut der Fuß ___. (đau)|weh||||gut|krank
+F|Ich habe ___. (sốt)|Fieber||||Schmerzen|Rezept
+F|Du musst zum ___ gehen. (bác sĩ, nam)|Arzt||||Ärztin|Praxis
+F|Ich ___ die Praxis ___. (gọi điện)|rufe … an||anrufe … ab|rufe … ab
+F|Bleib ___ Hause. (ở nhà)|zu||im|bei
+F|Ich habe eine ___ (cảm lạnh)|Erkältung||||Krankenkasse|Tablette
 
-=45|Hôm qua, hôm nay, ngày mai|heute; morgen; gestern; übermorgen; Tag
-N|<b>gestern</b> (hôm qua) – <b>heute</b> (hôm nay) – <b>morgen</b> (ngày mai) – <b>übermorgen</b> (ngày kia). Kết hợp: <i>heute Abend</i> (tối nay), <i>morgen früh</i> (sáng mai).
-N|⚠️ <b>morgen</b> (viết thường) = ngày mai; <b>der Morgen</b> (viết hoa) = buổi sáng.
-N|<b>Quy tắc vị trí 2:</b> động từ luôn đứng thứ 2. Nếu câu bắt đầu bằng thời gian, chủ ngữ đứng <b>sau</b> động từ: <i>Ich arbeite heute.</i> → <i><b>Heute arbeite</b> ich.</i>
-D|Anna|Was machst du morgen?|Mai bạn làm gì?
-D|Felix|Morgen habe ich Kurs. Und übermorgen ist Samstag – da habe ich frei!|Mai mình có lớp. Ngày kia là thứ Bảy – hôm đó mình được nghỉ!
-D|Anna|Und heute?|Còn hôm nay?
-D|Felix|Heute bin ich müde. Gestern war ein langer Tag.|Hôm nay mình mệt. Hôm qua là một ngày dài.
-D|Anna|Dann schlaf heute viel! Gute Nacht!|Vậy hôm nay ngủ nhiều vào! Chúc ngủ ngon!
-L|Ngày mai Felix làm gì?|đi học ở lớp|nghỉ|đi làm
-R|Hôm qua thế nào?|ein langer Tag (một ngày dài)|ein schöner Tag (một ngày đẹp)|frei (được nghỉ)
-S|Was machen Sie heute?|Heute lerne ich Deutsch.|heute|Hôm nay bạn làm gì? (bắt đầu câu bằng “Heute …”)
-W|Viết lại câu bắt đầu bằng “Morgen”: Ich habe morgen Zeit.|Morgen habe ich Zeit.|morgen habe ich zeit
-F|Heute ___ ich Deutsch. (lernen)|lerne|động từ ở vị trí 2
-F|Morgen ___ wir frei. (haben)|haben|động từ ở vị trí 2
-F|Übermorgen ___ meine Mutter. (kommen)|kommt|động từ ở vị trí 2
-
-=46|Sáng nào cũng… – sớm & muộn|morgens; abends; früh; spät
-N|<b>morgens</b> = vào mỗi buổi sáng (thói quen), <b>abends</b> = mỗi tối. Tương tự: mittags, nachmittags, nachts (viết thường, có -s).
-N|<b>früh</b> = sớm ↔ <b>spät</b> = muộn: <i>Ich stehe früh auf.</i> <i>Es ist schon spät.</i>
-D|Tom|Felix, wann lernst du Deutsch?|Felix, bạn học tiếng Đức lúc nào?
-D|Felix|Morgens im Kurs und abends zu Hause.|Buổi sáng ở lớp và buổi tối ở nhà.
-D|Tom|Abends bin ich immer müde. Ich lerne lieber früh.|Buổi tối mình lúc nào cũng mệt. Mình thích học sớm hơn.
-D|Felix|Wie früh?|Sớm cỡ nào?
-D|Tom|Um sechs Uhr morgens!|Sáu giờ sáng!
-D|Felix|Das ist zu früh für mich! Ich gehe spät ins Bett.|Thế thì quá sớm với mình! Mình đi ngủ muộn.
-L|Felix học tiếng Đức khi nào?|buổi sáng ở lớp và buổi tối ở nhà|chỉ buổi tối|chỉ buổi sáng
-R|Tom học lúc mấy giờ?|6 giờ sáng|6 giờ tối|8 giờ sáng
-S|Lernen Sie morgens oder abends?|Ich lerne abends. / Ich lerne morgens.|lerne|Bạn học buổi sáng hay buổi tối?
-W|Viết: “Tối nào tôi cũng học tiếng Đức.”|Abends lerne ich Deutsch.|abends, lerne, deutsch
-G|opp
-
-=47|Luôn luôn, thường, đôi khi, không bao giờ|immer; oft; manchmal; nie
-N|Tần suất: <b>immer</b> (luôn luôn) > <b>oft</b> (thường) > <b>manchmal</b> (đôi khi) > <b>nie</b> (không bao giờ).
-N|Vị trí: thường đứng <b>sau động từ</b>: <i>Ich trinke <b>oft</b> Kaffee.</i> Hoặc đầu câu (đảo ngữ): <i><b>Manchmal</b> koche ich.</i>
-D|Anna|Kochst du oft, Felix?|Felix có hay nấu ăn không?
-D|Felix|Ja, ich koche oft. Ich esse nie im Restaurant – das ist zu teuer.|Có, mình hay nấu. Mình không bao giờ ăn nhà hàng – đắt quá.
-D|Anna|Ich koche nie! Ich esse immer bei meiner Mutter.|Mình không bao giờ nấu! Mình luôn ăn ở nhà mẹ.
-D|Felix|Immer?|Luôn luôn á?
-D|Anna|Na ja … manchmal esse ich auch Pizza.|À thì… đôi khi mình cũng ăn pizza.
-L|Felix có hay ăn nhà hàng không?|nie (không bao giờ)|oft (thường)|manchmal (đôi khi)
-R|Đôi khi Anna ăn gì?|Pizza|Suppe|Fisch
-S|Wie oft lernen Sie Deutsch?|Ich lerne jeden Tag / oft / manchmal Deutsch.|lerne|Bạn học tiếng Đức thường xuyên thế nào?
-W|Viết: “Buổi sáng tôi luôn uống cà phê.”|Morgens trinke ich immer Kaffee.|trinke, immer, kaffee
-F|Ich trinke ___ Kaffee. (luôn luôn)|immer|tần suất
-F|Er kommt ___ zu spät. (không bao giờ)|nie|tần suất
-F|___ koche ich. (đôi khi)|Manchmal|tần suất
-F|Wir lernen ___ zusammen. (thường)|oft|tần suất
-
-=48|Bao lâu? Từ… đến…|dauern; von; bis; sofort; bald
-N|<b>Wie lange dauert …?</b> — <i>Der Kurs dauert drei Stunden.</i> (dauern = kéo dài)
-N|<b>von … bis …</b> = từ … đến …: <i>von neun bis zwölf Uhr</i>. <b>bis</b> + thời gian = đến: <i>bis morgen</i>, <i>bis Freitag</i>.
-N|<b>sofort</b> = ngay lập tức, <b>bald</b> = sắp, chẳng bao lâu nữa. <b>von</b> còn nghĩa “của”: <i>ein Foto von meiner Familie</i>.
-D|Felix|Frau Schmidt, wie lange dauert der Kurs heute?|Cô Schmidt, hôm nay lớp học kéo dài bao lâu ạ?
-D|Frau Schmidt|Von neun bis zwölf Uhr, also drei Stunden.|Từ chín đến mười hai giờ, tức là ba tiếng.
-D|Felix|Und wann ist die Prüfung?|Còn khi nào thi ạ?
-D|Frau Schmidt|Bald – in zwei Wochen.|Sắp rồi – hai tuần nữa.
-D|Tom|Frau Schmidt, Telefon für Sie!|Cô Schmidt, có điện thoại cho cô!
-D|Frau Schmidt|Ich komme sofort!|Tôi đến ngay!
-L|Hôm nay lớp học từ mấy giờ đến mấy giờ?|9–12 giờ|8–11 giờ|9–13 giờ
-R|Khi nào thi?|hai tuần nữa|ngày mai|ba tiếng nữa
-S|Wie lange dauert Ihr Deutschkurs?|Mein Kurs dauert … Stunden.|dauert/von/bis|Lớp tiếng Đức của bạn kéo dài bao lâu?
-W|Viết: “Tôi làm việc từ 8 đến 17 giờ.”|Ich arbeite von acht bis siebzehn Uhr.|arbeite, von, bis
-F|Der Film ___ zwei Stunden. (dauern)|dauert|chia động từ
-F|Ich arbeite von neun ___ fünf Uhr.|bis|từ … đến …
-F|Warte! Ich komme ___! (ngay lập tức)|sofort|
-F|Wie lange ___ der Kurs? (dauern)|dauert|chia động từ
-
-=49|Một ngày làm việc|machen; arbeiten; schlafen; müde
-N|<b>Was machst du?</b> = Bạn làm gì? <b>machen</b> chia đều: ich mache, du machst, er macht.
-N|<b>arbeiten</b>: gốc kết thúc bằng <b>-t</b> nên thêm <b>-e-</b>: du arbeit<b>e</b>st, er arbeit<b>e</b>t, ihr arbeit<b>e</b>t.
-N|<b>schlafen</b> đổi a → ä: du schl<b>ä</b>fst, er schl<b>ä</b>ft. <b>müde</b> = mệt, buồn ngủ.
-D|Anna|Felix, was machst du da?|Felix, bạn đang làm gì đấy?
-D|Felix|Ich arbeite. Ich arbeite abends in einem Café.|Mình đang làm việc. Buổi tối mình làm ở một quán cà phê.
-D|Anna|Wie lange arbeitest du?|Bạn làm bao lâu?
-D|Felix|Von sechs bis elf. Dann bin ich sehr müde.|Từ sáu đến mười một giờ. Sau đó mình rất mệt.
-D|Anna|Und wie lange schläfst du?|Vậy bạn ngủ bao lâu?
-D|Felix|Nur sechs Stunden.|Chỉ sáu tiếng.
-L|Felix làm việc ở đâu?|in einem Café|in einem Restaurant|im Kurs
-R|Felix ngủ bao nhiêu tiếng?|6|8|11
-S|Wo arbeiten Sie?|Ich arbeite in … / Ich arbeite nicht, ich lerne.|arbeite|Bạn làm việc ở đâu?
-W|Viết: “Bạn có mệt không?” (thân mật) – “Có, tôi rất mệt.”|Bist du müde? – Ja, ich bin sehr müde.|bist du muede, sehr muede
-G|conj:machen,arbeiten,schlafen
-
-=50|Ôn tập chặng 5|*
-D||Felix hat jeden Tag viel zu tun. Morgens um neun beginnt sein Deutschkurs.|Ngày nào Felix cũng có nhiều việc. Buổi sáng lúc chín giờ lớp tiếng Đức của anh ấy bắt đầu.
-D||Der Kurs dauert drei Stunden, von neun bis zwölf. Um halb elf ist Pause.|Lớp học kéo dài ba tiếng, từ chín đến mười hai giờ. Mười giờ rưỡi giải lao.
-D||Am Nachmittag lernt Felix zu Hause. Abends arbeitet er von sechs bis elf in einem Café.|Buổi chiều Felix học ở nhà. Buổi tối anh ấy làm ở một quán cà phê từ sáu đến mười một giờ.
-D||Er schläft nur sechs Stunden und ist morgens oft müde. Am Wochenende schläft er lange.|Anh ấy chỉ ngủ sáu tiếng và buổi sáng thường mệt. Cuối tuần anh ấy ngủ dậy muộn.
-L|Lớp học kéo dài bao lâu?|ba tiếng|hai tiếng|sáu tiếng
-L|Giải lao lúc mấy giờ?|10:30|11:30|9:30
-R|Buổi tối Felix làm gì?|arbeiten in einem Café|lernen zu Hause|schlafen
-R|Cuối tuần Felix làm gì?|schläft lange (ngủ dậy muộn)|arbeitet|geht in den Kurs
-S|Erzählen Sie: Wie ist Ihr Tag?|Morgens … Am Nachmittag … Abends …|morgens/am morgen/am vormittag, abends/am abend|Kể về một ngày của bạn (sáng, chiều, tối).
-W|Viết 3 câu về một ngày của bạn, mỗi câu có giờ.|Um acht Uhr … Um zwölf Uhr … Um sieben Uhr …|uhr
+=25|Quần áo & sollen|sollen; helfen; bleiben; Gute Besserung!; wieder; gerade; Kleidung; Hose; Hemd; T-Shirt; tragen; Pullover; Jacke; Mantel; anziehen; Kleid; Rock; Bluse; lang; kurz; Schuh; Socke; Mütze; Tasche; Farbe; rot; blau
+N|Quần áo: <b>die Hose</b> (quần), <b>das Hemd</b> (áo sơ mi), <b>der Pullover</b> (áo len), <b>die Jacke</b>, <b>der Mantel</b> (áo khoác dài), <b>das Kleid</b> (váy liền), <b>der Rock</b> (chân váy), <b>die Bluse</b>, <b>die Socke</b>, <b>der Schuh</b>, <b>die Mütze</b>, <b>die Tasche</b>.
+N|<b>Cách nhớ theo màu:</b> nhớ màu cùng vật: <b>rot</b> (đỏ) — <b>ein roter Pullover</b>. Tính từ trước danh từ đổi đuôi theo giống (đã học ở tiết mein/dein). Cách làm: ôm từ với màu sắc: “der rote Pullover”.
+N|Modal <b>sollen</b> (nên, phải theo lời khuyên/yêu cầu): <i>Du sollst die Jacke anziehen.</i> Chia: ich <b>soll</b>, du <b>sollst</b>, er <b>soll</b>. Động từ tách <b>anziehen</b> (mặc vào) — tách ra như các động từ đã học.
+P|Âm “sch” và “st”|Schuh, Socke, Mütze, Tasche, Hemd
+C|lang (dài)|lang|kurz (ngắn)|kurz
+D|Mutter|Tom, du sollst eine Jacke anziehen. Es regnet!|Tom, con nên mặc áo khoác vào. Trời đang mưa!
+D|Tom|Ich habe doch einen Pullover! Der ist rot.|Con có áo len rồi! Màu đỏ đấy.
+D|Mutter|Trag auch die Mütze, bitte. Und die Schuhe.|Đội cả mũ nữa. Và đi giày nữa.
+D|Tom|Gut, die blaue Tasche nehme ich auch mit.|Được rồi, con cũng mang túi xanh dương nhé.
+D|Mutter|Viel Spaß! Und komm nicht zu spät!|Chúc vui! Và đừng về muộn đấy!
+L|Mẹ bảo Tom mặc gì?|Eine Jacke.|Ein Kleid.|Einen Rock.
+R|Tom có áo gì màu đỏ?|Einen Pullover.|Eine Hose.|Eine Tasche.
+S|Nói bạn nên mặc áo khoác.|Du sollst eine Jacke tragen.|sollst, jacke, tragen|Lời khuyên.
+S|Tả màu áo bạn mặc.|Mein Pullover ist blau.|pullover, blau|Tả màu sắc.
+W|Viết 2 câu: bạn mặc gì hôm nay và màu gì.|Ich trage eine Hose und einen roten Pullover.|trage, hose, rot, pullover
+G|modal:sollen
+G|conj:tragen,anziehen
+F|Du ___ eine Jacke anziehen. (nên, du)|sollst||sollt|soll
+F|Ich trage einen ___ Pullover. (đỏ)|roten||rote|rot
+F|Die Hose ist ___. (dài)|lang||||kurz|rund
+F|Er zieht die ___ an. (giày)|Schuhe||||Hose|Socke
+F|Ich ___ die Jacke an. (mặc)|ziehe||||ziehst|zieht
+F|Das ___ ist sehr schön. (váy liền)|Kleid||||Hemd|Mantel

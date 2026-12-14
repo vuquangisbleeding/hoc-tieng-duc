@@ -1,4 +1,4 @@
-/* ============ Gia sư: 180 kit từ con số 0 đến A1 ============
+/* ============ Gia sư: 30 kit intensive từ con số 0 đến A1 ============
    Mỗi kit: Review → New words → Grammar → Nghe → Nói → Đọc → Viết → Tổng kết.
    Dữ liệu bài: tutor-data.js (sinh từ tools/tutor/*.txt). Tiến độ: localStorage "deTutor" (synced via sync.js). */
 (function(){
@@ -284,7 +284,7 @@ function startQuick(){
   const done=Object.keys(S.kits).map(Number).filter(n=>S.kits[n].done);
   const maxN=done.length?Math.max(...done)+1:S.cur;
   const due=dueWords(maxN,10);if(!due.length){home();return}
-  const fake={n:maxN,s:KITS[Math.min(179,maxN-1)].s};
+  const fake={n:maxN,s:KITS[Math.min(KITS.length-1,maxN-1)].s};
   RUN={k:fake,quick:true,steps:["on"],si:0,res:{on:{r:0,n:0}},wrong:[],title:"Quick review",items:reviewItems(due,allW()),ii:0};
   renderItem()}
 function nextStep(){
@@ -663,7 +663,7 @@ function finish(){
   const ks=S.kits[k.n]=S.kits[k.n]||{steps:{},best:{}};
   const allDone=stepsOf(k).every(s=>ks.steps[s]!=null||(s==="on"&&!dueWords(k.n,1).length));
   if(allDone&&!ks.done){ks.done=Date.now()}
-  if(allDone&&S.cur===k.n)S.cur=Math.min(180,k.n+1);
+  if(allDone&&S.cur===k.n)S.cur=Math.min(KITS.length,k.n+1);
   saveS();
   const rows=RUN.steps.map(s=>{const r=RUN.res[s];const p=r?pct(r.r,r.n):null;return `<div class="tsum"><span>${STEP[s].i} ${STEP[s].t}</span><span class="tmeter"><i style="width:${p??100}%;background:${p==null?"var(--line)":p>=80?"var(--green)":p>=60?"var(--orange)":"var(--red)"}"></i></span><b>${p==null?"–":p+"%"}</b></div>`}).join("");
   const F=ks.flu;const fluRow=F&&F.tries?`<div class="tsum"><span>🎯 Fluent whole-text speaking</span><b>${F.best?F.best+"%":"not passed yet"}${F.star?" ⭐ memorised":""}</b></div>`:"";
@@ -671,7 +671,7 @@ function finish(){
   const nx=KITS[k.n];
   root.innerHTML=`<div class="vtop"><button class="ibtn" data-t="kit" data-n="${k.n}" aria-label="Back">‹</button><div class="vtitle">Summary of Kit ${k.n}</div><span></span></div>
     <div class="card center"><div class="big">${p==null?"✅":p>=90?"🏆":p>=70?"🎉":"💪"}</div><div class="score">${p==null?"Xong":p+"%"}</div><p>${esc(k.t)}</p>
-      ${allDone&&k.n===180?"<p><b>Congratulations! You have completed the 180-kit course up to level A1. 🇩🇪</b></p>":allDone?"<p class='small'>You have finished this kit.</p>":"<p class='small'>Some steps are not done — reopen the kit to continue.</p>"}</div>
+      ${allDone&&k.n===KITS.length?"<p><b>Congratulations! You have completed the 30-kit intensive course up to level A1. 🇩🇪</b></p>":allDone?"<p class='small'>You have finished this kit.</p>":"<p class='small'>Some steps are not done — reopen the kit to continue.</p>"}</div>
     <div class="card">${rows}${fluRow}</div>${wrongHtml()}${videosHtml(k,"📺 Finished — listen more on this topic")}
     <div class="row">${nx?`<button class="prim" data-t="kit" data-n="${nx.n}">Kit ${nx.n}: ${esc(nx.t)} →</button>`:""}<button class="ibtn" data-t="home">Tutor page</button></div>`;
   RUN=null;window.scrollTo({top:0})}
@@ -698,10 +698,10 @@ function home(){
   const known=Object.values(sk).filter(v=>v!=null);let weak=null;for(const [s] of SKILL)if(sk[s]!=null&&(weak==null||sk[s]<sk[weak]))weak=s;
   const P=V.getP(),due=allW().filter(x=>{const k=kitOfKey.get(x.s.id+"|"+x.w.w);const p=P[V.keyOf(x.s,x.w)];return k&&S.kits[k]&&p&&p.lv<3}).length;
   const open=home.open??cur.s;
-  root.innerHTML=`<div class="vhero thero"><div><div class="big">${done}<small>/180</small></div><div class="small">kits done</div></div>
+  root.innerHTML=`<div class="vhero thero"><div><div class="big">${done}<small>/${KITS.length}</small></div><div class="small">kits done</div></div>
       <div class="vhero-r"><span class="small">Next up · stage ${cur.s}</span><b>Kit ${cur.n}: ${esc(cur.t)}</b><button class="prim" data-t="go" data-n="${cur.n}">${S.kits[cur.n]?"Continue":"Start"} →</button></div></div>
     <div class="card tcoach"><div class="sgh" style="margin-top:0"><b>👩‍🏫 Your tutor says</b><span class="small">${stk?`🔥 ${stk} day streak`:"Study one kit every day!"}</span></div>
-      <p>${done?`You are at <b>stage ${cur.s}/18: ${esc(st.t)}</b>. Goal of the stage: ${esc(st.g)}`:`Hello! The course has <b>180 kits</b> split into 18 stages, from zero to level <b>A1</b>. Each kit takes about 15–25 minutes and covers <b>listening, speaking, reading and writing</b>.`}</p>
+      <p>${done?`You are at <b>stage ${cur.s}/6: ${esc(st.t)}</b>. Goal of the stage: ${esc(st.g)}`:`Hello! The course has <b>30 intensive kits</b> split into 6 stages, from zero to level <b>A1</b>. Each kit takes about 30–40 minutes and covers <b>listening, speaking, reading and writing</b>.`}</p>
       ${weak&&known.length&&sk[weak]<85?`<p class="small">Skills to practise more: <b>${SKILL.find(s=>s[0]===weak)[1]} (${sk[weak]}%)</b>. ${TIPS[weak]}</p>`:""}
       <div class="row">${due?`<button class="ibtn" data-t="quick">🔁 Quick review: ${Math.min(10,due)} words to remember</button>`:""}<button class="ibtn" data-t="dict">🔍 Dictionary</button></div></div>
     ${window.CourseApp?CourseApp.card():""}
@@ -729,7 +729,7 @@ function kitPage(n){
     <div class="card"><div class="sgh" style="margin-top:0"><b>Steps</b><span class="small">tap to practise each step on its own</span></div>
       ${steps.map(s=>`<button class="tstrow" data-t="only" data-s="${s}" data-n="${n}"><span>${STEP[s].i} ${STEP[s].t}</span><span class="small">${ks.best[s]!=null?(ks.best[s]>=0?"best "+ks.best[s]+"%":""):s==="on"&&!dueWords(n,1).length?"no words to review yet":"not started"}</span></button>`).join("")}</div>
     ${videosHtml(k)}
-    <div class="row"><button class="ibtn" data-t="kit" data-n="${Math.max(1,n-1)}" ${n===1?"disabled":""}>‹ Kit ${n-1||""}</button><button class="ibtn" data-t="kit" data-n="${Math.min(180,n+1)}" ${n===180?"disabled":""}>Kit ${n<180?n+1:""} ›</button></div>`;
+    <div class="row"><button class="ibtn" data-t="kit" data-n="${Math.max(1,n-1)}" ${n===1?"disabled":""}>‹ Kit ${n-1||""}</button><button class="ibtn" data-t="kit" data-n="${Math.min(KITS.length,n+1)}" ${n===KITS.length?"disabled":""}>Kit ${n<180?n+1:""} ›</button></div>`;
   window.scrollTo({top:0})}
 function resume(n){const k=KITS[n-1],ks=S.kits[n]||{steps:{}},steps=stepsOf(k);
   const todo=ks.done?steps:steps.filter(s=>ks.steps[s]==null);startKitSteps(n,todo.length?todo:steps)}
