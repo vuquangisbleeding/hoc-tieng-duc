@@ -26,6 +26,7 @@ F|Der ___ ist im Erdgeschoss. (bathroom)|Bad||||Schlüssel|Balkon
 =17|Flat, furniture & renting|leise; gemütlich; ziemlich; Miete; mieten; Vermieter; seit; ganz; umziehen; zeigen; schön; neu; Möbel; Tisch; Stuhl; Sofa; bequem; Bett; Schrank; Regal; Lampe; auf; unter; liegen; Buch; Papier
 N|Furniture: <b>der Tisch</b> (table), <b>der Stuhl</b> (chair), <b>das Sofa</b> (sofa), <b>das Bett</b> (bed), <b>der Schrank</b> (wardrobe), <b>das Regal</b> (shelf). Adjectives: <b>gemütlich</b> (cosy), <b>bequem</b> (comfortable), <b>neu</b> (new), <b>schön</b> (beautiful).
 N|<b>Memory tip:</b> "Stuhl" and "Sofa": picture yourself sitting on a chair (Stuhl) or lying on a sofa (Sofa). Vivid images help you remember longer.
+N|<b>Dativ (indirect object, "to / at / with"):</b> der → <b>dem</b>, die → <b>der</b>, das → <b>dem</b>, plural die → <b>den</b> (+ -n on the noun). Dativ comes after <b>mit, von, zu, bei, aus, nach</b>, and after the position words <b>auf, unter, neben, zwischen</b> when something stays in one place. Examples: <i>Das Buch liegt auf dem Sofa.</i> (on the sofa) <i>Ich komme mit dem Bus.</i> (by bus) <i>Das ist von der Lehrerin.</i> (from the teacher)<br><b>Pronouns in Dativ:</b> mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen. Example: <i>Die Wohnung gefällt mir.</i>
 N|Renting: <b>die Miete</b> (rent), <b>mieten</b> (to rent), <b>der Vermieter</b> (landlord), <b>seit</b> (since / for), <b>umziehen</b> (to move house). <i>Ich wohne seit zwei Jahren hier.</i> (I've lived here for two years.)
 C|Stuhl (chair)|Stuhl|Sofa (sofa)|Sofa
 D|Landlord|Die Wohnung ist neu. Möchten Sie sie sehen?|The flat is new. Would you like to see it?
@@ -36,7 +37,7 @@ D|Landlord|Ich zeige Ihnen das Bett im Schlafzimmer.|I'll show you the bed in th
 L|What comes with the flat?|Das Sofa.|Das Auto.|Der Keller.
 R|What does Anna think of the kitchen?|Ziemlich klein, aber gemütlich.|Groß und laut.|Neu und teuer.
 W|Write a short advert for your flat.|Schöne Wohnung, neu, gemütlich. Miete 800 Euro.|wohnung, neu, miete
-G|dat:auf,unter
+G|dat:auf,unter,mit,von
 G|art
 F|Die Lampe steht ___ dem Tisch. (on)|auf||||unter|neben
 F|Ich ___ seit zwei Jahren hier. (live)|wohne||||wohnst|wohnt
