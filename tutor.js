@@ -223,6 +223,8 @@ function reviewItems(words,pool){return words.map((x,i)=>[()=>mcWord(x,pool,"de"
 /* ---------- Xây từng bước của kit ---------- */
 function textBlocks(k){return(k.X||[]).filter(x=>x.d&&x.d.length)}
 function roleOf(lines){const sps=[...new Set(lines.map(l=>l[0]).filter(sp=>!isText(sp)))];if(!sps.length)return null;return sps.includes("Felix")?"Felix":(lines[1]&&!isText(lines[1][0])?lines[1][0]:sps[0])}
+/* Số câu hỏi của một bước (không tính thẻ từ và phần giới thiệu) */
+function stepCount(k,st){try{return buildStep(k,st).filter(i=>i.type!=="intro"&&i.type!=="card").length}catch(e){return 0}}
 function buildStep(k,st){
   if(RUN&&RUN.course)return RUN.course.build(st)||[];
   const ws=k.rv?(k.rv===1?shuffle(stageW(k.s)).slice(0,10):shuffle(allW()).slice(0,10)):kitW(k),pool=poolFor(k),X=textBlocks(k),main=X[0];
@@ -766,7 +768,7 @@ function kitPage(n){
       ${ws.length?`<div class="tchips">${ws.slice(0,40).map(x=>`<button class="chip" data-lk2="${esc(x.w.w)}">${V.termHtml(x.w)}</button>`).join("")}${ws.length>40?`<span class="small">+${ws.length-40} words</span>`:""}</div>`:k.rv===2?"<p class='small'>Mock exam simulating the A1 exam (Start Deutsch 1): Listening, Writing.</p>":""}
       <div class="row"><button class="prim big2" data-t="start" data-n="${n}">${ks.done?"Redo the whole kit":firstTodo&&firstTodo!==steps[0]&&Object.keys(ks.steps).length?"Continue from "+STEP[firstTodo].t:"Start"} →</button></div></div>
     <div class="card"><div class="sgh" style="margin-top:0"><b>Steps</b><span class="small">tap to practise each step on its own</span></div>
-      ${steps.map(s=>`<button class="tstrow" data-t="only" data-s="${s}" data-n="${n}"><span>${STEP[s].i} ${STEP[s].t}</span><span class="small">${ks.best[s]!=null?(ks.best[s]>=0?"best "+ks.best[s]+"%":""):s==="on"&&!dueWords(n,1).length?"no words to review yet":"not started"}</span></button>`).join("")}</div>
+      ${steps.map(s=>`<button class="tstrow" data-t="only" data-s="${s}" data-n="${n}"><span>${STEP[s].i} ${STEP[s].t}</span><span class="small">${stepCount(k,s)} questions · ${ks.best[s]!=null?(ks.best[s]>=0?"best "+ks.best[s]+"%":""):s==="on"&&!dueWords(n,1).length?"no words to review yet":"not started"}</span></button>`).join("")}</div>
     ${videosHtml(k)}
     <div class="row"><button class="ibtn" data-t="kit" data-n="${Math.max(1,n-1)}" ${n===1?"disabled":""}>‹ Kit ${n-1||""}</button><button class="ibtn" data-t="kit" data-n="${Math.min(KITS.length,n+1)}" ${n===KITS.length?"disabled":""}>Kit ${n<180?n+1:""} ›</button></div>`;
   window.scrollTo({top:0})}
