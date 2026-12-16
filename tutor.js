@@ -224,13 +224,16 @@ function buildStep(k,st){
     items.push(...reviewItems(due,pool.concat(priorW(k.n))));return items}
   if(st==="tu"){
     if(k.rv){items.push({type:"intro",html:`<div class="tintro"><div class="big">🧠</div><p>Review vocabulary for the whole stage ${k.s}: ${ws.length} random words.</p></div>`,btn:"Start"});items.push(...reviewItems(shuffle(ws),pool));return items}
-    items.push({type:"intro",html:`<div class="tintro"><div class="big">🆕</div><p>This kit has <b>${ws.length} new words</b>. Go through each card: listen 🔊, try saying it 🎤, read the example. Then do a quick ${ws.length}-question check.</p><div class="tchips">${ws.map(x=>`<span class="chip">${V.termHtml(x.w)}</span>`).join("")}</div></div>`,btn:"See word cards"});
-    ws.forEach((x,i)=>items.push({type:"card",w:x,idx:i+1,of:ws.length}));
-    ws.forEach((x,i)=>items.push(mcWord(x,pool.length>4?pool:allW(),i%2?"vi":"de")));
-    ws.filter(x=>x.w.a).forEach(x=>items.push({type:"mc",q:`<p class="qlabel">Which article? der · die · das</p><div class="qbig">${V.termHtml(x.w)}</div>`,layout:"g3",fixed:true,
+    // Nhớ tiến độ: thẻ đã xem thì bỏ qua; quiz chỉ lặp lại các từ chưa trả lời đúng
+    const unseen=ws.filter(x=>!seenOf(x).seen),todo=ws.filter(x=>!seenOf(x).ok);
+    if(unseen.length)items.push({type:"intro",html:`<div class="tintro"><div class="big">🆕</div><p>This kit has <b>${unseen.length} new words</b> you have not seen yet. Go through each card: listen 🔊, try saying it 🎤, read the example.</p><div class="tchips">${unseen.map(x=>`<span class="chip">${V.termHtml(x.w)}</span>`).join("")}</div></div>`,btn:"See word cards"});
+    unseen.forEach((x,i)=>items.push({type:"card",w:x,idx:i+1,of:unseen.length}));
+    if(!todo.length){items.push({type:"intro",html:`<div class="tintro"><div class="big">✅</div><p>You already know all <b>${ws.length} words</b> in this kit.</p></div>`,btn:"Done"});return items}
+    todo.forEach((x,i)=>items.push(mcWord(x,pool.length>4?pool:allW(),i%2?"vi":"de")));
+    todo.filter(x=>x.w.a).forEach(x=>items.push({type:"mc",q:`<p class="qlabel">Which article? der · die · das</p><div class="qbig">${V.termHtml(x.w)}</div>`,layout:"g3",fixed:true,
       opts:["der","die","das"].map(a=>({h:`<span class="g-${a}">${a}</span>`,ok:a===x.w.a})),w:x,after:`<b>${V.termHtml(x.w)}</b> ${V.genderHint(x.w)?"<br>"+V.genderHint(x.w):""}`,sayAfter:V.term(x.w)}));
-    items.push({type:"intro",html:`<div class="tintro"><div class="big">🔁</div><p>Repeat round: every word comes back in a different question type (meaning, listening, typing, Vietnamese → German).</p></div>`,btn:"Start repeat round"});
-    items.push(...reviewItems(shuffle(ws),pool));return items}
+    items.push({type:"intro",html:`<div class="tintro"><div class="big">🔁</div><p>Repeat round: ${todo.length} words, each in a different question type.</p></div>`,btn:"Start repeat round"});
+    items.push(...reviewItems(shuffle(todo),pool));return items}
   if(st==="ngu"){
     if(k.rv){const kits=stageKits(k.s);
       items.push({type:"intro",html:`<div class="tnote"><b>Grammar review for stage ${k.s}: ${esc(STAGES[k.s-1].t)}</b><ul>${kits.map(x=>`<li>Kit ${x.n}: ${esc(x.t)}</li>`).join("")}</ul></div>`,btn:"Do the exercises"});
@@ -360,6 +363,7 @@ function answer(it,good,fbHtml,opts={}){
   if(it.answered)return;it.answered=true;
   if(good!=null&&RUN&&RUN.course&&RUN.course.onAnswer)RUN.course.onAnswer(it,!!good);
   const st=RUN.steps[RUN.si],r=RUN.res[st];
+  if(good&&it.w)seenMark(it.w,{ok:1});
   if(good!==null){r.n++;if(good)r.r++;if(it.w)V.mark(it.w.s,it.w.w,good);if(!good)RUN.wrong.push(it);window.SFX&&(good?SFX.ok():SFX.bad());
     try{(RUN.log[st]=RUN.log[st]||[]).push({good,q:qText(it),ua:opts.direct?strip(opts.toast||""):uaText(),ca:opts.direct?"":caText(it),why:it.why||""})}catch(e){}}
   if(opts.direct){   // kết quả chi tiết đã hiện sẵn (bài nói) → báo nhanh Đúng/Not passed rồi tự sang câu tiếp, khỏi bấm Tiếp lần nữa
@@ -395,7 +399,11 @@ function textHtml(x,opts={}){
 /* ---------- Các dạng bài ---------- */
 const R={};
 R.intro=(it,box)=>{box.innerHTML=it.html+nextBtn(it.btn||"Next →");bindNext()};
-R.card=(it,box)=>{box.innerHTML=`<p class="qlabel">New word ${it.idx}/${it.of}</p>${V.infoBlock(it.w.w,{set:it.w.s})}${nextBtn(it.idx===it.of?"Start the quick test →":"Next word →")}`;
+/* Nhớ những thẻ đã xem và đã trả lời đúng (lưu trong deSeen) */
+const seenStore=()=>store.get("deSeen",{});
+const seenOf=x=>seenStore()[`${x.s}|${x.w.w}`]||{};
+function seenMark(x,patch){if(!x||!x.w)return;const db=seenStore(),k=`${x.s}|${x.w.w}`;db[k]=Object.assign({seen:0,ok:0},db[k],patch);store.set("deSeen",db)}
+R.card=(it,box)=>{seenMark(it.w,{seen:1});box.innerHTML=`<p class="qlabel">New word ${it.idx}/${it.of}</p>${V.infoBlock(it.w.w,{set:it.w.s})}${nextBtn(it.idx===it.of?"Start the quick test →":"Next word →")}`;
   setTimeout(()=>speak(V.term(it.w.w)),200);bindNext()};
 R.mc=(it,box)=>{
   const opts=it.opts;
