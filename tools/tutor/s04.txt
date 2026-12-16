@@ -15,6 +15,7 @@ L|How many rooms does Tom's flat have?|Drei Zimmer.|Zwei Zimmer.|Vier Zimmer.
 W|Write 3 sentences about your home: number of rooms, favourite room and one adjective.|Es gibt zwei Zimmer. Mein Lieblingszimmer ist die Küche. Sie ist hell.|es gibt, zimmer, küche, hell
 G|pl
 G|art
+G|poss
 F|Es ___ eine Küche. (there is)|gibt||||gibt es|habe
 F|Ich wohne ___ meiner Familie. (with)|mit||||ohne|bei
 F|Das Wohnzimmer ist ___. (big)|groß||||klein|lang

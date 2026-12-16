@@ -56,6 +56,7 @@ L|What does Anna order?|Kaffee mit Milch.|Kaffee ohne Milch.|Tee mit Zucker.
 W|Write an order with 2 drinks.|Ich hätte gern einen Tee und eine Cola.|hätte gern, tee, cola
 G|conj:trinken,möchten
 G|akk
+G|kein
 F|Ich ___ einen Tee. (would like, polite)|möchte||möchtest|möchten
 F|Ich trinke Kaffee ___ Milch. (with)|mit||ohne|und
 F|Ich trinke Wasser ___ Zucker. (without)|ohne||mit|oder
@@ -98,6 +99,7 @@ L|How many kilos of apples does Anna buy?|Ein Kilo.|Zwei Kilo.|Drei Liter.
 W|Write a shopping list with quantities and prices.|Ein Kilo Äpfel, zwei Euro. Eine Packung Milch, einen Euro.|kilo, packung, euro
 G|conj:kosten,kaufen
 G|num:price
+G|akk
 F|Das Brot kostet zwei ___. (euros)|Euro||Cent|Kilo
 F|Ich brauche ein ___ Milch. (litre)|Liter||Kilo|Stück
 F|Das ist ___ teuer. (very)|sehr||zu|nur

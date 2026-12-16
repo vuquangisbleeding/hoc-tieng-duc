@@ -77,6 +77,7 @@ L|Where is Tom going?|Ans Meer.|In die Berge.|Nach Berlin.
 W|Write 2 sentences: the holiday you want and why.|Ich möchte in die Berge reisen, weil ich wandern liebe. Im Urlaub bin ich froh.|weil, berge, reisen
 G|modal:dürfen
 G|conj:reisen,buchen
+G|pf:fahren,sehen,essen
 F|Ich fahre nach Hause, ___ ich müde bin. (because)|weil||||wenn|dass
 F|Ich mag Berge, ___ ich gern wandere. (because)|denn||||wenn|dass
 F|Wenn ich Zeit ___, schreibe ich. (have)|habe||||habt|hat
@@ -97,6 +98,11 @@ L|How old is Tom?|Zweiundzwanzig.|Zwölf.|Zwanzig.
 W|Fill in a course registration form: name, address, date of birth, course.|Name: Neumann. Vorname: Felix. Adresse: Goethestraße 12. Kurs: A1.|name, vorname, adresse, kurs
 W|Write a short email (about 30 words) to your teacher: you are ill and ask about homework.|Liebe Frau Schmidt, ich bin krank und komme morgen nicht. Was sind die Hausaufgaben? Viele Grüße.|krank, morgen, hausaufgaben
 G|conj:heißen,kommen,wohnen,sprechen
+G|pf:kaufen,lernen,arbeiten,wohnen
 F|Ich ___ aus Vietnam. (come from)|komme||||kommst|kommt
 F|Wir ___ zusammen. (learn)|lernen||||lernt|lerne
 F|Er ___ Felix. (is)|ist||||bist|sind
+F|Ich habe das Buch ___. (buy)|gekauft||||gekaufen|kaufe
+F|Ich möchte ___ Kaffee, bitte. (a, masculine, accusative)|einen||||ein|einer
+F|Das ist ___ Schwester. (my)|meine||||mein|meinen
+F|Ich habe ___ Zeit. (no time)|keine||||kein|keinen
