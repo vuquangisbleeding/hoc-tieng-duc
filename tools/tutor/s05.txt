@@ -77,6 +77,7 @@ L|Where does Tom hurt?|Am Rücken.|Am Bein.|Am Kopf.
 W|Write 2 sentences: where it hurts and what you need.|Mir tut der Hals weh. Ich brauche ein Medikament.|mir tut, weh, medikament
 G|conj:wehtun,anrufen
 G|conj:telefonieren
+G|match
 F|Mir tut der Fuß ___. (hurts)|weh||||gut|krank
 F|Ich habe ___. (a fever)|Fieber||||Schmerzen|Rezept
 F|Du musst zum ___ gehen. (doctor, male)|Arzt||||Ärztin|Praxis

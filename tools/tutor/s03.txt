@@ -14,6 +14,7 @@ L|What does Anna like best?|Fisch.|Brötchen.|Marmelade.
 W|Write 2 sentences: your breakfast and your favourite food.|Ich frühstücke um sieben. Am liebsten esse ich Fisch.|frühstücke, am liebsten, fisch
 G|conj:essen,frühstücken
 G|art
+G|tf
 F|Ich esse ___ Brot. (like, gern)|gern||||lieber|am liebsten
 F|Das ist ___ Brötchen. (a)|ein||||eine|einen
 F|Ich habe ___. (hungry)|Hunger||||Durst|Kaffee
@@ -35,6 +36,7 @@ L|What is Anna cooking?|Suppe.|Kuchen.|Pizza.
 W|Write a shopping list for vegetables: 3 items.|Kartoffeln, Tomaten, Salat|kartoffeln, tomaten, salat
 G|conj:kochen,schmecken
 G|akk
+G|qa
 F|Ich koche eine ___. (soup)|Suppe||Salat|Pizza
 F|Das ___ lecker! (tastes)|schmeckt||schmeckst|schmecke
 F|Ich ___ eine Banane. (eat)|esse||isst|essen
@@ -100,6 +102,7 @@ W|Write a shopping list with quantities and prices.|Ein Kilo Äpfel, zwei Euro. 
 G|conj:kosten,kaufen
 G|num:price
 G|akk
+G|match
 F|Das Brot kostet zwei ___. (euros)|Euro||Cent|Kilo
 F|Ich brauche ein ___ Milch. (litre)|Liter||Kilo|Stück
 F|Das ist ___ teuer. (very)|sehr||zu|nur

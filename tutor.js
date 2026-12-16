@@ -136,6 +136,14 @@ function genDrills(k,limit=8){
   const nounsFrom=(pred,n)=>{let a=ws.filter(pred);if(a.length<n)a=a.concat(shuffle(stage.filter(x=>pred(x)&&!a.includes(x))));if(a.length<n)a=a.concat(shuffle(prior.filter(x=>pred(x)&&!a.includes(x))));return a.slice(0,n)};
   for(const spec of k.G||[]){
     const [type,arg=""]=spec.split(":");
+    // Ghép cặp: từ tiếng Đức ↔ nghĩa
+    if(type==="match"){const P=shuffle(ws).slice(0,4).map(x=>[V.term(x.w),x.w.m]);if(P.length>=3)out.push({type:"match",label:"Match each German word with its meaning",pairs:P})}
+    // Ghép hỏi – đáp: mỗi câu trong hội thoại với câu trả lời ngay sau nó
+    if(type==="qa"){const d=(k.X&&k.X[0]&&k.X[0].d)||[],P=[];for(let i=0;i<d.length-1;i++)if(d[i][0]!==d[i+1][0])P.push([d[i][1],d[i+1][1]]);
+      if(P.length>=3)out.push({type:"match",label:"Match each line with the reply that follows it",pairs:shuffle(P).slice(0,4)})}
+    // Đúng / sai: mạo từ có đúng không
+    if(type==="tf")nounsFrom(x=>x.w.t==="n"&&!!x.w.a&&!x.w.w.includes(" "),4).forEach(x=>{const wrong=Math.random()<0.5,shown=wrong?pick(["der","die","das"].filter(a=>a!==x.w.a)):x.w.a;
+      out.push({type:"tf",label:"Is the article correct?",q:`<span class="g-${shown}">${shown}</span> ${esc(x.w.w)}`,ok:!wrong,after:`<b>${V.termHtml(x.w)}</b> ${V.genderHint(x.w)?"<br>"+V.genderHint(x.w):""}`})});
     if(type==="art")nounsFrom(x=>x.w.t==="n"&&!!x.w.a&&!x.w.w.includes(" "),4).forEach(x=>out.push({type:"mc",q:`<p class="qlabel">Choose the correct gender</p><div class="qbig">${esc(x.w.w)}</div><div class="small center">${esc(x.w.m)}</div>`,layout:"g3",fixed:true,
       opts:["der","die","das"].map(a=>({h:`<span class="g-${a}">${a}</span>`,ok:a===x.w.a})),w:x,after:`<b>${V.termHtml(x.w)}</b> ${V.genderHint(x.w)?"<br>"+V.genderHint(x.w):""}`,sayAfter:V.term(x.w)}));
     if(type==="pl")nounsFrom(x=>x.w.t==="n"&&/^die \S+$/.test(x.w.pl||"")&&x.w.pl!=="die "+x.w.w,3).forEach(x=>out.push({type:"type",q:`<p class="qlabel">Write the plural form</p><div class="qbig">${V.termHtml(x.w)}</div><div class="small center">${esc(x.w.m)}</div>`,
@@ -403,6 +411,19 @@ R.intro=(it,box)=>{box.innerHTML=it.html+nextBtn(it.btn||"Next →");bindNext()}
 const seenStore=()=>store.get("deSeen",{});
 const seenOf=x=>seenStore()[`${x.s}|${x.w.w}`]||{};
 function seenMark(x,patch){if(!x||!x.w)return;const db=seenStore(),k=`${x.s}|${x.w.w}`;db[k]=Object.assign({seen:0,ok:0},db[k],patch);store.set("deSeen",db)}
+R.match=(it,box)=>{
+  const L=shuffle(it.pairs.map((p,i)=>({t:p[0],i}))),Rr=shuffle(it.pairs.map((p,i)=>({t:p[1],i})));
+  let sel=null,done=0,miss=0;
+  box.innerHTML=`<p class="qlabel">${esc(it.label)}</p><div class="mgrid"><div>${L.map(o=>`<button class="mco" data-l="${o.i}">${o.t}</button>`).join("")}</div><div>${Rr.map(o=>`<button class="mco" data-r="${o.i}">${o.t}</button>`).join("")}</div></div>`;
+  box.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{box.querySelectorAll("[data-l]").forEach(x=>x.classList.remove("on"));b.classList.add("on");sel=+b.dataset.l});
+  box.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>{if(sel==null||b.disabled)return;const r=+b.dataset.r,lb=box.querySelector(`[data-l="${sel}"]`);
+    if(sel===r){lb.disabled=true;b.disabled=true;lb.classList.add("ok");b.classList.add("ok");done++}
+    else{miss++;lb.classList.add("bad");b.classList.add("bad");const l2=lb,r2=b;setTimeout(()=>{l2.classList.remove("bad");r2.classList.remove("bad")},600)}
+    lb.classList.remove("on");sel=null;
+    if(done===it.pairs.length)answer(it,miss===0,`All ${it.pairs.length} pairs matched${miss?` (${miss} wrong tries)`:""}.`)})};
+R.tf=(it,box)=>{
+  box.innerHTML=`<p class="qlabel">${esc(it.label)}</p><div class="qbig">${it.q}</div><div class="row"><button class="mco" data-tf="1">✓ Correct</button><button class="mco" data-tf="0">✗ Wrong</button></div>`;
+  box.querySelectorAll("[data-tf]").forEach(b=>b.onclick=()=>answer(it,(b.dataset.tf==="1")===it.ok,it.after))};
 R.card=(it,box)=>{seenMark(it.w,{seen:1});box.innerHTML=`<p class="qlabel">New word ${it.idx}/${it.of}</p>${V.infoBlock(it.w.w,{set:it.w.s})}${nextBtn(it.idx===it.of?"Start the quick test →":"Next word →")}`;
   setTimeout(()=>speak(V.term(it.w.w)),200);bindNext()};
 R.mc=(it,box)=>{

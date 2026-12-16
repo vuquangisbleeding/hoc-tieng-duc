@@ -100,6 +100,7 @@ W|Write 2 sentences: your birthday and your favourite season.|Ich bin am 5. Mai 
 G|seq:months
 G|date
 G|ord
+G|match
 F|Ich bin im ___ geboren. (July)|Juli||Juni|Mai
 F|Wir feiern im ___. (winter)|Winter||Sommer|Frühling
 F|Am ___ habe ich Geburtstag. (12 March)|12. März||12. Mai|3. Dezember

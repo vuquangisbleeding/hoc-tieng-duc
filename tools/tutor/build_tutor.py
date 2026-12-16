@@ -52,7 +52,7 @@ errors, warns = [], []
 def err(f, ln, msg): errors.append(f"{f}:{ln}: {msg}")
 def warn(f, ln, msg): warns.append(f"{f}:{ln}: {msg}")
 
-G_TYPES = {"conj", "art", "pl", "akk", "kein", "poss", "dat", "pf", "num", "time", "ord", "date", "seq", "opp", "sep", "modal"}
+G_TYPES = {"conj", "art", "pl", "akk", "kein", "poss", "dat", "pf", "num", "time", "ord", "date", "seq", "opp", "sep", "modal", "match", "qa", "tf"}
 
 stages, kits = [], []
 for i in range(1, 7):

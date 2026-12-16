@@ -58,6 +58,7 @@ L|Where is Anna from?|Aus Vietnam.|In Berlin.|Aus Deutschland.
 W|Write 2 sentences: where you are from, and where you live.|Ich komme aus Vietnam. Ich wohne in Hanoi.|komme aus, wohne in
 G|conj:sprechen,wohnen
 G|conj:lernen
+G|qa
 F|Ich ___ aus Vietnam. (come from)|komme||||komm|kommst
 F|Wo ___ du? (live)|wohnst||wohnen|wohne
 F|___ kommst du? (where from)|Woher

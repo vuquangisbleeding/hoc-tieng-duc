@@ -14,6 +14,7 @@ L|What does Tom think of the colour?|Die Farbe ist toll.|Die Farbe ist schwer.|D
 W|Write 2 sentences: your favourite colour and what you think of an item.|Mir gefällt Grün. Ich glaube, das T-Shirt ist sehr schön.|gefällt, grün, glaube
 G|conj:gefallen,passen
 G|conj:glauben,denken
+G|tf
 F|Das Kleid ___ mir sehr. (like)|gefällt||||gefallen|gefällt dir
 F|Die Hose ___ dir nicht. (fit)|passt||||passen|passt mir
 F|Ich ___, das ist richtig. (believe)|glaube||glaubst|glaubt

@@ -16,6 +16,7 @@ W|Write 3 sentences about your home: number of rooms, favourite room and one adj
 G|pl
 G|art
 G|poss
+G|tf
 F|Es ___ eine Küche. (there is)|gibt||||gibt es|habe
 F|Ich wohne ___ meiner Familie. (with)|mit||||ohne|bei
 F|Das Wohnzimmer ist ___. (big)|groß||||klein|lang
@@ -59,6 +60,7 @@ L|Where is the exercise book?|Auf dem Schreibtisch.|Hinter dem Regal.|Zwischen d
 W|Write 3 sentences: where things are in your room.|Der Stuhl steht am Fenster. Das Buch liegt auf dem Tisch. Die Lampe hängt über dem Bett.|stuhl, buch, lampe, über
 G|dat:auf,unter,neben,zwischen
 G|art
+G|qa
 F|Das Buch liegt ___ dem Tisch. (on)|auf||||unter|über
 F|Der Stuhl steht ___ dem Fenster. (next to)|neben||||hinter|zwischen
 F|Die Katze sitzt ___ dem Sofa. (behind)|hinter||||unter|zwischen
@@ -80,6 +82,7 @@ L|Where is the bank?|Im Zentrum, neben dem Rathaus.|Im Park.|Im Kino.
 W|Write 2 sentences about a city: what it has and what you are not allowed to do.|In der Stadt gibt es ein Museum. Hier darf man nicht laut sein.|museum, darf, nicht
 G|modal:dürfen
 G|art
+G|match
 F|Man ___ hier nicht rauchen. (not allowed)|darf||||kann|muss
 F|Ich gehe in den ___. (park)|Park||||Kino|Platz
 F|Die Kirche ist ___ dem Rathaus. (next to)|neben||||bei|zu
