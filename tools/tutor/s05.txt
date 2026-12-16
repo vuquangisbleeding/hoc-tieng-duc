@@ -21,6 +21,15 @@ F|Ich ___ in Berlin ___. (have to change)|muss … umsteigen||einsteigen … mus
 F|Wir ___ das Ticket am Automaten ___. (can buy)|können … kaufen||kann … kaufen|können … verkaufen
 F|Der Bus ist ___. (late, not on time)|verspätet||pünktlich|schnell
 F|Der Zug fährt von ___ drei ab. (platform)|Gleis||Fahrplan|Bahnhof
+F|Wir müssen in Köln ___. (change trains)|umsteigen||||umsteigt|steigen
+F|Ich ___ die Fahrkarte kaufen. (must)|muss||||musst|müssen
+F|Der Zug fährt von Gleis ___ ab. (3)|drei||||dreizehn|dreißig
+T|At the station
+D|Fahrgast|Eine Fahrkarte nach Hamburg, bitte.|A ticket to Hamburg, please.
+D|Beamter|Einfach oder hin und zurück?|One way or return?
+D|Fahrgast|Hin und zurück, bitte.|Return, please.
+D|Beamter|Der Zug fährt von Gleis drei.|The train leaves from platform three.
+L|From which platform does the train leave?|Gleis drei.|Gleis dreizehn.|Gleis zwei.
 
 =22|Jobs & the office|Beruf; Job; wollen; Firma; Büro; Chef; Kollege; Kollegin; Pause; Computer; Internet; tun; Formular; ausfüllen; Nationalität; männlich; weiblich; unterschreiben; Unterschrift; wichtig; fertig; Schule; Schüler; Universität; Unterricht; schwierig
 N|Jobs and work: <b>der Beruf</b> (profession), <b>der Job</b>, <b>die Arbeit</b> (work, job), <b>die Firma</b> (company), <b>das Büro</b> (office), <b>der Chef / die Chefin</b> (boss), <b>der Kollege / die Kollegin</b> (colleague).
@@ -41,6 +50,15 @@ F|Bitte ___ Sie hier. (sign)|unterschreiben||schreiben|unterschrieben
 F|Wir ___ heute arbeiten. (want to)|wollen||wollt|will
 F|Ich bin Ärztin ___ Beruf. (by profession)|von||mit|zu
 F|Das Büro ist ___ wichtig. (very)|sehr||zu|nicht
+F|Ich ___ Lehrer. (am)|bin||||bist|ist
+F|Sie ___ bei einer Firma. (works)|arbeitet||||arbeiten|arbeitest
+F|Meine Chefin ___ sehr nett. (is)|ist||||sind|bin
+T|Work
+D|Lea|Was machst du beruflich?|What do you do for work?
+D|Max|Ich bin Ingenieur. Und du?|I'm an engineer. And you?
+D|Lea|Ich arbeite im Büro, als Sekretärin.|I work in an office, as a secretary.
+D|Max|Das klingt gut!|That sounds good!
+L|What is Lea's job?|Sekretärin.|Ingenieurin.|Lehrerin.
 
 =23|Study & reading/writing verbs|lesen; schreiben; Wort; Satz; Seite; fragen; antworten; Frage; Antwort; erklären; Prüfung; Hausaufgabe; wiederholen; üben; Fehler; einfach; Körper; Kopf; Haar; Gesicht; Auge; Ohr; Nase; Mund; Zahn; Hals; Arm
 N|Study: <b>die Schule</b> (school), <b>die Universität</b> (university), <b>der Unterricht</b> (lesson), <b>die Prüfung</b> (exam), <b>die Hausaufgabe</b> (homework). Verbs: <b>lesen</b> (to read), <b>schreiben</b> (to write), <b>fragen</b> (to ask), <b>antworten</b> (to answer), <b>erklären</b> (to explain), <b>wiederholen</b> (to review), <b>üben</b> (to practise).
@@ -62,6 +80,15 @@ F|Das ___ ich nicht. (don't understand)|verstehe||verstehen|verstehst
 F|Du ___ viel Deutsch. (practise)|übst||üben|übt
 F|Das ___ ist: Kopf, Haar, Gesicht. (body, group)|Körper||Schule|Prüfung
 F|Er ___ die Hausaufgabe. (reviews)|wiederholt||wiederholen|wiederholst
+F|Ich ___ jeden Tag ein Buch. (read)|lese||||liest|lesen
+F|Er ___ einen Brief. (writes)|schreibt||||schreibe|schreiben
+F|Du ___ sehr gut Deutsch. (speak)|sprichst||||sprechen|sprecht
+T|Studying
+D|Ali|Liest du gern?|Do you like reading?
+D|Mia|Ja, ich lese jeden Abend.|Yes, I read every evening.
+D|Ali|Was liest du?|What do you read?
+D|Mia|Ich schreibe auch Geschichten.|I also write stories.
+L|What does Mia do in the evening?|Sie liest.|Sie kocht.|Sie schläft.
 
 =24|Body & illness|Hand; Finger; Bauch; Rücken; Bein; Fuß; laufen; krank; gesund; schlecht; mir; dir; wehtun; Schmerz; Fieber; Erkältung; Arzt; Ärztin; Praxis; anrufen; telefonieren; Medikament; Tablette; Rezept; Krankenkasse; vergessen
 N|Body: <b>die Hand</b> (hand), <b>der Finger</b> (finger), <b>der Bauch</b> (stomach), <b>der Rücken</b> (back), <b>das Bein</b> (leg), <b>der Fuß</b> (foot). Saying something hurts: <b>Mir tut der Kopf weh.</b> / <b>Ich habe Kopfschmerzen.</b> (My head hurts.)
@@ -84,6 +111,14 @@ F|Du musst zum ___ gehen. (doctor, male)|Arzt||||Ärztin|Praxis
 F|Ich ___ die Praxis ___. (call)|rufe … an||anrufe … ab|rufe … ab
 F|Bleib ___ Hause. (at home)|zu||im|bei
 F|Ich habe eine ___. (cold)|Erkältung||||Krankenkasse|Tablette
+F|Mir ___ der Kopf weh. (hurts)|tut||||tun|tust
+F|Ich ___ dich morgen an. (call)|rufe||||rufst|ruft
+F|Er ___ krank. (is)|ist||||bin|seid
+T|At the doctor
+D|Arzt|Was fehlt Ihnen?|What's the matter?
+D|Patientin|Mir tut der Hals weh, und ich habe Fieber.|My throat hurts, and I have a fever.
+D|Arzt|Trinken Sie viel Tee und bleiben Sie im Bett.|Drink a lot of tea and stay in bed.
+L|What does the patient have?|Halsschmerzen und Fieber.|Kopfschmerzen.|Bauchschmerzen.
 
 =25|Clothes & sollen|sollen; helfen; bleiben; Gute Besserung!; wieder; gerade; Kleidung; Hose; Hemd; T-Shirt; tragen; Pullover; Jacke; Mantel; anziehen; Kleid; Rock; Bluse; lang; kurz; Schuh; Socke; Mütze; Tasche; Farbe; rot; blau
 N|Clothes: <b>die Hose</b> (trousers), <b>das Hemd</b> (shirt), <b>der Pullover</b> (jumper), <b>die Jacke</b> (jacket), <b>der Mantel</b> (overcoat), <b>das Kleid</b> (dress), <b>der Rock</b> (skirt), <b>die Bluse</b> (blouse), <b>die Socke</b> (sock), <b>der Schuh</b> (shoe), <b>die Mütze</b> (cap), <b>die Tasche</b> (bag).
@@ -105,3 +140,12 @@ F|Die Hose ist ___. (long)|lang||||kurz|rund
 F|Er zieht die ___ an. (shoes)|Schuhe||||Hose|Socke
 F|Ich ___ die Jacke an. (put on)|ziehe||||ziehst|zieht
 F|Das ___ ist sehr schön. (dress)|Kleid||||Hemd|Mantel
+F|Du ___ die Jacke anziehen. (should)|sollst||||soll|sollen
+F|Ich ___ einen roten Pullover. (wear)|trage||||trägst|tragt
+F|Das ist eine ___ Hose. (blue)|blaue||||blau|blauen
+T|Getting dressed
+D|Mama|Du sollst eine Jacke anziehen, es regnet.|You should wear a jacket, it's raining.
+D|Tim|Ich trage schon einen Pullover.|I'm already wearing a sweater.
+D|Mama|Und die Schuhe?|And the shoes?
+D|Tim|Die sind neu, ich mag sie.|They're new, I like them.
+L|What should Tim wear?|Eine Jacke.|Einen Hut.|Keine Schuhe.

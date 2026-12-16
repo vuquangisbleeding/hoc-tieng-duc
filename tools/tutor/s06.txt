@@ -21,6 +21,15 @@ F|Ich ___, das ist richtig. (believe)|glaube||glaubst|glaubt
 F|Das T-Shirt ist ___. (black)|schwarz||||schwarze|schwarzes
 F|Ich ___ oft an dich. (think)|denke||denkst|denken
 F|Das ist ___ Sie. (for you, formal)|für||||mit|zu
+F|Das Kleid ___ mir sehr. (please)|gefällt||||gefallen|gefallt
+F|Ich spiele gern ___. (football)|Fußball||||den|Fußballs
+F|Die Farbe ___ rot. (is)|ist||||bin|sind
+T|Hobbies
+D|Mia|Was machst du gern?|What do you like doing?
+D|Paul|Ich spiele gern Gitarre und male.|I like playing guitar and painting.
+D|Mia|Welche Farbe magst du?|Which colour do you like?
+D|Paul|Blau, das gefällt mir am besten.|Blue, I like that best.
+L|What colour does Paul like?|Blau.|Rot.|Grün.
 
 =27|Sports, music & animals|Fußball; schwimmen; tanzen; singen; Musik; hören; Radio; Konzert; toll; Film; fernsehen; interessant; langweilig; lustig; Tier; Hund; Katze; lachen; Foto; fotografieren; schicken; wandern; spazieren gehen; Lust; treffen; mitkommen; wunderbar
 N|Hobbies: <b>spielen</b> (to play), <b>schwimmen</b> (to swim), <b>tanzen</b> (to dance), <b>singen</b> (to sing), <b>wandern</b> (to hike), <b>fotografieren</b> (to take photos). Say you like doing something with <b>gern</b>: <i>Ich singe gern.</i> (I like singing.)
@@ -42,6 +51,15 @@ F|Er hat ___ Fotos ___. (took many)|viele … fotografiert||machen … fotografi
 F|Ich ___ gern Musik. (listen)|höre||||hört|hören
 F|Die ___ mag Mäuse. (cat)|Katze||||Hund|Vogel
 F|Am Wochenende ___ wir ___. (swam)|sind … geschwommen||haben … geschwommen|sind … getanzt
+F|Ich habe gestern Fußball ___. (play)|gespielt||||gespielen|spiele
+F|Wir sind nach Berlin ___. (drive)|gefahren||||gegangen|gekommen
+F|Er hat den Film ___. (watch)|gesehen||||sehen|gesehn
+T|Last weekend
+D|Anna|Was hast du am Wochenende gemacht?|What did you do at the weekend?
+D|Ben|Ich habe Fußball gespielt und einen Film gesehen.|I played football and watched a film.
+D|Anna|Wie war der Film?|How was the film?
+D|Ben|Sehr lustig! Wir haben viel gelacht.|Very funny! We laughed a lot.
+L|What did Ben do at the weekend?|Fußball gespielt und einen Film gesehen.|Gekocht und gelesen.|Gearbeitet.
 
 =28|Parties, invitations & weather|Party; feiern; Fest; einladen; Einladung; mitbringen; schenken; bekommen; glücklich; traurig; froh; Wetter; Sonne; scheinen; sonnig; warm; Regen; regnen; Wolke; Himmel; Schnee; schneien; kalt; Grad; heiß; Wind
 N|Parties: <b>die Party</b>, <b>das Fest</b> (festival, celebration), <b>feiern</b> (to celebrate). Inviting: <b>einladen</b> (to invite, separable verb), <b>die Einladung</b> (invitation). Bringing gifts: <b>mitbringen</b> (to bring along), <b>schenken</b> (to give as a gift), <b>bekommen</b> (to receive).
@@ -63,6 +81,15 @@ F|Heute ___ es warm. (it is)|ist||||wird|bin
 F|Ich habe ein Geschenk ___. (received)|bekommen||||geschenkt|schenken
 F|Du ___ eine Torte mit. (bring)|bringst||bringe|bringt
 F|Es ___ im Winter. (snows)|schneit||||regnet|scheint
+F|Ich habe alle Freunde ___. (invite)|eingeladen||||einladen|eingeladt
+F|Die Party hat ___. (start)|begonnen||||begonnt|beginnen
+F|Es ___ heute. (rain)|regnet||||regnen|regne
+T|Party invitation
+D|Lena|Kommst du am Samstag zu meiner Party?|Are you coming to my party on Saturday?
+D|Tom|Ja, gern! Soll ich etwas mitbringen?|Yes, gladly! Should I bring something?
+D|Lena|Bring bitte einen Kuchen mit.|Please bring a cake.
+D|Tom|Mache ich. Bis Samstag!|I will. See you on Saturday!
+L|What should Tom bring?|Einen Kuchen.|Eine Flasche Wein.|Nichts.
 
 =29|Travel, weil/denn/wenn & holidays|windig; kühl; man; wenn; Urlaub; Ferien; Ausland; warum; weil; Meer; Strand; Berg; See; denn; Reise; reisen; Koffer; Gepäck; Gute Reise!; buchen; Einzelzimmer; Doppelzimmer; Tourist; Ausflug; Postkarte; dass; werden
 N|Conjunctions that send the verb to the end of the clause: <b>weil</b> (because), <b>wenn</b> (when / if), <b>dass</b> (that). <i>Ich fahre nach Berlin, weil ich Urlaub habe.</i> <b>denn</b> (because) keeps normal word order: <i>Ich fahre, denn ich habe Urlaub.</i>
@@ -85,6 +112,15 @@ F|Wenn ich Zeit ___, schreibe ich. (have)|habe||||habt|hat
 F|Ich ___ ein Zimmer im Hotel. (book)|buche||||buchst|bucht
 F|Der ___ ist voll. (luggage, suitcase)|Koffer||||Strand|See
 F|Wir ___ im Sommer nach Italien. (travel)|reisen||||reisst|reist
+F|Ich fahre im Sommer ans ___. (sea)|Meer||||Meere|Mehr
+F|Wir bleiben zu Hause, ___ es regnet. (because)|weil||||wenn|denn
+F|Im Urlaub ___ ich viel. (sleep)|schlafe||||schläft|schlafen
+T|Holiday plans
+D|Mia|Wohin fährst du im Urlaub?|Where are you going on holiday?
+D|Ben|Ans Meer, weil ich die Sonne liebe.|To the sea, because I love the sun.
+D|Mia|Wenn das Wetter gut ist, gehe ich wandern.|If the weather is good, I'll go hiking.
+D|Ben|Super, dann fahren wir zusammen!|Great, then let's go together!
+L|Where is Ben going?|Ans Meer.|In die Berge.|In die Stadt.
 
 =30|Mock A1 exam|**
 N|This mock exam covers listening, reading, speaking and writing, just like the real test. Work through it in order; afterwards, review the kits where you made the most mistakes.
@@ -107,3 +143,9 @@ F|Ich habe das Buch ___. (buy)|gekauft||||gekaufen|kaufe
 F|Ich möchte ___ Kaffee, bitte. (a, masculine, accusative)|einen||||ein|einer
 F|Das ist ___ Schwester. (my)|meine||||mein|meinen
 F|Ich habe ___ Zeit. (no time)|keine||||kein|keinen
+T|Final conversation
+D|Anna|Hallo, ich bin Anna. Ich wohne in Wien und arbeite im Büro.|Hi, I'm Anna. I live in Vienna and work in an office.
+D|Jan|Schön! Was hast du am Wochenende gemacht?|Nice! What did you do at the weekend?
+D|Anna|Ich bin mit Freunden ins Kino gegangen.|I went to the cinema with friends.
+D|Jan|Gut, und heute gehen wir essen?|Good, shall we eat out today?
+L|What did Anna do at the weekend?|Sie ist ins Kino gegangen.|Sie hat gekocht.|Sie hat gearbeitet.

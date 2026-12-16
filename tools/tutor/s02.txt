@@ -20,6 +20,15 @@ F|Das ist ___ Kind. (my child)|mein||||meine|dein
 F|Hast du ___ Schwester? (do you have a)|eine||||ein|keine
 F|Ich ___ einen Bruder. (have)|habe||||hast|hat
 F|Das ist ___ Tochter. (your daughter)|deine||||dein|mein
+F|Das ist ___ Bruder. (my)|mein||||meine|meinen
+F|Das ist ___ Schwester. (your, informal)|deine||||dein|deinen
+F|Ist das ___ Auto? (your, formal)|Ihr||||Ihre|Ihren
+F|Wo ist ___ Vater? (his)|sein||||seine|seinen
+T|My family
+D|Lena|Das ist mein Vater und das ist meine Mutter.|That's my father and that's my mother.
+D|Max|Hast du Geschwister?|Do you have siblings?
+D|Lena|Ja, ich habe einen Bruder und eine Schwester.|Yes, I have a brother and a sister.
+L|How many siblings does Lena have?|Zwei.|Eins.|Keine.
 
 =7|Relatives & marital status|Großeltern; Opa; Oma; Onkel; Tante; unser; Ihr; Mann; Partner; ledig; verheiratet; geschieden; Familienstand; Freund; Freundin; lieben; heiraten; kennenlernen; Junge; Mädchen; Mensch; Leute; Dame; Nachbar; Gast; besuchen; alle
 N|Relatives: <b>Großvater/Opa</b> (grandfather), <b>Großmutter/Oma</b> (grandmother), <b>Onkel</b> (uncle), <b>Tante</b> (aunt). <b>Großeltern</b> = grandparents (plural).
@@ -41,6 +50,16 @@ F|Das ist ___ Wohnung. (your, plural)|eure||||euer|unsere
 F|Mein ___ wohnt in Berlin. (grandmother)|Großvater||||Großmutter|Oma
 F|Wir haben uns in der Schule ___. (met)|kennengelernt||||kennen|kennenlernen
 F|Sie ___ ihren Mann. (loves)|liebt||||lieben|lieb
+F|Ich wohne mit ___ Eltern. (my)|meinen||||meine|meinem
+F|___ Oma ist sehr nett. (my)|Meine||||Mein|Meinen
+F|Er ist ___. (married)|verheiratet||||verheiratete|verheirateter
+F|Sie ___ ledig. (is)|ist||||bin|seid
+T|Family members
+D|Paul|Ist deine Oma auch hier?|Is your grandma here too?
+D|Sofia|Ja, und mein Opa auch.|Yes, and my grandpa too.
+D|Paul|Bist du verheiratet?|Are you married?
+D|Sofia|Nein, ich bin ledig.|No, I'm single.
+L|What is Sofia's marital status?|Ledig.|Verheiratet.|Geschieden.
 
 =8|What time is it? – Hours & people|Wie spät ist es?; Uhr; Zeit; wann; um; Stunde; Minute; Sekunde; halb; Viertel; vor; nach; gleich; Morgen; Vormittag; Mittag; Nachmittag; Abend; Nacht; heute; morgen; gestern; übermorgen; Tag; morgens; abends
 N|Asking the time: <b>Wie spät ist es?</b> / <b>Wie viel Uhr ist es?</b> Answer: <b>Es ist acht Uhr.</b> Half past: <b>halb neun</b> = 8:30 (literally "half (way) to nine"). Quarter hours: <b>Viertel nach acht</b> (8:15), <b>Viertel vor neun</b> (8:45).
@@ -61,6 +80,15 @@ F|Wir treffen uns ___ zehn Uhr. (at)|um
 F|Es ist halb ___. (8:30, the hour after)|neun
 F|Es ist ___ nach acht. (quarter)|Viertel||||halb|Uhr
 F|___ beginnt der Kurs? (when)|Wann||||Wo|Wie
+F|Es ist ___ neun. (8:30)|halb||||neun|acht
+F|Wie spät ___ es? (is)|ist||||bist|sind
+F|Es ist fünf ___ zwei. (2:05)|nach||||vor|zu
+T|What time is it?
+D|Lea|Wie spät ist es?|What time is it?
+D|Tim|Es ist halb drei.|It's half past two.
+D|Lea|Oh, ich muss um drei Uhr gehen.|Oh, I must leave at three.
+D|Tim|Gut, dann bis später!|Good, see you later!
+L|What time is it?|Halb drei.|Drei Uhr.|Viertel nach zwei.
 
 =9|Days of the week & habits|früh; spät; immer; oft; manchmal; nie; dauern; von; bis; sofort; bald; machen; arbeiten; schlafen; müde; Montag; Dienstag; Mittwoch; Donnerstag; Woche; Freitag; Samstag; Sonntag; Wochenende; frei; Januar; Februar
 N|Frequency adverbs: <b>immer</b> (always) &gt; <b>oft</b> (often) &gt; <b>manchmal</b> (sometimes) &gt; <b>nie</b> (never). They go after the verb: <i>Ich arbeite oft.</i>
@@ -83,6 +111,16 @@ F|Am ___ habe ich frei. (Monday)|Montag
 F|Ich bin ___ müde. (often)|oft||nie|immer
 F|Ich trinke ___ Kaffee. (never)|nie||immer|manchmal
 F|Am ___ gehe ich ins Kino. (Friday)|Freitag||Samstag|Sonntag
+F|Am ___ gehe ich ins Kino. (Monday)|Montag||||Monat|Montags
+F|Ich trinke ___ Kaffee. (often)|oft||||Monat|Montag
+F|Er ___ gern. (sleep)|schläft||||schlafe|schlafen
+F|Sie ___ früh auf. (get up)|steht||||stehe|stehen
+T|Daily routine
+D|Mia|Wann stehst du auf?|When do you get up?
+D|Ben|Ich stehe um sechs Uhr auf.|I get up at six.
+D|Mia|Frühstückst du immer zu Hause?|Do you always have breakfast at home?
+D|Ben|Meistens, aber am Sonntag nie.|Usually, but never on Sunday.
+L|When does Ben get up?|Um sechs Uhr.|Um neun Uhr.|Um sieben Uhr.
 
 =10|Months, seasons & birthdays|März; April; Mai; Juni; Juli; August; September; Oktober; November; Dezember; Jahreszeit; Frühling; Sommer; Herbst; Winter; Monat; Datum; Kalender; Feiertag; Weihnachten; Geburtstag; geboren; Geburtsdatum; Geburtsort; aufstehen; zuerst; dann
 N|All twelve months are <b>der</b>: <b>der Januar</b>… <b>der Dezember</b>. To say a month: <b>im Mai</b> (in May), <b>im Juli</b> (in July). Dates: <b>am 12. März</b> (on 12 March) — ordinal number + month.
@@ -107,3 +145,12 @@ F|Am ___ habe ich Geburtstag. (12 March)|12. März||12. Mai|3. Dezember
 F|Das ist mein ___ Geburtstag. (first)|erster||erste|ersten
 F|Wann hast du ___? (birthday)|Geburtstag||Geburt|geboren
 F|Ich bin in Hanoi ___. (born)|geboren||geborene|Geburt
+F|Mein Geburtstag ist am ___ Mai. (the fifth)|fünften||||fünf|fünfter
+F|Wann hast du ___? (birthday)|Geburtstag||||Geburtstage|Geburt
+F|Im Sommer ___ ich oft am See. (am)|bin||||bist|ist
+T|Birthdays
+D|Anna|Wann hast du Geburtstag?|When is your birthday?
+D|Ole|Am zwölften Juli. Und du?|On the twelfth of July. And you?
+D|Anna|Mein Geburtstag ist im Dezember.|My birthday is in December.
+D|Ole|Dann feiern wir im Winter!|Then we'll celebrate in winter!
+L|When is Ole's birthday?|Am zwölften Juli.|Im Dezember.|Am ersten Mai.

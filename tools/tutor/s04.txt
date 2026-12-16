@@ -23,6 +23,16 @@ F|Das Wohnzimmer ist ___. (big)|groß||||klein|lang
 F|Der Flur ist ___. (dark)|dunkel||||hell|laut
 F|Ich wohne ___. (alone)|allein||||zusammen|nur
 F|Der ___ ist im Erdgeschoss. (bathroom)|Bad||||Schlüssel|Balkon
+F|Das ist ___ Haus. (my)|mein||||meine|meinen
+F|Wir wohnen in ___ Wohnung. (a)|einer||||eine|einen
+F|Das Bad ist ___ der Küche. (next to)|neben||||nach|bei
+F|Ich ___ im Wohnzimmer. (sit)|sitze||||sitzt|sitzen
+T|My house
+D|Nina|Wie viele Zimmer hat deine Wohnung?|How many rooms does your flat have?
+D|Jan|Drei: ein Wohnzimmer, eine Küche und ein Bad.|Three: a living room, a kitchen and a bathroom.
+D|Nina|Hast du auch einen Garten?|Do you also have a garden?
+D|Jan|Nein, aber einen Balkon.|No, but a balcony.
+L|What does Jan's flat have?|Einen Balkon.|Einen Garten.|Zwei Badezimmer.
 
 =17|Flat, furniture & renting|leise; gemütlich; ziemlich; Miete; mieten; Vermieter; seit; ganz; umziehen; zeigen; schön; neu; Möbel; Tisch; Stuhl; Sofa; bequem; Bett; Schrank; Regal; Lampe; auf; unter; liegen; Buch; Papier
 N|Furniture: <b>der Tisch</b> (table), <b>der Stuhl</b> (chair), <b>das Sofa</b> (sofa), <b>das Bett</b> (bed), <b>der Schrank</b> (wardrobe), <b>das Regal</b> (shelf). Adjectives: <b>gemütlich</b> (cosy), <b>bequem</b> (comfortable), <b>neu</b> (new), <b>schön</b> (beautiful).
@@ -45,6 +55,15 @@ F|Das ___ ist bequem. (sofa)|Sofa||||Bett|Regal
 F|Wir ___ eine neue Wohnung. (rent)|mieten||||mietest|mietet
 F|Wir ___ nächste Woche um. (move house)|ziehen||||zieht|umziehen
 F|Das Bild ___ an der Wand. (hangs)|hängt||||hängen|hängst
+F|Ich suche eine ___ Wohnung. (new)|neue||||neuen|neuer
+F|Das Bett steht ___ dem Fenster. (next to)|neben||||nach|aus
+F|Wir wohnen ___ einer kleinen Stadt. (in)|in||||auf|an
+T|Renting a room
+D|Vermieter|Hallo, Sie möchten die Wohnung sehen?|Hello, you want to see the flat?
+D|Sara|Ja, ist sie noch frei?|Yes, is it still free?
+D|Vermieter|Ja, sie ist sehr hell und hat einen Balkon.|Yes, it's very bright and has a balcony.
+D|Sara|Super, ich nehme sie!|Great, I'll take it!
+L|What does Sara like about the flat?|Sie ist hell und hat einen Balkon.|Sie ist dunkel.|Sie ist teuer.
 
 =18|Placing objects & position words|neben; zwischen; stehen; Kühlschrank; Herd; an; über; hinter; Wand; Bild; legen; stellen; Heft; Kuli; Bleistift; sitzen; Fernseher; sehen; holen; Dusche; Waschmaschine; waschen; Heizung; kaputt; putzen; gehören; benutzen
 N|Position prepositions take <b>Dativ</b> when something stays in one place: <b>auf</b> (on), <b>unter</b> (under), <b>neben</b> (next to), <b>zwischen</b> (between), <b>an</b> (at / on a vertical surface), <b>über</b> (above), <b>hinter</b> (behind). <i>Das Buch liegt auf dem Tisch.</i>
@@ -67,6 +86,15 @@ F|Die Katze sitzt ___ dem Sofa. (behind)|hinter||||unter|zwischen
 F|Ich ___ das Heft auf den Tisch. (put down)|lege||||liege|stelle
 F|Die Flasche ___ im Kühlschrank. (stands)|steht||||liegt|stellt
 F|Das Bild hängt ___ der Wand. (on)|an||||auf|in
+F|Das Buch liegt ___ dem Tisch. (on)|auf||||durch|ohne
+F|Die Katze schläft ___ dem Bett. (under)|unter||||durch|ohne
+F|Der Stuhl steht ___ dem Schrank. (next to)|neben||||nach|aus
+T|Where is it?
+D|Mutter|Wo ist mein Schlüssel?|Where is my key?
+D|Kind|Er liegt auf dem Tisch.|It's on the table.
+D|Mutter|Und meine Brille?|And my glasses?
+D|Kind|Die liegt unter dem Buch.|They're under the book.
+L|Where are the glasses?|Unter dem Buch.|Auf dem Tisch.|Im Schrank.
 
 =19|Town & places|dürfen; Stadt; Dorf; Zentrum; Platz; Kino; Theater; Museum; Park; Kirche; Post; Bank; Apotheke; Krankenhaus; Polizei; Hotel; Bibliothek; Rathaus; Pass; Ausweis; Wie komme ich zum …?; links; rechts; geradeaus; Ampel; Kreuzung
 N|Places in town: <b>die Stadt</b> (city), <b>das Dorf</b> (village), <b>das Zentrum</b> (centre), <b>der Platz</b> (square), <b>das Kino</b> (cinema), <b>das Theater</b> (theatre), <b>das Museum</b>, <b>der Park</b>, <b>die Kirche</b> (church). Note: <b>die Stadt</b> is feminine, <b>das Dorf</b> is neuter.
@@ -89,6 +117,15 @@ F|Die Kirche ist ___ dem Rathaus. (next to)|neben||||bei|zu
 F|Wo ist das ___? (cinema)|Kino||||Dorf|Platz
 F|Die ___ ist im Zentrum. (city)|Stadt||||Kirche|Post
 F|Du ___ hier parken. (are allowed, du)|darfst||||darf|dürfen
+F|Ich gehe ___ Kino. (into the)|ins||||im|am
+F|Wir fahren ___ Park. (to the)|in den||||in dem|in der
+F|Die Bank ist ___ der Post. (next to)|neben||||nach|bei
+F|Ich wohne ___ Berlin. (in)|in||||nach|aus
+T|In town
+D|Mia|Gehen wir ins Kino?|Shall we go to the cinema?
+D|Ben|Gerne! Dann in den Park?|Gladly! And then to the park?
+D|Mia|Ja, und danach in die Stadt.|Yes, and then into town.
+L|Where do Mia and Ben go first?|Ins Kino.|In den Park.|In die Stadt.
 
 =20|Asking the way & getting around|Ecke; Weg; wohin; zu@a1-gioi-tu; bei; da; weit; nah; dort; Stadtplan; vielleicht; kennen; wissen; sagen; Richtung; fahren; gehen; zu Fuß; Auto; Fahrrad; Bus; Haltestelle; Linie; warten; U-Bahn; S-Bahn; Straßenbahn
 N|Asking the way: <b>Wie komme ich zum Bahnhof?</b> (How do I get to the station?). Giving directions: <b>links</b> (left), <b>rechts</b> (right), <b>geradeaus</b> (straight ahead), <b>an der Ampel</b> (at the traffic light), <b>an der Ecke</b> (at the corner).
@@ -110,3 +147,13 @@ F|Gehen Sie ___, dann links. (straight ahead)|geradeaus||||rechts|links
 F|Ich fahre ___ dem Bus. (by)|mit||||zu|bei
 F|Die Post ist ___ der Ampel. (next to)|neben||||links|zu
 F|Wohin ___ du? (go)|gehst||gehe|geht
+F|Ich gehe ___ Bahnhof. (to the)|zum||||zur|bei
+F|Ich wohne ___ meinen Eltern. (at)|bei||||zu|auf
+F|Gehen Sie ___ rechts. (to the right)|nach||||bei|zu
+F|Die Bank ist ___ Ecke. (at the corner)|an der||||in der|auf der
+T|Asking the way
+D|Tourist|Entschuldigung, wo ist der Bahnhof?|Excuse me, where is the station?
+D|Passant|Gehen Sie geradeaus und dann links.|Go straight and then left.
+D|Tourist|Danke! Ist es weit?|Thanks! Is it far?
+D|Passant|Nein, nur fünf Minuten.|No, just five minutes.
+L|How long is the walk to the station?|Fünf Minuten.|Zehn Minuten.|Eine Stunde.
