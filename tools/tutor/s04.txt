@@ -12,7 +12,6 @@ D|Tom|Sie ist klein, aber hell. Das Wohnzimmer ist sehr groß.|It's small but br
 D|Anna|Gibt es einen Balkon?|Is there a balcony?
 D|Tom|Ja, und einen schönen Garten im Erdgeschoss!|Yes, and a lovely garden on the ground floor!
 L|How many rooms does Tom's flat have?|Drei Zimmer.|Zwei Zimmer.|Vier Zimmer.
-R|What is Tom's kitchen like?|Klein, aber hell.|Groß und dunkel.|Laut.
 W|Write 3 sentences about your home: number of rooms, favourite room and one adjective.|Es gibt zwei Zimmer. Mein Lieblingszimmer ist die Küche. Sie ist hell.|es gibt, zimmer, küche, hell
 G|pl
 G|art
@@ -35,7 +34,6 @@ D|Landlord|Achthundert Euro im Monat. Das Sofa gehört dazu.|800 euros a month. 
 D|Anna|Die Küche ist ziemlich klein, aber gemütlich.|The kitchen is quite small, but cosy.
 D|Landlord|Ich zeige Ihnen das Bett im Schlafzimmer.|I'll show you the bed in the bedroom.
 L|What comes with the flat?|Das Sofa.|Das Auto.|Der Keller.
-R|What does Anna think of the kitchen?|Ziemlich klein, aber gemütlich.|Groß und laut.|Neu und teuer.
 W|Write a short advert for your flat.|Schöne Wohnung, neu, gemütlich. Miete 800 Euro.|wohnung, neu, miete
 G|dat:auf,unter,mit,von
 G|art
@@ -57,7 +55,6 @@ D|Anna|Und die Bücher? Stehen sie hinter dem Regal?|And the books? Are they sta
 D|Tom|Nein, sie stehen zwischen dem Fernseher und der Lampe.|No, they're standing between the TV and the lamp.
 D|Anna|Danke! Ich lege die Tasche unter den Stuhl.|Thanks! I'll put the bag under the chair.
 L|Where is the exercise book?|Auf dem Schreibtisch.|Hinter dem Regal.|Zwischen den Büchern.
-R|Where are the books?|Zwischen dem Fernseher und der Lampe.|Auf dem Stuhl.|Unter dem Bett.
 W|Write 3 sentences: where things are in your room.|Der Stuhl steht am Fenster. Das Buch liegt auf dem Tisch. Die Lampe hängt über dem Bett.|stuhl, buch, lampe, über
 G|dat:auf,unter,neben,zwischen
 G|art
@@ -79,7 +76,6 @@ D|Anna|Darf man hier parken?|Is it allowed to park here?
 D|Felix|Nein, hier darf man nicht parken. Die Polizei kommt schnell!|No, you're not allowed to park here. The police come quickly!
 D|Anna|Danke! Ich gehe zu Fuß ins Kino.|Thanks! I'll walk to the cinema.
 L|Where is the bank?|Im Zentrum, neben dem Rathaus.|Im Park.|Im Kino.
-R|Is Anna allowed to park?|Nein, man darf nicht parken.|Ja, man darf parken.|Ja, im Park.
 W|Write 2 sentences about a city: what it has and what you are not allowed to do.|In der Stadt gibt es ein Museum. Hier darf man nicht laut sein.|museum, darf, nicht
 G|modal:dürfen
 G|art
@@ -101,7 +97,6 @@ D|Tourist|Und ist es weit?|And is it far?
 D|Anna|Nein, nur fünf Minuten zu Fuß. Die Post ist neben der Bank.|No, only five minutes on foot. The post office is next to the bank.
 D|Tourist|Danke! Ich fahre mit dem Bus, vielleicht ist das schneller.|Thanks! I'll take the bus, maybe that's quicker.
 L|How do you get to the post office?|Geradeaus, dann links.|Rechts, dann geradeaus.|Mit dem Taxi.
-R|How many minutes on foot is the post office?|Fünf Minuten.|Zehn Minuten.|Eine Stunde.
 W|Write how to get from your home to school in 3 steps.|Gehen Sie geradeaus. Dann links. Die Schule ist rechts.|geradeaus, links, rechts
 G|dat:zu,bei
 G|conj:fahren,gehen

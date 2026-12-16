@@ -11,7 +11,6 @@ D|Anna|Ja, ich habe eine Schwester und einen Bruder.|Yes, I have one sister and 
 D|Tom|Und dein Kind? Wie alt ist dein Sohn?|And your child? How old is your son?
 D|Anna|Mein Sohn ist drei Jahre alt. Meine Tochter ist fünf.|My son is three years old. My daughter is five.
 L|How many siblings does Anna have?|Eine Schwester und einen Bruder.|Zwei Schwestern.|Keine Geschwister.
-R|How old is Anna's son?|Drei Jahre alt.|Fünf Jahre alt.|Zwei Jahre alt.
 W|Write 3 sentences introducing your father, your mother and another family member.|Das ist mein Vater. Das ist meine Mutter. Das ist mein Bruder.|mein, meine, mutter, vater
 G|poss
 G|conj:haben
@@ -33,7 +32,6 @@ D|Felix|Wie habt ihr euch kennengelernt?|How did you two meet?
 D|Anna|Auf einer Party. Unsere Familie kennt ihn sehr gut.|At a party. Our family knows him very well.
 D|Felix|Meine Oma ist auch verheiratet. Sie ist sehr lieb.|My grandma is married too. She's very sweet.
 L|What is Anna's status?|Ledig.|Verheiratet.|Geschieden.
-R|Who is Felix's Opa?|Der Vater von meiner Mutter.|Mein Bruder.|Mein Onkel.
 W|Write 2 sentences: your marital status and one family member's.|Ich bin ledig. Meine Schwester ist verheiratet.|ledig, verheiratet, schwester
 G|poss
 G|conj:heiraten,lieben
@@ -55,7 +53,6 @@ D|Anna|Oh, ich bin spät! Wann beginnt die Pause?|Oh, I'm late! When does the br
 D|Tom|Um elf Uhr. Am Vormittag haben wir eine Stunde.|At eleven o'clock. We have one hour in the late morning.
 D|Anna|Danke! Und wann essen wir am Mittag?|Thanks! And when do we eat at noon?
 L|What time does the class start?|Um neun Uhr.|Um halb neun.|Um elf Uhr.
-R|What does "halb neun" mean?|8:30|9:30|8:00
 W|Write the times 8:30, 9:15 and 10:45 in words.|halb neun, Viertel nach neun, Viertel vor elf|halb neun, viertel nach neun, viertel vor elf
 G|time:full|halb|viertel
 G|conj:kochen
@@ -76,7 +73,6 @@ D|Tom|Und morgen? Hast du Zeit am Dienstag?|And tomorrow? Are you free on Tuesda
 D|Anna|Ja, am Dienstag bin ich frei. Von neun bis zwölf.|Yes, on Tuesday I'm free. From nine to twelve.
 D|Tom|Gut. Ich bin oft müde, aber am Dienstag nicht!|Good. I'm often tired, but not on Tuesday!
 L|Is Anna working today?|Nein, sie arbeitet nicht.|Ja, sie arbeitet immer.|Sie arbeitet morgens.
-R|On which day is Anna free?|Am Dienstag.|Am Montag.|Am Freitag.
 W|Write a weekly schedule: 3 days and what you do on them.|Am Montag arbeite ich. Am Dienstag bin ich frei.|am montag, am dienstag, arbeite, frei
 G|opp
 G|conj:arbeiten,schlafen
@@ -100,7 +96,6 @@ D|Tom|Im Herbst also. Wo bist du geboren?|So in autumn. Where were you born?
 D|Anna|In Hanoi. Und du?|In Hanoi. And you?
 D|Tom|In Berlin. Das Wetter ist im Winter kalt.|In Berlin. The weather is cold in winter.
 L|When is Tom's birthday?|Am 14. Juli.|Am 14. Juni.|Im Winter.
-R|In which season was Anna born?|Im Herbst.|Im Sommer.|Im Frühling.
 W|Write 2 sentences: your birthday and your favourite season.|Ich bin am 5. Mai geboren. Ich mag den Frühling.|geboren, mai, frühling
 G|seq:months
 G|date

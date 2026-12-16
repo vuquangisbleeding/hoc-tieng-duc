@@ -12,7 +12,6 @@ D|Anna|Muss ich umsteigen?|Do I have to change trains?
 D|Railway staff|Ja, in Leipzig. Leider gibt es eine Verspätung.|Yes, in Leipzig. Unfortunately, there is a delay.
 D|Anna|Kann ich eine Fahrkarte am Automaten kaufen?|Can I buy a ticket at the machine?
 L|When does the train to Berlin leave?|Um 14.20 Uhr.|Um 12.20 Uhr.|Um 14.02 Uhr.
-R|What does Anna have to do in Leipzig?|Umsteigen.|Aussteigen und bleiben.|Einsteigen.
 W|Write a message: what time you arrive at the station and where you have to change.|Ich komme um 15 Uhr am Bahnhof an. Ich muss in Köln umsteigen.|ankomme, muss, umsteigen
 G|modal:müssen,können
 G|sep:abfahren,ankommen,einsteigen,aussteigen,umsteigen
@@ -34,7 +33,6 @@ D|Boss|Ihren Namen, die Nationalität und Ihre Unterschrift.|Your name, national
 D|Anna|Ich bin Vietnamesin. Wollen Sie die Arbeit heute fertig haben?|I'm Vietnamese. Do you want the work finished today?
 D|Boss|Ja, das ist wichtig. Danke!|Yes, it's important. Thank you!
 L|What does Anna need to do?|Das Formular ausfüllen.|Eine Pause machen.|Das Büro putzen.
-R|What is Anna's nationality?|Vietnamesin.|Deutsche.|Österreicherin.
 W|Write 2 sentences: your job and where you work.|Ich bin Lehrerin von Beruf. Ich arbeite in einem Büro.|beruf, arbeite, büro
 G|modal:wollen
 G|conj:arbeiten,ausfüllen
@@ -55,7 +53,6 @@ D|Teacher|Gute Frage! Ich erkläre es noch einmal.|Good question! I'll explain i
 D|Tom|Wir müssen die Hausaufgabe bis morgen schreiben.|We have to write the homework by tomorrow.
 D|Anna|Ich übe jeden Tag. Das ist einfach, wenn man wiederholt.|I practise every day. It's easy if you review regularly.
 L|What is Anna asking about?|Ein schwieriges Wort.|Die Hausaufgabe.|Das Wetter.
-R|What does Tom have to do?|Die Hausaufgabe schreiben.|Die Prüfung lesen.|Den Satz erklären.
 W|Write 3 sentences about how you study.|Ich lese jeden Tag. Ich schreibe Wörter auf. Ich frage oft.|lese, schreibe, frage
 G|conj:lesen,schreiben,fragen,antworten,erklären
 G|conj:wiederholen,üben
@@ -77,7 +74,6 @@ D|Anna|Du musst zum Arzt gehen. Soll ich dir helfen?|You have to see a doctor. S
 D|Tom|Ja, bitte ruf die Praxis an. Hier ist meine Krankenkasse.|Yes, please call the surgery. Here is my health insurance card.
 D|Anna|Gute Besserung, Tom! Bleib zu Hause.|Get well soon, Tom! Stay at home.
 L|Where does Tom hurt?|Am Rücken.|Am Bein.|Am Kopf.
-R|What does Anna do for Tom?|Sie ruft die Praxis an.|Sie geht zum Arzt.|Sie kauft Medikamente.
 W|Write 2 sentences: where it hurts and what you need.|Mir tut der Hals weh. Ich brauche ein Medikament.|mir tut, weh, medikament
 G|conj:wehtun,anrufen
 G|conj:telefonieren
@@ -99,7 +95,6 @@ D|Mum|Trag auch die Mütze, bitte. Und die Schuhe.|Wear the cap too, please. And
 D|Tom|Gut, die blaue Tasche nehme ich auch mit.|Fine, I'll take the blue bag too.
 D|Mum|Viel Spaß! Und komm nicht zu spät!|Have fun! And don't come back late!
 L|What does Mum tell Tom to wear?|Eine Jacke.|Ein Kleid.|Einen Rock.
-R|What red item does Tom have?|Einen Pullover.|Eine Hose.|Eine Tasche.
 W|Write 2 sentences: what you are wearing today and its colour.|Ich trage eine Hose und einen roten Pullover.|trage, hose, rot, pullover
 G|modal:sollen
 G|conj:tragen,anziehen

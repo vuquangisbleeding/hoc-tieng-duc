@@ -148,7 +148,7 @@ for k in kits:
         if not k[need]: errors.append(f"kit {k['n']}: thiếu {need}")
     x = k["X"][0]
     if not x["d"]: errors.append(f"kit {k['n']}: thiếu hội thoại")
-    if not x["L"] or not x["R"]: errors.append(f"kit {k['n']}: thiếu câu hỏi nghe/đọc")
+    if not x["L"]: errors.append(f"kit {k['n']}: thiếu câu hỏi nghe/đọc")
     if not k["G"] and not k["F"] and k["n"] > 1: warns.append(f"kit {k['n']}: không có bài ngữ pháp")
 
 # ---- glossary ----

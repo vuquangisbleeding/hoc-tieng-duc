@@ -11,7 +11,6 @@ D|Anna|Passt sie dir? Sie ist ziemlich klein.|Does it fit you? It's quite small.
 D|Tom|Nein, sie passt gut. Ich glaube, sie ist wirklich schön.|No, it fits well. I think it's really nice.
 D|Anna|Dann kaufen wir sie. Ich denke, sie ist für dich perfekt!|Then let's buy it. I think it's perfect for you!
 L|What does Tom think of the colour?|Die Farbe ist toll.|Die Farbe ist schwer.|Die Farbe ist lang.
-R|Does the jacket fit Tom?|Ja, sie passt gut.|Nein, sie ist zu groß.|Nein, sie ist zu teuer.
 W|Write 2 sentences: your favourite colour and what you think of an item.|Mir gefällt Grün. Ich glaube, das T-Shirt ist sehr schön.|gefällt, grün, glaube
 G|conj:gefallen,passen
 G|conj:glauben,denken
@@ -33,7 +32,6 @@ D|Felix|Toll! Hast du Fotos gemacht?|Great! Did you take photos?
 D|Anna|Ja, viele! Mein Hund war auch dabei.|Yes, lots! My dog came along too.
 D|Felix|Ich habe eine Katze. Sie hört gern Musik.|I have a cat. It likes listening to music.
 L|What does Anna prefer doing?|Schwimmen.|Fußball.|Tanzen.
-R|What did Anna do at the weekend?|Sie ist gewandert.|Sie hat gesungen.|Sie hat geschwommen.
 W|Write 3 sentences: a hobby and something you did.|Ich spiele gern Tennis. Am Wochenende bin ich gewandert. Ich habe Fotos gemacht.|spiele, gewandert, fotos
 G|pf:machen,schicken,fotografieren,wandern
 G|pf:spielen,schwimmen,tanzen,singen
@@ -55,7 +53,6 @@ D|Anna|Super! Was soll ich mitbringen? Eine Torte?|Great! What should I bring? A
 D|Tom|Gern! Das Wetter ist schön, die Sonne scheint.|Sure! The weather is lovely, the sun is shining.
 D|Anna|Ich schenke dir ein Buch. Es ist sehr interessant!|I'll give you a book. It's very interesting!
 L|When is the party?|Am Samstag.|Am Montag.|Am Sonntag.
-R|What is the weather like that day?|Sonnig.|Regnerisch.|Windig.
 W|Write an invitation to a party: the day, the time and the expected weather.|Liebe Anna, ich lade dich zu meiner Party am Samstag ein. Es wird sonnig.|einladen, samstag, sonnig
 G|sep:einladen,mitbringen,mitkommen
 G|pf:feiern,einladen
@@ -77,7 +74,6 @@ D|Anna|Gute Reise! Hast du schon ein Hotel gebucht?|Have a good trip! Have you b
 D|Tom|Ja, ein Doppelzimmer, weil ich meinen Freund mitbringe.|Yes, a double room, because I'm bringing my boyfriend.
 D|Anna|Wenn du Zeit hast, schicke mir eine Postkarte!|If you have time, send me a postcard!
 L|Where is Tom going?|Ans Meer.|In die Berge.|Nach Berlin.
-R|What room has Tom booked?|Ein Doppelzimmer.|Ein Einzelzimmer.|Einen Koffer.
 W|Write 2 sentences: the holiday you want and why.|Ich möchte in die Berge reisen, weil ich wandern liebe. Im Urlaub bin ich froh.|weil, berge, reisen
 G|modal:dürfen
 G|conj:reisen,buchen
@@ -98,8 +94,6 @@ D|Tom|Ich bin zweiundzwanzig Jahre alt.|I'm twenty-two years old.
 D|Teacher|Danke! Haben Sie Geschwister?|Thank you! Do you have any siblings?
 L|Where does Tom live?|In Köln.|In Berlin.|In Hanoi.
 L|How old is Tom?|Zweiundzwanzig.|Zwölf.|Zwanzig.
-R|Where is Tom from?|Aus Deutschland.|Aus Vietnam.|Aus Berlin.
-R|What is Tom's family like?|Er hat keine Geschwister.|Er hat zwei Brüder.|Er ist verheiratet.
 W|Fill in a course registration form: name, address, date of birth, course.|Name: Neumann. Vorname: Felix. Adresse: Goethestraße 12. Kurs: A1.|name, vorname, adresse, kurs
 W|Write a short email (about 30 words) to your teacher: you are ill and ask about homework.|Liebe Frau Schmidt, ich bin krank und komme morgen nicht. Was sind die Hausaufgaben? Viele Grüße.|krank, morgen, hausaufgaben
 G|conj:heißen,kommen,wohnen,sprechen

@@ -11,7 +11,6 @@ D|Anna|Ich habe Hunger! Ich esse Käse oder Wurst.|I'm hungry! I'll eat cheese o
 D|Tom|Und Eier? Essen Sie gern Eier?|And eggs? Do you like eating eggs?
 D|Anna|Ja, am liebsten Fisch. Aber Fleisch esse ich nicht oft.|Yes, but I like fish best. I don't eat meat often, though.
 L|What does Anna like best?|Fisch.|Brötchen.|Marmelade.
-R|What does Tom eat with his bread?|Butter und Marmelade.|Käse und Wurst.|Eier.
 W|Write 2 sentences: your breakfast and your favourite food.|Ich frühstücke um sieben. Am liebsten esse ich Fisch.|frühstücke, am liebsten, fisch
 G|conj:essen,frühstücken
 G|art
@@ -33,7 +32,6 @@ D|Teacher|Mmm, das schmeckt sicher lecker! Hast du Zwiebeln?|Mm, it must taste d
 D|Anna|Ja, und ein bisschen Salz. Die Suppe ist nicht scharf.|Yes, and a little salt. The soup isn't spicy.
 D|Teacher|Dann bringe ich einen Kuchen. Ich liebe Schokolade!|Then I'll bring a cake. I love chocolate!
 L|What is Anna cooking?|Suppe.|Kuchen.|Pizza.
-R|What does the teacher bring?|Einen Kuchen.|Salz.|Eine Banane.
 W|Write a shopping list for vegetables: 3 items.|Kartoffeln, Tomaten, Salat|kartoffeln, tomaten, salat
 G|conj:kochen,schmecken
 G|akk
@@ -55,7 +53,6 @@ D|Tom|Für mich bitte eine Cola ohne Eis.|For me, a cola without ice, please.
 D|Waiter|Gern. Möchten Sie auch etwas essen?|Certainly. Would you like something to eat as well?
 D|Tom|Nein, danke. Wir trinken nur etwas.|No, thanks. We're just having drinks.
 L|What does Anna order?|Kaffee mit Milch.|Kaffee ohne Milch.|Tee mit Zucker.
-R|What does Tom want?|Eine Cola ohne Eis.|Ein Wasser mit Eis.|Einen Tee mit Milch.
 W|Write an order with 2 drinks.|Ich hätte gern einen Tee und eine Cola.|hätte gern, tee, cola
 G|conj:trinken,möchten
 G|akk
@@ -77,7 +74,6 @@ D|Anna|Ich nehme die Suppe und einen Salat.|I'll have the soup and a salad.
 D|Waiter|Gern. Und zum Trinken?|Certainly. And to drink?
 D|Anna|Danke, nichts mehr. Die Rechnung, bitte! Stimmt so.|Thanks, nothing else. The bill, please! Keep the change.
 L|What does Anna order?|Suppe und Salat.|Kaffee und Kuchen.|Fisch.
-R|How does Anna pay?|Stimmt so.|Ich bezahle nicht.|Die Speisekarte.
 W|Write a short paragraph: order food and ask for the bill.|Ich nehme einen Salat. Die Rechnung, bitte!|nehme, salat, rechnung
 G|conj:bestellen,bezahlen
 G|akk
@@ -99,7 +95,6 @@ D|Shop assistant|Die Äpfel kosten drei Euro. Die Milch kostet einen Euro.|The a
 D|Anna|Wie viel kostet die Tüte? Ist das billig?|How much is the bag? Is that cheap?
 D|Shop assistant|Zehn Cent. Zahlen Sie bar oder mit Karte?|Ten cents. Will you pay cash or by card?
 L|How many kilos of apples does Anna buy?|Ein Kilo.|Zwei Kilo.|Drei Liter.
-R|How much is the milk?|Einen Euro.|Drei Euro.|Zehn Cent.
 W|Write a shopping list with quantities and prices.|Ein Kilo Äpfel, zwei Euro. Eine Packung Milch, einen Euro.|kilo, packung, euro
 G|conj:kosten,kaufen
 G|num:price

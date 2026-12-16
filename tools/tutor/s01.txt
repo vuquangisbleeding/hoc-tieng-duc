@@ -13,7 +13,6 @@ D|Herr Weber|Ja, das bin ich. Freut mich!|Yes, that's me. Nice to meet you!
 D|Frau Schmidt|Freut mich auch. Guten Appetit!|Nice to meet you too. Enjoy your meal!
 D|Herr Weber|Danke, bitte schön!|Thank you, you're welcome!
 L|How does Frau Schmidt ask Herr Weber how he is?|Wie geht es Ihnen?|Wie geht es dir?|Wie heißen Sie?
-R|How does Herr Weber answer?|Mir geht es gut, danke.|Nein, danke.|Ich komme aus Vietnam.
 W|Write 2 sentences: one asking how someone is (Sie) and one answer.|Wie geht es Ihnen? Mir geht es gut, danke.|wie geht es, gut, danke
 G|conj:heißen
 F|Wie geht es ___? (asking a stranger, polite)|Ihnen|||dir|euch
@@ -34,7 +33,6 @@ D|Tom|Danke! Sprechen Sie langsam, bitte.|Thanks! Please speak slowly.
 D|Anna|Gern. Bis morgen, Tom!|Of course. See you tomorrow, Tom!
 D|Tom|Schönes Wochenende, Anna!|Have a nice weekend, Anna!
 L|Which phrase does Tom not understand?|Wie bitte? Ich verstehe nicht.|Viel Glück!|Gute Nacht!
-R|What does Anna say when she leaves?|Bis morgen!|Herzlich willkommen!|Moment, bitte!
 W|Write a goodbye message to a friend: say you'll see them again and wish them luck.|Bis bald! Viel Glück!|bis bald, viel glück
 G|conj:kommen
 F|___ Sie langsam, bitte. (speak)|Sprechen||||Sprechen Sie
@@ -57,7 +55,6 @@ D|Felix|Ich wohne in Berlin. Sprichst du Deutsch?|I live in Berlin. Do you speak
 D|Anna|Ja, ein bisschen. Ich lerne Deutsch.|Yes, a little. I'm learning German.
 D|Teacher|Wer ist das? Sind Sie Felix?|Who is that? Are you Felix?
 L|Where is Anna from?|Aus Vietnam.|In Berlin.|Aus Deutschland.
-R|Where does Felix live?|In Berlin.|Aus Berlin.|Aus Vietnam.
 W|Write 2 sentences: where you are from, and where you live.|Ich komme aus Vietnam. Ich wohne in Hanoi.|komme aus, wohne in
 G|conj:sprechen,wohnen
 G|conj:lernen
@@ -81,7 +78,6 @@ D|Teacher|Gut! Verstehen Sie das?|Good! Do you understand that?
 D|Tom|Ja, natürlich. Zusammen lernen wir Deutsch.|Yes, of course. We learn German together.
 D|Teacher|Zählen wir: eins, zwei, drei … zwölf!|Let's count: one, two, three … twelve!
 L|What is Tom?|Student.|Lehrer.|Lehrerin.
-R|Does the speaker understand?|Ja, natürlich.|Nein, nicht.|Null.
 W|Write the numbers 3, 7, 9 and 11 in words.|drei, sieben, neun, elf|drei, sieben, neun, elf
 G|conj:studieren,verstehen
 G|num:0-12
@@ -105,7 +101,6 @@ D|Tom|Wie bitte? Buchstabieren Sie bitte!|Sorry? Please spell it out!
 D|Anna|Null, eins, sieben, sechs. Okay?|Zero, one, seven, six. Okay?
 D|Tom|Danke! Meine E-Mail ist tom@mail.de.|Thanks! My email is tom@mail.de.
 L|How old is Tom?|einundzwanzig|zwölf|zwanzig
-R|Which number does Anna say first?|null|zwei|hundert
 W|Write the numbers 13, 21, 30 and 100 in words.|dreizehn, einundzwanzig, dreißig, hundert|dreizehn, einundzwanzig, dreissig, hundert
 G|num:13-100
 G|conj:haben
