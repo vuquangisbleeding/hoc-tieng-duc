@@ -347,7 +347,7 @@ function home(){
 }
 
 /* ---------- Trang bộ từ ---------- */
-const MODES=[["cards","🃏","Flashcards","Flip cards, rate yourself"],["srs","🔁","Spaced repeat","Mochi-style: flip, grade Again / Hard / Good / Easy"],["learn","🧠","Learn","Multiple choice → writing, until learned"],["mc","✅","Multiple choice","Choose the correct meaning"],["write","✍️","Write words","See the meaning, write the German word"],
+const MODES=[["cards","🃏","Flashcards","Flip cards, rate yourself"],["srs","🔁","Spaced repeat","Mochi-style: flip, grade Again / Hard / Good / Easy"],["wr","✍️","Write","Write your own sentence with each word, then check it"],["learn","🧠","Learn","Multiple choice → writing, until learned"],["mc","✅","Multiple choice","Choose the correct meaning"],["write","✍️","Write words","See the meaning, write the German word"],
  ["cloze","🧩","Gap fill","Fill the gap in the example sentence"],["dict","🎧","Listen & write","Listen and write it"],["gender","🎨","der · die · das","Choose the correct gender"],["match","⏱","Match cards","Match words with meanings, timed"],["test","📝","Test","10 mixed questions, scored"]];
 function setPage(i){
   if(i!=null)curSet=allSets()[i];const s=curSet,n=s.words.length,d=s.words.filter(w=>mastered(s,w)).length;
@@ -363,6 +363,30 @@ function setPage(i){
 }
 
 /* ---------- 1. Thẻ ghi nhớ ---------- */
+/* ---------- Tự viết câu với từ vừa học ---------- */
+let wrQ=null;
+function wr(){wrQ={list:shuffle(wordsOf(curSet)).slice(0,20),i:0,ok:0};wrDraw()}
+function wrDraw(){
+  if(wrQ.i>=wrQ.list.length)return screen(`${topbar("Write","set")}<div class="card center"><div class="big">✍️</div><p>You wrote <b>${wrQ.ok}</b> correct sentences.</p><div class="row"><button class="prim" data-mode="wr">Write more</button><button class="ibtn" data-act="set">Back to sets</button></div></div>`);
+  const w=wrQ.list[wrQ.i];
+  screen(`${topbar("Write","set")}
+    <div class="small center">${wrQ.i+1} / ${wrQ.list.length}</div>
+    <div class="card center"><p class="small">Write a German sentence that uses</p><div class="fterm">${termHtml(w)}</div><div class="small">${esc(w.m||"")}</div></div>
+    <textarea id="wrTa" rows="3" placeholder="Write in German…" style="width:100%"></textarea>
+    <div id="wrFb"></div>
+    <div class="row"><button class="prim" data-act="wrCheck">Check</button><button class="ibtn" data-act="wrSkip">Skip</button></div>`);
+}
+function wrCheck(){
+  const w=wrQ.list[wrQ.i],v=(document.getElementById("wrTa").value||"").trim(),lo=v.toLowerCase();
+  const base=(w.w||"").replace(/^(der|die|das)\s+/i,"").toLowerCase(),stem=base.length>4?base.slice(0,base.length-2):base;
+  const hasWord=!!v&&lo.includes(stem),enough=v.split(/\s+/).filter(Boolean).length>=3,ok=hasWord&&enough;
+  if(ok)wrQ.ok++;
+  const why=!v?"Write a sentence first.":!hasWord?`Use the word <b>${esc(w.w)}</b>.`:"Write at least 3 words.";
+  document.getElementById("wrFb").innerHTML=`<div class="tnote">${ok?"✅ Good!":"❌ "+why}${w.ex?`<br>Example: <i>${esc(w.ex.replace(/[\[\]]/g,""))}</i>`:""}</div>
+    <div class="row"><button class="prim" data-act="wrNext">Next →</button></div>`;
+}
+function wrNext(){wrQ.i++;wrDraw()}
+
 /* ---------- Ôn lặp ngắt quãng (kiểu Mochi): lật thẻ, chấm Again / Hard / Good / Easy ---------- */
 let srsQ=null;
 const srsAll=()=>store.get("deSrs",{});
@@ -574,7 +598,7 @@ root.addEventListener("click",e=>{
   if(t.tagName==="BUTTON"&&infoClick(e))return;
   if(t.dataset.set!=null){starOnly=false;setPage(+t.dataset.set);return}
   if(t.dataset.star!=null){const w=curSet.words[+t.dataset.star],p=pr(keyOf(curSet,w));p.star=!p.star;save();t.classList.toggle("on",p.star);return}
-  if(t.dataset.mode){const m=t.dataset.mode;({cards,srs,learn:()=>learn(),match}[m]||(()=>series(m)))();return}
+  if(t.dataset.mode){const m=t.dataset.mode;({cards,srs,wr,learn:()=>learn(),match}[m]||(()=>series(m)))();return}
   if(t.dataset.t!=null){tapTile(+t.dataset.t,t);return}
   const a=t.dataset.act;
   if(a==="home")home();else if(a==="set")setPage();
@@ -585,6 +609,8 @@ root.addEventListener("click",e=>{
     // tiến độ vẫn ghi vào bộ gốc
     curSet.words.forEach(w=>{const s=allSets().find(s=>s.words.includes(w));w._k=s.id});learn(items)}
   else if(a==="cardYes"||a==="cardNo"){const w=fc.list[fc.i],p=pr(keyOf(curSet,w));if(a==="cardYes"){p.lv=Math.max(p.lv,3);fc.known.push(w)}else{p.lv=Math.min(p.lv,1);fc.learning.push(w)}save();fc.i++;fc.flip=false;drawCard()}
+  else if(a==="wrCheck"){wrCheck()}
+  else if(a==="wrNext"||a==="wrSkip"){wrNext()}
   else if(a==="srsShow"){srsQ.back=true;srsDraw()}
   else if(a==="srsGrade"){srsGrade(+t.dataset.g)}
   else if(a==="cardsAgain"){fc={...fc,list:shuffle(fc.learning),i:0,flip:false,known:[],learning:[]};drawCard()}
