@@ -242,10 +242,15 @@ function buildStep(k,st){
     unseen.forEach((x,i)=>items.push({type:"card",w:x,idx:i+1,of:unseen.length}));
     if(!todo.length){items.push({type:"intro",html:`<div class="tintro"><div class="big">✅</div><p>You already know all <b>${ws.length} words</b> in this kit.</p></div>`,btn:"Done"});return items}
     todo.forEach((x,i)=>items.push(mcWord(x,pool.length>4?pool:allW(),i%2?"vi":"de")));
-    todo.filter(x=>x.w.a).forEach(x=>items.push({type:"mc",q:`<p class="qlabel">Which article? der · die · das</p><div class="qbig">${V.termHtml(x.w)}</div>`,layout:"g3",fixed:true,
-      opts:["der","die","das"].map(a=>({h:`<span class="g-${a}">${a}</span>`,ok:a===x.w.a})),w:x,after:`<b>${V.termHtml(x.w)}</b> ${V.genderHint(x.w)?"<br>"+V.genderHint(x.w):""}`,sayAfter:V.term(x.w)}));
+    // Giống từ (der/die/das): quiz cho mọi danh từ của kit, lặp lại 3 lần trong bài
+    const genderQ=x=>({type:"mc",q:`<p class="qlabel">Which article? der · die · das</p><div class="qbig">${V.termHtml(x.w)}</div>`,layout:"g3",fixed:true,
+      opts:["der","die","das"].map(a=>({h:`<span class="g-${a}">${a}</span>`,ok:a===x.w.a})),w:x,after:`<b>${V.termHtml(x.w)}</b> ${V.genderHint(x.w)?"<br>"+V.genderHint(x.w):""}`,sayAfter:V.term(x.w)});
+    const nouns=ws.filter(x=>x.w.a);
+    const genderDrill=(t)=>{if(nouns.length)items.push({type:"intro",html:`<div class="tintro"><div class="big">🏷️</div><p>${t}: <b>${nouns.length} nouns</b> from this kit. Say the article out loud before you tap.</p></div>`,btn:"Start"},...shuffle(nouns).map(genderQ))};
+    todo.filter(x=>x.w.a).forEach(x=>items.push(genderQ(x)));
+    genderDrill("Gender drill 1");
     items.push({type:"intro",html:`<div class="tintro"><div class="big">🔁</div><p>Repeat round: ${todo.length} words, each in a different question type.</p></div>`,btn:"Start repeat round"});
-    items.push(...reviewItems(shuffle(todo),pool));return items}
+    items.push(...reviewItems(shuffle(todo),pool));genderDrill("Gender drill 2");return items}
   if(st==="ngu"){
     if(k.rv){const kits=stageKits(k.s);
       items.push({type:"intro",html:`<div class="tnote"><b>Grammar review for stage ${k.s}: ${esc(STAGES[k.s-1].t)}</b><ul>${kits.map(x=>`<li>Kit ${x.n}: ${esc(x.t)}</li>`).join("")}</ul></div>`,btn:"Do the exercises"});
