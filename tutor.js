@@ -1,6 +1,6 @@
 /* ============ Gia sư · LỘ TRÌNH UDEMY: kit theo 7 unit recap A1 ============
    Mỗi kit: Review → New words → Grammar → Nghe → Nói → Đọc → Viết → Tổng kết.
-   Dữ liệu bài: tutor-data.js (sinh từ tools/tutor/*.txt). Tiến độ: localStorage "deTutor" (synced via sync.js). */
+   Dữ liệu bài: tutor-data.js (sinh từ tools/tutor/*.txt). Tiến độ: localStorage "deTutorU" (synced via sync.js). */
 (function(){
 const T=window.TUTOR,root=document.getElementById("vTutor");
 if(!T||!root)return;
@@ -8,8 +8,8 @@ const V=window.VocabAPI,DC=window.DictCore;
 const {esc,shuffle,fold}=V;
 const speak=(t,s)=>window.appSpeak&&window.appSpeak(t,s);
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-let S=Object.assign({v:1,cur:1,kits:{},days:{}},store.get("deTutor",{}));
-const saveS=()=>store.set("deTutor",S);
+let S=Object.assign({v:1,cur:1,kits:{},days:{}},store.get("deTutorU",{}));
+const saveS=()=>store.set("deTutorU",S);
 /* Reset một lần khi chuyển sang LỘ TRÌNH UDEMY: xoá tiến độ lộ trình cũ, bắt đầu lại từ kit 1. */
 if(!store.get("deTutorUdemy",false)){S={v:1,cur:1,kits:{},days:{}};saveS();store.set("deTutorUdemy",true)}
 const pick=a=>a[Math.floor(Math.random()*a.length)];
