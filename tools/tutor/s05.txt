@@ -19,6 +19,7 @@ F|Wir treffen uns ___ acht Uhr. (at eight)|um|bis||von
 F|Ich arbeite ___ 9 bis 17 Uhr. (from … to)|von|um||bis
 F|Das Konzert beginnt ___ Abend. (in the evening)|am|in den||um
 F|Es ist ___ nach zwölf. (quarter past)|Viertel|Zeit||halb
+F|Es ist ___ Uhr. (half past ten)|halb elf|tr:It is half past ten.
 
 =20|Days, months & seasons|Montag; Dienstag; Mittwoch; Donnerstag; Freitag; Samstag; Sonntag; gestern; heute; morgen; Tag; Woche; Wochenende; Monat; Jahr; Januar; Februar; März; Frühling; Sommer; Herbst; Winter; Feiertag
 N|<b>Welcher Tag ist heute?</b> = What day is it today? <b>Heute ist Samstag.</b> <b>Gestern war Freitag.</b> <b>Morgen ist Sonntag.</b> Days after <b>am</b>: <b>am Montag</b> = on Monday.
@@ -40,6 +41,7 @@ F|Am ___ habe ich frei. (Sunday)|Sonntag|Sonntags||Montag
 F|Im ___ ist es kalt. (winter)|Winter|Sommer||Herbst
 F|___ war es warm. (Yesterday)|Gestern|Heute||Morgen
 F|Das ___ hat zwölf Monate. (year)|Jahr|Monat||Winter
+F|Heute ist ___. (Saturday)|Samstag|tr:Today is Saturday.
 
 =21|Daily routine & separable verbs|aufstehen; anziehen; mitkommen; anrufen; fernsehen; aufräumen; arbeiten; kochen; Arbeit; Besuch; Zahn
 N|<b>Separable verbs</b> split in the present tense. The first part is conjugated and goes to the second place; the prefix goes to the end: <b>aufstehen → ich stehe um sieben Uhr auf.</b> / <b>anrufen → Ich rufe meine Mutter an.</b>
@@ -63,6 +65,7 @@ F|Er ___ jeden Abend ___. (watches TV)|sieht … fern|fernsieht … sieht||ferns
 F|Wir ___ morgen ___. (go shopping)|kaufen … ein|einkaufen … kaufen||kaufe … ein
 F|Ich ___ meine Freundin ___. (call)|rufe … an|anrufe … rufe||anrufen … ruft
 F|Kommst du ___? (come along)|mit|an||auf
+F|Ich ___ um sieben Uhr ___. (get up)|stehe … auf|tr:I get up at seven o’clock.
 
 =22|Irregular verbs: a → ä, e → i, e → ie|schlafen; fahren; waschen; geben; lesen; sehen; nehmen; Buch; Auto
 N|<b>Group 1 (a → ä)</b>: <b>schlafen</b> (du schläfst), <b>fahren</b> (du fährst), <b>waschen</b> (du wäschst). The change happens only in <b>du</b> and <b>er/sie/es</b>.
@@ -84,6 +87,7 @@ F|Er ___ das Buch. (reads)|liest|lesen||lest
 F|Sie ___ den Film im Kino. (watch)|sieht|sehen||seht
 F|Ich ___ das Auto. (wash)|wasche|wäscht||waschen
 F|Du ___ ein Brot. (take)|nimmst|nehmen||nimmt
+F|Er ___ ein Buch. (read)|liest|tr:He reads a book.
 
 =23|Hobbies & what you like to do|Freizeit; Hobby; spielen; Sport; Musik; hören; tanzen; singen; schwimmen; fotografieren; malen; wandern; Party; feiern; Spaß; Lust; Spiel; Computerspiel; gerne; treffen
 N|<b>gern / gerne</b> = to like doing something. <b>Ich spiele gern Fußball.</b> / <b>Sie tanzt gern.</b> / <b>Er hört nicht gern Musik.</b> <b>nicht gerne</b> = don’t like. Ask: <b>Was machst du gern?</b>
@@ -106,5 +110,6 @@ F|Er ___ gern Fußball. (plays)|spielt|spielen||spiele
 F|Sie ___ gern im See. (swims)|schwimmt|schwimme||schwimmen
 F|Wir ___ eine Party. (throw)|feiern|feierst||feiert
 F|Ich ___ gern. (paint)|male|malt||malen
+F|Ich ___ gern Fußball. (play)|spiele|tr:I like playing football.
 
 =24|Review · Unit 5|*

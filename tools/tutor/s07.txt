@@ -21,6 +21,7 @@ F|Sie ist ___. (doctor, female, no article)|Ärztin|eine Ärztin||die Ärztin
 F|Mein ___ ist sehr nett. (colleague, male)|Kollege|Kollegen||Kollegin
 F|Er arbeitet im ___. (office)|Büro|Büros||Büroe
 F|Die ___ hat einen Termin. (boss, female)|Chefin|Chef||Kollegin
+F|Meine Mutter ist ___. (doctor, female)|Ärztin|tr:My mother is a doctor.
 
 =30|Emails & letters|E-Mail; Betreff; Empfänger; Absender; Anhang; senden; löschen; schreiben; Termin; sehr geehrte Frau; sehr geehrter Herr; Mit freundlichen Grüßen; Viele Grüße; Liebe Grüße; liebe; Alles Gute!; Gruß
 N|<b>Formal</b>: <b>Sehr geehrte Frau Schmidt,</b> / <b>Sehr geehrter Herr Weber,</b> / <b>Sehr geehrte Damen und Herren,</b> (ladies and gentlemen). Close with <b>Mit freundlichen Grüßen</b> (kind regards).
@@ -41,6 +42,7 @@ F|___ Anna, wie geht es dir? (informal)|Liebe|Sehr geehrte||Lieber
 F|___ Herr Müller, ich hoffe, es geht Ihnen gut. (formal)|Sehr geehrter|Liebe||Lieber
 F|Das ist im ___ (attachment in the email)|Anhang|Betreff||Empfänger
 F|Ich ___ die Nachricht. (delete)|lösche|löschst||löscht
+F|___ Anna, wie geht es dir? (dear)|Liebe|tr:Dear Anna, how are you?
 
 =31|Modal verbs, the perfect tense & years|können; müssen; dürfen; wollen; sollen; möchten; mögen; wissen; kennen; machen; gehen; schenken; bekommen; besuchen; Geburtstag; geboren; gestorben
 N|<b>Modal verbs</b> (can, must, may, want, should, would like): the main verb goes to the <b>end</b> in an infinitive. <b>Ich kann gut Deutsch sprechen.</b> / <b>Du musst früh aufstehen.</b> / <b>Wir möchten einen Kaffee trinken.</b>
@@ -61,5 +63,6 @@ F|Du ___ jetzt nach Hause. (must, du)|musst|muss||müssen
 F|Wir ___ einen Kaffee trinken. (would like to)|möchten|möchtet||mögen
 F|Gestern ___ ich einen Kuchen ___. (made, perfect)|habe … gemacht|bin … gemacht||habe … machen
 F|Am Montag ___ er nach Berlin ___. (went, perfect)|ist … gegangen|hat … gegangen||ist … gehen
+F|Ich ___ gut tanzen. (can)|kann|tr:I can dance well.
 
 =32|Review · Unit 7|*

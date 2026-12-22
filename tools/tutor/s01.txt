@@ -44,6 +44,7 @@ F|Wie ___ Sie? (formal)|heißen|heißt||heiße
 F|___ ist das? (who is that?)|Wer|Wie||Was
 G|art
 G|qa
+F|Das ist ___ Tochter. (my)|meine|tr:This is my daughter.
 
 =3|Where are you from? & numbers 1–12|kommen; Land; Deutschland; Österreich; Schweiz; Vietnam; Türkei; Niederlande; Sprache; sprechen; Deutsch; Englisch; eins; zwei; drei; vier; fünf; sechs; sieben; acht; neun; zehn; elf; zwölf
 N|<b>Woher kommst du?</b> = Where are you from? Answer: <b>Ich komme aus …</b> (I come from …). Countries with <b>aus</b>: <b>aus Deutschland, aus der Schweiz, aus den Niederlanden</b>. <b>die Türkei</b> and <b>die Schweiz</b> take <b>der</b> after <b>aus</b>.
@@ -67,5 +68,6 @@ F|Ich ___ aus Österreich.|komme|kommst||kommt
 F|Sie ___ Deutsch. (she speaks)|spricht|sprechen||sprichst
 F|Er ___ aus der Schweiz. (he comes)|kommt|komme||kommen
 F|Wir ___ Englisch. (we speak)|sprechen|sprecht||spricht
+F|Ich komme aus ___ Schweiz. (the)|der|tr:I come from Switzerland.
 
 =4|Review · Unit 1|*

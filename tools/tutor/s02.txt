@@ -22,6 +22,7 @@ F|Das sind ___ Eltern. (our)|unsere|unser||unseres
 F|Das ist ___ Kind. (her, child — neuter)|ihr|ihre||seine
 G|poss
 G|art
+F|Das ist ___ Bruder. (her)|ihr|tr:This is her brother.
 
 =6|Married, numbers 13–20 & phone numbers|verheiratet; ledig; geschieden; Familienstand; Telefonnummer; Hausnummer; Postleitzahl; Stadt; Unterschrift; Adresse; wohnen; Wohnort; Datum; dreizehn; vierzehn; fünfzehn; sechzehn; siebzehn; achtzehn; neunzehn; zwanzig; sein@a1-dong-tu-1; haben@a1-dong-tu-1
 N|<b>Bist du verheiratet?</b> = Are you married? <b>Ich bin verheiratet / ledig / geschieden.</b> = I am married / single / divorced. <b>Ich habe einen Freund</b> = I have a boyfriend.
@@ -44,6 +45,7 @@ F|Er ___ einen Bruder. (he has)|hat|haben||habe
 F|Wir ___ zwanzig Jahre alt. (we are)|sind|bin||seid
 F|Du ___ ledig. (you are)|bist|ist||seid
 F|Ihr ___ Kinder. (you have, plural)|habt|hat||haben
+F|Ich habe ___ Freund. (a)|einen|tr:I have a boyfriend.
 
 =7|Languages, possessives & spelling|Französisch; Portugiesisch; Chinesisch; Spanisch; buchstabieren; lernen; verstehen; Wort; Satz; Frage; mein; dein; unser; Ihr; Haus
 N|<b>Languages</b>: <b>Ich spreche Französisch / Spanisch / Chinesisch.</b> Use a capital letter. <b>Ich spreche ein bisschen …</b> = I speak a little …. <b>Welche Sprachen sprichst du?</b> = Which languages do you speak?

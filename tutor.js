@@ -127,10 +127,12 @@ function listenWord(x,pool){
 const typeWord=x=>({type:"type",q:`<p class="qlabel">Write in German${x.w.a?" (with der/die/das)":""}</p><div class="qbig vi">${esc(x.w.m)}</div>`,w:x,art:true});
 const dictWord=x=>({type:"type",q:`<p class="qlabel">Listen and write it${x.w.a?" (with der/die/das)":""}</p>`,w:x,art:true,audio:true,say:{text:V.term(x.w)}});
 function fillItem(f){
-  const [sent,ans,hint,...wrong]=f;
-  if(wrong.length)return{type:"mc",q:`<p class="qlabel">Choose the correct word for the gap</p><div class="tsent">${esc(sent).replace(/___/g,'<span class="tgap">___</span>')}</div>${hint?`<div class="small center">${esc(hint)}</div>`:""}`,
+  let [sent,ans,hint,...wrong]=f;let tr="";
+  if(hint&&hint.startsWith("tr:")){tr=hint.slice(3).trim();hint=""}
+  const trH=tr?`<div class="small center" style="opacity:.55;margin:4px 0">${esc(tr)}</div>`:"";
+  if(wrong.length)return{type:"mc",q:`<p class="qlabel">Choose the correct word for the gap</p><div class="tsent">${esc(sent).replace(/___/g,'<span class="tgap">___</span>')}</div>${trH}${hint?`<div class="small center">${esc(hint)}</div>`:""}`,
     opts:shuffle([ans,...wrong]).map(o=>({h:esc(o),ok:o===ans})),after:`Answer: <b>${esc(sent.replace("___",ans))}</b>`,sayAfter:sent.replace("___",ans).replace(/\(.*?\)/g,"")};
-  return{type:"fill",sent,ans:ans.split("…").map(s=>s.trim()),hint}}
+  return{type:"fill",sent,ans:ans.split("…").map(s=>s.trim()),hint,tr}}
 function genDrills(k,limit=8){
   const out=[],ws=kitW(k),prior=priorW(k.n),stage=stageW(k.s);
   const nounsFrom=(pred,n)=>{let a=ws.filter(pred);if(a.length<n)a=a.concat(shuffle(stage.filter(x=>pred(x)&&!a.includes(x))));if(a.length<n)a=a.concat(shuffle(prior.filter(x=>pred(x)&&!a.includes(x))));return a.slice(0,n)};
@@ -452,7 +454,7 @@ R.type=(it,box)=>{
   document.getElementById("tform").onsubmit=e=>{e.preventDefault();submit(false)}};
 R.fill=(it,box)=>{
   let b=0;const html=esc(it.sent).replace(/___/g,()=>`<input class="blank" data-b="${b}" data-kbd="1" autocomplete="off" autocapitalize="off" spellcheck="false" style="width:${Math.max(5,(it.ans[b++]||"").length+2)}ch" aria-label="Blank">`);
-  box.innerHTML=`<p class="qlabel">Fill in the gap</p><div class="cloze">${html}</div>${it.hint?`<div class="small center">${esc(it.hint)}</div>`:""}
+  box.innerHTML=`<p class="qlabel">Fill in the gap</p><div class="cloze">${html}</div>${it.tr?`<div class="small center" style="opacity:.55;margin:4px 0">${esc(it.tr)}</div>`:""}${it.hint?`<div class="small center">${esc(it.hint)}</div>`:""}
     <form id="tform">${kbdHtml}<div class="row"><button type="button" class="ibtn" data-t="hint">Hint</button><button class="prim">Check</button></div></form><div class="small center" id="thint"></div>`;
   bindKbd(box);const ins=[...box.querySelectorAll(".blank")];setTimeout(()=>ins[0]&&ins[0].focus({preventScroll:true}),60);
   ins.forEach(i=>i.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();document.getElementById("tform").requestSubmit()}});
