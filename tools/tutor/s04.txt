@@ -1,159 +1,110 @@
-#|4|Home & the city|Describing a home and its rooms, furniture and positions (prepositions + Dativ), asking for directions in town; es gibt, wo/wohin, modal dürfen.
+#|4|Unit 4 · Home, furniture, colours & the dative|Describe a home and its rooms, say where things are (in, auf, unter, neben), give opinions with gefallen, use nicht and kein, and learn the dative prepositions.
 
-=16|House & rooms|Haus; Zimmer; leben; allein; Küche; Bad; Toilette; Wohnzimmer; Schlafzimmer; es gibt; Flur; Keller; Erdgeschoss; Stock; Treppe; Aufzug; Tür; Fenster; Schlüssel; Balkon; Garten; groß; klein; hell; dunkel; ruhig; laut
-N|Rooms: <b>die Küche</b> (kitchen), <b>das Bad</b> (bathroom), <b>das Wohnzimmer</b> (living room), <b>das Schlafzimmer</b> (bedroom), <b>der Flur</b> (hallway), <b>der Keller</b> (basement). Compound: <b>Wohn-</b> (living) + <b>Zimmer</b> (room) = living room.
-N|<b>Memory tip for compounds:</b> German joins short words to make long ones. Split them up and the meaning is clear: <b>Schlaf-</b> (sleep) + <b>Zimmer</b> = bedroom; <b>Erd-</b> (earth) + <b>geschoss</b> (floor) = ground floor.
-N|<b>es gibt</b> (there is / there are): <i>Es gibt eine Küche.</i> The same form is used for singular and plural. Do not confuse it with <b>Ich habe</b> (I have), which is for things a person owns.
-C|hell (bright)|hell|dunkel (dark)|dunkel
-D|Anna|Wohnst du allein?|Do you live alone?
-D|Tom|Nein, ich wohne mit einer Freundin. Es gibt drei Zimmer.|No, I live with a girlfriend. There are three rooms.
-D|Anna|Wie groß ist die Küche?|How big is the kitchen?
-D|Tom|Sie ist klein, aber hell. Das Wohnzimmer ist sehr groß.|It's small but bright. The living room is very big.
-D|Anna|Gibt es einen Balkon?|Is there a balcony?
-D|Tom|Ja, und einen schönen Garten im Erdgeschoss!|Yes, and a lovely garden on the ground floor!
-L|How many rooms does Tom's flat have?|Drei Zimmer.|Zwei Zimmer.|Vier Zimmer.
-W|Write 3 sentences about your home: number of rooms, favourite room and one adjective.|Es gibt zwei Zimmer. Mein Lieblingszimmer ist die Küche. Sie ist hell.|es gibt, zimmer, küche, hell
-G|pl
-G|art
+=13|Rooms of a flat|Wohnung; Zimmer; Kinderzimmer; Arbeitszimmer; Badezimmer; Wohnzimmer; Schlafzimmer; Küche; Bad; Toilette; Balkon; Garten; Keller; Erdgeschoss; Stock; Dachboden; Garage; Treppe; Flur
+N|<b>die Wohnung</b> = the flat, <b>das Haus</b> = the house. Floors: <b>das Erdgeschoss</b> (ground floor), <b>der erste Stock</b> (first floor), <b>der zweite Stock</b> (second floor), <b>der dritte Stock</b> (third floor).
+N|Rooms take <b>das</b> (das Zimmer, das Badezimmer, das Wohnzimmer). Compound nouns take the gender of the last part: <b>das Kinderzimmer</b> = das Kind + das Zimmer.
+N|<b>Possessives</b>: mein, dein, sein, ihr, unser, euer, Ihr. Nominative endings follow the noun: <b>mein Zimmer</b> (n), <b>meine Küche</b> (f), <b>meine Wohnung</b> (f), <b>unsere Garage</b> (f). Plural: <b>meine Zimmer</b>.
+T|Viewing a flat
+D|Vermieter|Hier ist die Wohnung. Das Wohnzimmer ist im ersten Stock.|Here is the flat. The living room is on the first floor.
+D|Lena|Und wie viele Zimmer hat die Wohnung?|And how many rooms does the flat have?
+D|Vermieter|Drei Zimmer, eine Küche und ein Badezimmer.|Three rooms, a kitchen and a bathroom.
+D|Lena|Gibt es einen Balkon oder einen Garten?|Is there a balcony or a garden?
+D|Vermieter|Einen Balkon, ja. Der Garten ist im Erdgeschoss.|A balcony, yes. The garden is on the ground floor.
+L|On which floor is the living room?|Im ersten Stock.|Im Erdgeschoss.|Im Keller.
+L|What does the flat have?|Drei Zimmer, eine Küche und ein Badezimmer.|Zwei Zimmer und eine Garage.|Vier Zimmer und einen Dachboden.
+W|Describe your home: number of rooms, your favourite room and one thing you have there.|Meine Wohnung hat drei Zimmer. Mein Lieblingszimmer ist die Küche. Ich habe einen Balkon.|Wohnung, Zimmer, Küche, Balkon
 G|poss
+G|art
+F|Das ist ___ Küche. (our, feminine)|unsere|unser||unseren
+F|Das ist ___ Badezimmer. (my, neuter)|mein|meine||meiner
+F|Die Wohnung hat ___ Balkon. (a)|einen|ein||eine
+F|Das ___ ist im Erdgeschoss. (the living room, Wohnzimmer)|Wohnzimmer|Zimmer||Keller
+F|Der ___ ist im dritten Stock. (attic)|Dachboden|Keller||Garten
+
+=14|Furniture & where things are (dative)|Schrank; Sofa; Couch; Couchtisch; Tisch; Stuhl; Bett; Fernseher; Lampe; Teppich; Regal; Küchenschrank; Herd; Kühlschrank; Spüle; Waschmaschine; Dusche; Badewanne; Waschbecken; Spiegel; hinten; vorne; Möbel; Schlüssel
+N|<b>Wo ist …?</b> = Where is …? Answer with the <b>dative</b> after a location preposition: <b>Der Schlüssel ist auf dem Tisch.</b> / <b>Die Lampe hängt über dem Sofa.</b>
+N|Dative articles: <b>der → dem</b>, <b>die → der</b>, <b>das → dem</b>, <b>die (plural) → den</b> (plus an <b>-n</b> on the noun in plural). <b>ein → einem</b>, <b>eine → einer</b>.
+N|In the kitchen: <b>Der Kühlschrank</b> (fridge), <b>der Herd</b> (stove), <b>die Spüle</b> (sink), <b>der Küchenschrank</b> (kitchen cupboard). In the bathroom: <b>die Dusche</b>, <b>die Badewanne</b>, <b>das Waschbecken</b>, <b>der Spiegel</b>.
+T|Where is my key?
+D|Max|Wo ist mein Schlüssel?|Where is my key?
+D|Lea|Er liegt auf dem Tisch, neben der Lampe.|It is lying on the table, next to the lamp.
+D|Max|Und die Teppiche? Wo sind die?|And the carpets? Where are they?
+D|Lea|Die liegen unter dem Sofa im Wohnzimmer.|They are under the sofa in the living room.
+D|Max|Danke! Und das Waschbecken ist hinten im Bad, oder?|Thanks! And the washbasin is at the back of the bathroom, right?
+L|Where is the key?|Auf dem Tisch.|Im Schrank.|Unter dem Bett.
+L|Where are the carpets?|Unter dem Sofa.|Auf dem Stuhl.|Neben dem Herd.
+W|Describe where three things are in your room using auf, unter, neben and the dative articles.|Der Stuhl steht neben dem Bett. Die Lampe ist auf dem Tisch. Der Teppich liegt unter dem Sofa.|neben, auf, unter, dem, der
+G|dat:auf,unter,neben
+G|conj:stehen,liegen,stellen
+F|Die Lampe steht ___ Tisch. (on, dative)|auf dem|auf den||auf das
+F|Der Spiegel hängt ___ Waschbecken. (above)|über dem|über den||über das
+F|Der Stuhl steht ___ Schrank. (next to)|neben dem|neben den||neben das
+F|Ich lege den Schlüssel ___ Regal. (on, accusative — where to?)|auf das|auf dem||auf den
+F|Das Bad ist ___ Wohnzimmer. (behind)|hinter dem|hinter den||hinter das
+
+=15|Colours, furniture style & opinions|gefallen; schön; hässlich; billig; teuer; groß; klein; hell; dunkel; alt; neu; gemütlich; praktisch; lila; rot; blau; grün; gelb; schwarz; weiß; grau; braun; orange; rosa; Farbe
+N|<b>Wie gefällt dir …?</b> = How do you like …? <b>Es gefällt mir.</b> = I like it. <b>Gefällt mir sehr.</b> = I like it a lot. <b>Gefällt mir nicht.</b> = I don’t like it. <b>Gefällt mir überhaupt nicht.</b> = I don’t like it at all.
+N|<b>gefallen</b> is irregular: the thing that pleases is the subject. <b>Die Lampe gefällt mir.</b> (I like the lamp.) For plural: <b>Wie gefallen dir die Stühle?</b>
+N|<b>Welche Farbe hat …?</b> = What colour is …? <b>Welche Farbe haben …?</b> = What colour are …? Colours after <b>ist/sind</b> do not change: <b>Das Sofa ist blau.</b> / <b>Die Stühle sind blau.</b>
+T|Choosing a sofa
+D|Anna|Wie gefällt dir das Sofa?|How do you like the sofa?
+D|Tom|Es gefällt mir sehr. Welche Farbe hat es?|I like it a lot. What colour is it?
+D|Anna|Es ist grau und sehr gemütlich.|It is grey and very comfortable.
+D|Tom|Gefällt mir. Aber es ist teuer.|I like it. But it is expensive.
+D|Anna|Das stimmt. Und die Lampe? Gefällt dir die?|That’s true. And the lamp? Do you like that?
+D|Tom|Nein, die ist mir zu hässlich. Die blaue ist schöner.|No, that one is too ugly for me. The blue one is nicer.
+L|What colour is the sofa?|Grau.|Blau.|Braun.
+L|What does Tom think of the lamp?|Sie ist zu hässlich.|Sie ist gemütlich.|Sie ist billig.
+W|Write three opinions about your room using gefallen and two adjectives or colours.|Mir gefällt mein Zimmer sehr. Die Wand ist gelb. Das Bett ist klein, aber gemütlich.|gefällt, gelb, klein, gemütlich
+G|conj:gefallen,finden
 G|tf
-F|Es ___ eine Küche. (there is)|gibt||||gibt es|habe
-F|Ich wohne ___ meiner Familie. (with)|mit||||ohne|bei
-F|Das Wohnzimmer ist ___. (big)|groß||||klein|lang
-F|Der Flur ist ___. (dark)|dunkel||||hell|laut
-F|Ich wohne ___. (alone)|allein||||zusammen|nur
-F|Der ___ ist im Erdgeschoss. (bathroom)|Bad||||Schlüssel|Balkon
-F|Das ist ___ Haus. (my)|mein||||meine|meinen
-F|Wir wohnen in ___ Wohnung. (a)|einer||||eine|einen
-F|Das Bad ist ___ der Küche. (next to)|neben||||nach|bei
-F|Ich ___ im Wohnzimmer. (sit)|sitze||||sitzt|sitzen
-T|My house
-D|Nina|Wie viele Zimmer hat deine Wohnung?|How many rooms does your flat have?
-D|Jan|Drei: ein Wohnzimmer, eine Küche und ein Bad.|Three: a living room, a kitchen and a bathroom.
-D|Nina|Hast du auch einen Garten?|Do you also have a garden?
-D|Jan|Nein, aber einen Balkon.|No, but a balcony.
-L|What does Jan's flat have?|Einen Balkon.|Einen Garten.|Zwei Badezimmer.
+F|Das Sofa ___ mir. (I like it)|gefällt|gefallen||gefällt nicht
+F|Wie ___ dir das Bild? (do you like)|gefällt|gefallen||gefällt es
+F|Die Wand ist ___. (blue)|blau|blaue||blauen
+F|Der Stuhl ist ___ und billig. (ugly)|hässlich|hässliche||hässlicher
+F|Das Bad ist ___ und hell. (new)|neu|neue||neuen
 
-=17|Flat, furniture & renting|leise; gemütlich; ziemlich; Miete; mieten; Vermieter; seit; ganz; umziehen; zeigen; schön; neu; Möbel; Tisch; Stuhl; Sofa; bequem; Bett; Schrank; Regal; Lampe; auf; unter; liegen; Buch; Papier
-N|Furniture: <b>der Tisch</b> (table), <b>der Stuhl</b> (chair), <b>das Sofa</b> (sofa), <b>das Bett</b> (bed), <b>der Schrank</b> (wardrobe), <b>das Regal</b> (shelf). Adjectives: <b>gemütlich</b> (cosy), <b>bequem</b> (comfortable), <b>neu</b> (new), <b>schön</b> (beautiful).
-N|<b>Memory tip:</b> "Stuhl" and "Sofa": picture yourself sitting on a chair (Stuhl) or lying on a sofa (Sofa). Vivid images help you remember longer.
-N|<b>Dativ (indirect object, "to / at / with"):</b> der → <b>dem</b>, die → <b>der</b>, das → <b>dem</b>, plural die → <b>den</b> (+ -n on the noun). Dativ comes after <b>mit, von, zu, bei, aus, nach</b>, and after the position words <b>auf, unter, neben, zwischen</b> when something stays in one place. Examples: <i>Das Buch liegt auf dem Sofa.</i> (on the sofa) <i>Ich komme mit dem Bus.</i> (by bus) <i>Das ist von der Lehrerin.</i> (from the teacher)<br><b>Pronouns in Dativ:</b> mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen. Example: <i>Die Wohnung gefällt mir.</i>
-N|Renting: <b>die Miete</b> (rent), <b>mieten</b> (to rent), <b>der Vermieter</b> (landlord), <b>seit</b> (since / for), <b>umziehen</b> (to move house). <i>Ich wohne seit zwei Jahren hier.</i> (I've lived here for two years.)
-C|Stuhl (chair)|Stuhl|Sofa (sofa)|Sofa
-D|Landlord|Die Wohnung ist neu. Möchten Sie sie sehen?|The flat is new. Would you like to see it?
-D|Anna|Ja, gern. Wie viel ist die Miete?|Yes, please. How much is the rent?
-D|Landlord|Achthundert Euro im Monat. Das Sofa gehört dazu.|800 euros a month. The sofa is included.
-D|Anna|Die Küche ist ziemlich klein, aber gemütlich.|The kitchen is quite small, but cosy.
-D|Landlord|Ich zeige Ihnen das Bett im Schlafzimmer.|I'll show you the bed in the bedroom.
-L|What comes with the flat?|Das Sofa.|Das Auto.|Der Keller.
-W|Write a short advert for your flat.|Schöne Wohnung, neu, gemütlich. Miete 800 Euro.|wohnung, neu, miete
-G|dat:auf,unter,mit,von
-G|art
-F|Die Lampe steht ___ dem Tisch. (on)|auf||||unter|neben
-F|Ich ___ seit zwei Jahren hier. (live)|wohne||||wohnst|wohnt
-F|Das ___ ist bequem. (sofa)|Sofa||||Bett|Regal
-F|Wir ___ eine neue Wohnung. (rent)|mieten||||mietest|mietet
-F|Wir ___ nächste Woche um. (move house)|ziehen||||zieht|umziehen
-F|Das Bild ___ an der Wand. (hangs)|hängt||||hängen|hängst
-F|Ich suche eine ___ Wohnung. (new)|neue||||neuen|neuer
-F|Das Bett steht ___ dem Fenster. (next to)|neben||||nach|aus
-F|Wir wohnen ___ einer kleinen Stadt. (in)|in||||auf|an
-T|Renting a room
-D|Vermieter|Hallo, Sie möchten die Wohnung sehen?|Hello, you want to see the flat?
-D|Sara|Ja, ist sie noch frei?|Yes, is it still free?
-D|Vermieter|Ja, sie ist sehr hell und hat einen Balkon.|Yes, it's very bright and has a balcony.
-D|Sara|Super, ich nehme sie!|Great, I'll take it!
-L|What does Sara like about the flat?|Sie ist hell und hat einen Balkon.|Sie ist dunkel.|Sie ist teuer.
+=16|Nicht, kein & renting a flat|kein; nicht; Miete; mieten; Vermieter; umziehen; putzen; Tür; Fenster; Wand; Bild; Heizung; Aufzug
+N|<b>nicht</b> negates adjectives, verbs and whole sentences: <b>Die Küche ist nicht klein.</b> / <b>Das Auto ist nicht neu.</b> <b>kein / keine</b> negates a noun: <b>Ich habe keinen Balkon.</b> / <b>Sie hat keine Küche.</b>
+N|<b>Accusative after mieten / haben / brauchen</b>: <b>Ich miete eine Wohnung.</b> / <b>Wir brauchen einen Schlüssel.</b> / <b>Er hat ein Bild.</b> Masculine: <b>der → den</b>, <b>ein → einen</b>, <b>kein → keinen</b>.
+N|<b>Umziehen</b> = to move house. <b>Die Miete</b> = rent. <b>Der Vermieter</b> = landlord, <b>die Vermieterin</b> (female). <b>putzen</b> = to clean.
+T|Moving in
+D|Julia|Ist die Wohnung teuer?|Is the flat expensive?
+D|Paul|Nein, die Miete ist nicht hoch. Aber die Küche ist klein.|No, the rent is not high. But the kitchen is small.
+D|Julia|Hat sie einen Balkon?|Does it have a balcony?
+D|Paul|Nein, leider keinen Balkon. Dafür gibt es einen großen Garten.|No, unfortunately no balcony. But there is a big garden instead.
+D|Julia|Gut! Wann ziehen wir um?|Good! When do we move?
+L|Does the flat have a balcony?|Nein, keinen Balkon.|Ja, einen großen Balkon.|Ja, zwei Balkone.
+L|Is the rent high?|Nein, nicht hoch.|Ja, sehr hoch.|Ja, leider.
+W|Write a short message to a friend about a flat: one thing that is not nice, one thing you have no, and one thing you rent.|Die Wohnung ist nicht schön. Sie hat keinen Garten. Ich miete eine Wohnung im Zentrum.|nicht, keinen, mieten, Wohnung
+G|kein
+G|akk
+G|tf
+F|Die Küche ist ___ groß. (not)|nicht|kein||keine
+F|Ich habe ___ Schlüssel. (no)|keinen|keine||kein
+F|Das Bad ist ___ dunkel. (not)|nicht|keinen||keine
+F|Wir mieten ___ Wohnung. (a)|eine|ein||einen
+F|Der Vermieter putzt ___ Fenster. (the)|die|den||das
 
-=18|Placing objects & position words|neben; zwischen; stehen; Kühlschrank; Herd; an; über; hinter; Wand; Bild; legen; stellen; Heft; Kuli; Bleistift; sitzen; Fernseher; sehen; holen; Dusche; Waschmaschine; waschen; Heizung; kaputt; putzen; gehören; benutzen
-N|Position prepositions take <b>Dativ</b> when something stays in one place: <b>auf</b> (on), <b>unter</b> (under), <b>neben</b> (next to), <b>zwischen</b> (between), <b>an</b> (at / on a vertical surface), <b>über</b> (above), <b>hinter</b> (behind). <i>Das Buch liegt auf dem Tisch.</i>
-N|<b>Memory tip with a picture:</b> draw a table. Put things on it (auf), under it (unter), beside it (neben), between two tables (zwischen). This is the most effective way to remember these prepositions.
-N|Position verbs: <b>liegen</b> (to lie / be lying), <b>stehen</b> (to stand), <b>sitzen</b> (to sit). Do not confuse them with <b>legen</b> (to lay down), <b>stellen</b> (to put upright), <b>setzen</b> (to set down / seat).
-C|liegen (lie)|liegen|stehen (stand)|stehen
-D|Anna|Wo ist mein Heft?|Where is my exercise book?
-D|Tom|Es liegt auf dem Schreibtisch, neben dem Kuli.|It's on the desk, next to the pen.
-D|Anna|Und die Bücher? Stehen sie hinter dem Regal?|And the books? Are they standing behind the shelf?
-D|Tom|Nein, sie stehen zwischen dem Fernseher und der Lampe.|No, they're standing between the TV and the lamp.
-D|Anna|Danke! Ich lege die Tasche unter den Stuhl.|Thanks! I'll put the bag under the chair.
-L|Where is the exercise book?|Auf dem Schreibtisch.|Hinter dem Regal.|Zwischen den Büchern.
-W|Write 3 sentences: where things are in your room.|Der Stuhl steht am Fenster. Das Buch liegt auf dem Tisch. Die Lampe hängt über dem Bett.|stuhl, buch, lampe, über
-G|dat:auf,unter,neben,zwischen
-G|art
-G|qa
-F|Das Buch liegt ___ dem Tisch. (on)|auf||||unter|über
-F|Der Stuhl steht ___ dem Fenster. (next to)|neben||||hinter|zwischen
-F|Die Katze sitzt ___ dem Sofa. (behind)|hinter||||unter|zwischen
-F|Ich ___ das Heft auf den Tisch. (put down)|lege||||liege|stelle
-F|Die Flasche ___ im Kühlschrank. (stands)|steht||||liegt|stellt
-F|Das Bild hängt ___ der Wand. (on)|an||||auf|in
-F|Das Buch liegt ___ dem Tisch. (on)|auf||||durch|ohne
-F|Die Katze schläft ___ dem Bett. (under)|unter||||durch|ohne
-F|Der Stuhl steht ___ dem Schrank. (next to)|neben||||nach|aus
-T|Where is it?
-D|Mutter|Wo ist mein Schlüssel?|Where is my key?
-D|Kind|Er liegt auf dem Tisch.|It's on the table.
-D|Mutter|Und meine Brille?|And my glasses?
-D|Kind|Die liegt unter dem Buch.|They're under the book.
-L|Where are the glasses?|Unter dem Buch.|Auf dem Tisch.|Im Schrank.
-
-=19|Town & places|dürfen; Stadt; Dorf; Zentrum; Platz; Kino; Theater; Museum; Park; Kirche; Post; Bank; Apotheke; Krankenhaus; Polizei; Hotel; Bibliothek; Rathaus; Pass; Ausweis; Wie komme ich zum …?; links; rechts; geradeaus; Ampel; Kreuzung
-N|Places in town: <b>die Stadt</b> (city), <b>das Dorf</b> (village), <b>das Zentrum</b> (centre), <b>der Platz</b> (square), <b>das Kino</b> (cinema), <b>das Theater</b> (theatre), <b>das Museum</b>, <b>der Park</b>, <b>die Kirche</b> (church). Note: <b>die Stadt</b> is feminine, <b>das Dorf</b> is neuter.
-N|<b>Memory tip with a story:</b> tell a short outing: "Ich gehe ins Kino, dann in den Park." Putting places into a story helps you remember their gender and the prepositions that go with them.
-N|Use <b>dürfen</b> (to be allowed to): <i>Hier darf man nicht parken.</i> (You're not allowed to park here.) Conjugation: ich <b>darf</b>, du <b>darfst</b>, er <b>darf</b>. Pattern: person + darf + infinitive at the end.
-C|Kino (cinema)|Kino|Kirche (church)|Kirche
-D|Anna|Entschuldigung, wo ist die Bank?|Excuse me, where is the bank?
-D|Felix|Die Bank ist im Zentrum, neben dem Rathaus.|The bank is in the centre, next to the town hall.
-D|Anna|Darf man hier parken?|Is it allowed to park here?
-D|Felix|Nein, hier darf man nicht parken. Die Polizei kommt schnell!|No, you're not allowed to park here. The police come quickly!
-D|Anna|Danke! Ich gehe zu Fuß ins Kino.|Thanks! I'll walk to the cinema.
-L|Where is the bank?|Im Zentrum, neben dem Rathaus.|Im Park.|Im Kino.
-W|Write 2 sentences about a city: what it has and what you are not allowed to do.|In der Stadt gibt es ein Museum. Hier darf man nicht laut sein.|museum, darf, nicht
-G|modal:dürfen
-G|art
+=17|Dative prepositions: mit, bei, aus, von, zu, nach|mit; bei; aus; von; zu@a1-gioi-tu; nach; in; an; auf; unter; neben; vor; hinter; zwischen
+N|<b>Dativ</b> (indirect object/after some prepositions). Some prepositions always take the dative: <b>mit</b> (with), <b>bei</b> (at), <b>aus</b> (from), <b>von</b> (from/of), <b>zu</b> (to), <b>nach</b> (to a town or country, without article). Example: <b>Ich wohne bei meinen Eltern.</b> / <b>Er kommt aus dem Keller.</b>
+N|Nine dative prepositions: <b>in, an, auf, unter, über, neben, vor, hinter, zwischen</b>. They take the dative for <b>where</b> (Wo?): <b>Das Bild hängt an der Wand.</b> They take the accusative for <b>where to</b> (Wohin?): <b>Ich hänge das Bild an die Wand.</b>
+N|Dative articles: <b>mit dem Bus, bei der Mutter, aus dem Haus, von dem Sofa, zu den Kindern</b>. Plural nouns get <b>-n</b> in the dative: <b>mit den Kindern</b>.
+T|Asking for a new place to live
+D|Ali|Wohnst du noch bei deinen Eltern?|Do you still live with your parents?
+D|Sara|Nein, ich wohne jetzt mit einer Freundin in der Stadt.|No, I now live with a friend in the city.
+D|Ali|Wie kommst du zur Arbeit?|How do you get to work?
+D|Sara|Ich fahre mit dem Bus. Die Haltestelle ist vor dem Haus.|I take the bus. The stop is in front of the house.
+D|Ali|Schön! Und die Wohnung ist nicht weit von der Schule?|Nice! And the flat is not far from the school?
+L|How does Sara travel to work?|Mit dem Bus.|Mit dem Auto.|Zu Fuß.
+L|Who does Sara live with?|Mit einer Freundin.|Bei ihren Eltern.|Allein.
+W|Write two sentences: where you live (use bei or mit), and how you travel to school (use mit or zu).|Ich wohne bei meiner Schwester. Ich fahre mit dem Bus zur Schule.|wohne, bei, mit, dem, zur
+G|dat:mit,bei,aus,von,zu,nach
 G|match
-F|Man ___ hier nicht rauchen. (not allowed)|darf||||kann|muss
-F|Ich gehe in den ___. (park)|Park||||Kino|Platz
-F|Die Kirche ist ___ dem Rathaus. (next to)|neben||||bei|zu
-F|Wo ist das ___? (cinema)|Kino||||Dorf|Platz
-F|Die ___ ist im Zentrum. (city)|Stadt||||Kirche|Post
-F|Du ___ hier parken. (are allowed, du)|darfst||||darf|dürfen
-F|Ich gehe ___ Kino. (into the)|ins||||im|am
-F|Wir fahren ___ Park. (to the)|in den||||in dem|in der
-F|Die Bank ist ___ der Post. (next to)|neben||||nach|bei
-F|Ich wohne ___ Berlin. (in)|in||||nach|aus
-T|In town
-D|Mia|Gehen wir ins Kino?|Shall we go to the cinema?
-D|Ben|Gerne! Dann in den Park?|Gladly! And then to the park?
-D|Mia|Ja, und danach in die Stadt.|Yes, and then into town.
-L|Where do Mia and Ben go first?|Ins Kino.|In den Park.|In die Stadt.
+F|Ich wohne ___ meinen Eltern. (with, dative)|bei|mit||von
+F|Er kommt ___ dem Zimmer. (from)|aus|bei||mit
+F|Sie fährt ___ dem Bus. (by)|mit|bei||zu
+F|Das Bild hängt ___ der Wand. (on, where)|an|auf dem||nach
+F|Ich fahre ___ Hanoi. (to a city, no article)|nach|zu||aus
 
-=20|Asking the way & getting around|Ecke; Weg; wohin; zu@a1-gioi-tu; bei; da; weit; nah; dort; Stadtplan; vielleicht; kennen; wissen; sagen; Richtung; fahren; gehen; zu Fuß; Auto; Fahrrad; Bus; Haltestelle; Linie; warten; U-Bahn; S-Bahn; Straßenbahn
-N|Asking the way: <b>Wie komme ich zum Bahnhof?</b> (How do I get to the station?). Giving directions: <b>links</b> (left), <b>rechts</b> (right), <b>geradeaus</b> (straight ahead), <b>an der Ampel</b> (at the traffic light), <b>an der Ecke</b> (at the corner).
-N|<b>zu + Dativ</b>: <i>zum</i> = zu dem, <i>zur</i> = zu der. Examples: <i>zum Bahnhof, zur Post</i>. And <b>bei + Dativ</b>: <i>beim Bäcker</i> (at the baker's). Asking "where to": <b>wohin</b>; asking "where": <b>wo</b>.
-N|<b>Memory tip:</b> <b>zu</b> = going to a destination, <b>bei</b> = being near a place. Learn "zum" and "zur" as a unit so you don't forget the m or r ending.
-C|links (left)|links|rechts (right)|rechts
-D|Tourist|Entschuldigung, wie komme ich zur Post?|Excuse me, how do I get to the post office?
-D|Anna|Gehen Sie geradeaus bis zur Ampel, dann links.|Go straight ahead to the traffic light, then left.
-D|Tourist|Und ist es weit?|And is it far?
-D|Anna|Nein, nur fünf Minuten zu Fuß. Die Post ist neben der Bank.|No, only five minutes on foot. The post office is next to the bank.
-D|Tourist|Danke! Ich fahre mit dem Bus, vielleicht ist das schneller.|Thanks! I'll take the bus, maybe that's quicker.
-L|How do you get to the post office?|Geradeaus, dann links.|Rechts, dann geradeaus.|Mit dem Taxi.
-W|Write how to get from your home to school in 3 steps.|Gehen Sie geradeaus. Dann links. Die Schule ist rechts.|geradeaus, links, rechts
-G|dat:zu,bei
-G|conj:fahren,gehen
-F|Wie komme ich ___ Bahnhof? (to the)|zum||||zu dem|zur
-F|Ich gehe ___ Bäcker. (to the baker's)|beim||||zum|im
-F|Gehen Sie ___, dann links. (straight ahead)|geradeaus||||rechts|links
-F|Ich fahre ___ dem Bus. (by)|mit||||zu|bei
-F|Die Post ist ___ der Ampel. (next to)|neben||||links|zu
-F|Wohin ___ du? (go)|gehst||gehe|geht
-F|Ich gehe ___ Bahnhof. (to the)|zum||||zur|bei
-F|Ich wohne ___ meinen Eltern. (at)|bei||||zu|auf
-F|Gehen Sie ___ rechts. (to the right)|nach||||bei|zu
-F|Die Bank ist ___ Ecke. (at the corner)|an der||||in der|auf der
-T|Asking the way
-D|Tourist|Entschuldigung, wo ist der Bahnhof?|Excuse me, where is the station?
-D|Passant|Gehen Sie geradeaus und dann links.|Go straight and then left.
-D|Tourist|Danke! Ist es weit?|Thanks! Is it far?
-D|Passant|Nein, nur fünf Minuten.|No, just five minutes.
-L|How long is the walk to the station?|Fünf Minuten.|Zehn Minuten.|Eine Stunde.
+=18|Review · Unit 4|*

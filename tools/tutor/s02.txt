@@ -1,156 +1,68 @@
-#|2|Family, time & dates|Talking about family and marital status; possessives mein/dein/unser/Ihr; telling the time; days, months, seasons and birthdays.
+#|2|Unit 2 · Family, marital status, languages & possessives|Talk about your family and relationships, say whether you are married, give numbers 13–20 and phone number, name languages, and use mein/dein/sein.
 
-=6|Family & mein / dein|Hausnummer; Postleitzahl; Wohnort; buchstabieren; erste; zweite; dritte; einmal; Mal; Familie; Vater; Mutter; Eltern; mein; Bruder; Schwester; Geschwister; dein; kein; Kind; Sohn; Tochter; Baby; sein@a1-dai-tu; Großvater; Großmutter
-N|Possessive words agree with the noun that follows: <b>mein Vater</b> (my father, masculine), <b>meine Mutter</b> (my mother, feminine), <b>mein Kind</b> (my child, neuter). <b>mein/dein</b> change their ending according to the gender of the noun.
-N|<b>Memory tip:</b> <b>mein</b> works like <b>ein</b>: der/die/das → mein/meine/mein. Practise with a sentence: <i>Das ist mein Bruder, das ist meine Schwester, das ist mein Kind.</i>
-N|Question: <b>Wie viele Geschwister hast du?</b> (How many siblings do you have?). <b>Geschwister</b> is plural only; there is no singular form.
-C|-er and -ter endings|Vater, Bruder, Mutter|Singular / plural|Eltern, Geschwister
-D|Anna|Das ist mein Vater, das ist meine Mutter.|This is my father, this is my mother.
-D|Tom|Hast du Geschwister, Anna?|Do you have siblings, Anna?
-D|Anna|Ja, ich habe eine Schwester und einen Bruder.|Yes, I have one sister and one brother.
-D|Tom|Und dein Kind? Wie alt ist dein Sohn?|And your child? How old is your son?
-D|Anna|Mein Sohn ist drei Jahre alt. Meine Tochter ist fünf.|My son is three years old. My daughter is five.
-L|How many siblings does Anna have?|Eine Schwester und einen Bruder.|Zwei Schwestern.|Keine Geschwister.
-W|Write 3 sentences introducing your father, your mother and another family member.|Das ist mein Vater. Das ist meine Mutter. Das ist mein Bruder.|mein, meine, mutter, vater
-G|poss
-G|conj:haben
-F|Das ist ___ Vater. (my father)|mein||||meine|dein
-F|Das ist ___ Mutter. (my mother)|meine||||mein|dein
-F|Das ist ___ Kind. (my child)|mein||||meine|dein
-F|Hast du ___ Schwester? (do you have a)|eine||||ein|keine
-F|Ich ___ einen Bruder. (have)|habe||||hast|hat
-F|Das ist ___ Tochter. (your daughter)|deine||||dein|mein
-F|Das ist ___ Bruder. (my)|mein||||meine|meinen
-F|Das ist ___ Schwester. (your, informal)|deine||||dein|deinen
-F|Ist das ___ Auto? (your, formal)|Ihr||||Ihre|Ihren
-F|Wo ist ___ Vater? (his)|sein||||seine|seinen
-T|My family
-D|Lena|Das ist mein Vater und das ist meine Mutter.|That's my father and that's my mother.
+=5|Family members|Familie; Eltern; Vater; Mutter; Kind; Sohn; Tochter; Bruder; Schwester; Geschwister; Großvater; Großmutter; Großeltern; Opa; Oma; Onkel; Tante; Cousin; Cousine; Freund; Freundin; Baby; Partner
+N|<b>die Mutter</b> (mother), <b>der Vater</b> (father), <b>die Eltern</b> (parents). <b>der Opa / der Großvater</b> = grandfather. <b>die Geschwister</b> = siblings (plural only).
+N|<b>Gender rule</b>: male people are usually <b>der</b> (der Vater, der Bruder), female people usually <b>die</b> (die Mutter, die Schwester). <b>das Kind</b> and <b>das Baby</b> are neuter, so they take <b>das</b>.
+N|<b>mein</b> is used for masculine and neuter nouns (mein Bruder, mein Kind). <b>meine</b> is used for feminine and plural nouns (meine Schwester, meine Eltern).
+T|Photos from the family party
+D|Sara|Das ist meine Familie. Das ist mein Vater und das ist meine Mutter.|This is my family. That is my father and that is my mother.
 D|Max|Hast du Geschwister?|Do you have siblings?
-D|Lena|Ja, ich habe einen Bruder und eine Schwester.|Yes, I have a brother and a sister.
-L|How many siblings does Lena have?|Zwei.|Eins.|Keine.
-
-=7|Relatives & marital status|Großeltern; Opa; Oma; Onkel; Tante; unser; Ihr; Mann; Partner; ledig; verheiratet; geschieden; Familienstand; Freund; Freundin; lieben; heiraten; kennenlernen; Junge; Mädchen; Mensch; Leute; Dame; Nachbar; Gast; besuchen; alle
-N|Relatives: <b>Großvater/Opa</b> (grandfather), <b>Großmutter/Oma</b> (grandmother), <b>Onkel</b> (uncle), <b>Tante</b> (aunt). <b>Großeltern</b> = grandparents (plural).
-N|<b>Memory tip:</b> Opa and Oma are the informal words. <b>unser</b> (our) and <b>Ihr</b> (your, formal, or their) follow the same ending pattern as mein: <i>unser Haus, unsere Wohnung, unser Kind</i>.
-N|Marital status: <b>ledig</b> (single), <b>verheiratet</b> (married), <b>geschieden</b> (divorced). Verbs: <b>heiraten</b> (to marry), <b>kennenlernen</b> (to get to know), <b>lieben</b> (to love).
-C|-ed ending|verheiratet|ledig|geschieden
-D|Felix|Bist du verheiratet, Anna?|Are you married, Anna?
-D|Anna|Nein, ich bin ledig. Mein Freund heißt Max.|No, I'm single. My boyfriend is called Max.
-D|Felix|Wie habt ihr euch kennengelernt?|How did you two meet?
-D|Anna|Auf einer Party. Unsere Familie kennt ihn sehr gut.|At a party. Our family knows him very well.
-D|Felix|Meine Oma ist auch verheiratet. Sie ist sehr lieb.|My grandma is married too. She's very sweet.
-L|What is Anna's status?|Ledig.|Verheiratet.|Geschieden.
-W|Write 2 sentences: your marital status and one family member's.|Ich bin ledig. Meine Schwester ist verheiratet.|ledig, verheiratet, schwester
+D|Sara|Ja, ich habe einen Bruder und eine Schwester.|Yes, I have one brother and one sister.
+D|Max|Und deine Großeltern? Wohnen sie hier?|And your grandparents? Do they live here?
+D|Sara|Nein, meine Oma und mein Opa wohnen in Wien.|No, my grandmother and grandfather live in Vienna.
+D|Max|Ist das deine Cousine?|Is that your cousin (female)?
+D|Sara|Ja, das ist meine Cousine Lisa.|Yes, that is my cousin Lisa.
+L|Where do Sara’s grandparents live?|In Wien.|Hier.|Bei Lisa.
+L|How many siblings does Sara have?|One brother and one sister.|Two brothers.|None.
+W|Write four sentences about your family: who lives with you, one grandparent, one sibling and one friend.|Meine Mutter heißt Anna. Ich habe einen Bruder. Mein Opa wohnt in Hanoi. Meine Freundin heißt Mai.|Mutter, Bruder, Opa, Freundin, mein, meine
+F|Das ist ___ Vater. (my, father)|mein|meine||dein
+F|Das ist ___ Mutter. (my, mother)|meine|mein||meiner
+F|Ich habe einen ___. (brother)|Bruder|Schwester||Mutter
+F|Das sind ___ Eltern. (our)|unsere|unser||unseres
+F|Das ist ___ Kind. (her, child — neuter)|ihr|ihre||seine
 G|poss
-G|conj:heiraten,lieben
-F|Ich bin ___. (single)|ledig||||verheiratet|geschieden
-F|Das ist ___ Haus. (our)|unser||||unsere|unseren
-F|Das ist ___ Wohnung. (your, plural)|eure||||euer|unsere
-F|Mein ___ wohnt in Berlin. (grandmother)|Großvater||||Großmutter|Oma
-F|Wir haben uns in der Schule ___. (met)|kennengelernt||||kennen|kennenlernen
-F|Sie ___ ihren Mann. (loves)|liebt||||lieben|lieb
-F|Ich wohne mit ___ Eltern. (my)|meinen||||meine|meinem
-F|___ Oma ist sehr nett. (my)|Meine||||Mein|Meinen
-F|Er ist ___. (married)|verheiratet||||verheiratete|verheirateter
-F|Sie ___ ledig. (is)|ist||||bin|seid
-T|Family members
-D|Paul|Ist deine Oma auch hier?|Is your grandma here too?
-D|Sofia|Ja, und mein Opa auch.|Yes, and my grandpa too.
-D|Paul|Bist du verheiratet?|Are you married?
-D|Sofia|Nein, ich bin ledig.|No, I'm single.
-L|What is Sofia's marital status?|Ledig.|Verheiratet.|Geschieden.
+G|art
 
-=8|What time is it? – Hours & people|Wie spät ist es?; Uhr; Zeit; wann; um; Stunde; Minute; Sekunde; halb; Viertel; vor; nach; gleich; Morgen; Vormittag; Mittag; Nachmittag; Abend; Nacht; heute; morgen; gestern; übermorgen; Tag; morgens; abends
-N|Asking the time: <b>Wie spät ist es?</b> / <b>Wie viel Uhr ist es?</b> Answer: <b>Es ist acht Uhr.</b> Half past: <b>halb neun</b> = 8:30 (literally "half (way) to nine"). Quarter hours: <b>Viertel nach acht</b> (8:15), <b>Viertel vor neun</b> (8:45).
-N|<b>Memory tip for half past:</b> "halb neun" means "half way to nine", so it is 8:30. Germans count <b>towards</b> the next hour when they use "halb".
-N|Time expressions: <b>um</b> (at): <i>um acht Uhr</i>. <b>wann</b> (when). Parts of the day: <b>Morgen</b> (morning), <b>Vormittag</b> (late morning), <b>Mittag</b> (noon), <b>Nachmittag</b> (afternoon), <b>Abend</b> (evening), <b>Nacht</b> (night). Note <b>heute Morgen</b> (this morning), <b>morgen Früh</b> (tomorrow morning).
-C|halb (half)|halb|Viertel (quarter)|Viertel
-D|Anna|Entschuldigung, wie spät ist es?|Excuse me, what time is it?
-D|Tom|Es ist halb neun. Der Kurs beginnt um neun.|It's half past eight. The class starts at nine.
-D|Anna|Oh, ich bin spät! Wann beginnt die Pause?|Oh, I'm late! When does the break start?
-D|Tom|Um elf Uhr. Am Vormittag haben wir eine Stunde.|At eleven o'clock. We have one hour in the late morning.
-D|Anna|Danke! Und wann essen wir am Mittag?|Thanks! And when do we eat at noon?
-L|What time does the class start?|Um neun Uhr.|Um halb neun.|Um elf Uhr.
-W|Write the times 8:30, 9:15 and 10:45 in words.|halb neun, Viertel nach neun, Viertel vor elf|halb neun, viertel nach neun, viertel vor elf
-G|time:full|halb|viertel
-G|conj:kochen
-F|Es ist acht ___. (o'clock)|Uhr
-F|Wir treffen uns ___ zehn Uhr. (at)|um
-F|Es ist halb ___. (8:30, the hour after)|neun
-F|Es ist ___ nach acht. (quarter)|Viertel||||halb|Uhr
-F|___ beginnt der Kurs? (when)|Wann||||Wo|Wie
-F|Es ist ___ neun. (8:30)|halb||||neun|acht
-F|Wie spät ___ es? (is)|ist||||bist|sind
-F|Es ist fünf ___ zwei. (2:05)|nach||||vor|zu
-T|What time is it?
-D|Lea|Wie spät ist es?|What time is it?
-D|Tim|Es ist halb drei.|It's half past two.
-D|Lea|Oh, ich muss um drei Uhr gehen.|Oh, I must leave at three.
-D|Tim|Gut, dann bis später!|Good, see you later!
-L|What time is it?|Halb drei.|Drei Uhr.|Viertel nach zwei.
+=6|Married, numbers 13–20 & phone numbers|verheiratet; ledig; geschieden; Familienstand; Telefonnummer; Hausnummer; Postleitzahl; Stadt; Unterschrift; Adresse; wohnen; Wohnort; Datum; dreizehn; vierzehn; fünfzehn; sechzehn; siebzehn; achtzehn; neunzehn; zwanzig; sein@a1-dong-tu-1; haben@a1-dong-tu-1
+N|<b>Bist du verheiratet?</b> = Are you married? <b>Ich bin verheiratet / ledig / geschieden.</b> = I am married / single / divorced. <b>Ich habe einen Freund</b> = I have a boyfriend.
+N|<b>Numbers 13–19</b> are built on <b>-zehn</b>: dreizehn, vierzehn, fünfzehn, sechzehn (sechs + zehn), siebzehn (sieben + zehn). <b>zwanzig</b> = 20. Phone numbers are read digit by digit in German: “eins, zwei, drei …”.
+N|<b>sein</b> (to be) is irregular: <b>ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind</b>. <b>haben</b> (to have): <b>ich habe, du hast, er hat, wir haben, ihr habt, sie haben</b>.
+T|Filling in a form at the doctor
+D|Assistentin|Wie ist Ihre Telefonnummer?|What is your phone number?
+D|Frau Nguyen|Meine Telefonnummer ist null eins fünf zwei, dreizehn, vierzehn.|My phone number is 0152 … 13 14.
+D|Assistentin|Wo wohnen Sie?|Where do you live?
+D|Frau Nguyen|Ich wohne in Hamburg, Hausnummer zwanzig.|I live in Hamburg, house number twenty.
+D|Assistentin|Sind Sie verheiratet?|Are you married?
+D|Frau Nguyen|Nein, ich bin ledig. Ich habe keine Kinder.|No, I am single. I have no children.
+L|What is Frau Nguyen’s status?|Ledig.|Verheiratet.|Geschieden.
+L|What house number does she live at?|Zwanzig.|Dreizehn.|Neunzehn.
+W|Write a short form entry: your phone number (in words), your city, your house number and whether you are single or married.|Ich wohne in Berlin, Hausnummer dreizehn. Ich bin ledig. Meine Telefonnummer ist …|wohne, Hausnummer, ledig, verheiratet
+G|conj:sein,haben
+G|num:13-20
+F|Ich ___ verheiratet. (I am)|bin|ist||sind
+F|Er ___ einen Bruder. (he has)|hat|haben||habe
+F|Wir ___ zwanzig Jahre alt. (we are)|sind|bin||seid
+F|Du ___ ledig. (you are)|bist|ist||seid
+F|Ihr ___ Kinder. (you have, plural)|habt|hat||haben
 
-=9|Days of the week & habits|früh; spät; immer; oft; manchmal; nie; dauern; von; bis; sofort; bald; machen; arbeiten; schlafen; müde; Montag; Dienstag; Mittwoch; Donnerstag; Woche; Freitag; Samstag; Sonntag; Wochenende; frei; Januar; Februar
-N|Frequency adverbs: <b>immer</b> (always) &gt; <b>oft</b> (often) &gt; <b>manchmal</b> (sometimes) &gt; <b>nie</b> (never). They go after the verb: <i>Ich arbeite oft.</i>
-N|<b>Memory tip for frequency:</b> think of a scale of 100%, 75%, 50%, 0%: immer → oft → manchmal → nie. Example: <i>Ich schlafe immer gut.</i>
-N|All days of the week are <b>der</b>: <b>der Montag</b>, <b>der Dienstag</b>… To say "on Monday": <b>am Montag</b> (am + day). Parts of the day: <b>morgens</b> (every morning), <b>abends</b> (every evening).
-C|morgen (tomorrow)|morgen|morgens (every morning)|morgens
-D|Tom|Was machst du heute?|What are you doing today?
-D|Anna|Ich arbeite heute nicht. Ich schlafe lange.|I'm not working today. I'm sleeping in.
-D|Tom|Und morgen? Hast du Zeit am Dienstag?|And tomorrow? Are you free on Tuesday?
-D|Anna|Ja, am Dienstag bin ich frei. Von neun bis zwölf.|Yes, on Tuesday I'm free. From nine to twelve.
-D|Tom|Gut. Ich bin oft müde, aber am Dienstag nicht!|Good. I'm often tired, but not on Tuesday!
-L|Is Anna working today?|Nein, sie arbeitet nicht.|Ja, sie arbeitet immer.|Sie arbeitet morgens.
-W|Write a weekly schedule: 3 days and what you do on them.|Am Montag arbeite ich. Am Dienstag bin ich frei.|am montag, am dienstag, arbeite, frei
-G|opp
-G|conj:arbeiten,schlafen
-G|seq:days
-F|Ich ___ heute nicht. (work)|arbeite||arbeitest|arbeitet
-F|Wir ___ spät. (sleep)|schlafen||schläft|schlafe
-F|Am ___ habe ich frei. (Monday)|Montag
-F|Ich bin ___ müde. (often)|oft||nie|immer
-F|Ich trinke ___ Kaffee. (never)|nie||immer|manchmal
-F|Am ___ gehe ich ins Kino. (Friday)|Freitag||Samstag|Sonntag
-F|Am ___ gehe ich ins Kino. (Monday)|Montag||||Monat|Montags
-F|Ich trinke ___ Kaffee. (often)|oft||||Monat|Montag
-F|Er ___ gern. (sleep)|schläft||||schlafe|schlafen
-F|Sie ___ früh auf. (get up)|steht||||stehe|stehen
-T|Daily routine
-D|Mia|Wann stehst du auf?|When do you get up?
-D|Ben|Ich stehe um sechs Uhr auf.|I get up at six.
-D|Mia|Frühstückst du immer zu Hause?|Do you always have breakfast at home?
-D|Ben|Meistens, aber am Sonntag nie.|Usually, but never on Sunday.
-L|When does Ben get up?|Um sechs Uhr.|Um neun Uhr.|Um sieben Uhr.
+=7|Languages, possessives & spelling|Französisch; Portugiesisch; Chinesisch; Spanisch; buchstabieren; lernen; verstehen; Wort; Satz; Frage; mein; dein; unser; Ihr; Haus
+N|<b>Languages</b>: <b>Ich spreche Französisch / Spanisch / Chinesisch.</b> Use a capital letter. <b>Ich spreche ein bisschen …</b> = I speak a little …. <b>Welche Sprachen sprichst du?</b> = Which languages do you speak?
+N|<b>Possessives in the nominative</b>: <b>mein / dein / sein / ihr / unser / Ihr</b> take the same ending as <b>ein</b>: <b>mein Vater</b> (m), <b>meine Mutter</b> (f), <b>mein Kind</b> (n), <b>meine Eltern</b> (pl). Use <b>Ihr</b> (capital I) for formal “your”.
+N|<b>Spelling</b>: German letters are said as: A [ah], B [beh], C [tseh], E [eh], I [ee], O [oh], U [ooh], Ä/Ö/Ü = umlaut. <b>ei</b> = [ai], <b>ie</b> = [ee], <b>sch</b> = [sh], <b>st</b> at the start of a word = [sht].
+T|Learning languages
+D|Jan|Welche Sprachen sprichst du?|Which languages do you speak?
+D|Lin|Ich spreche Chinesisch und ein bisschen Französisch. Und du?|I speak Chinese and a little French. And you?
+D|Jan|Ich spreche Spanisch und Portugiesisch. Mein Lehrer ist aus Madrid.|I speak Spanish and Portuguese. My teacher is from Madrid.
+D|Lin|Buchstabierst du bitte deinen Namen?|Can you spell your name, please?
+D|Jan|Ja: J – A – N.|Yes: J – A – N.
+L|Which language does Lin speak besides Chinese?|Französisch.|Spanisch.|Portugiesisch.
+L|Where is Jan’s teacher from?|Aus Madrid.|Aus Lissabon.|Aus Berlin.
+W|Write three sentences: which languages you speak, which one you are learning (lernen), and spell your first name.|Ich spreche Vietnamesisch und Englisch. Ich lerne Deutsch. Mein Name ist L-A-N.|lerne, spreche, buchstabiere, mein
+F|Das ist ___ Buch. (my, neuter)|mein|meine||meiner
+F|Das ist ___ Tasche. (my, feminine)|meine|mein||meinen
+F|Sind das ___ Eltern? (your, formal)|Ihre|Ihr||Ihren
+F|Das ist ___ Haus. (our, neuter)|unser|unsere||unseren
+F|Wir lernen ___ Sprache. (our)|unsere|unser||unseren
+G|pf:lernen,arbeiten,wohnen
 
-=10|Months, seasons & birthdays|März; April; Mai; Juni; Juli; August; September; Oktober; November; Dezember; Jahreszeit; Frühling; Sommer; Herbst; Winter; Monat; Datum; Kalender; Feiertag; Weihnachten; Geburtstag; geboren; Geburtsdatum; Geburtsort; aufstehen; zuerst; dann
-N|All twelve months are <b>der</b>: <b>der Januar</b>… <b>der Dezember</b>. To say a month: <b>im Mai</b> (in May), <b>im Juli</b> (in July). Dates: <b>am 12. März</b> (on 12 March) — ordinal number + month.
-N|<b>Memory tip for seasons:</b> <b>der Frühling</b> (spring), <b>der Sommer</b> (summer), <b>der Herbst</b> (autumn), <b>der Winter</b> (winter). Hook: "Früh-" = early, "Sommer" = summer, "Herbst" = harvest, "Winter" = winter.
-N|Birthdays: <b>Ich bin am 3. Mai geboren.</b> Asking: <b>Wann hast du Geburtstag?</b> Place of birth: <b>Wo bist du geboren?</b> → <b>Ich bin in Hanoi geboren.</b>
-C|März (March)|März|Mai (May)|Mai
-D|Anna|Wann hast du Geburtstag, Tom?|When is your birthday, Tom?
-D|Tom|Am 14. Juli. Im Sommer!|On 14 July. In summer!
-D|Anna|Oh, schön! Ich bin im Oktober geboren.|Oh, nice! I was born in October.
-D|Tom|Im Herbst also. Wo bist du geboren?|So in autumn. Where were you born?
-D|Anna|In Hanoi. Und du?|In Hanoi. And you?
-D|Tom|In Berlin. Das Wetter ist im Winter kalt.|In Berlin. The weather is cold in winter.
-L|When is Tom's birthday?|Am 14. Juli.|Am 14. Juni.|Im Winter.
-W|Write 2 sentences: your birthday and your favourite season.|Ich bin am 5. Mai geboren. Ich mag den Frühling.|geboren, mai, frühling
-G|seq:months
-G|date
-G|ord
-G|match
-F|Ich bin im ___ geboren. (July)|Juli||Juni|Mai
-F|Wir feiern im ___. (winter)|Winter||Sommer|Frühling
-F|Am ___ habe ich Geburtstag. (12 March)|12. März||12. Mai|3. Dezember
-F|Das ist mein ___ Geburtstag. (first)|erster||erste|ersten
-F|Wann hast du ___? (birthday)|Geburtstag||Geburt|geboren
-F|Ich bin in Hanoi ___. (born)|geboren||geborene|Geburt
-F|Mein Geburtstag ist am ___ Mai. (the fifth)|fünften||||fünf|fünfter
-F|Wann hast du ___? (birthday)|Geburtstag||||Geburtstage|Geburt
-F|Im Sommer ___ ich oft am See. (am)|bin||||bist|ist
-T|Birthdays
-D|Anna|Wann hast du Geburtstag?|When is your birthday?
-D|Ole|Am zwölften Juli. Und du?|On the twelfth of July. And you?
-D|Anna|Mein Geburtstag ist im Dezember.|My birthday is in December.
-D|Ole|Dann feiern wir im Winter!|Then we'll celebrate in winter!
-L|When is Ole's birthday?|Am zwölften Juli.|Im Dezember.|Am ersten Mai.
+=8|Review · Unit 2|*

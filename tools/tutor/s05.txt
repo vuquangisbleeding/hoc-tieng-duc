@@ -1,151 +1,110 @@
-#|5|Getting around, work, body & clothes|Trains, tickets and travel; work and the office; study and reading/writing verbs; body and illness; clothes; modals müssen, können, wollen, sollen.
+#|5|Unit 5 · Time, daily routine, separable verbs & irregular verbs|Tell the time, name days, months and seasons, describe your daily routine with separable verbs, use the three irregular verb groups and talk about what you like to do.
 
-=21|Trains, tickets & getting around|Taxi; Bahnhof; Zug; Gleis; Fahrplan; Fahrkarte; Ticket; müssen; können; Abfahrt; Ankunft; abfahren; ankommen; einsteigen; aussteigen; umsteigen; leider; Flughafen; Flugzeug; fliegen; Verspätung; pünktlich; parken; Parkplatz; Autobahn; schnell; Arbeit
-N|Transport: <b>das Taxi</b>, <b>der Zug</b> (train), <b>die U-Bahn</b> (underground), <b>die S-Bahn</b> (suburban train), <b>die Straßenbahn</b> (tram), <b>das Flugzeug</b> (aeroplane). Tickets: <b>die Fahrkarte</b> / <b>das Ticket</b>; timetable <b>der Fahrplan</b>; platform <b>das Gleis</b>.
-N|<b>Separable verbs (trennbare Verben):</b> <b>abfahren</b> (to depart), <b>ankommen</b> (to arrive), <b>einsteigen</b> (to get on), <b>aussteigen</b> (to get off), <b>umsteigen</b> (to change). In a sentence, the prefix splits off and goes to the end: <i>Der Zug fährt um acht ab.</i>
-N|<b>Memory tip:</b> "ab", "an", "ein", "aus", "um" are direction prefixes: ab = away, an = arriving, ein = in, aus = out, um = change. Remember each by its direction.
-N|Modals: <b>müssen</b> (must), <b>können</b> (can): ich <b>muss</b>, du <b>musst</b>, ich <b>kann</b>, du <b>kannst</b>. The main verb goes to the end: <i>Ich muss um sieben Uhr aufstehen.</i>
-C|Abfahrt (departure)|Abfahrt|Ankunft (arrival)|Ankunft
-D|Anna|Entschuldigung, wann fährt der Zug nach Berlin ab?|Excuse me, when does the train to Berlin leave?
-D|Railway staff|Um 14.20 Uhr, von Gleis drei.|At 14:20, from platform three.
-D|Anna|Muss ich umsteigen?|Do I have to change trains?
-D|Railway staff|Ja, in Leipzig. Leider gibt es eine Verspätung.|Yes, in Leipzig. Unfortunately, there is a delay.
-D|Anna|Kann ich eine Fahrkarte am Automaten kaufen?|Can I buy a ticket at the machine?
-L|When does the train to Berlin leave?|Um 14.20 Uhr.|Um 12.20 Uhr.|Um 14.02 Uhr.
-W|Write a message: what time you arrive at the station and where you have to change.|Ich komme um 15 Uhr am Bahnhof an. Ich muss in Köln umsteigen.|ankomme, muss, umsteigen
-G|modal:müssen,können
-G|sep:abfahren,ankommen,einsteigen,aussteigen,umsteigen
-F|Ich ___ um acht Uhr ab. (depart, train)|fahre||fährt|fahren
-F|Der Zug ___ um 9 Uhr ___. (arrives)|kommt … an||ankommt … ab|fährt … ab
-F|Ich ___ in Berlin ___. (have to change)|muss … umsteigen||einsteigen … muss|umsteigen … müssen
-F|Wir ___ das Ticket am Automaten ___. (can buy)|können … kaufen||kann … kaufen|können … verkaufen
-F|Der Bus ist ___. (late, not on time)|verspätet||pünktlich|schnell
-F|Der Zug fährt von ___ drei ab. (platform)|Gleis||Fahrplan|Bahnhof
-F|Wir müssen in Köln ___. (change trains)|umsteigen||||umsteigt|steigen
-F|Ich ___ die Fahrkarte kaufen. (must)|muss||||musst|müssen
-F|Der Zug fährt von Gleis ___ ab. (3)|drei||||dreizehn|dreißig
-T|At the station
-D|Fahrgast|Eine Fahrkarte nach Hamburg, bitte.|A ticket to Hamburg, please.
-D|Beamter|Einfach oder hin und zurück?|One way or return?
-D|Fahrgast|Hin und zurück, bitte.|Return, please.
-D|Beamter|Der Zug fährt von Gleis drei.|The train leaves from platform three.
-L|From which platform does the train leave?|Gleis drei.|Gleis dreizehn.|Gleis zwei.
+=19|Telling the time|Uhr; Stunde; Minute; halb; Viertel; Zeit; Vormittag; Mittag; Nachmittag; Abend; Nacht; morgens; abends; Wie spät ist es?
+N|<b>Wie spät ist es?</b> / <b>Wie viel Uhr ist es?</b> = What time is it? <b>Es ist neun Uhr.</b> = It is nine o’clock. <b>um acht Uhr</b> = at eight o’clock. <b>von acht bis zwölf Uhr</b> = from eight to twelve.
+N|<b>Half past</b> is <b>halb + the next hour</b>: <b>halb zehn</b> = 9:30. <b>Viertel nach neun</b> = 9:15, <b>Viertel vor zehn</b> = 9:45. <b>fünf nach neun</b> = 9:05, <b>zehn vor zehn</b> = 9:50.
+N|Parts of the day: <b>der Morgen, der Vormittag, der Mittag, der Nachmittag, der Abend, die Nacht</b>. <b>am Vormittag</b> / <b>am Abend</b> / <b>in der Nacht</b>. Morning and evening in one word: <b>morgens</b>, <b>abends</b>.
+T|Meeting at 9:30
+D|Nina|Wie spät ist es?|What time is it?
+D|Paul|Es ist halb zehn. Der Kurs beginnt um zehn Uhr.|It is half past nine. The course starts at ten o’clock.
+D|Nina|Oh, dann bin ich zu spät! Ich komme zehn vor zehn.|Oh, then I’m too late! I’ll come at ten to ten.
+D|Paul|Kein Problem. Wir sind um Viertel nach zehn im Raum.|No problem. We are in the room at quarter past ten.
+L|What time does the course start?|Um zehn Uhr.|Um halb zehn.|Um Viertel vor zehn.
+L|What time does Nina arrive?|Zehn vor zehn.|Halb zehn.|Viertel nach zehn.
+W|Write a message to a friend: when you meet (give the time in words), and what part of the day it is.|Wir treffen uns um Viertel nach drei am Nachmittag. Bis dann!|treffen, Uhr, Viertel, Nachmittag
+G|time:full; time:halb; time:viertel
+G|num:1-12
+F|Es ist ___ Uhr. (half past nine)|halb zehn|zehn halb||neun halb
+F|Wir treffen uns ___ acht Uhr. (at eight)|um|bis||von
+F|Ich arbeite ___ 9 bis 17 Uhr. (from … to)|von|um||bis
+F|Das Konzert beginnt ___ Abend. (in the evening)|am|in den||um
+F|Es ist ___ nach zwölf. (quarter past)|Viertel|Zeit||halb
 
-=22|Jobs & the office|Beruf; Job; wollen; Firma; Büro; Chef; Kollege; Kollegin; Pause; Computer; Internet; tun; Formular; ausfüllen; Nationalität; männlich; weiblich; unterschreiben; Unterschrift; wichtig; fertig; Schule; Schüler; Universität; Unterricht; schwierig
-N|Jobs and work: <b>der Beruf</b> (profession), <b>der Job</b>, <b>die Arbeit</b> (work, job), <b>die Firma</b> (company), <b>das Büro</b> (office), <b>der Chef / die Chefin</b> (boss), <b>der Kollege / die Kollegin</b> (colleague).
-N|<b>Memory tip for feminine forms:</b> many job titles add <b>-in</b> for women: <b>Kollegin, Chefin, Lehrerin, Ärztin</b>. Learn the male and female forms together.
-N|Forms: <b>das Formular</b> (form), <b>ausfüllen</b> (to fill in), <b>unterschreiben</b> (to sign), <b>die Unterschrift</b> (signature). Asking nationality: <b>Welche Nationalität haben Sie?</b> Answer: <i>Ich bin Vietnamesin.</i> (I am Vietnamese.)
-C|männlich (male)|männlich|weiblich (female)|weiblich
-D|Boss|Frau Tran, Sie müssen das Formular ausfüllen.|Ms Tran, you have to fill in this form.
-D|Anna|Gern. Ich bin Anna, Kollegin im Büro. Was brauche ich?|Of course. I'm Anna, a colleague in the office. What do I need?
-D|Boss|Ihren Namen, die Nationalität und Ihre Unterschrift.|Your name, nationality and your signature.
-D|Anna|Ich bin Vietnamesin. Wollen Sie die Arbeit heute fertig haben?|I'm Vietnamese. Do you want the work finished today?
-D|Boss|Ja, das ist wichtig. Danke!|Yes, it's important. Thank you!
-L|What does Anna need to do?|Das Formular ausfüllen.|Eine Pause machen.|Das Büro putzen.
-W|Write 2 sentences: your job and where you work.|Ich bin Lehrerin von Beruf. Ich arbeite in einem Büro.|beruf, arbeite, büro
-G|modal:wollen
-G|conj:arbeiten,ausfüllen
-F|Ich ___ das Formular ___. (fill in)|fülle … aus||fülle … an|füllt … aus
-F|Bitte ___ Sie hier. (sign)|unterschreiben||schreiben|unterschrieben
-F|Wir ___ heute arbeiten. (want to)|wollen||wollt|will
-F|Ich bin Ärztin ___ Beruf. (by profession)|von||mit|zu
-F|Das Büro ist ___ wichtig. (very)|sehr||zu|nicht
-F|Ich ___ Lehrer. (am)|bin||||bist|ist
-F|Sie ___ bei einer Firma. (works)|arbeitet||||arbeiten|arbeitest
-F|Meine Chefin ___ sehr nett. (is)|ist||||sind|bin
-T|Work
-D|Lea|Was machst du beruflich?|What do you do for work?
-D|Max|Ich bin Ingenieur. Und du?|I'm an engineer. And you?
-D|Lea|Ich arbeite im Büro, als Sekretärin.|I work in an office, as a secretary.
-D|Max|Das klingt gut!|That sounds good!
-L|What is Lea's job?|Sekretärin.|Ingenieurin.|Lehrerin.
+=20|Days, months & seasons|Montag; Dienstag; Mittwoch; Donnerstag; Freitag; Samstag; Sonntag; gestern; heute; morgen; Tag; Woche; Wochenende; Monat; Jahr; Januar; Februar; März; Frühling; Sommer; Herbst; Winter; Feiertag
+N|<b>Welcher Tag ist heute?</b> = What day is it today? <b>Heute ist Samstag.</b> <b>Gestern war Freitag.</b> <b>Morgen ist Sonntag.</b> Days after <b>am</b>: <b>am Montag</b> = on Monday.
+N|Months and seasons are masculine: <b>der Januar, der März, der Sommer, der Winter</b>. Write them with a capital letter. The months of the year are <b>die Monate</b>; the seasons are <b>die Jahreszeiten</b>.
+N|The verb is in the second place: <b>Heute gehe ich einkaufen.</b> / <b>Morgen ist Montag.</b> Time words can open the sentence.
+T|Planning the weekend
+D|Mia|Welcher Tag ist heute?|Which day is it today?
+D|Jonas|Heute ist Freitag. Was machst du am Wochenende?|Today is Friday. What are you doing at the weekend?
+D|Mia|Am Samstag fahre ich mit dem Bus in die Stadt. Am Sonntag bleibe ich zu Hause.|On Saturday I’m taking the bus into town. On Sunday I’m staying at home.
+D|Jonas|Gestern war ich schon im Park. Im Frühling ist es dort so schön!|Yesterday I was already in the park. It is so nice there in spring!
+L|What does Mia do on Sunday?|Sie bleibt zu Hause.|Sie fährt in die Stadt.|Sie geht in den Park.
+L|Which season does Jonas mention?|Frühling.|Winter.|Herbst.
+W|Write about your week: what day it is today, what you did yesterday and what you plan for tomorrow.|Heute ist Dienstag. Gestern war ich im Kino. Morgen fahre ich zu meiner Schwester.|heute, gestern, morgen, war
+G|seq:days
+G|tf
+G|date
+F|___ ist Montag. (Today)|Heute|Gestern||Morgen
+F|Am ___ habe ich frei. (Sunday)|Sonntag|Sonntags||Montag
+F|Im ___ ist es kalt. (winter)|Winter|Sommer||Herbst
+F|___ war es warm. (Yesterday)|Gestern|Heute||Morgen
+F|Das ___ hat zwölf Monate. (year)|Jahr|Monat||Winter
 
-=23|Study & reading/writing verbs|lesen; schreiben; Wort; Satz; Seite; fragen; antworten; Frage; Antwort; erklären; Prüfung; Hausaufgabe; wiederholen; üben; Fehler; einfach; Körper; Kopf; Haar; Gesicht; Auge; Ohr; Nase; Mund; Zahn; Hals; Arm
-N|Study: <b>die Schule</b> (school), <b>die Universität</b> (university), <b>der Unterricht</b> (lesson), <b>die Prüfung</b> (exam), <b>die Hausaufgabe</b> (homework). Verbs: <b>lesen</b> (to read), <b>schreiben</b> (to write), <b>fragen</b> (to ask), <b>antworten</b> (to answer), <b>erklären</b> (to explain), <b>wiederholen</b> (to review), <b>üben</b> (to practise).
-N|<b>Memory tip for irregular verbs:</b> "lesen" → du <b>liest</b> (e changes to i); "sehen" → du <b>siehst</b> (e changes to ie). Learn them with their subjects: <i>Ich lese, du liest, er liest.</i>
-N|Body words (first set): <b>der Kopf</b> (head), <b>das Haar</b> (hair), <b>das Gesicht</b> (face), <b>das Auge</b> (eye), <b>das Ohr</b> (ear), <b>die Nase</b> (nose), <b>der Mund</b> (mouth), <b>der Zahn</b> (tooth), <b>der Hals</b> (neck / throat), <b>der Arm</b> (arm).
-C|lesen (to read)|lesen|schreiben (to write)|schreiben
-D|Teacher|Lesen Sie den Satz bitte laut vor.|Please read the sentence aloud.
-D|Anna|Warum ist das Wort schwierig? Ich habe eine Frage.|Why is this word difficult? I have a question.
-D|Teacher|Gute Frage! Ich erkläre es noch einmal.|Good question! I'll explain it again.
-D|Tom|Wir müssen die Hausaufgabe bis morgen schreiben.|We have to write the homework by tomorrow.
-D|Anna|Ich übe jeden Tag. Das ist einfach, wenn man wiederholt.|I practise every day. It's easy if you review regularly.
-L|What is Anna asking about?|Ein schwieriges Wort.|Die Hausaufgabe.|Das Wetter.
-W|Write 3 sentences about how you study.|Ich lese jeden Tag. Ich schreibe Wörter auf. Ich frage oft.|lese, schreibe, frage
-G|conj:lesen,schreiben,fragen,antworten,erklären
-G|conj:wiederholen,üben
-F|Anna ___ einen Satz. (reads)|liest||lest|lese
-F|Ich ___ dem Lehrer eine Frage. (ask)|frage||fragst|fragt
-F|Das ___ ich nicht. (don't understand)|verstehe||verstehen|verstehst
-F|Du ___ viel Deutsch. (practise)|übst||üben|übt
-F|Das ___ ist: Kopf, Haar, Gesicht. (body, group)|Körper||Schule|Prüfung
-F|Er ___ die Hausaufgabe. (reviews)|wiederholt||wiederholen|wiederholst
-F|Ich ___ jeden Tag ein Buch. (read)|lese||||liest|lesen
-F|Er ___ einen Brief. (writes)|schreibt||||schreibe|schreiben
-F|Du ___ sehr gut Deutsch. (speak)|sprichst||||sprechen|sprecht
-T|Studying
-D|Ali|Liest du gern?|Do you like reading?
-D|Mia|Ja, ich lese jeden Abend.|Yes, I read every evening.
-D|Ali|Was liest du?|What do you read?
-D|Mia|Ich schreibe auch Geschichten.|I also write stories.
-L|What does Mia do in the evening?|Sie liest.|Sie kocht.|Sie schläft.
+=21|Daily routine & separable verbs|aufstehen; anziehen; mitkommen; anrufen; fernsehen; aufräumen; arbeiten; kochen; Arbeit; Besuch; Zahn
+N|<b>Separable verbs</b> split in the present tense. The first part is conjugated and goes to the second place; the prefix goes to the end: <b>aufstehen → ich stehe um sieben Uhr auf.</b> / <b>anrufen → Ich rufe meine Mutter an.</b>
+N|Common separable verbs: <b>aufstehen</b> (get up), <b>anziehen</b> (get dressed), <b>einkaufen</b> (shop), <b>mitkommen</b> (come along), <b>anrufen</b> (call), <b>fernsehen</b> (watch TV), <b>aufräumen</b> (tidy up). <b>einkaufen gehen</b> = to go shopping.
+N|<b>Arbeiten</b> and <b>kochen</b> are regular. Time phrases: <b>um sieben Uhr</b> (at seven), <b>am Abend</b> (in the evening), <b>jeden Tag</b> (every day).
+T|My morning
+D|Sara|Wann stehst du auf?|When do you get up?
+D|Jonas|Ich stehe um sieben Uhr auf. Dann ziehe ich mich an und putze die Zähne.|I get up at seven. Then I get dressed and brush my teeth.
+D|Sara|Und wann arbeitest du?|And when do you work?
+D|Jonas|Um neun Uhr. Am Abend koche ich oft und sehe fern.|At nine. In the evening I often cook and watch TV.
+D|Sara|Kommst du am Samstag mit einkaufen?|Are you coming shopping with me on Saturday?
+D|Jonas|Ja, ich komme mit! Ruf mich vorher an.|Yes, I’ll come along! Call me before.
+L|When does Jonas get up?|Um sieben Uhr.|Um neun Uhr.|Um sechs Uhr.
+L|What does Jonas do in the evening?|Er kocht und sieht fern.|Er arbeitet.|Er geht einkaufen.
+W|Write your daily routine in four sentences. Use at least two separable verbs and one time expression.|Ich stehe um sechs Uhr auf. Dann ziehe ich mich an. Am Abend räume ich die Wohnung auf. Ich rufe meine Mutter an.|aufstehe, anziehe, aufräume, anrufe
+G|sep:aufstehen,anziehen,anrufen,mitkommen,fernsehen,einkaufen
+G|conj:arbeiten,kochen
+G|qa
+F|Ich ___ um sieben Uhr ___. (get up: aufstehen)|stehe … auf|aufstehe … stehe||stehe … an
+F|Er ___ jeden Abend ___. (watches TV)|sieht … fern|fernsieht … sieht||fernsehen
+F|Wir ___ morgen ___. (go shopping)|kaufen … ein|einkaufen … kaufen||kaufe … ein
+F|Ich ___ meine Freundin ___. (call)|rufe … an|anrufe … rufe||anrufen … ruft
+F|Kommst du ___? (come along)|mit|an||auf
 
-=24|Body & illness|Hand; Finger; Bauch; Rücken; Bein; Fuß; laufen; krank; gesund; schlecht; mir; dir; wehtun; Schmerz; Fieber; Erkältung; Arzt; Ärztin; Praxis; anrufen; telefonieren; Medikament; Tablette; Rezept; Krankenkasse; vergessen
-N|Body: <b>die Hand</b> (hand), <b>der Finger</b> (finger), <b>der Bauch</b> (stomach), <b>der Rücken</b> (back), <b>das Bein</b> (leg), <b>der Fuß</b> (foot). Saying something hurts: <b>Mir tut der Kopf weh.</b> / <b>Ich habe Kopfschmerzen.</b> (My head hurts.)
-N|<b>Memory tip for "wehtun":</b> the pattern "Mir tut … weh" = "… hurts me". The person in pain goes in <b>mir/dir</b> (dative). Example: <i>Mir tut der Fuß weh.</i> (My foot hurts.)
-N|Illness and the doctor: <b>das Fieber</b> (fever), <b>die Erkältung</b> (cold), <b>der Arzt / die Ärztin</b> (doctor), <b>die Praxis</b> (surgery), <b>das Medikament</b> (medicine), <b>das Rezept</b> (prescription). Wishing someone well: <b>Gute Besserung!</b>
-C|krank (ill)|krank|gesund (healthy)|gesund
-D|Anna|Du siehst krank aus, Tom. Was ist los?|You look ill, Tom. What's wrong?
-D|Tom|Mir tut der Rücken weh. Ich habe auch Fieber.|My back hurts. I also have a fever.
-D|Anna|Du musst zum Arzt gehen. Soll ich dir helfen?|You have to see a doctor. Shall I help you?
-D|Tom|Ja, bitte ruf die Praxis an. Hier ist meine Krankenkasse.|Yes, please call the surgery. Here is my health insurance card.
-D|Anna|Gute Besserung, Tom! Bleib zu Hause.|Get well soon, Tom! Stay at home.
-L|Where does Tom hurt?|Am Rücken.|Am Bein.|Am Kopf.
-W|Write 2 sentences: where it hurts and what you need.|Mir tut der Hals weh. Ich brauche ein Medikament.|mir tut, weh, medikament
-G|conj:wehtun,anrufen
-G|conj:telefonieren
-G|match
-F|Mir tut der Fuß ___. (hurts)|weh||||gut|krank
-F|Ich habe ___. (a fever)|Fieber||||Schmerzen|Rezept
-F|Du musst zum ___ gehen. (doctor, male)|Arzt||||Ärztin|Praxis
-F|Ich ___ die Praxis ___. (call)|rufe … an||anrufe … ab|rufe … ab
-F|Bleib ___ Hause. (at home)|zu||im|bei
-F|Ich habe eine ___. (cold)|Erkältung||||Krankenkasse|Tablette
-F|Mir ___ der Kopf weh. (hurts)|tut||||tun|tust
-F|Ich ___ dich morgen an. (call)|rufe||||rufst|ruft
-F|Er ___ krank. (is)|ist||||bin|seid
-T|At the doctor
-D|Arzt|Was fehlt Ihnen?|What's the matter?
-D|Patientin|Mir tut der Hals weh, und ich habe Fieber.|My throat hurts, and I have a fever.
-D|Arzt|Trinken Sie viel Tee und bleiben Sie im Bett.|Drink a lot of tea and stay in bed.
-L|What does the patient have?|Halsschmerzen und Fieber.|Kopfschmerzen.|Bauchschmerzen.
+=22|Irregular verbs: a → ä, e → i, e → ie|schlafen; fahren; waschen; geben; lesen; sehen; nehmen; Buch; Auto
+N|<b>Group 1 (a → ä)</b>: <b>schlafen</b> (du schläfst), <b>fahren</b> (du fährst), <b>waschen</b> (du wäschst). The change happens only in <b>du</b> and <b>er/sie/es</b>.
+N|<b>Group 2 (e → i)</b>: <b>geben</b> (du gibst), <b>nehmen</b> (du nimmst), <b>essen</b> (du isst), <b>sprechen</b> (du sprichst). <b>ich</b>, <b>wir</b> and <b>sie</b> keep the old stem.
+N|<b>Group 3 (e → ie)</b>: <b>lesen</b> (du liest), <b>sehen</b> (du siehst). Only <b>du</b> and <b>er/sie/es</b> change; <b>ihr</b> is regular: <b>ihr lest, ihr seht</b>.
+T|Weekend habits
+D|Ben|Schläfst du am Wochenende lange?|Do you sleep in long at the weekend?
+D|Mina|Ja, ich schlafe bis zehn Uhr. Dann nehme ich das Auto und fahre zum See.|Yes, I sleep until ten. Then I take the car and drive to the lake.
+D|Ben|Was machst du dort?|What do you do there?
+D|Mina|Ich lese ein Buch und sehe die Berge. Und du?|I read a book and look at the mountains. And you?
+D|Ben|Ich wasche das Auto am Samstag und gebe meiner Schwester das Buch.|I wash the car on Saturday and give my sister the book.
+L|Where does Mina drive at the weekend?|Zum See.|Zur Arbeit.|Zur Schule.
+L|What does Ben do on Saturday?|Er wäscht das Auto.|Er liest ein Buch.|Er schläft lange.
+W|Write three sentences about your weekend with one verb from each group: schlafen/fahren, geben/nehmen, lesen/sehen.|Am Samstag schlafe ich lange. Ich fahre mit dem Zug. Ich lese ein Buch und gebe es meinem Bruder.|schlafe, fahre, lese, gebe
+G|conj:schlafen,fahren,waschen,geben,lesen,sehen,nehmen
+G|tf
+F|Du ___ am Wochenende lange. (sleep)|schläfst|schlafe||schläft
+F|Er ___ das Buch. (reads)|liest|lesen||lest
+F|Sie ___ den Film im Kino. (watch)|sieht|sehen||seht
+F|Ich ___ das Auto. (wash)|wasche|wäscht||waschen
+F|Du ___ ein Brot. (take)|nimmst|nehmen||nimmt
 
-=25|Clothes & sollen|sollen; helfen; bleiben; Gute Besserung!; wieder; gerade; Kleidung; Hose; Hemd; T-Shirt; tragen; Pullover; Jacke; Mantel; anziehen; Kleid; Rock; Bluse; lang; kurz; Schuh; Socke; Mütze; Tasche; Farbe; rot; blau
-N|Clothes: <b>die Hose</b> (trousers), <b>das Hemd</b> (shirt), <b>der Pullover</b> (jumper), <b>die Jacke</b> (jacket), <b>der Mantel</b> (overcoat), <b>das Kleid</b> (dress), <b>der Rock</b> (skirt), <b>die Bluse</b> (blouse), <b>die Socke</b> (sock), <b>der Schuh</b> (shoe), <b>die Mütze</b> (cap), <b>die Tasche</b> (bag).
-N|<b>Memory tip for colours:</b> learn each colour with its item: <b>rot</b> (red) — <b>ein roter Pullover</b>. Adjectives before a noun take an ending that depends on the noun's gender (der/die/das), just like mein/dein.
-N|The modal <b>sollen</b> (should, to be supposed to): <i>Du sollst die Jacke anziehen.</i> Conjugation: ich <b>soll</b>, du <b>sollst</b>, er <b>soll</b>. Separable verb <b>anziehen</b> (to put on clothes) splits as usual.
-C|lang (long)|lang|kurz (short)|kurz
-D|Mum|Tom, du sollst eine Jacke anziehen. Es regnet!|Tom, you should put on a jacket. It's raining!
-D|Tom|Ich habe doch einen Pullover! Der ist rot.|But I've got a jumper! It's red.
-D|Mum|Trag auch die Mütze, bitte. Und die Schuhe.|Wear the cap too, please. And your shoes.
-D|Tom|Gut, die blaue Tasche nehme ich auch mit.|Fine, I'll take the blue bag too.
-D|Mum|Viel Spaß! Und komm nicht zu spät!|Have fun! And don't come back late!
-L|What does Mum tell Tom to wear?|Eine Jacke.|Ein Kleid.|Einen Rock.
-W|Write 2 sentences: what you are wearing today and its colour.|Ich trage eine Hose und einen roten Pullover.|trage, hose, rot, pullover
-G|modal:sollen
-G|conj:tragen,anziehen
-F|Du ___ eine Jacke anziehen. (should, du)|sollst||sollt|soll
-F|Ich trage einen ___ Pullover. (red)|roten||rote|rot
-F|Die Hose ist ___. (long)|lang||||kurz|rund
-F|Er zieht die ___ an. (shoes)|Schuhe||||Hose|Socke
-F|Ich ___ die Jacke an. (put on)|ziehe||||ziehst|zieht
-F|Das ___ ist sehr schön. (dress)|Kleid||||Hemd|Mantel
-F|Du ___ die Jacke anziehen. (should)|sollst||||soll|sollen
-F|Ich ___ einen roten Pullover. (wear)|trage||||trägst|tragt
-F|Das ist eine ___ Hose. (blue)|blaue||||blau|blauen
-T|Getting dressed
-D|Mama|Du sollst eine Jacke anziehen, es regnet.|You should wear a jacket, it's raining.
-D|Tim|Ich trage schon einen Pullover.|I'm already wearing a sweater.
-D|Mama|Und die Schuhe?|And the shoes?
-D|Tim|Die sind neu, ich mag sie.|They're new, I like them.
-L|What should Tim wear?|Eine Jacke.|Einen Hut.|Keine Schuhe.
+=23|Hobbies & what you like to do|Freizeit; Hobby; spielen; Sport; Musik; hören; tanzen; singen; schwimmen; fotografieren; malen; wandern; Party; feiern; Spaß; Lust; Spiel; Computerspiel; gerne; treffen
+N|<b>gern / gerne</b> = to like doing something. <b>Ich spiele gern Fußball.</b> / <b>Sie tanzt gern.</b> / <b>Er hört nicht gern Musik.</b> <b>nicht gerne</b> = don’t like. Ask: <b>Was machst du gern?</b>
+N|Sports and music: <b>Fußball/Basketball/Handball spielen</b> (play football/basketball/handball), <b>Musik hören</b> (listen to music), <b>Musik machen</b> (make music). <b>Computerspiele spielen</b> = play computer games.
+N|Verbs with <b>gern</b> take the verb in the second place: <b>Ich schwimme gern im See.</b> <b>Am Abend feiere ich gern eine Party.</b>
+T|Free time in the group
+D|Anh|Was machst du gern in deiner Freizeit?|What do you like to do in your free time?
+D|Lukas|Ich spiele gern Computerspiele. Und du, Anh?|I like playing computer games. And you, Anh?
+D|Anh|Ich singe gern und ich tanze gern. Am Samstag feiere ich eine Party!|I like singing and I like dancing. On Saturday I’m throwing a party!
+D|Lukas|Toll! Hast du Lust zu schwimmen?|Great! Do you feel like swimming?
+D|Anh|Nein, leider nicht. Ich fotografiere lieber. Wir treffen uns im Park.|No, unfortunately not. I prefer photographing. Let’s meet in the park.
+L|What does Anh like to do most?|Singen und tanzen.|Schwimmen.|Computerspiele spielen.
+L|Why doesn’t Anh want to swim?|Sie fotografiert lieber.|Sie hat keine Zeit.|Sie ist krank.
+W|Write three sentences about your hobbies using gern, a verb and one place or time.|Ich spiele gern Fußball am Samstag. Ich höre gern Musik zu Hause. Ich wandere gern im Sommer.|gern, spiele, höre, wandere
+G|pf:spielen,schwimmen,tanzen,singen
+G|conj:spielen,tanzen,schwimmen
+G|qa
+F|Ich ___ gern Musik. (listen to)|höre|hört||hören
+F|Er ___ gern Fußball. (plays)|spielt|spielen||spiele
+F|Sie ___ gern im See. (swims)|schwimmt|schwimme||schwimmen
+F|Wir ___ eine Party. (throw)|feiern|feierst||feiert
+F|Ich ___ gern. (paint)|male|malt||malen
+
+=24|Review · Unit 5|*

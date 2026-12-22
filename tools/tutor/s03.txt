@@ -1,158 +1,67 @@
-#|3|Eating & shopping|Ordering food, saying what you like, shopping, asking prices, counting money and units; verbs bestellen, nehmen, möchten; accusative with einen/eine.
+#|3|Unit 3 · Food, drinks, shopping & the accusative|Order food and drinks, say what you like, buy things and ask prices, use ein/einen/eine and kein, form plurals, count to 100 and ask yes/no questions.
 
-=11|Breakfast & favourite foods|anfangen; Termin; beginnen; aufhören; schon; noch; Essen; Frühstück; Mittagessen; Abendessen; frühstücken; essen; Brot; Brötchen; Butter; Marmelade; Käse; Wurst; Ei; Hunger; gern; Fleisch; Hähnchen; Fisch; Reis; Nudel
-N|The three main meals: <b>das Frühstück</b> (breakfast), <b>das Mittagessen</b> (lunch), <b>das Abendessen</b> (dinner). Matching verbs: <b>frühstücken</b>, <b>essen</b>. Talking about meals: <i>Ich frühstücke um sieben.</i>
-N|<b>Memory tip for "gern":</b> <b>Ich esse gern Brot</b> = I like eating bread. The ladder is gern → lieber (prefer) → am liebsten (like best). Remember it as three steps up.
-N|Nouns: <b>das Brot</b> (bread loaf), <b>das Brötchen</b> (bread roll). Nouns ending in <b>-chen</b> are always <b>das</b> (as in Brötchen).
-C|Brot (loaf of bread)|Brot|Brötchen (bread roll)|Brötchen
-D|Anna|Was frühstückst du gern, Tom?|What do you like to have for breakfast, Tom?
-D|Tom|Ich esse gern Brötchen mit Butter und Marmelade.|I like eating bread rolls with butter and jam.
-D|Anna|Ich habe Hunger! Ich esse Käse oder Wurst.|I'm hungry! I'll eat cheese or sausage.
-D|Tom|Und Eier? Essen Sie gern Eier?|And eggs? Do you like eating eggs?
-D|Anna|Ja, am liebsten Fisch. Aber Fleisch esse ich nicht oft.|Yes, but I like fish best. I don't eat meat often, though.
-L|What does Anna like best?|Fisch.|Brötchen.|Marmelade.
-W|Write 2 sentences: your breakfast and your favourite food.|Ich frühstücke um sieben. Am liebsten esse ich Fisch.|frühstücke, am liebsten, fisch
-G|conj:essen,frühstücken
+=9|Fruit, vegetables & bread|Apfel; Joghurt; Banane; Orange; Birne; Erdbeere; Traube; Kartoffel; Tomate; Gurke; Zwiebel; Gemüse; Obst; Brot; Brötchen; Kuchen; Käse; Ei
+N|<b>Gender</b> is hard to guess, but some patterns help: male people, days, months, seasons, car brands, most alcoholic drinks are <b>der</b> (der Wein; but das Bier). <b>die</b> for female people, words ending -heit / -keit / -schaft / -ung, and many words ending -e (die Lampe). <b>das</b> for words ending -chen / -lein and most Latin-based words.
+N|<b>Plurals</b> come in six patterns: <b>-(e)n</b> (die Banane → die Bananen), <b>-e</b> (der Fisch → die Fische), <b>-(e)s</b> (der Paprika → die Paprikas), <b>-(e)r</b> (das Ei → die Eier), <b>no ending</b> (der Kuchen → die Kuchen), and <b>umlaut</b> (der Apfel → die Äpfel).
+N|<b>Yes/no questions</b> start with the verb: <b>Isst du gerne Obst?</b> / <b>Brauchen wir Kartoffeln?</b> / <b>Ist das eine Banane?</b>. The verb takes the second place in statements.
+T|Market stall, Saturday morning
+D|Verkäuferin|Guten Morgen! Was darf es sein?|Good morning! What can I get you?
+D|Kunde|Ich möchte einen Apfel und eine Birne, bitte.|I would like an apple and a pear, please.
+D|Verkäuferin|Brauchen Sie auch Kartoffeln?|Do you also need potatoes?
+D|Kunde|Ja, bitte. Und Gurken. Sind die Tomaten frisch?|Yes, please. And cucumbers. Are the tomatoes fresh?
+D|Verkäuferin|Ja, ganz frisch. Das macht fünf Euro.|Yes, very fresh. That comes to five euros.
+L|What does the customer buy first?|Einen Apfel und eine Birne.|Einen Kuchen.|Zwei Eier.
+L|Which vegetable is NOT mentioned in the dialogue?|Zwiebel.|Kartoffeln.|Gurken.
+W|Write a short list for the market: three fruits, two vegetables and one bread product. Use ein/eine and plural forms.|Ich brauche eine Banane, zwei Tomaten und ein Brot. Ich möchte auch Kartoffeln.|brauche, möchte, Brot, Kartoffeln
+G|pl
 G|art
-G|tf
-F|Ich esse ___ Brot. (like, gern)|gern||||lieber|am liebsten
-F|Das ist ___ Brötchen. (a)|ein||||eine|einen
-F|Ich habe ___. (hungry)|Hunger||||Durst|Kaffee
-F|Wir ___ um acht Uhr. (have breakfast)|frühstücken||||frühstückst|frühstückt
-F|Ich esse ___ Fisch. (like best)|am liebsten||lieber|gern
-F|Am Morgen esse ich ___ Eier. (often)|oft||||nie|immer
-F|Ich esse gern ___. (bread)|Brot||||Brötchen|Brote
-F|Ich ___ gern Kaffee. (drink)|trinke||||trinkst|trinkt
-F|Zum Frühstück ___ ich Müsli. (eat)|esse||||isst|essen
-T|Breakfast
-D|Eva|Was isst du zum Frühstück?|What do you eat for breakfast?
-D|Lukas|Ich esse ein Brötchen mit Marmelade.|I eat a roll with jam.
-D|Eva|Und was trinkst du?|And what do you drink?
-D|Lukas|Kaffee, ohne Milch.|Coffee, without milk.
-L|What does Lukas eat?|Ein Brötchen mit Marmelade.|Müsli.|Brot mit Käse.
+F|Ich esse gern ___. (apples, plural)|Äpfel|Apfel||Apfeln
+F|Das ist ___ Banane. (a, feminine)|eine|ein||einen
+F|Brauchst du ___ Ei? (a, neuter)|ein|eine||einen
+F|Hier sind zwei ___. (eggs)|Eier|Ei||Eies
+F|Kannst du ___ Kuchen holen? (a, masculine)|einen|ein||eine
 
-=12|Vegetables, fruit & cooking|Gemüse; Kartoffel; Tomate; Salat; Zwiebel; Obst; Apfel; Banane; Orange; mögen; Kuchen; Schokolade; Zucker; süß; lecker; kochen; Suppe; Salz; scharf; frisch; schmecken; Pizza; lieber; etwas; Getränk; trinken; Wasser
-N|Vegetables and fruit: <b>die Kartoffel</b> (potato), <b>die Tomate</b> (tomato), <b>der Salat</b> (lettuce / salad), <b>die Zwiebel</b> (onion), <b>das Gemüse</b> (vegetables), <b>das Obst</b> (fruit), <b>der Apfel</b> (apple), <b>die Banane</b> (banana), <b>die Orange</b> (orange).
-N|<b>Memory tip:</b> link each word to a picture. Apfel = a red apple; Zwiebel = an onion that makes you cry. Use each new word in a sentence to remember it longer.
-N|The verb <b>schmecken</b> (to taste good): <i>Das schmeckt lecker!</i> (That tastes delicious!) — the phrase Germans use to praise food. To ask: <b>Wie schmeckt das?</b> (How does it taste?)
-C|scharf (spicy)|scharf|süß (sweet)|süß
-D|Teacher|Was kochst du heute, Anna?|What are you cooking today, Anna?
-D|Anna|Ich koche Suppe mit Kartoffeln und Gemüse.|I'm making soup with potatoes and vegetables.
-D|Teacher|Mmm, das schmeckt sicher lecker! Hast du Zwiebeln?|Mm, it must taste delicious! Do you have onions?
-D|Anna|Ja, und ein bisschen Salz. Die Suppe ist nicht scharf.|Yes, and a little salt. The soup isn't spicy.
-D|Teacher|Dann bringe ich einen Kuchen. Ich liebe Schokolade!|Then I'll bring a cake. I love chocolate!
-L|What is Anna cooking?|Suppe.|Kuchen.|Pizza.
-W|Write a shopping list for vegetables: 3 items.|Kartoffeln, Tomaten, Salat|kartoffeln, tomaten, salat
-G|conj:kochen,schmecken
+=10|Drinks & the café|Getränk; trinken; essen; Wasser; Kaffee; Tee; Milch; Saft; Bier; Wein; Cola; Mineralwasser; Orangensaft; Durst; Hunger; Restaurant; Café; Speisekarte; Kellner; Rechnung; Glas; Tasse; bestellen; Menü; Gäste; Getränke; Trinkgeld; Nachtisch; Speise; bereit; köstlich
+N|<b>Ordering</b>: <b>Ich habe Hunger / Durst</b> (I am hungry / thirsty). <b>Ich möchte … bitte</b> = I would like … please. <b>Ich nehme …</b> = I’ll take … . <b>Was trinkst du gern?</b> = What do you like to drink?
+N|<b>Akkusativ</b> (direct object): <b>der → den</b>, <b>die → die</b>, <b>das → das</b>, <b>ein → einen</b> (masculine only), <b>eine</b> (feminine), <b>ein</b> (neuter). Example: <b>Ich trinke einen Kaffee.</b> / <b>Ich esse eine Suppe.</b>
+N|<b>gern</b> = gladly, like to: it comes right after the verb. <b>Ich esse gern Obst.</b> / <b>Sie trinkt nicht gern Wein.</b> (<b>nicht gern</b> = do not like to).
+T|At a café
+D|Kellner|Möchten Sie bestellen?|Would you like to order?
+D|Gast|Ja. Ich möchte einen Kaffee und ein Stück Kuchen, bitte.|Yes. I would like a coffee and a piece of cake, please.
+D|Kellner|Möchten Sie auch etwas zum Trinken?|Would you like something to drink too?
+D|Gast|Nein, danke. Ich habe Durst, aber ich nehme nur Wasser.|No, thank you. I am thirsty, but I will just take water.
+D|Kellner|Guten Appetit!|Enjoy your meal!
+L|What does the guest order to eat?|Ein Stück Kuchen.|Eine Suppe.|Eine Pizza.
+L|What does the guest drink?|Wasser.|Bier.|Wein.
+W|Write what you order in a café: one drink, one food item and one question about the menu (Speisekarte).|Ich möchte einen Tee und eine Brezel, bitte. Was ist heute auf der Speisekarte?|möchte, einen, eine, Speisekarte
 G|akk
-G|qa
-F|Ich koche eine ___. (soup)|Suppe||Salat|Pizza
-F|Das ___ lecker! (tastes)|schmeckt||schmeckst|schmecke
-F|Ich ___ eine Banane. (eat)|esse||isst|essen
-F|Der Kuchen ist ___. (sweet)|süß||scharf|frisch
-F|Ich mag ___ Tomaten. (not any, negative)|keine||eine|einen
-F|Das ist ___ Apfel. (a)|ein||einen|eine
-F|Ich ___ eine Karotte. (buy)|kaufe||||kaufst|kauft
-F|Der Apfel ist ___. (red)|rot||||rote|roter
-F|Ich ___ Gemüse. (cook)|koche||||kochst|kocht
-F|Die Suppe ist ___. (tasty)|lecker||||leckere|leckeren
-T|Cooking
-D|Mama|Kannst du die Zwiebel schneiden?|Can you cut the onion?
-D|Tom|Ja, und ich koche die Kartoffeln.|Yes, and I'll cook the potatoes.
-D|Mama|Gut, die Suppe ist fast fertig.|Good, the soup is almost ready.
-D|Tom|Sie riecht lecker!|It smells delicious!
-L|What is Tom doing?|Er kocht die Kartoffeln.|Er kauft Brot.|Er trinkt Tee.
+G|conj:trinken,essen,bestellen
+F|Ich trinke ___ Kaffee. (a)|einen|ein||eine
+F|Er bestellt ___ Suppe. (a)|eine|ein||einen
+F|Sie möchte ___ Wasser. (a)|ein|einen||eine
+F|Wir essen ___ Brot.|kein|keinen||keine
+F|Ich habe ___ Durst. (I am not thirsty)|keinen|keine||kein
 
-=13|Drinks & ordering in a café|Kaffee; Tee; möchten; Milch; Saft; Durst; Cola; Bier; Wein; Glas; Flasche; voll; Café; Tasse; mit; ohne; Restaurant; Person; besetzt; Speisekarte; bestellen; Ich hätte gern …; nehmen; Kellner; Teller; Messer
-N|Ordering politely: <b>Ich möchte einen Kaffee.</b> (I would like a coffee). <b>Ich hätte gern …</b> (I'd like …) is the polite form used when ordering. <b>mit</b> (with) and <b>ohne</b> (without) go with nouns: <i>mit Milch, ohne Zucker</i>.
-N|<b>Memory tip for "mit" and "ohne":</b> they are opposites, so learn them as a pair: <b>mit</b> = "with", <b>ohne</b> = "without". Practise both: <i>Kaffee mit Milch / Kaffee ohne Milch</i>.
-N|With <b>einen / eine / ein</b>: masculine <b>einen Kaffee</b>, feminine <b>eine Cola</b>, neuter <b>ein Wasser</b>. This is the accusative case (the object of the verb).
-C|Tee (tea)|Tee|Kaffee (coffee)|Kaffee
-D|Waiter|Guten Tag! Was möchten Sie trinken?|Good day! What would you like to drink?
-D|Anna|Ich hätte gern einen Kaffee mit Milch.|I'd like a coffee with milk.
-D|Tom|Für mich bitte eine Cola ohne Eis.|For me, a cola without ice, please.
-D|Waiter|Gern. Möchten Sie auch etwas essen?|Certainly. Would you like something to eat as well?
-D|Tom|Nein, danke. Wir trinken nur etwas.|No, thanks. We're just having drinks.
-L|What does Anna order?|Kaffee mit Milch.|Kaffee ohne Milch.|Tee mit Zucker.
-W|Write an order with 2 drinks.|Ich hätte gern einen Tee und eine Cola.|hätte gern, tee, cola
-G|conj:trinken,möchten
-G|akk
+=11|Shopping, prices & numbers up to 900|kaufen; einkaufen; Geschäft; Laden; Supermarkt; Bäckerei; Markt; Preis; kosten; Geld; Euro; Cent; bezahlen; Kasse; Kilo; Stück; Packung; brauchen; Bargeld; Kreditkarte; Rückgeld; Karte; einundzwanzig; zweiundzwanzig; dreiundzwanzig; vierundzwanzig; fünfundzwanzig; sechsundzwanzig; siebenundzwanzig; achtundzwanzig; neunundzwanzig; zweihundert; dreihundert; vierhundert; fünfhundert; sechshundert; siebenhundert; achthundert; neunhundert
+N|<b>Prices</b>: <b>Was kostet das?</b> / <b>Wie viel kostet …?</b> = How much does … cost? <b>Das macht …</b> = That comes to … . <b>Stimmt so</b> = keep the change. Numbers 21–99 are written as one word: <b>einundzwanzig</b> (21), <b>dreißig</b> (30), <b>neunzig</b> (90).
+N|<b>kein / keine</b> = not a / no: <b>kein</b> before masculine and neuter nouns (Das ist kein Apfel.), <b>keine</b> before feminine and plural nouns (Das ist keine Birne. Ich esse keine Trauben).
+N|Weights and units: <b>ein Kilo</b>, <b>ein Stück</b>, <b>eine Packung</b>, <b>ein Glas</b>. Payment: <b>bar</b> (cash) or <b>mit Karte</b> (by card).
+T|Paying at the supermarket
+D|Kassierer|Haben Sie eine Tüte?|Do you have a bag?
+D|Kundin|Ja, bitte. Ich kaufe ein Kilo Äpfel und eine Packung Milch.|Yes, please. I am buying one kilo of apples and a pack of milk.
+D|Kassierer|Das macht einundzwanzig Euro. Bezahlen Sie bar oder mit Karte?|That comes to 21 euros. Are you paying cash or by card?
+D|Kundin|Mit Karte, bitte.|By card, please.
+D|Kassierer|Vielen Dank! Einen schönen Tag noch!|Thank you very much! Have a nice day!
+L|How much does the shopping cost?|Einundzwanzig Euro.|Zweiundzwanzig Euro.|Dreiundzwanzig Euro.
+L|How does the customer pay?|Mit Karte.|Bar.|Mit Rückgeld.
+W|Write a receipt-style message: what you bought, how much it cost and how you paid (bar or Karte).|Ich habe ein Kilo Bananen und eine Packung Joghurt gekauft. Das macht zweiundzwanzig Euro. Ich habe bar bezahlt.|gekauft, Das macht, bar, Euro
 G|kein
-F|Ich ___ einen Tee. (would like, polite)|möchte||möchtest|möchten
-F|Ich trinke Kaffee ___ Milch. (with)|mit||ohne|und
-F|Ich trinke Wasser ___ Zucker. (without)|ohne||mit|oder
-F|Ich hätte ___ Bier. (a, neuter, accusative)|ein||eine|einen
-F|Wir ___ eine Cola. (drink)|trinken||trinkt|trinke
-F|Der Kellner bringt ___ Kaffee. (a cup, masculine)|einen||ein|eine
-F|Ich möchte ___ Tee, bitte. (a, masc., accusative)|einen||||ein|einer
-F|Wir ___ zwei Kaffee. (want)|möchten||||möchte|möchtest
-F|Ich trinke Tee ___ Zucker. (without)|ohne||||mit|von
-T|At the café
-D|Kellner|Was möchten Sie trinken?|What would you like to drink?
-D|Gast|Ich möchte einen Tee, bitte.|I'd like a tea, please.
-D|Kellner|Mit Milch oder ohne?|With milk or without?
-D|Gast|Mit Milch, bitte.|With milk, please.
-L|How does the guest want the tea?|Mit Milch.|Ohne Milch.|Mit Zucker.
-
-=14|At the restaurant & paying|Gabel; Löffel; bringen; Rechnung; bezahlen; Stimmt so.; geben; Kantine; nichts; leer; Eis; einkaufen; kaufen; Supermarkt; brauchen; kosten; wie viel; Euro; Cent; Preis; billig; teuer; zu@a1-trang-tu; nur; Angebot; Geschäft; Laden
-N|At a restaurant: <b>die Speisekarte</b> (menu), <b>bestellen</b> (to order), <b>bringen</b> (to bring), <b>die Rechnung</b> (bill), <b>bezahlen</b> (to pay). For tipping: <b>Stimmt so.</b> (Keep the change).
-N|<b>Memory tip, learn by situation:</b> imagine sitting in a restaurant and say each sentence aloud. Example: "Die Rechnung, bitte!" (The bill, please!).
-N|Cutlery: <b>der Teller</b> (plate), <b>das Messer</b> (knife), <b>die Gabel</b> (fork), <b>der Löffel</b> (spoon). Self-service place: <b>die Kantine</b> (canteen). Nothing: <b>nichts</b>; free table: <b>frei</b>; occupied table: <b>besetzt</b>.
-C|besetzt (occupied)|besetzt|frei (free)|frei
-D|Anna|Entschuldigung, ist hier noch frei?|Excuse me, is this seat still free?
-D|Waiter|Ja, bitte. Hier ist die Speisekarte.|Yes, please. Here is the menu.
-D|Anna|Ich nehme die Suppe und einen Salat.|I'll have the soup and a salad.
-D|Waiter|Gern. Und zum Trinken?|Certainly. And to drink?
-D|Anna|Danke, nichts mehr. Die Rechnung, bitte! Stimmt so.|Thanks, nothing else. The bill, please! Keep the change.
-L|What does Anna order?|Suppe und Salat.|Kaffee und Kuchen.|Fisch.
-W|Write a short paragraph: order food and ask for the bill.|Ich nehme einen Salat. Die Rechnung, bitte!|nehme, salat, rechnung
-G|conj:bestellen,bezahlen
 G|akk
-F|Ich ___ die Suppe. (order, take)|nehme||nimmst|nimmt
-F|Die ___, bitte! (bill)|Rechnung||||Speisekarte|Gabel
-F|Wir ___ die Rechnung. (pay)|bezahlen||bezahlt|bezahle
-F|Der Tisch ist ___. (taken)|besetzt||frei|leer
-F|Haben Sie ___ Tisch? (a, masculine)|einen||eine|ein
-F|Ich möchte ___. (nothing)|nichts||nicht|nie
-F|Die ___, bitte! (the bill)|Rechnung||||Rechnungen|Rechne
-F|Ich ___ die Suppe. (order)|bestelle||||bestellst|bestellt
-F|Wir ___ das Essen. (pay)|bezahlen||||bezahle|bezahlt
-F|Der Kellner ___ das Essen. (bring)|bringt||||bringe|bringen
-T|Paying
-D|Gast|Die Rechnung, bitte.|The bill, please.
-D|Kellner|Das macht zusammen achtzehn Euro.|That's eighteen euros altogether.
-D|Gast|Hier ist zwanzig Euro. Stimmt so.|Here's twenty euros. Keep the change.
-D|Kellner|Danke schön!|Thank you!
-L|How much is the bill?|Achtzehn Euro.|Zwanzig Euro.|Acht Euro.
+G|num:21-29
+F|Das ist ___ Apfel. (not an apple)|kein|keine||keinen
+F|Ich brauche ___ Trauben. (no grapes)|keine|kein||keinen
+F|Der Kaffee kostet drei ___. (euros)|Euro|Euros||Cent
+F|Wie viel ___ das Brot? (does it cost)|kostet|kosten||bezahlt
+F|Ich zahle ___ Karte. (with card)|mit der|mit dem||mit den
 
-=15|Shopping & prices|Bäckerei; Markt; Kiosk; Kilo; Gramm; Liter; Stück; Packung; Geld; bar; Karte; Kasse; Tüte; geöffnet; geschlossen; öffnen; schließen; suchen; finden; welcher; Größe; Das ist alles.; verkaufen; genau; fast; Wohnung
-N|Asking prices: <b>Wie viel kostet das?</b> (How much is this?). Answer: <b>Das kostet zehn Euro.</b> Units: <b>der Euro</b> (€), <b>der Cent</b> (c). Example: 2.50 € = zwei Euro fünfzig.
-N|<b>Memory tip for money:</b> "2,50 €" = zwei Euro fünfzig: read the euros first, then the cents. Buying by quantity: <b>ein Kilo Äpfel</b>, <b>ein Liter Milch</b>, <b>eine Packung Eier</b>.
-N|Shopping: <b>billig</b> (cheap), <b>teuer</b> (expensive), <b>das Angebot</b> (special offer). In a shop: <b>Ich suche …</b> (I'm looking for …), <b>Ich brauche …</b> (I need …). Paying: <b>bar</b> (cash), <b>mit Karte</b> (by card), <b>die Kasse</b> (till).
-C|billig (cheap)|billig|teuer (expensive)|teuer
-D|Shop assistant|Guten Tag! Was brauchen Sie?|Good day! What do you need?
-D|Anna|Ich brauche ein Kilo Äpfel und eine Packung Milch.|I need a kilo of apples and a carton of milk.
-D|Shop assistant|Die Äpfel kosten drei Euro. Die Milch kostet einen Euro.|The apples cost three euros. The milk costs one euro.
-D|Anna|Wie viel kostet die Tüte? Ist das billig?|How much is the bag? Is that cheap?
-D|Shop assistant|Zehn Cent. Zahlen Sie bar oder mit Karte?|Ten cents. Will you pay cash or by card?
-L|How many kilos of apples does Anna buy?|Ein Kilo.|Zwei Kilo.|Drei Liter.
-W|Write a shopping list with quantities and prices.|Ein Kilo Äpfel, zwei Euro. Eine Packung Milch, einen Euro.|kilo, packung, euro
-G|conj:kosten,kaufen
-G|num:price
-G|akk
-G|match
-F|Das Brot kostet zwei ___. (euros)|Euro||Cent|Kilo
-F|Ich brauche ein ___ Milch. (litre)|Liter||Kilo|Stück
-F|Das ist ___ teuer. (very)|sehr||zu|nur
-F|Ich zahle mit ___. (card)|Karte||Kasse|Angebot
-F|Wie ___ kostet das? (much)|viel||vielen|viele
-F|Ich ___ eine Tasche. (buy)|kaufe||kaufst|kauft
-F|Ich ___ eine Jacke. (buy)|kaufe||||kaufst|kauft
-F|Der Pullover ___ zu teuer. (is)|ist||||bin|sind
-F|Ich suche ___ Schuhe. (new, plural)|neue||||neuen|neuer
-T|Buying clothes
-D|Verkäuferin|Kann ich Ihnen helfen?|Can I help you?
-D|Kunde|Ja, ich suche eine Hose.|Yes, I'm looking for a pair of trousers.
-D|Verkäuferin|Hier ist eine schöne Hose. Sie kostet vierzig Euro.|Here's a nice pair. It costs forty euros.
-D|Kunde|Gut, ich nehme sie.|Good, I'll take them.
-L|What is the customer buying?|Eine Hose.|Eine Jacke.|Einen Pullover.
+=12|Review · Unit 3|*

@@ -1,0 +1,65 @@
+#|7|Unit 7 · Jobs, emails, modal verbs & the perfect tense|Name jobs and workplaces, write formal and informal emails and letters, use the modal verbs können, müssen, wollen and möchten, and build the perfect tense with haben and sein.
+
+=29|Jobs & workplaces|Beruf; Job; Firma; Büro; Chef; Kollege; Kollegin; Lehrer; Lehrerin; Ingenieur; Verkäufer; Arzt; Krankenpfleger; Tierarzt; Zahnarzt; Polizist; Anwalt; Journalist; Friseur; Koch; Programmierer; Geschäftsmann; Automechaniker; Elektriker
+N|<b>Was bist du von Beruf?</b> = What is your job? <b>Ich bin Lehrer von Beruf.</b> / <b>Ich bin Lehrerin.</b> After <b>sein</b>, professions have <b>no article</b>: <b>Ich bin Arzt.</b> (not ein Arzt).
+N|Male and female forms: <b>der Lehrer / die Lehrerin</b>, <b>der Ingenieur / die Ingenieurin</b>, <b>der Koch / die Köchin</b>, <b>der Friseur / die Friseurin</b>. Most female forms add <b>-in</b>.
+N|Job, company and office: <b>die Firma</b> (company), <b>das Büro</b> (office), <b>der Chef / die Chefin</b> (boss), <b>der Kollege / die Kollegin</b> (colleague), <b>der Termin</b> (appointment).
+T|At a networking event
+D|Hanna|Was bist du von Beruf?|What is your job?
+D|Tom|Ich bin Ingenieur. Und du?|I am an engineer. And you?
+D|Hanna|Ich bin Lehrerin an einer Schule. Mein Kollege ist Programmierer in einer Firma.|I am a teacher at a school. My colleague is a programmer at a company.
+D|Tom|Ist deine Chefin nett?|Is your boss nice?
+D|Hanna|Ja, sehr. Sie arbeitet im Büro im ersten Stock.|Yes, very. She works in the office on the first floor.
+L|What is Hanna’s job?|Lehrerin.|Ingenieurin.|Programmiererin.
+L|Where does Hanna’s boss work?|Im Büro im ersten Stock.|In der Schule.|Im Krankenhaus.
+W|Write three sentences: your job (or the job you want), a colleague and where you work.|Ich bin Programmiererin von Beruf. Mein Kollege ist Koch. Ich arbeite im Büro.|Beruf, Kollege, Büro, arbeite
+G|art
+G|tf
+G|qa
+F|Ich bin ___ von Beruf. (a teacher, male)|Lehrer|ein Lehrer||der Lehrer
+F|Sie ist ___. (doctor, female, no article)|Ärztin|eine Ärztin||die Ärztin
+F|Mein ___ ist sehr nett. (colleague, male)|Kollege|Kollegen||Kollegin
+F|Er arbeitet im ___. (office)|Büro|Büros||Büroe
+F|Die ___ hat einen Termin. (boss, female)|Chefin|Chef||Kollegin
+
+=30|Emails & letters|E-Mail; Betreff; Empfänger; Absender; Anhang; senden; löschen; schreiben; Termin; sehr geehrte Frau; sehr geehrter Herr; Mit freundlichen Grüßen; Viele Grüße; Liebe Grüße; liebe; Alles Gute!; Gruß
+N|<b>Formal</b>: <b>Sehr geehrte Frau Schmidt,</b> / <b>Sehr geehrter Herr Weber,</b> / <b>Sehr geehrte Damen und Herren,</b> (ladies and gentlemen). Close with <b>Mit freundlichen Grüßen</b> (kind regards).
+N|<b>Informal</b>: <b>Liebe Anna,</b> / <b>Lieber Tom,</b> (dear). Close with <b>Viele Grüße</b>, <b>Liebe Grüße</b> or <b>Alles Gute!</b> (all the best).
+N|Email parts: <b>der Betreff</b> (subject), <b>der Empfänger</b> (recipient), <b>der Absender</b> (sender), <b>der Anhang</b> (attachment). Buttons: <b>senden</b> (send), <b>löschen</b> (delete). <b>Meine E-Mail-Adresse ist …</b> = My email address is … .
+T|Writing to a school
+D|Frau Weber|Sehr geehrte Damen und Herren, ich möchte einen Termin für einen Kurs.|Dear ladies and gentlemen, I would like an appointment for a course.
+D|Assistent|Gern! Schreiben Sie bitte eine E-Mail mit dem Betreff „Kursanmeldung“.|Gladly! Please write an email with the subject “course registration”.
+D|Frau Weber|Mein Name ist Weber. Die E-Mail-Adresse ist weber@mail.de.|My name is Weber. The email address is weber@mail.de.
+D|Assistent|Vielen Dank. Mit freundlichen Grüßen, Ihr Team.|Thank you. Kind regards, your team.
+L|What is the subject of the email?|Kursanmeldung.|Termin.|Anhang.
+L|How does the email end?|Mit freundlichen Grüßen.|Liebe Grüße, Anna.|Alles Gute!
+W|Write a short formal email to a school: greet them, give your name and say you would like a course. End with Mit freundlichen Grüßen.|Sehr geehrte Damen und Herren, mein Name ist Lin. Ich möchte einen Deutschkurs. Mit freundlichen Grüßen, Lin|Sehr geehrte, Name, möchte, Mit freundlichen Grüßen
+G|conj:schreiben
+G|tf
+F|Ich ___ dir eine E-Mail. (send, first person)|sende|sendest||senden
+F|___ Anna, wie geht es dir? (informal)|Liebe|Sehr geehrte||Lieber
+F|___ Herr Müller, ich hoffe, es geht Ihnen gut. (formal)|Sehr geehrter|Liebe||Lieber
+F|Das ist im ___ (attachment in the email)|Anhang|Betreff||Empfänger
+F|Ich ___ die Nachricht. (delete)|lösche|löschst||löscht
+
+=31|Modal verbs, the perfect tense & years|können; müssen; dürfen; wollen; sollen; möchten; mögen; wissen; kennen; machen; gehen; schenken; bekommen; besuchen; Geburtstag; geboren; gestorben
+N|<b>Modal verbs</b> (can, must, may, want, should, would like): the main verb goes to the <b>end</b> in an infinitive. <b>Ich kann gut Deutsch sprechen.</b> / <b>Du musst früh aufstehen.</b> / <b>Wir möchten einen Kaffee trinken.</b>
+N|Modal verb table: <b>ich kann / du kannst / er kann / wir können / ihr könnt / sie können</b>. <b>müssen</b> = must/have to; <b>dürfen</b> = may; <b>wollen</b> = want to; <b>sollen</b> = should; <b>möchten</b> = would like to. Singular forms drop the umlaut: <b>ich kann, du musst</b>.
+N|<b>Perfekt</b> (past tense in speech): <b>haben / sein</b> + Partizip II. Partizip II: <b>ge- + stem + -t</b> (gemacht, geschenkt) or <b>ge- + stem + -en</b> (gekommen, gegangen). Most verbs take <b>haben</b>; verbs of movement or change take <b>sein</b>. The participle goes to the end: <b>Ich habe gestern Kuchen gemacht.</b>
+T|Birthday invitation
+D|Lea|Kannst du am Samstag zu meinem Geburtstag kommen?|Can you come to my birthday on Saturday?
+D|Ali|Ich kann leider nicht. Ich muss arbeiten. Ich möchte aber gern kommen.|Unfortunately I can’t. I have to work. But I would like to come.
+D|Lea|Schade! Gestern habe ich schon Kuchen gemacht.|What a pity! Yesterday I already made a cake.
+D|Ali|Gut, ich habe meinem Bruder ein Geschenk gekauft. Er ist neunzehn geworden.|Good, I bought my brother a present. He turned nineteen.
+L|Why can’t Ali come?|Er muss arbeiten.|Er ist krank.|Er darf nicht schlafen.
+L|What did Lea do yesterday?|Sie hat Kuchen gemacht.|Sie ist gegangen.|Sie hat einen Bruder besucht.
+W|Write an invitation or reply with one modal verb (können, müssen, möchten) and one perfect-tense sentence with gemacht or gekauft.|Ich kann am Samstag kommen. Gestern habe ich einen Kuchen gemacht. Ich möchte ein Geschenk kaufen.|kann, möchte, gemacht, gekauft
+G|modal:können,müssen,dürfen,wollen,sollen,möchten
+G|pf:machen,gehen,schenken,bekommen,besuchen
+F|Ich ___ gut Deutsch sprechen. (can)|kann|kannst||können
+F|Du ___ jetzt nach Hause. (must, du)|musst|muss||müssen
+F|Wir ___ einen Kaffee trinken. (would like to)|möchten|möchtet||mögen
+F|Gestern ___ ich einen Kuchen ___. (made, perfect)|habe … gemacht|bin … gemacht||habe … machen
+F|Am Montag ___ er nach Berlin ___. (went, perfect)|ist … gegangen|hat … gegangen||ist … gehen
+
+=32|Review · Unit 7|*

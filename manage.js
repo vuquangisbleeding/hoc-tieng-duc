@@ -1,5 +1,5 @@
-/* Quản lý nội dung: 30 kit gia sư và từ vựng.
-   · 📘 30 kit: sửa tiêu đề, chặng, ghi chú, danh sách từ và mọi dạng bài (P, C, S, W, G, F, X, L, R, D…).
+/* Quản lý nội dung: kit gia sư (LỘ TRÌNH UDEMY) và từ vựng.
+   · 📘 Kit: sửa tiêu đề, chặng, ghi chú, danh sách từ và mọi dạng bài (P, C, S, W, G, F, X, L, R, D…).
    · 🗂 Từ vựng: sửa / xoá / thêm từ trong từng bộ.
    Thay đổi lưu trong trình duyệt (localStorage "deContentEdit") và có thể xuất/nhập file JSON.
    Được áp lên dữ liệu bởi content-edit.js. */
@@ -81,7 +81,7 @@ function vocabHtml(){
 /* ---------- top-level ---------- */
 function render(){
   const r=root();if(!r)return;
-  const tabs=`<div class="mg-tabs"><button class="mg-btn ${view==="kits"||view==="kit"?"prim":""}" data-act="tab" data-v="kits">📘 30 kit</button>
+  const tabs=`<div class="mg-tabs"><button class="mg-btn ${view==="kits"||view==="kit"?"prim":""}" data-act="tab" data-v="kits">📘 Kit</button>
     <button class="mg-btn ${view==="vocab"?"prim":""}" data-act="tab" data-v="vocab">🗂 Từ vựng</button>
     <span class="mg-spacer"></span><button class="mg-btn" data-act="export">⬇ Xuất file</button>
     <label class="mg-btn">⬆ Nhập file<input type="file" accept="application/json" id="mgImport" hidden></label>
@@ -124,7 +124,7 @@ function importFile(file){
   fr.readAsText(file);
 }
 function resetAll(){
-  if(!window.confirm("Xoá mọi sửa đổi về 30 kit và từ vựng? Không hoàn tác được (trừ khi bạn đã xuất file)."))return;
+  if(!window.confirm("Xoá mọi sửa đổi về kit và từ vựng? Không hoàn tác được (trừ khi bạn đã xuất file)."))return;
   D={vocab:{edits:{},del:{},add:{}},kits:{}};saveD();toast("Đã xoá. Tải lại trang để về bản gốc.");
 }
 function vocabEditField(i,f,val){

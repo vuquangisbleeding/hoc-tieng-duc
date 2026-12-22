@@ -1,151 +1,68 @@
-#|6|Hobbies, weather & travel|Colours and free-time activities; Perfekt to talk about the past; parties and invitations; weather; travel with weil/denn/wenn; final review and mock A1 exam.
+#|6|Unit 6 · Weather, travel, hobbies & opinions|Describe the weather and temperature, talk about holidays and the four compass points, say what you find interesting or boring, agree and disagree, and use the accusative with haben, kaufen and brauchen.
 
-=26|Colours & hobbies|grün; gelb; schwarz; weiß; grau; braun; gefallen; passen; wirklich; möglich; leicht; schwer; denken; glauben; sicher; nett; freundlich; für; bunt; rosa; Freizeit; Hobby; spielen; Spiel; Spaß; Sport
-N|Colours: <b>grün</b> (green), <b>gelb</b> (yellow), <b>schwarz</b> (black), <b>weiß</b> (white), <b>grau</b> (grey), <b>braun</b> (brown), <b>rosa</b> (pink), <b>bunt</b> (colourful). Before a noun the colour takes an ending: <i>ein grünes Hemd</i> (a green shirt).
-N|<b>gefallen</b> (to like, to please): <i>Das Kleid gefällt mir.</i> (I like the dress.) The person who likes something is in the dative (<b>mir/dir</b>), and the thing liked is the subject. <b>passen</b> (to fit, to suit): <i>Die Hose passt mir.</i> (The trousers fit me.)
-N|<b>Memory tip for "gefallen":</b> think "Das gefällt MIR" = "That pleases ME". The thing you like becomes the subject; you go in "mir".
-C|grün (green)|grün|gelb (yellow)|gelb
-D|Anna|Gefällt dir die Jacke?|Do you like this jacket?
-D|Tom|Ja, sie ist toll! Die Farbe gefällt mir sehr.|Yes, it's great! I really like the colour.
-D|Anna|Passt sie dir? Sie ist ziemlich klein.|Does it fit you? It's quite small.
-D|Tom|Nein, sie passt gut. Ich glaube, sie ist wirklich schön.|No, it fits well. I think it's really nice.
-D|Anna|Dann kaufen wir sie. Ich denke, sie ist für dich perfekt!|Then let's buy it. I think it's perfect for you!
-L|What does Tom think of the colour?|Die Farbe ist toll.|Die Farbe ist schwer.|Die Farbe ist lang.
-W|Write 2 sentences: your favourite colour and what you think of an item.|Mir gefällt Grün. Ich glaube, das T-Shirt ist sehr schön.|gefällt, grün, glaube
-G|conj:gefallen,passen
-G|conj:glauben,denken
+=25|Weather & temperature|Wetter; Sonne; Regen; Schnee; Wind; Wolke; Nebel; Gewitter; Regenbogen; Temperatur; Grad; Himmel; regnen; schneien; scheinen; warm; kalt; heiß; kühl; sonnig; windig
+N|<b>Wie ist das Wetter?</b> = How is the weather? <b>Es ist 20 Grad.</b> = It is 20 degrees. <b>Es ist sehr kalt.</b> = It is very cold. Weather verbs use <b>es</b> with no subject: <b>es regnet</b> (it’s raining), <b>es schneit</b> (it’s snowing).
+N|<b>Die Sonne scheint</b> = the sun is shining. <b>Es ist sonnig</b> = it is sunny. <b>windig</b> (windy), <b>wolkig</b> (cloudy), <b>kühl</b> (cool). <b>das Eis</b> = ice, <b>der Nebel</b> = fog.
+N|In German, weather nouns and adjectives go with <b>ist</b>: <b>Der Wind ist stark</b>, <b>der Himmel ist blau</b>. Use <b>es</b> for the weather itself: <b>Es ist warm.</b>
+T|Weather report for the weekend
+D|Sprecherin|Heute ist es sonnig, aber am Abend regnet es.|Today it is sunny, but in the evening it rains.
+D|Sprecherin|Morgen bleibt es kühl, und es gibt Nebel am Morgen.|Tomorrow it stays cool, and there is fog in the morning.
+D|Sprecherin|Am Sonntag scheint die Sonne wieder. Es sind 22 Grad.|On Sunday the sun shines again. It is 22 degrees.
+D|Sprecherin|Achtung: Am Nachmittag kann es ein Gewitter geben.|Attention: in the afternoon there may be a thunderstorm.
+L|What is the weather like on Sunday?|Sonnig, 22 Grad.|Regnerisch, kalt.|Schneit es.
+L|What could happen in the afternoon?|Ein Gewitter.|Ein Regenbogen.|Schnee.
+W|Describe the weather today in two sentences: the weather and the temperature in degrees.|Heute ist es windig und kühl. Es sind zwölf Grad.|windig, kühl, Grad, Es ist
 G|tf
-F|Das Kleid ___ mir sehr. (like)|gefällt||||gefallen|gefällt dir
-F|Die Hose ___ dir nicht. (fit)|passt||||passen|passt mir
-F|Ich ___, das ist richtig. (believe)|glaube||glaubst|glaubt
-F|Das T-Shirt ist ___. (black)|schwarz||||schwarze|schwarzes
-F|Ich ___ oft an dich. (think)|denke||denkst|denken
-F|Das ist ___ Sie. (for you, formal)|für||||mit|zu
-F|Das Kleid ___ mir sehr. (please)|gefällt||||gefallen|gefallt
-F|Ich spiele gern ___. (football)|Fußball||||den|Fußballs
-F|Die Farbe ___ rot. (is)|ist||||bin|sind
-T|Hobbies
-D|Mia|Was machst du gern?|What do you like doing?
-D|Paul|Ich spiele gern Gitarre und male.|I like playing guitar and painting.
-D|Mia|Welche Farbe magst du?|Which colour do you like?
-D|Paul|Blau, das gefällt mir am besten.|Blue, I like that best.
-L|What colour does Paul like?|Blau.|Rot.|Grün.
+G|match
+F|Heute ___ die Sonne. (is shining)|scheint|scheinen||schneit
+F|Im Winter ___ es oft. (it snows)|schneit|schneien||scheint
+F|Am Himmel ist ein ___. (rainbow)|Regenbogen|Regen||Gewitter
+F|Es ___ 25 ___. (it is 25 degrees)|ist … Grad|sind … Grad||hat … Grad
+F|Der Himmel ist ___. (cloudy)|wolkig|wolke||windig
 
-=27|Sports, music & animals|Fußball; schwimmen; tanzen; singen; Musik; hören; Radio; Konzert; toll; Film; fernsehen; interessant; langweilig; lustig; Tier; Hund; Katze; lachen; Foto; fotografieren; schicken; wandern; spazieren gehen; Lust; treffen; mitkommen; wunderbar
-N|Hobbies: <b>spielen</b> (to play), <b>schwimmen</b> (to swim), <b>tanzen</b> (to dance), <b>singen</b> (to sing), <b>wandern</b> (to hike), <b>fotografieren</b> (to take photos). Say you like doing something with <b>gern</b>: <i>Ich singe gern.</i> (I like singing.)
-N|<b>Perfekt (the past tense used in speech):</b> <b>haben/sein</b> + <b>Partizip II</b> at the end. Examples: <i>Ich habe Fußball gespielt.</i> <i>Ich bin gewandert.</i> Verbs ending in "-ieren" take no "ge-": <i>fotografiert</i>.
-N|<b>Memory tip for Partizip II:</b> regular verbs: ge + stem + t (machen → gemacht). Verbs ending in -ieren take no ge- (fotografiert). Learn them in patterns: <b>gespielt, geschwommen, getanzt</b>.
-C|haben (have)|haben|sein (be)|sein
-D|Felix|Spielst du gern Fußball, Anna?|Do you like playing football, Anna?
-D|Anna|Nein, ich schwimme lieber. Am Wochenende bin ich gewandert.|No, I prefer swimming. At the weekend I went hiking.
-D|Felix|Toll! Hast du Fotos gemacht?|Great! Did you take photos?
-D|Anna|Ja, viele! Mein Hund war auch dabei.|Yes, lots! My dog came along too.
-D|Felix|Ich habe eine Katze. Sie hört gern Musik.|I have a cat. It likes listening to music.
-L|What does Anna prefer doing?|Schwimmen.|Fußball.|Tanzen.
-W|Write 3 sentences: a hobby and something you did.|Ich spiele gern Tennis. Am Wochenende bin ich gewandert. Ich habe Fotos gemacht.|spiele, gewandert, fotos
-G|pf:machen,schicken,fotografieren,wandern
-G|pf:spielen,schwimmen,tanzen,singen
-F|Ich habe Fußball ___. (played)|gespielt||||gespielen|spielt
-F|Wir sind ___. (hiked)|gewandert||||gewanderten|wandert
-F|Er hat ___ Fotos ___. (took many)|viele … fotografiert||machen … fotografiert|viele … geschickt
-F|Ich ___ gern Musik. (listen)|höre||||hört|hören
-F|Die ___ mag Mäuse. (cat)|Katze||||Hund|Vogel
-F|Am Wochenende ___ wir ___. (swam)|sind … geschwommen||haben … geschwommen|sind … getanzt
-F|Ich habe gestern Fußball ___. (play)|gespielt||||gespielen|spiele
-F|Wir sind nach Berlin ___. (drive)|gefahren||||gegangen|gekommen
-F|Er hat den Film ___. (watch)|gesehen||||sehen|gesehn
-T|Last weekend
-D|Anna|Was hast du am Wochenende gemacht?|What did you do at the weekend?
-D|Ben|Ich habe Fußball gespielt und einen Film gesehen.|I played football and watched a film.
-D|Anna|Wie war der Film?|How was the film?
-D|Ben|Sehr lustig! Wir haben viel gelacht.|Very funny! We laughed a lot.
-L|What did Ben do at the weekend?|Fußball gespielt und einen Film gesehen.|Gekocht und gelesen.|Gearbeitet.
-
-=28|Parties, invitations & weather|Party; feiern; Fest; einladen; Einladung; mitbringen; schenken; bekommen; glücklich; traurig; froh; Wetter; Sonne; scheinen; sonnig; warm; Regen; regnen; Wolke; Himmel; Schnee; schneien; kalt; Grad; heiß; Wind
-N|Parties: <b>die Party</b>, <b>das Fest</b> (festival, celebration), <b>feiern</b> (to celebrate). Inviting: <b>einladen</b> (to invite, separable verb), <b>die Einladung</b> (invitation). Bringing gifts: <b>mitbringen</b> (to bring along), <b>schenken</b> (to give as a gift), <b>bekommen</b> (to receive).
-N|<b>Memory tip for weather:</b> "Die Sonne scheint." (the sun shines), "Es regnet." (it rains), "Es schneit." (it snows). Sentences starting with "es" have no real subject: <i>Es ist kalt / warm / heiß.</i>
-N|<b>Perfekt with separable verbs:</b> <i>Ich habe ihn eingeladen.</i> (I invited him.) The Partizip II keeps the prefix at the front: <b>eingeladen</b> = "ein-" + "geladen".
-C|regnen (to rain)|regnen|schneien (to snow)|schneien
-D|Anna|Wann ist die Party? Ich möchte dich einladen!|When is the party? I'd like to invite you!
-D|Tom|Am Samstag, bei mir. Ich feiere meinen Geburtstag.|On Saturday, at my place. I'm celebrating my birthday.
-D|Anna|Super! Was soll ich mitbringen? Eine Torte?|Great! What should I bring? A cake?
-D|Tom|Gern! Das Wetter ist schön, die Sonne scheint.|Sure! The weather is lovely, the sun is shining.
-D|Anna|Ich schenke dir ein Buch. Es ist sehr interessant!|I'll give you a book. It's very interesting!
-L|When is the party?|Am Samstag.|Am Montag.|Am Sonntag.
-W|Write an invitation to a party: the day, the time and the expected weather.|Liebe Anna, ich lade dich zu meiner Party am Samstag ein. Es wird sonnig.|einladen, samstag, sonnig
-G|sep:einladen,mitbringen,mitkommen
-G|pf:feiern,einladen
-F|Ich ___ dich zur Party ___. (invite)|lade … ein||ladest … ein|lade … einladen
-F|Die Sonne ___. (shines)|scheint||||schneit|regnet
-F|Heute ___ es warm. (it is)|ist||||wird|bin
-F|Ich habe ein Geschenk ___. (received)|bekommen||||geschenkt|schenken
-F|Du ___ eine Torte mit. (bring)|bringst||bringe|bringt
-F|Es ___ im Winter. (snows)|schneit||||regnet|scheint
-F|Ich habe alle Freunde ___. (invite)|eingeladen||||einladen|eingeladt
-F|Die Party hat ___. (start)|begonnen||||begonnt|beginnen
-F|Es ___ heute. (rain)|regnet||||regnen|regne
-T|Party invitation
-D|Lena|Kommst du am Samstag zu meiner Party?|Are you coming to my party on Saturday?
-D|Tom|Ja, gern! Soll ich etwas mitbringen?|Yes, gladly! Should I bring something?
-D|Lena|Bring bitte einen Kuchen mit.|Please bring a cake.
-D|Tom|Mache ich. Bis Samstag!|I will. See you on Saturday!
-L|What should Tom bring?|Einen Kuchen.|Eine Flasche Wein.|Nichts.
-
-=29|Travel, weil/denn/wenn & holidays|windig; kühl; man; wenn; Urlaub; Ferien; Ausland; warum; weil; Meer; Strand; Berg; See; denn; Reise; reisen; Koffer; Gepäck; Gute Reise!; buchen; Einzelzimmer; Doppelzimmer; Tourist; Ausflug; Postkarte; dass; werden
-N|Conjunctions that send the verb to the end of the clause: <b>weil</b> (because), <b>wenn</b> (when / if), <b>dass</b> (that). <i>Ich fahre nach Berlin, weil ich Urlaub habe.</i> <b>denn</b> (because) keeps normal word order: <i>Ich fahre, denn ich habe Urlaub.</i>
-N|<b>Memory tip:</b> after "weil" and "wenn" the verb is pushed down to the end, like something sinking. Remember: a comma comes before "weil", and the verb goes last. Read it aloud to get the rhythm.
-N|Travel: <b>der Urlaub</b> (holiday), <b>die Ferien</b> (school holidays), <b>das Meer</b> (sea), <b>der Strand</b> (beach), <b>der Berg</b> (mountain), <b>der See</b> (lake), <b>das Gepäck</b> (luggage), <b>der Koffer</b> (suitcase), <b>die Postkarte</b> (postcard), <b>reisen</b> (to travel), <b>buchen</b> (to book).
-C|Meer (sea)|Meer|Berg (mountain)|Berg
-D|Anna|Wohin reist du im Urlaub?|Where are you travelling on holiday?
-D|Tom|Ans Meer, denn ich liebe den Strand!|To the sea, because I love the beach!
-D|Anna|Gute Reise! Hast du schon ein Hotel gebucht?|Have a good trip! Have you booked a hotel yet?
-D|Tom|Ja, ein Doppelzimmer, weil ich meinen Freund mitbringe.|Yes, a double room, because I'm bringing my boyfriend.
-D|Anna|Wenn du Zeit hast, schicke mir eine Postkarte!|If you have time, send me a postcard!
-L|Where is Tom going?|Ans Meer.|In die Berge.|Nach Berlin.
-W|Write 2 sentences: the holiday you want and why.|Ich möchte in die Berge reisen, weil ich wandern liebe. Im Urlaub bin ich froh.|weil, berge, reisen
-G|modal:dürfen
+=26|Holidays & the four directions|Norden; Süden; Westen; Osten; Urlaub; reisen; Reise; buchen; Hotel; Meer; Strand; Berg; See; Küste; Zelt; Natur; besichtigen; tauchen; schnorcheln; Skifahren; Schlittschuhlaufen; Koffer
+N|<b>im Norden / im Süden / im Westen / im Osten</b> = in the north/south/west/east. Use <b>nach Süden</b> / <b>in den Süden</b> for direction. <b>der Norden</b>, <b>der Süden</b> are masculine.
+N|<b>Urlaub machen</b> = to go on holiday. <b>ans Meer gehen</b> = to go to the seaside. <b>aufs Land gehen</b> = to go to the countryside. <b>Skifahren gehen</b> = to go skiing.
+N|<b>reisen</b> = to travel, <b>buchen</b> = to book. Holiday accommodation: <b>das Hotel</b>, <b>das Zelt</b> (tent). <b>besichtigen</b> = to visit a place of interest: <b>Wir besichtigen die Stadt.</b>
+T|Planning a holiday
+D|Emil|Wohin reisen wir im Sommer?|Where are we travelling in summer?
+D|Clara|Ich möchte ans Meer gehen. Im Süden gibt es schöne Strände.|I’d like to go to the seaside. In the south there are beautiful beaches.
+D|Emil|Gut! Wir können ein Hotel buchen oder ein Zelt nehmen.|Good! We can book a hotel or take a tent.
+D|Clara|Ein Zelt ist billiger. Und ich möchte auch schnorcheln.|A tent is cheaper. And I’d also like to snorkel.
+D|Emil|Dann besichtigen wir die Küste und machen Urlaub in der Natur.|Then we’ll visit the coast and have a holiday in nature.
+L|Where does Clara want to go?|Ans Meer, im Süden.|Auf den Berg, im Norden.|Aufs Land, im Osten.
+L|What does Clara want to do?|Schnorcheln.|Skifahren.|Tauchen im See.
+W|Write three sentences about a holiday you would like: where (direction), what you would book, and one activity.|Ich möchte im Norden Urlaub machen. Ich buche ein Hotel am Meer. Ich möchte schwimmen und die Natur besichtigen.|Urlaub, buchen, Norden, besichtigen
 G|conj:reisen,buchen
-G|pf:fahren,sehen,essen
-F|Ich fahre nach Hause, ___ ich müde bin. (because)|weil||||wenn|dass
-F|Ich mag Berge, ___ ich gern wandere. (because)|denn||||wenn|dass
-F|Wenn ich Zeit ___, schreibe ich. (have)|habe||||habt|hat
-F|Ich ___ ein Zimmer im Hotel. (book)|buche||||buchst|bucht
-F|Der ___ ist voll. (luggage, suitcase)|Koffer||||Strand|See
-F|Wir ___ im Sommer nach Italien. (travel)|reisen||||reisst|reist
-F|Ich fahre im Sommer ans ___. (sea)|Meer||||Meere|Mehr
-F|Wir bleiben zu Hause, ___ es regnet. (because)|weil||||wenn|denn
-F|Im Urlaub ___ ich viel. (sleep)|schlafe||||schläft|schlafen
-T|Holiday plans
-D|Mia|Wohin fährst du im Urlaub?|Where are you going on holiday?
-D|Ben|Ans Meer, weil ich die Sonne liebe.|To the sea, because I love the sun.
-D|Mia|Wenn das Wetter gut ist, gehe ich wandern.|If the weather is good, I'll go hiking.
-D|Ben|Super, dann fahren wir zusammen!|Great, then let's go together!
-L|Where is Ben going?|Ans Meer.|In die Berge.|In die Stadt.
+G|qa
+G|pf:reisen,buchen
+F|Wir fahren im Sommer ___ Süden. (to the south)|in den|im||nach dem
+F|Die Sonne geht im ___ auf. (east)|Osten|Westen||Norden
+F|Ich ___ ein Hotel. (book)|buche|buchst||buchen
+F|Wir ___ die Stadt. (visit)|besichtigen|besichtigt||besichtige
+F|Das Zelt steht am ___. (sea)|Meer|Meere||Meerer
 
-=30|Mock A1 exam|**
-N|This mock exam covers listening, reading, speaking and writing, just like the real test. Work through it in order; afterwards, review the kits where you made the most mistakes.
-N|<b>How to revise before the exam:</b> reread the N notes of each kit, say 3 sentences aloud each day, and write one short email each week.
-D|Teacher|Guten Tag! Wie heißen Sie und woher kommen Sie?|Good day! What's your name and where are you from?
-D|Tom|Ich heiße Tom. Ich komme aus Deutschland und wohne in Köln.|My name is Tom. I'm from Germany and I live in Köln.
-D|Teacher|Wie alt sind Sie, Herr Schmidt?|How old are you, Mr Schmidt?
-D|Tom|Ich bin zweiundzwanzig Jahre alt.|I'm twenty-two years old.
-D|Teacher|Danke! Haben Sie Geschwister?|Thank you! Do you have any siblings?
-L|Where does Tom live?|In Köln.|In Berlin.|In Hanoi.
-L|How old is Tom?|Zweiundzwanzig.|Zwölf.|Zwanzig.
-W|Fill in a course registration form: name, address, date of birth, course.|Name: Neumann. Vorname: Felix. Adresse: Goethestraße 12. Kurs: A1.|name, vorname, adresse, kurs
-W|Write a short email (about 30 words) to your teacher: you are ill and ask about homework.|Liebe Frau Schmidt, ich bin krank und komme morgen nicht. Was sind die Hausaufgaben? Viele Grüße.|krank, morgen, hausaufgaben
-G|conj:heißen,kommen,wohnen,sprechen
-G|pf:kaufen,lernen,arbeiten,wohnen
-F|Ich ___ aus Vietnam. (come from)|komme||||kommst|kommt
-F|Wir ___ zusammen. (learn)|lernen||||lernt|lerne
-F|Er ___ Felix. (is)|ist||||bist|sind
-F|Ich habe das Buch ___. (buy)|gekauft||||gekaufen|kaufe
-F|Ich möchte ___ Kaffee, bitte. (a, masculine, accusative)|einen||||ein|einer
-F|Das ist ___ Schwester. (my)|meine||||mein|meinen
-F|Ich habe ___ Zeit. (no time)|keine||||kein|keinen
-T|Final conversation
-D|Anna|Hallo, ich bin Anna. Ich wohne in Wien und arbeite im Büro.|Hi, I'm Anna. I live in Vienna and work in an office.
-D|Jan|Schön! Was hast du am Wochenende gemacht?|Nice! What did you do at the weekend?
-D|Anna|Ich bin mit Freunden ins Kino gegangen.|I went to the cinema with friends.
-D|Jan|Gut, und heute gehen wir essen?|Good, shall we eat out today?
-L|What did Anna do at the weekend?|Sie ist ins Kino gegangen.|Sie hat gekocht.|Sie hat gearbeitet.
+=27|Favourite things, opinions & agreeing|Lieblingsfilm; Lieblingsbuch; Lieblingsmusik; Lieblingslied; Lieblingsessen; Lieblingsgetränk; Lieblingsfarbe; finden; denken; glauben; kompliziert; einfach; schwer; leicht; interessant; spannend; langweilig; freundlich; nett; natürlich; genau; richtig; falsch; Unsinn; Quatsch
+N|<b>Wie findest du …?</b> = What do you think of …? <b>Ich finde ihn / sie / es … .</b> = I find him/her/it … . <b>Ich denke …</b> / <b>Ich glaube …</b> = I think … / I believe … .
+N|Agree: <b>Das stimmt.</b> / <b>Das ist richtig.</b> / <b>Genau!</b> Disagree: <b>Das stimmt nicht.</b> / <b>Nein, leider nicht.</b> / <b>Unsinn!</b> or <b>Quatsch!</b> (rubbish, informal). <b>Stimmt das?</b> = Is that right?
+N|<b>Accusative</b> after verbs like <b>haben, kaufen, brauchen, besuchen, mitnehmen</b>: <b>Ich habe meinen Lieblingsfilm.</b> / <b>Ich kaufe einen Kuchen.</b> Masculine: <b>der → den</b>, <b>mein → meinen</b>, <b>kein → keinen</b>.
+N|The subject is in the nominative: <b>Mein Lieblingsfilm ist lustig.</b> The object is in the accusative: <b>Ich sehe meinen Lieblingsfilm.</b>
+T|What do you think of this film?
+D|Mia|Was ist dein Lieblingsfilm?|What is your favourite film?
+D|Tom|Mein Lieblingsfilm ist ein Krimi. Ich finde ihn spannend.|My favourite film is a detective film. I find it exciting.
+D|Mia|Ich finde Krimis langweilig. Die Handlung ist zu kompliziert.|I find detective films boring. The plot is too complicated.
+D|Tom|Das stimmt nicht! Die Musik ist sehr gut.|That’s not true! The music is very good.
+D|Mia|Genau, die Musik ist toll. Aber der Film ist nicht einfach.|Exactly, the music is great. But the film is not easy.
+L|What does Tom think of his favourite film?|Er findet ihn spannend.|Er findet ihn langweilig.|Er findet ihn kompliziert.
+L|Does Mia agree with Tom at first?|Nein, sie findet Krimis langweilig.|Ja, sie findet Krimis spannend.|Ja, sie liebt Krimis.
+W|Write what your favourite food is and give one opinion, one agreement and one disagreement.|Mein Lieblingsessen ist Pho. Ich finde es sehr lecker. Das stimmt! Das ist nicht richtig.|Lieblingsessen, finde, stimmt, richtig
+G|conj:finden,denken,glauben
+G|akk
+G|qa
+F|Ich ___ den Film sehr spannend. (find)|finde|findest||findet
+F|Das ist ___ Lieblingsfarbe. (my, feminine)|meine|mein||meinen
+F|Ich habe ___ Lieblingsessen. (my, neuter, accusative)|mein|meine||meinen
+F|Das stimmt ___. (not)|nicht|kein||keine
+F|Die Aufgabe ist ___ schwer. (too)|zu|nicht||genau
+
+=28|Review · Unit 6|*

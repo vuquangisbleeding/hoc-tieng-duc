@@ -32,20 +32,21 @@ OUT = os.path.join(ROOT, "tutor-data.js")
 def load_vocab():
     js = r"""
     global.window={VOCAB_SETS:[]};const fs=require('fs');
-    eval(fs.readFileSync('vocab-data.js','utf8'));eval(fs.readFileSync('vocab-a1.js','utf8'));
+    eval(fs.readFileSync('vocab-data.js','utf8'));eval(fs.readFileSync('vocab-a1.js','utf8'));eval(fs.readFileSync('vocab-udemy.js','utf8'));
     process.stdout.write(JSON.stringify({sets:window.VOCAB_SETS,conj:window.VERB_CONJ}));
     """
     r = subprocess.run(["node", "-e", js], cwd=ROOT, capture_output=True, text=True, check=True)
     return json.loads(r.stdout)
 
 V = load_vocab()
-A1 = [s for s in V["sets"] if s["id"].startswith("a1-")]
+A1 = [s for s in V["sets"] if s["id"].startswith(("a1-", "udemy-"))]
+UDEMY = [s for s in V["sets"] if s["id"].startswith("udemy-")]
 CONJ = V["conj"]
 by_word = {}
 for s in A1:
     for w in s["words"]:
         by_word.setdefault(w["w"], []).append((s["id"], w))
-ALL_KEYS = [s["id"] + "|" + w["w"] for s in A1 for w in s["words"]]
+ALL_KEYS = [s["id"] + "|" + w["w"] for s in UDEMY for w in s["words"]]
 TYPE_OF = {s["id"] + "|" + w["w"]: w for s in A1 for w in s["words"]}
 
 errors, warns = [], []
@@ -55,7 +56,8 @@ def warn(f, ln, msg): warns.append(f"{f}:{ln}: {msg}")
 G_TYPES = {"conj", "art", "pl", "akk", "kein", "poss", "dat", "pf", "num", "time", "ord", "date", "seq", "opp", "sep", "modal", "match", "qa", "tf"}
 
 stages, kits = [], []
-for i in range(1, 7):
+STAGE_FILES = sorted(f for f in os.listdir(SRC) if re.fullmatch(r"s\d\d\.txt", f))
+for i in range(1, len(STAGE_FILES) + 1):
     fn = f"s{i:02d}.txt"
     path = os.path.join(SRC, fn)
     stage = None; kit = None; text = None
@@ -72,7 +74,6 @@ for i in range(1, 7):
             n = int(tag[1:]); title = p[1]; ws = p[2] if len(p) > 2 else ""
             kit = {"n": n, "s": i, "t": title, "w": [], "rv": 0, "nt": [], "P": [], "C": [], "X": [], "S": [], "W": [], "G": [], "F": []}
             text = {"t": "", "d": [], "L": [], "R": []}; kit["X"].append(text)
-            if (n - 1) // 5 + 1 != i: err(fn, ln, f"kit {n} không thuộc chặng {i}")
             if ws == "**": kit["rv"] = 2
             elif ws == "*": kit["rv"] = 1
             else:
@@ -131,7 +132,7 @@ for i in range(1, 7):
 
 # ---- kiểm tra tổng thể ----
 nums = [k["n"] for k in kits]
-if nums != list(range(1, 31)): errors.append(f"số kit không liên tục 1..30 (có {len(nums)} kit)")
+if nums != list(range(1, len(nums) + 1)): errors.append(f"số kit không liên tục 1..{len(nums)}")
 seen = {}
 for k in kits:
     for key in k["w"]:
@@ -143,7 +144,7 @@ for k in kits:
     if k["rv"]:
         if not k["X"][0]["d"]: warns.append(f"kit {k['n']}: kit ôn tập chưa có bài đọc")
         continue
-    if not (20 <= len(k["w"]) <= 30): warns.append(f"kit {k['n']}: {len(k['w'])} từ")
+    if not (6 <= len(k["w"]) <= 30): warns.append(f"kit {k['n']}: {len(k['w'])} từ")
     for need in ("nt", "W"):
         if not k[need]: errors.append(f"kit {k['n']}: thiếu {need}")
     x = k["X"][0]
@@ -194,7 +195,7 @@ def compact(k):
 
 data = {"v": 1, "stages": stages, "kits": [compact(k) for k in kits]}
 with open(OUT, "w", encoding="utf-8") as f:
-    f.write("/* Lộ trình gia sư 30 kit (6 chặng) – sinh tự động từ tools/tutor/*.txt bởi build_tutor.py. Đừng sửa tay. */\n")
+    f.write("/* Lộ trình gia sư LỘ TRÌNH UDEMY (7 chặng = 7 unit recap) – sinh tự động từ tools/tutor/*.txt bởi build_tutor.py. Đừng sửa tay. */\n")
     f.write("window.TUTOR=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n")
     f.write("window.TUTOR_GLOSS=" + json.dumps(gloss, ensure_ascii=False, separators=(",", ":")) + ";\n")
     f.write("window.TUTOR_ALIAS=" + json.dumps(alias, ensure_ascii=False, separators=(",", ":")) + ";\n")
