@@ -23,6 +23,15 @@ F|Es ist ___ Uhr. (half past ten)|halb elf|tr:It is half past ten.
 F|Ich finde, ___ Stunde ist kurz.|die|tr:I think the hour is short.|der|das
 F|Ich finde, ___ Nachmittag ist schön.|der|tr:I think the afternoon is nice.|die|das
 F|Ich finde, ___ Nacht ist lang.|die|tr:I think the night is long.|der|das
+F|Hier sind viele ___. (Uhr)|Uhren|tr:clock; o'clock (plural)|Uhr|Nachmittage
+F|Hier sind viele ___. (Stunde)|Stunden|tr:hour (plural)|Stunde|Abende
+F|Hier sind viele ___. (Minute)|Minuten|tr:minute (plural)|Minute|Stunden
+F|Hier sind viele ___. (Zeit)|Zeiten|tr:time (plural)|Zeit|Minuten
+F|Hier sind viele ___. (Vormittag)|Vormittage|tr:morning (before noon) (plural)|Vormittag|Nächte
+F|Hier sind viele ___. (Mittag)|Mittage|tr:noon (plural)|Mittag|Zeiten
+F|Hier sind viele ___. (Nachmittag)|Nachmittage|tr:afternoon (plural)|Nachmittag|Minuten
+F|Hier sind viele ___. (Abend)|Abende|tr:evening (plural)|Abend|Nächte
+F|Hier sind viele ___. (Nacht)|Nächte|tr:night (plural)|Nacht|Nachmittage
 
 =20|Days, months & seasons|Montag; Dienstag; Mittwoch; Donnerstag; Freitag; Samstag; Sonntag; gestern; heute; morgen; Tag; Woche; Wochenende; Monat; Jahr; Januar; Februar; März; Frühling; Sommer; Herbst; Winter; Feiertag
 N|<b>Welcher Tag ist heute?</b> = What day is it today? <b>Heute ist Samstag.</b> <b>Gestern war Freitag.</b> <b>Morgen ist Sonntag.</b> Days after <b>am</b>: <b>am Montag</b> = on Monday.
@@ -48,6 +57,21 @@ F|Heute ist ___. (Saturday)|Samstag|tr:Today is Saturday.
 F|Ich finde, ___ Woche ist lang.|die|tr:I think the week is long.|der|das
 F|Ich finde, ___ Wochenende ist toll.|das|tr:I think the weekend is great.|der|die
 F|Ich finde, ___ Sommer ist heiß.|der|tr:I think the summer is hot.|die|das
+F|Hier sind viele ___. (Montag)|Montage|tr:Monday (plural)|Montag|Herbste
+F|Hier sind viele ___. (Dienstag)|Dienstage|tr:Tuesday (plural)|Dienstag|Freitage
+F|Hier sind viele ___. (Mittwoch)|Mittwoche|tr:Wednesday (plural)|Mittwoch|Samstage
+F|Hier sind viele ___. (Donnerstag)|Donnerstage|tr:Thursday (plural)|Donnerstag|Dienstage
+F|Hier sind viele ___. (Freitag)|Freitage|tr:Friday (plural)|Freitag|Sommer
+F|Hier sind viele ___. (Samstag)|Samstage|tr:Saturday (plural)|Samstag|Tage
+F|Hier sind viele ___. (Sonntag)|Sonntage|tr:Sunday (plural)|Sonntag|Freitage
+F|Hier sind viele ___. (Tag)|Tage|tr:day (plural)|Tag|Feiertage
+F|Hier sind viele ___. (Woche)|Wochen|tr:week (plural)|Woche|Mittwoche
+F|Hier sind viele ___. (Wochenende)|Wochenenden|tr:weekend (plural)|Wochenende|Tage
+F|Hier sind viele ___. (Monat)|Monate|tr:month (plural)|Monat|Samstage
+F|Hier sind viele ___. (Jahr)|Jahre|tr:year (plural)|Jahr|Donnerstage
+F|Hier sind viele ___. (Frühling)|Frühlinge|tr:spring (plural)|Frühling|Sommer
+F|Hier sind viele ___. (Herbst)|Herbste|tr:autumn (plural)|Herbst|Jahre
+F|Hier sind viele ___. (Feiertag)|Feiertage|tr:public holiday (plural)|Feiertag|Herbste
 
 =21|Daily routine & separable verbs|aufstehen; anziehen; mitkommen; anrufen; fernsehen; aufräumen; arbeiten; kochen; Arbeit; Besuch; Zahn
 N|<b>Separable verbs</b> split in the present tense. The first part is conjugated and goes to the second place; the prefix goes to the end: <b>aufstehen → ich stehe um sieben Uhr auf.</b> / <b>anrufen → Ich rufe meine Mutter an.</b>
@@ -73,6 +97,9 @@ F|Ich ___ meine Freundin ___. (call)|rufe … an|anrufe … rufe||anrufen … ru
 F|Kommst du ___? (come along)|mit|an||auf
 F|Ich ___ um sieben Uhr ___. (get up)|stehe … auf|tr:I get up at seven o’clock.
 F|Ich finde, ___ Arbeit ist anstrengend.|die|tr:I think work is tiring.|der|das
+F|Hier sind viele ___. (Arbeit)|Arbeiten|tr:work (plural)|Arbeit|Zähne
+F|Hier sind viele ___. (Besuch)|Besuche|tr:visitor, visit (plural)|Besuch|Arbeiten
+F|Hier sind viele ___. (Zahn)|Zähne|tr:tooth (plural)|Zahn|Besuche
 
 =22|Irregular verbs: a → ä, e → i, e → ie|schlafen; fahren; waschen; geben; lesen; sehen; nehmen; Buch; Auto
 N|<b>Group 1 (a → ä)</b>: <b>schlafen</b> (du schläfst), <b>fahren</b> (du fährst), <b>waschen</b> (du wäschst). The change happens only in <b>du</b> and <b>er/sie/es</b>.
@@ -96,6 +123,8 @@ F|Ich ___ das Auto. (wash)|wasche|wäscht||waschen
 F|Du ___ ein Brot. (take)|nimmst|nehmen||nimmt
 F|Er ___ ein Buch. (read)|liest|tr:He reads a book.
 F|Ich finde, ___ Auto ist schnell.|das|tr:I think the car is fast.|der|die
+F|Hier sind viele ___. (Buch)|Bücher|tr:book (plural)|Buch|Autos
+F|Hier sind viele ___. (Auto)|Autos|tr:car (plural)|Auto|Bücher
 
 =23|Hobbies & what you like to do|Freizeit; Hobby; spielen; Sport; Musik; hören; tanzen; singen; schwimmen; fotografieren; malen; wandern; Party; feiern; Spaß; Lust; Spiel; Computerspiel; gerne; treffen
 N|<b>gern / gerne</b> = to like doing something. <b>Ich spiele gern Fußball.</b> / <b>Sie tanzt gern.</b> / <b>Er hört nicht gern Musik.</b> <b>nicht gerne</b> = don’t like. Ask: <b>Was machst du gern?</b>
@@ -123,5 +152,9 @@ F|Ich finde, ___ Musik ist toll.|die|tr:I think the music is great.|der|das
 F|Ich finde, ___ Sport ist gesund.|der|tr:I think sport is healthy.|die|das
 F|Ich finde, ___ Hobby ist wichtig.|das|tr:I think the hobby is important.|der|die
 F|Ich finde, ___ Freizeit ist kurz.|die|tr:I think free time is short.|der|das
+F|Hier sind viele ___. (Hobby)|Hobbys|tr:hobby (plural)|Hobby|Computerspiele
+F|Hier sind viele ___. (Party)|Partys|tr:party (plural)|Party|Computerspiele
+F|Hier sind viele ___. (Spiel)|Spiele|tr:game; match (plural)|Spiel|Computerspiele
+F|Hier sind viele ___. (Computerspiel)|Computerspiele|tr:video game (plural)|Computerspiel|Partys
 
 =24|Review · Unit 5|*

@@ -26,6 +26,19 @@ F|Ich finde, ___ Banane ist gelb.|die|tr:I think the banana is yellow.|der|das
 F|Ich finde, ___ Käse ist lecker.|der|tr:I think the cheese is tasty.|die|das
 F|Ich finde, ___ Ei ist klein.|das|tr:I think the egg is small.|der|die
 F|Ich finde, ___ Gemüse ist gesund.|das|tr:I think the vegetables are healthy.|der|die
+F|Hier sind viele ___. (Apfel)|Äpfel|tr:apple (plural)|Apfel|Zwiebeln
+F|Hier sind viele ___. (Joghurt)|Joghurts|tr:yoghurt (plural)|Joghurt|Brote
+F|Hier sind viele ___. (Banane)|Bananen|tr:banana (plural)|Banane|Orangen
+F|Hier sind viele ___. (Orange)|Orangen|tr:orange (plural)|Orange|Tomaten
+F|Hier sind viele ___. (Birne)|Birnen|tr:pear (plural)|Birne|Joghurts
+F|Hier sind viele ___. (Erdbeere)|Erdbeeren|tr:strawberry (plural)|Erdbeere|Brötchen
+F|Hier sind viele ___. (Traube)|Trauben|tr:grape (plural)|Traube|Joghurts
+F|Hier sind viele ___. (Kartoffel)|Kartoffeln|tr:potato (plural)|Kartoffel|Äpfel
+F|Hier sind viele ___. (Tomate)|Tomaten|tr:tomato (plural)|Tomate|Kuchen
+F|Hier sind viele ___. (Gurke)|Gurken|tr:cucumber (plural)|Gurke|Trauben
+F|Hier sind viele ___. (Zwiebel)|Zwiebeln|tr:onion (plural)|Zwiebel|Brote
+F|Hier sind viele ___. (Brot)|Brote|tr:bread (plural)|Brot|Brötchen
+F|Hier sind viele ___. (Ei)|Eier|tr:egg (plural)|Ei|Birnen
 
 =10|Drinks & the café|Getränk; trinken; essen; Wasser; Kaffee; Tee; Milch; Saft; Bier; Wein; Cola; Mineralwasser; Orangensaft; Durst; Hunger; Restaurant; Café; Speisekarte; Kellner; Rechnung; Glas; Tasse; bestellen; Menü; Gäste; Getränke; Trinkgeld; Nachtisch; Speise; bereit; köstlich
 N|<b>Ordering</b>: <b>Ich habe Hunger / Durst</b> (I am hungry / thirsty). <b>Ich möchte … bitte</b> = I would like … please. <b>Ich nehme …</b> = I’ll take … . <b>Was trinkst du gern?</b> = What do you like to drink?
@@ -52,6 +65,23 @@ F|Ich finde, ___ Milch ist kalt.|die|tr:I think the milk is cold.|der|das
 F|Ich finde, ___ Wasser ist gut.|das|tr:I think the water is good.|der|die
 F|Ich trinke gern ___ Wein.|den|tr:I like drinking wine. (accusative)|der|die
 F|Ich finde, ___ Rechnung ist teuer.|die|tr:I think the bill is expensive.|der|das
+F|Hier sind viele ___. (Getränk)|Getränke|tr:drink (plural)|Getränk|Speisekarten
+F|Hier sind viele ___. (Kaffee)|Kaffees|tr:coffee (plural)|Kaffee|Orangensäfte
+F|Hier sind viele ___. (Tee)|Tees|tr:tea (plural)|Tee|Kaffees
+F|Hier sind viele ___. (Saft)|Säfte|tr:juice (plural)|Saft|Tees
+F|Hier sind viele ___. (Bier)|Biere|tr:beer (plural)|Bier|Getränke
+F|Hier sind viele ___. (Wein)|Weine|tr:wine (plural)|Wein|Kellner
+F|Hier sind viele ___. (Cola)|Colas|tr:cola (plural)|Cola|Speisekarten
+F|Hier sind viele ___. (Orangensaft)|Orangensäfte|tr:orange juice (plural)|Orangensaft|Wasser
+F|Hier sind viele ___. (Restaurant)|Restaurants|tr:restaurant (plural)|Restaurant|Menüs
+F|Hier sind viele ___. (Café)|Cafés|tr:café (plural)|Café|Tassen
+F|Hier sind viele ___. (Speisekarte)|Speisekarten|tr:menu (plural)|Speisekarte|Cafés
+F|Hier sind viele ___. (Rechnung)|Rechnungen|tr:bill (plural)|Rechnung|Kaffees
+F|Hier sind viele ___. (Glas)|Gläser|tr:glass (plural)|Glas|Restaurants
+F|Hier sind viele ___. (Tasse)|Tassen|tr:cup (plural)|Tasse|Menüs
+F|Hier sind viele ___. (Menü)|Menüs|tr:menu (set meal) (plural)|Menü|Nachtische
+F|Hier sind viele ___. (Nachtisch)|Nachtische|tr:dessert (plural)|Nachtisch|Restaurants
+F|Hier sind viele ___. (Speise)|Speisen|tr:dish, food (plural)|Speise|Restaurants
 
 =11|Shopping, prices & numbers up to 900|kaufen; einkaufen; Geschäft; Laden; Supermarkt; Bäckerei; Markt; Preis; kosten; Geld; Euro; Cent; bezahlen; Kasse; Kilo; Stück; Packung; brauchen; Bargeld; Kreditkarte; Rückgeld; Karte; einundzwanzig; zweiundzwanzig; dreiundzwanzig; vierundzwanzig; fünfundzwanzig; sechsundzwanzig; siebenundzwanzig; achtundzwanzig; neunundzwanzig; zweihundert; dreihundert; vierhundert; fünfhundert; sechshundert; siebenhundert; achthundert; neunhundert
 N|<b>Prices</b>: <b>Was kostet das?</b> / <b>Wie viel kostet …?</b> = How much does … cost? <b>Das macht …</b> = That comes to … . <b>Stimmt so</b> = keep the change. Numbers 21–99 are written as one word: <b>einundzwanzig</b> (21), <b>dreißig</b> (30), <b>neunzig</b> (90).
@@ -80,5 +110,19 @@ F|Ich finde, ___ Preis ist hoch.|der|tr:I think the price is high.|die|das
 F|Ich finde, ___ Supermarkt ist groß.|der|tr:I think the supermarket is big.|die|das
 F|Ich finde, ___ Geschäft ist klein.|das|tr:I think the shop is small.|der|die
 F|Ich finde, ___ Kasse ist neu.|die|tr:I think the till is new.|der|das
+F|Hier sind viele ___. (Geschäft)|Geschäfte|tr:shop; business (plural)|Geschäft|Bäckereien
+F|Hier sind viele ___. (Laden)|Läden|tr:store (plural)|Laden|Kilos
+F|Hier sind viele ___. (Supermarkt)|Supermärkte|tr:supermarket (plural)|Supermarkt|Läden
+F|Hier sind viele ___. (Bäckerei)|Bäckereien|tr:bakery (plural)|Bäckerei|Kilos
+F|Hier sind viele ___. (Markt)|Märkte|tr:market (plural)|Markt|Läden
+F|Hier sind viele ___. (Preis)|Preise|tr:price (plural)|Preis|Märkte
+F|Hier sind viele ___. (Euro)|Euros|tr:euro (plural)|Euro|Preise
+F|Hier sind viele ___. (Cent)|Cents|tr:cent (1/100 euro) (plural)|Cent|Stücke
+F|Hier sind viele ___. (Kasse)|Kassen|tr:cash desk (plural)|Kasse|Euros
+F|Hier sind viele ___. (Kilo)|Kilos|tr:kilogram (plural)|Kilo|Packungen
+F|Hier sind viele ___. (Stück)|Stücke|tr:piece (plural)|Stück|Märkte
+F|Hier sind viele ___. (Packung)|Packungen|tr:packet, box (plural)|Packung|Stücke
+F|Hier sind viele ___. (Kreditkarte)|Kreditkarten|tr:credit card (plural)|Kreditkarte|Cents
+F|Hier sind viele ___. (Karte)|Karten|tr:card; ticket; postcard (plural)|Karte|Kassen
 
 =12|Review · Unit 3|*

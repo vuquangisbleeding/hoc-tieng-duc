@@ -26,6 +26,27 @@ F|Das ist ___ Bruder. (her)|ihr|tr:This is her brother.
 F|Ich mag ___ Familie sehr.|die|tr:I like my family very much.|der|das
 F|Ich finde, ___ Freund ist nett.|der|tr:I think the friend is nice.|die|das
 F|Ich finde, ___ Baby ist süß.|das|tr:I think the baby is cute.|der|die
+F|Hier sind viele ___. (Familie)|Familien|tr:family (plural)|Familie|Opas
+F|Hier sind viele ___. (Eltern)|(plural only)|tr:parents (plural)|Eltern|Cousinen
+F|Hier sind viele ___. (Vater)|Väter|tr:father (plural)|Vater|Freundinnen
+F|Hier sind viele ___. (Mutter)|Mütter|tr:mother (plural)|Mutter|Freundinnen
+F|Hier sind viele ___. (Kind)|Kinder|tr:child (plural)|Kind|Familien
+F|Hier sind viele ___. (Sohn)|Söhne|tr:son (plural)|Sohn|(plural only)
+F|Hier sind viele ___. (Tochter)|Töchter|tr:daughter (plural)|Tochter|Cousins
+F|Hier sind viele ___. (Bruder)|Brüder|tr:brother (plural)|Bruder|Opas
+F|Hier sind viele ___. (Schwester)|Schwestern|tr:sister (plural)|Schwester|Cousins
+F|Hier sind viele ___. (Geschwister)|(plural only)|tr:sibling (plural)|Geschwister|Brüder
+F|Hier sind viele ___. (Großvater)|Großväter|tr:grandfather (plural)|Großvater|Partner
+F|Hier sind viele ___. (Großmutter)|Großmütter|tr:grandmother (plural)|Großmutter|Söhne
+F|Hier sind viele ___. (Großeltern)|(plural only)|tr:grandparents (plural)|Großeltern|Kinder
+F|Hier sind viele ___. (Opa)|Opas|tr:grandfather (informal) (plural)|Opa|Großväter
+F|Hier sind viele ___. (Oma)|Omas|tr:grandmother (informal) (plural)|Oma|Söhne
+F|Hier sind viele ___. (Tante)|Tanten|tr:aunt (plural)|Tante|Partner
+F|Hier sind viele ___. (Cousin)|Cousins|tr:(male) cousin (plural)|Cousin|(plural only)
+F|Hier sind viele ___. (Cousine)|Cousinen|tr:(female) cousin (plural)|Cousine|Familien
+F|Hier sind viele ___. (Freund)|Freunde|tr:friend; boyfriend (plural)|Freund|Cousins
+F|Hier sind viele ___. (Freundin)|Freundinnen|tr:friend (female); girlfriend (plural)|Freundin|Opas
+F|Hier sind viele ___. (Baby)|Babys|tr:baby (plural)|Baby|Großmütter
 
 =6|Married, numbers 13–20 & phone numbers|verheiratet; ledig; geschieden; Familienstand; Telefonnummer; Hausnummer; Postleitzahl; Stadt; Unterschrift; Adresse; wohnen; Wohnort; Datum; dreizehn; vierzehn; fünfzehn; sechzehn; siebzehn; achtzehn; neunzehn; zwanzig; sein@a1-dong-tu-1; haben@a1-dong-tu-1
 N|<b>Bist du verheiratet?</b> = Are you married? <b>Ich bin verheiratet / ledig / geschieden.</b> = I am married / single / divorced. <b>Ich habe einen Freund</b> = I have a boyfriend.
@@ -52,6 +73,14 @@ F|Ich habe ___ Freund. (a)|einen|tr:I have a boyfriend.
 F|Ich finde, ___ Stadt ist groß.|die|tr:I think the city is big.|der|das
 F|Ich finde, ___ Datum ist heute.|das|tr:I think the date is today.|der|die
 F|Ich finde, ___ Familienstand ist wichtig.|der|tr:I think the marital status is important.|die|das
+F|Hier sind viele ___. (Telefonnummer)|Telefonnummern|tr:phone number (plural)|Telefonnummer|Wohnorte
+F|Hier sind viele ___. (Hausnummer)|Hausnummern|tr:house number (plural)|Hausnummer|Wohnorte
+F|Hier sind viele ___. (Postleitzahl)|Postleitzahlen|tr:postcode (plural)|Postleitzahl|Telefonnummern
+F|Hier sind viele ___. (Stadt)|Städte|tr:city (plural)|Stadt|Unterschriften
+F|Hier sind viele ___. (Unterschrift)|Unterschriften|tr:signature (plural)|Unterschrift|Hausnummern
+F|Hier sind viele ___. (Adresse)|Adressen|tr:address (plural)|Adresse|Postleitzahlen
+F|Hier sind viele ___. (Wohnort)|Wohnorte|tr:place of residence (plural)|Wohnort|Telefonnummern
+F|Hier sind viele ___. (Datum)|Daten|tr:date (plural)|Datum|Unterschriften
 
 =7|Languages, possessives & spelling|Französisch; Portugiesisch; Chinesisch; Spanisch; buchstabieren; lernen; verstehen; Wort; Satz; Frage; mein; dein; unser; Ihr; Haus
 N|<b>Languages</b>: <b>Ich spreche Französisch / Spanisch / Chinesisch.</b> Use a capital letter. <b>Ich spreche ein bisschen …</b> = I speak a little …. <b>Welche Sprachen sprichst du?</b> = Which languages do you speak?
@@ -75,5 +104,9 @@ G|pf:lernen,arbeiten,wohnen
 F|Ich finde, ___ Wort ist lang.|das|tr:I think the word is long.|der|die
 F|Ich finde, ___ Satz ist einfach.|der|tr:I think the sentence is simple.|die|das
 F|Ich finde, ___ Frage ist schwer.|die|tr:I think the question is hard.|der|das
+F|Hier sind viele ___. (Wort)|Wörter|tr:word (plural)|Wort|Sätze
+F|Hier sind viele ___. (Satz)|Sätze|tr:sentence (plural)|Satz|Fragen
+F|Hier sind viele ___. (Frage)|Fragen|tr:question (plural)|Frage|Sätze
+F|Hier sind viele ___. (Haus)|Häuser|tr:house (plural)|Haus|Wörter
 
 =8|Review · Unit 2|*

@@ -49,6 +49,13 @@ F|Ich finde, ___ Vater ist sehr nett.|der|tr:I think the father is very kind.|di
 F|Ich finde, ___ Mutter kocht gut.|die|tr:I think the mother cooks well.|der|das
 F|Ich finde, ___ Kind ist lustig.|das|tr:I think the child is funny.|der|die
 F|Ich glaube, ___ Eltern wohnen hier.|die|tr:I think the parents live here.|der|das
+F|Hier sind viele ___. (Name)|Namen|tr:name (plural)|Name|Frauen
+F|Hier sind viele ___. (Vorname)|Vornamen|tr:first name (plural)|Vorname|Familiennamen
+F|Hier sind viele ___. (Nachname)|Nachnamen|tr:last name (plural)|Nachname|Familiennamen
+F|Hier sind viele ___. (Familienname)|Familiennamen|tr:surname (plural)|Familienname|Nachnamen
+F|Hier sind viele ___. (Herr)|Herren|tr:Mr; sir (plural)|Herr|Vornamen
+F|Hier sind viele ___. (Frau)|Frauen|tr:woman; wife; Mrs (plural)|Frau|Vornamen
+F|Hier sind viele ___. (Mann)|Männer|tr:man; husband (plural)|Mann|Frauen
 
 =3|Where are you from? & numbers 1–12|kommen; Land; Deutschland; Österreich; Schweiz; Vietnam; Türkei; Niederlande; Sprache; sprechen; Deutsch; Englisch; eins; zwei; drei; vier; fünf; sechs; sieben; acht; neun; zehn; elf; zwölf
 N|<b>Woher kommst du?</b> = Where are you from? Answer: <b>Ich komme aus …</b> (I come from …). Countries with <b>aus</b>: <b>aus Deutschland, aus der Schweiz, aus den Niederlanden</b>. <b>die Türkei</b> and <b>die Schweiz</b> take <b>der</b> after <b>aus</b>.
@@ -75,5 +82,7 @@ F|Wir ___ Englisch. (we speak)|sprechen|sprecht||spricht
 F|Ich komme aus ___ Schweiz. (the)|der|tr:I come from Switzerland.
 F|Ich finde, ___ Sprache ist schwer.|die|tr:I think the language is difficult.|der|das
 F|Das ist ___ Land meiner Mutter.|das|tr:That is my mother's country.|der|die
+F|Hier sind viele ___. (Land)|Länder|tr:country (plural)|Land|Sprachen
+F|Hier sind viele ___. (Sprache)|Sprachen|tr:language (plural)|Sprache|Länder
 
 =4|Review · Unit 1|*

@@ -24,6 +24,11 @@ F|Ich finde, ___ Sonne ist warm.|die|tr:I think the sun is warm.|der|das
 F|Ich finde, ___ Regen ist kalt.|der|tr:I think the rain is cold.|die|das
 F|Ich finde, ___ Wetter ist gut.|das|tr:I think the weather is good.|der|die
 F|Ich finde, ___ Himmel ist blau.|der|tr:I think the sky is blue.|die|das
+F|Hier sind viele ___. (Sonne)|Sonnen|tr:sun (plural)|Sonne|Himmel
+F|Hier sind viele ___. (Wind)|Winde|tr:wind (plural)|Wind|Wolken
+F|Hier sind viele ___. (Wolke)|Wolken|tr:cloud (plural)|Wolke|Regenbogen
+F|Hier sind viele ___. (Temperatur)|Temperaturen|tr:temperature (plural)|Temperatur|Himmel
+F|Hier sind viele ___. (Grad)|Grade|tr:degree (plural)|Grad|Temperaturen
 
 =26|Holidays & the four directions|Norden; Süden; Westen; Osten; Urlaub; reisen; Reise; buchen; Hotel; Meer; Strand; Berg; See; Küste; Zelt; Natur; besichtigen; tauchen; schnorcheln; Skifahren; Schlittschuhlaufen; Koffer
 N|<b>im Norden / im Süden / im Westen / im Osten</b> = in the north/south/west/east. Use <b>nach Süden</b> / <b>in den Süden</b> for direction. <b>der Norden</b>, <b>der Süden</b> are masculine.
@@ -51,6 +56,15 @@ F|Ich finde, ___ Strand ist schön.|der|tr:I think the beach is nice.|die|das
 F|Ich finde, ___ Berg ist hoch.|der|tr:I think the mountain is high.|die|das
 F|Ich finde, ___ Meer ist blau.|das|tr:I think the sea is blue.|der|die
 F|Ich finde, ___ Reise ist lang.|die|tr:I think the trip is long.|der|das
+F|Hier sind viele ___. (Urlaub)|Urlaube|tr:holiday (vacation) (plural)|Urlaub|Reisen
+F|Hier sind viele ___. (Reise)|Reisen|tr:trip (plural)|Reise|Strände
+F|Hier sind viele ___. (Hotel)|Hotels|tr:hotel (plural)|Hotel|Zelte
+F|Hier sind viele ___. (Meer)|Meere|tr:sea (plural)|Meer|Urlaube
+F|Hier sind viele ___. (Strand)|Strände|tr:beach (plural)|Strand|Berge
+F|Hier sind viele ___. (Berg)|Berge|tr:mountain (plural)|Berg|Urlaube
+F|Hier sind viele ___. (See)|Seen|tr:lake (plural)|See|Zelte
+F|Hier sind viele ___. (Küste)|Küsten|tr:coast (plural)|Küste|Hotels
+F|Hier sind viele ___. (Zelt)|Zelte|tr:tent (plural)|Zelt|Reisen
 
 =27|Favourite things, opinions & agreeing|Lieblingsfilm; Lieblingsbuch; Lieblingsmusik; Lieblingslied; Lieblingsessen; Lieblingsgetränk; Lieblingsfarbe; finden; denken; glauben; kompliziert; einfach; schwer; leicht; interessant; spannend; langweilig; freundlich; nett; natürlich; genau; richtig; falsch; Unsinn; Quatsch
 N|<b>Wie findest du …?</b> = What do you think of …? <b>Ich finde ihn / sie / es … .</b> = I find him/her/it … . <b>Ich denke …</b> / <b>Ich glaube …</b> = I think … / I believe … .
@@ -76,5 +90,10 @@ F|Das stimmt ___. (not)|nicht|kein||keine
 F|Die Aufgabe ist ___ schwer. (too)|zu|nicht||genau
 F|Mein ___ ist Pho. (favourite food)|Lieblingsessen|tr:My favourite food is pho.
 F|Ich finde, ___ Quatsch ist doof.|der|tr:I think that nonsense is silly.|die|das
+F|Hier sind viele ___. (Lieblingsfilm)|Lieblingsfilme|tr:favourite film (plural)|Lieblingsfilm|Lieblingsbücher
+F|Hier sind viele ___. (Lieblingsbuch)|Lieblingsbücher|tr:favourite book (plural)|Lieblingsbuch|Lieblingsfarben
+F|Hier sind viele ___. (Lieblingslied)|Lieblingslieder|tr:favourite song (plural)|Lieblingslied|Lieblingsessen
+F|Hier sind viele ___. (Lieblingsgetränk)|Lieblingsgetränke|tr:favourite drink (plural)|Lieblingsgetränk|Lieblingsessen
+F|Hier sind viele ___. (Lieblingsfarbe)|Lieblingsfarben|tr:favourite colour (plural)|Lieblingsfarbe|Lieblingsessen
 
 =28|Review · Unit 6|*

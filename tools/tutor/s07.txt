@@ -26,6 +26,24 @@ F|Ich finde, ___ Büro ist groß.|das|tr:I think the office is big.|der|die
 F|Ich finde, ___ Firma ist neu.|die|tr:I think the company is new.|der|das
 F|Ich finde, ___ Beruf ist interessant.|der|tr:I think the job is interesting.|die|das
 F|Ich finde, ___ Chef ist nett.|der|tr:I think the boss is nice.|die|das
+F|Hier sind viele ___. (Beruf)|Berufe|tr:profession (plural)|Beruf|Tierärzte
+F|Hier sind viele ___. (Job)|Jobs|tr:job (plural)|Job|Elektriker
+F|Hier sind viele ___. (Firma)|Firmen|tr:company (plural)|Firma|Krankenpfleger
+F|Hier sind viele ___. (Büro)|Büros|tr:office (plural)|Büro|Lehrer
+F|Hier sind viele ___. (Chef)|Chefs|tr:boss (male) (plural)|Chef|Ärzte
+F|Hier sind viele ___. (Kollege)|Kollegen|tr:colleague (male) (plural)|Kollege|Verkäufer
+F|Hier sind viele ___. (Kollegin)|Kolleginnen|tr:colleague (female) (plural)|Kollegin|Friseure
+F|Hier sind viele ___. (Lehrerin)|Lehrerinnen|tr:teacher (female) (plural)|Lehrerin|Kollegen
+F|Hier sind viele ___. (Ingenieur)|Ingenieure|tr:engineer (f: Ingenieurin) (plural)|Ingenieur|Elektriker
+F|Hier sind viele ___. (Arzt)|Ärzte|tr:doctor (male) (plural)|Arzt|Lehrer
+F|Hier sind viele ___. (Tierarzt)|Tierärzte|tr:vet (f: Tierärztin) (plural)|Tierarzt|Journalisten
+F|Hier sind viele ___. (Zahnarzt)|Zahnärzte|tr:dentist (f: Zahnärztin) (plural)|Zahnarzt|Elektriker
+F|Hier sind viele ___. (Polizist)|Polizisten|tr:policeman (f: Polizistin) (plural)|Polizist|Kollegen
+F|Hier sind viele ___. (Anwalt)|Anwälte|tr:lawyer (f: Anwältin) (plural)|Anwalt|Automechaniker
+F|Hier sind viele ___. (Journalist)|Journalisten|tr:journalist (f: Journalistin) (plural)|Journalist|Firmen
+F|Hier sind viele ___. (Friseur)|Friseure|tr:hairdresser (f: Friseurin) (plural)|Friseur|Zahnärzte
+F|Hier sind viele ___. (Koch)|Köche|tr:cook (f: Köchin) (plural)|Koch|Ingenieure
+F|Hier sind viele ___. (Geschäftsmann)|Geschäftsleute|tr:businessman (f: Geschäftsfrau) (plural)|Geschäftsmann|Büros
 
 =30|Emails & letters|E-Mail; Betreff; Empfänger; Absender; Anhang; senden; löschen; schreiben; Termin; sehr geehrte Frau; sehr geehrter Herr; Mit freundlichen Grüßen; Viele Grüße; Liebe Grüße; liebe; Alles Gute!; Gruß
 N|<b>Formal</b>: <b>Sehr geehrte Frau Schmidt,</b> / <b>Sehr geehrter Herr Weber,</b> / <b>Sehr geehrte Damen und Herren,</b> (ladies and gentlemen). Close with <b>Mit freundlichen Grüßen</b> (kind regards).
@@ -50,6 +68,11 @@ F|___ Anna, wie geht es dir? (dear)|Liebe|tr:Dear Anna, how are you?
 F|Ich finde, ___ E-Mail ist kurz.|die|tr:I think the email is short.|der|das
 F|Ich finde, ___ Anhang ist groß.|der|tr:I think the attachment is big.|die|das
 F|Ich finde, ___ Termin ist morgen.|der|tr:I think the appointment is tomorrow.|die|das
+F|Hier sind viele ___. (E-Mail)|E-Mails|tr:email (plural)|E-Mail|Betreffe
+F|Hier sind viele ___. (Betreff)|Betreffe|tr:subject line (plural)|Betreff|E-Mails
+F|Hier sind viele ___. (Anhang)|Anhänge|tr:attachment (plural)|Anhang|Termine
+F|Hier sind viele ___. (Termin)|Termine|tr:appointment (plural)|Termin|E-Mails
+F|Hier sind viele ___. (Gruß)|Grüße|tr:regards (plural)|Gruß|Anhänge
 
 =31|Modal verbs, the perfect tense & years|können; müssen; dürfen; wollen; sollen; möchten; mögen; wissen; kennen; machen; gehen; schenken; bekommen; besuchen; Geburtstag; geboren; gestorben
 N|<b>Modal verbs</b> (can, must, may, want, should, would like): the main verb goes to the <b>end</b> in an infinitive. <b>Ich kann gut Deutsch sprechen.</b> / <b>Du musst früh aufstehen.</b> / <b>Wir möchten einen Kaffee trinken.</b>

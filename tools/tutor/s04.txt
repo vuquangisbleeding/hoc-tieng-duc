@@ -25,6 +25,18 @@ F|Ich finde, ___ Küche ist schön.|die|tr:I think the kitchen is nice.|der|das
 F|Ich finde, ___ Balkon ist groß.|der|tr:I think the balcony is big.|die|das
 F|Ich finde, ___ Garten ist grün.|der|tr:I think the garden is green.|die|das
 F|Ich finde, ___ Keller ist dunkel.|der|tr:I think the cellar is dark.|die|das
+F|Hier sind viele ___. (Wohnung)|Wohnungen|tr:flat (plural)|Wohnung|Keller
+F|Hier sind viele ___. (Küche)|Küchen|tr:kitchen (plural)|Küche|Treppen
+F|Hier sind viele ___. (Bad)|Bäder|tr:bathroom (plural)|Bad|Badezimmer
+F|Hier sind viele ___. (Toilette)|Toiletten|tr:toilet (plural)|Toilette|Küchen
+F|Hier sind viele ___. (Balkon)|Balkone|tr:balcony (plural)|Balkon|Bäder
+F|Hier sind viele ___. (Garten)|Gärten|tr:garden (plural)|Garten|Küchen
+F|Hier sind viele ___. (Erdgeschoss)|Erdgeschosse|tr:ground floor (plural)|Erdgeschoss|Kinderzimmer
+F|Hier sind viele ___. (Stock)|Stockwerke|tr:floor (storey) (plural)|Stock|Balkone
+F|Hier sind viele ___. (Dachboden)|Dachböden|tr:attic (plural)|Dachboden|Toiletten
+F|Hier sind viele ___. (Garage)|Garagen|tr:garage (plural)|Garage|Wohnungen
+F|Hier sind viele ___. (Treppe)|Treppen|tr:stairs (plural)|Treppe|Toiletten
+F|Hier sind viele ___. (Flur)|Flure|tr:hallway (plural)|Flur|Dachböden
 
 =14|Furniture & where things are (dative)|Schrank; Sofa; Couch; Couchtisch; Tisch; Stuhl; Bett; Fernseher; Lampe; Teppich; Regal; Küchenschrank; Herd; Kühlschrank; Spüle; Waschmaschine; Dusche; Badewanne; Waschbecken; Spiegel; hinten; vorne; Möbel; Schlüssel
 N|<b>Wo ist …?</b> = Where is …? Answer with the <b>dative</b> after a location preposition: <b>Der Schlüssel ist auf dem Tisch.</b> / <b>Die Lampe hängt über dem Sofa.</b>
@@ -51,6 +63,24 @@ F|Ich finde, ___ Sofa ist bequem.|das|tr:I think the sofa is comfortable.|der|di
 F|Ich finde, ___ Lampe ist hell.|die|tr:I think the lamp is bright.|der|das
 F|Ich finde, ___ Schrank ist groß.|der|tr:I think the cupboard is big.|die|das
 F|Ich finde, ___ Bett ist weich.|das|tr:I think the bed is soft.|der|die
+F|Hier sind viele ___. (Schrank)|Schränke|tr:cupboard, wardrobe (plural)|Schrank|Spiegel
+F|Hier sind viele ___. (Sofa)|Sofas|tr:sofa (plural)|Sofa|Kühlschränke
+F|Hier sind viele ___. (Couch)|Couchs|tr:couch (plural)|Couch|Badewannen
+F|Hier sind viele ___. (Couchtisch)|Couchtische|tr:coffee table (plural)|Couchtisch|Waschbecken
+F|Hier sind viele ___. (Tisch)|Tische|tr:table (plural)|Tisch|(usually plural)
+F|Hier sind viele ___. (Stuhl)|Stühle|tr:chair (plural)|Stuhl|Regale
+F|Hier sind viele ___. (Bett)|Betten|tr:bed (plural)|Bett|Regale
+F|Hier sind viele ___. (Lampe)|Lampen|tr:lamp (plural)|Lampe|Badewannen
+F|Hier sind viele ___. (Teppich)|Teppiche|tr:carpet, rug (plural)|Teppich|Betten
+F|Hier sind viele ___. (Regal)|Regale|tr:shelf, bookshelf (plural)|Regal|Fernseher
+F|Hier sind viele ___. (Küchenschrank)|Küchenschränke|tr:kitchen cupboard (plural)|Küchenschrank|Couchs
+F|Hier sind viele ___. (Herd)|Herde|tr:cooker, hob (plural)|Herd|Couchs
+F|Hier sind viele ___. (Kühlschrank)|Kühlschränke|tr:fridge (plural)|Kühlschrank|Waschmaschinen
+F|Hier sind viele ___. (Spüle)|Spülen|tr:kitchen sink (plural)|Spüle|Teppiche
+F|Hier sind viele ___. (Waschmaschine)|Waschmaschinen|tr:washing machine (plural)|Waschmaschine|Waschbecken
+F|Hier sind viele ___. (Dusche)|Duschen|tr:shower (plural)|Dusche|Tische
+F|Hier sind viele ___. (Badewanne)|Badewannen|tr:bathtub (plural)|Badewanne|Regale
+F|Hier sind viele ___. (Möbel)|(usually plural)|tr:furniture (plural)|Möbel|Schlüssel
 
 =15|Colours, furniture style & opinions|gefallen; schön; hässlich; billig; teuer; groß; klein; hell; dunkel; alt; neu; gemütlich; praktisch; lila; rot; blau; grün; gelb; schwarz; weiß; grau; braun; orange; rosa; Farbe
 N|<b>Wie gefällt dir …?</b> = How do you like …? <b>Es gefällt mir.</b> = I like it. <b>Gefällt mir sehr.</b> = I like it a lot. <b>Gefällt mir nicht.</b> = I don’t like it. <b>Gefällt mir überhaupt nicht.</b> = I don’t like it at all.
@@ -102,6 +132,12 @@ F|Ich finde, ___ Tür ist offen.|die|tr:I think the door is open.|der|das
 F|Ich finde, ___ Fenster ist groß.|das|tr:I think the window is big.|der|die
 F|Ich finde, ___ Wand ist weiß.|die|tr:I think the wall is white.|der|das
 F|Ich finde, ___ Bild ist schön.|das|tr:I think the picture is nice.|der|die
+F|Hier sind viele ___. (Miete)|Mieten|tr:rent (plural)|Miete|Bilder
+F|Hier sind viele ___. (Tür)|Türen|tr:door (plural)|Tür|Aufzüge
+F|Hier sind viele ___. (Wand)|Wände|tr:wall (plural)|Wand|Mieten
+F|Hier sind viele ___. (Bild)|Bilder|tr:picture, image (plural)|Bild|Vermieter
+F|Hier sind viele ___. (Heizung)|Heizungen|tr:heating, radiator (plural)|Heizung|Aufzüge
+F|Hier sind viele ___. (Aufzug)|Aufzüge|tr:lift (plural)|Aufzug|Fenster
 
 =17|Dative prepositions: mit, bei, aus, von, zu, nach|mit; bei; aus; von; zu@a1-gioi-tu; nach; in; an; auf; unter; neben; vor; hinter; zwischen
 N|<b>Dativ</b> (indirect object/after some prepositions). Some prepositions always take the dative: <b>mit</b> (with), <b>bei</b> (at), <b>aus</b> (from), <b>von</b> (from/of), <b>zu</b> (to), <b>nach</b> (to a town or country, without article). Example: <b>Ich wohne bei meinen Eltern.</b> / <b>Er kommt aus dem Keller.</b>
