@@ -14,7 +14,6 @@ D|Max|Ist das deine Cousine?|Is that your cousin (female)?
 D|Sara|Ja, das ist meine Cousine Lisa.|Yes, that is my cousin Lisa.
 L|Where do Sara’s grandparents live?|In Wien.|Hier.|Bei Lisa.
 L|How many siblings does Sara have?|One brother and one sister.|Two brothers.|None.
-W|Write four sentences about your family: who lives with you, one grandparent, one sibling and one friend.|Meine Mutter heißt Anna. Ich habe einen Bruder. Mein Opa wohnt in Hanoi. Meine Freundin heißt Mai.|Mutter, Bruder, Opa, Freundin, mein, meine
 F|Das ist ___ Vater. (my, father)|mein|tr:This is my father.
 F|Das ist ___ Mutter. (my, mother)|meine|tr:This is my mother.
 F|Ich habe einen ___. (brother)|Bruder|tr:I have a brother.
@@ -61,7 +60,6 @@ D|Assistentin|Sind Sie verheiratet?|Are you married?
 D|Frau Nguyen|Nein, ich bin ledig. Ich habe keine Kinder.|No, I am single. I have no children.
 L|What is Frau Nguyen’s status?|Ledig.|Verheiratet.|Geschieden.
 L|What house number does she live at?|Zwanzig.|Dreizehn.|Neunzehn.
-W|Write a short form entry: your phone number (in words), your city, your house number and whether you are single or married.|Ich wohne in Berlin, Hausnummer dreizehn. Ich bin ledig. Meine Telefonnummer ist …|wohne, Hausnummer, ledig, verheiratet
 G|conj:sein,haben
 G|num:13-20
 F|Ich ___ verheiratet. (I am)|bin|tr:I am married.
@@ -94,7 +92,6 @@ D|Lin|Buchstabierst du bitte deinen Namen?|Can you spell your name, please?
 D|Jan|Ja: J – A – N.|Yes: J – A – N.
 L|Which language does Lin speak besides Chinese?|Französisch.|Spanisch.|Portugiesisch.
 L|Where is Jan’s teacher from?|Aus Madrid.|Aus Lissabon.|Aus Berlin.
-W|Write three sentences: which languages you speak, which one you are learning (lernen), and spell your first name.|Ich spreche Vietnamesisch und Englisch. Ich lerne Deutsch. Mein Name ist L-A-N.|lerne, spreche, buchstabiere, mein
 F|Das ist ___ Buch. (my, neuter)|mein|tr:This is my book.
 F|Das ist ___ Tasche. (my, feminine)|meine|tr:This is my bag.
 F|Sind das ___ Eltern? (your, formal)|Ihre|tr:Are those your parents? (formal)

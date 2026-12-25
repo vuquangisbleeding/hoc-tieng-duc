@@ -15,7 +15,6 @@ D|Herr Braun|Ja, bitte schön. Auf Wiedersehen!|Yes, here you are. Goodbye!
 D|Lena|Tschüss, bis bald!|Bye, see you soon!
 L|What does Lena say when she leaves?|Tschüss, bis bald!|Guten Abend!|Es tut mir leid.
 L|How is Lena feeling?|Mir geht es gut, danke.|Sehr schlecht.|Wie bitte?
-W|Write a short greeting and goodbye to a neighbour you meet at 8 a.m. Include one thank-you and one question about how they are.|Guten Morgen, Frau Klein! Wie geht es Ihnen? Danke, mir geht es gut. Auf Wiedersehen!|Guten Morgen, Wie geht es, danke, Auf Wiedersehen
 F|___, Herr Müller! (good morning)|Guten Morgen|tr:Good morning, Mr Müller!
 F|Wie ___ es dir? (How are you?)|geht|tr:How are you?
 F|___ Sie! (Thank you very much)|Vielen Dank|tr:Thank you very much!
@@ -35,7 +34,6 @@ D|Anna|Und Sie? Wie heißen Sie?|And you? (to a lady) What is your name?
 D|Frau Weber|Ich heiße Weber, Frau Weber.|My name is Weber, Ms Weber.
 L|What is the teacher’s name?|Herr Schmidt|Anna|Frau Weber
 L|How does Anna ask Tim his name?|Wie heißt du?|Wie heißen Sie?|Wer bist du?
-W|Introduce yourself: your first name (Vorname), your last name (Nachname) and what you ask a new classmate.|Ich heiße Maria. Mein Nachname ist Lang. Wie heißt du?|heiße, Vorname, Nachname, Wie heißt du
 G|conj:heißen
 F|Ich ___ Lena. (my name is)|heiße|tr:My name is Lena.
 F|Wie ___ du? (informal: what is your name?)|heißt|tr:What is your name? (informal)
@@ -71,7 +69,6 @@ D|Mehmet|Wie viele Kurse hast du? Zwei, drei?|How many courses do you have? Two,
 D|Yuki|Ich habe drei Kurse. Die Nummer ist zwölf!|I have three courses. The number is twelve!
 L|Where does Mehmet come from?|Aus der Türkei.|Aus Deutschland.|Aus der Schweiz.
 L|Which languages does Yuki speak?|Englisch und ein bisschen Deutsch.|Deutsch und Französisch.|Nur Englisch.
-W|Write four lines about yourself: your name, where you come from, which languages you speak and one number from 1 to 12.|Ich heiße Ali. Ich komme aus Vietnam. Ich spreche Vietnamesisch und Englisch. Ich habe zwei Kinder.|komme, spreche, Ich heiße, aus
 G|conj:kommen,sprechen,wohnen
 G|pf:machen
 F|Woher ___ du? (where from)|kommst|tr:Where are you from?

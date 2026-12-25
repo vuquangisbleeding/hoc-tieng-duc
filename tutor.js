@@ -32,8 +32,8 @@ const SPK_VI={"Frau Schmidt":"teacher","Herr Weber":"landlady",Kellner:"waiter",
   Aushang:"announcement",Schild:"sign",Einladung:"invitation",Postkarte:"postcard",SMS:"text message","E-Mail":"email",Speisekarte:"menu",Tourist:"tourist",Touristin:"tourist",
   Frau:"a woman",Mann:"a man",Rotkäppchen:"little girl",Wolf:"wolf",Telefon:"telephone",Mia:"colleague",Formular:"form"};
 const STEP={dict:{i:"✏️",t:"Dictation"},wrong:{i:"🔁",t:"Review mistakes"},c_in:{i:"🎬",t:"Opening"},c_kt:{i:"📒",t:"Mistake notebook"},c_lt:{i:"🏋️",t:"Practice"},c_nd:{i:"👂",t:"Listen – Read"},c_nv:{i:"🗣",t:"Speak – Write"},c_ck:{i:"✅",t:"Final check"},c_rt:{i:"📝",t:"Weekly test"},c_tn:{i:"🧩",t:"Words & grammar"},on:{i:"🔁",t:"Review"},tu:{i:"🆕",t:"New words"},ngu:{i:"🧩",t:"Grammar"},nghe:{i:"👂",t:"Listen"},noi:{i:"🗣",t:"Speak"},doc:{i:"📖",t:"Read"},viet:{i:"✍️",t:"Write"}};
-const SKILL=[["nghe","👂 Listen"],["dict","✏️ Dictation"],["viet","✍️ Write"],["tu","🆕 Vocabulary"],["ngu","🧩 Grammar"]];
-const stepsOf=k=>k.rv===2?["nghe","viet"]:k.rv===1?["tu","ngu","nghe","dict","viet"]:["on","tu","ngu","nghe","dict","viet"];
+const SKILL=[["nghe","👂 Listen"],["dict","✏️ Dictation"],["tu","🆕 Vocabulary"],["ngu","🧩 Grammar"]];
+const stepsOf=k=>k.rv===2?["nghe","dict"]:k.rv===1?["tu","ngu","nghe","dict"]:["on","tu","ngu","nghe","dict"];
 
 /* ---------- Giọng đọc hội thoại (nam / nữ) ---------- */
 const GENDER={Felix:"m",Tom:"m",Lukas:"m","Herr Weber":"m",Kellner:"m",Mann:"m",Verkäufer:"m",Beamter:"m",Wolf:"m",Tourist:"m",
@@ -318,12 +318,6 @@ function buildStepRaw(k,st){
     if(k.rv!==2&&main){const L=shuffle(main.d.filter(l=>l[0]&&!isText(l[0])&&/^[^–…„]+$/.test(l[1])&&l[1].split(/\s+/).length>=3&&l[1].split(/\s+/).length<=12)).slice(0,k.rv?2:3);
       L.forEach(l=>items.push({type:"type",q:`<p class="qlabel">Listen and type exactly what you hear</p>`,audio:true,say:{text:l[1]},ans:[l[1].replace(/[.!?]+$/,"").trim()],ph:"Type the sentence…",after:`<b>Meaning:</b> ${esc(l[2]||"")}`,sayAfter:l[1]}))}
     return items}
-  if(st==="viet"){
-    if(k.rv!==2){const pickW=shuffle(ws).sort((a,b)=>(a.w.w.includes(" ")-b.w.w.includes(" "))).slice(0,k.rv?3:Math.min(3,ws.length));
-      pickW.forEach(x=>items.push(typeWord(x)));
-      const cl=shuffle(ws.filter(x=>x.w.ex&&/\[.+?\]/.test(x.w.ex))).sort((a,b)=>(b.w.t==="v")-(a.w.t==="v"))[0];if(cl&&!k.rv)items.push({type:"cloze",w:cl});
-    }
-  return items}
   return items}
 
 /* ============ Bộ chạy bài ============ */
@@ -793,7 +787,6 @@ function skillAvg(){const acc={};for(const [s] of SKILL)acc[s]={sum:0,n:0};
 const TIPS={dict:"Listen to the sentence, then type exactly what you hear. Use 🐢 when a sentence is fast, and replay it before you check.",nghe:"Listen to each dialogue twice: the first time for the gist, the second time tap 🐢 for slow listening. Then open “See the dialogue” and listen again while reading.",
   noi:"Speak aloud every day: role-play the dialogue and record your answers. Use 🔊 to hear the model, then copy the intonation.",
   doc:"Read slowly and tap unknown words to look them up. Re-read the text without looking at the translation.",
-  viet:"Type the ä ö ü ß marks in full and write nouns with their article. Copy the model answer once to get used to it.",
   tu:"Review words in the Vocabulary tab → “Review now”, and do the Review part before each kit.",
   ngu:"Read the grammar notes carefully, then write 3 sentences following the model before the exercises."};
 function home(){
@@ -827,7 +820,7 @@ function kitPage(n){
   const steps=stepsOf(k),firstTodo=steps.find(s=>ks.steps[s]==null&&!(s==="on"&&!dueWords(n,1).length));
   root.innerHTML=`<div class="vtop"><button class="ibtn" data-t="home" aria-label="Back">‹</button><div class="vtitle">Kit ${k.n}</div><span></span></div>
     <div class="card"><div class="small">stage ${k.s}: ${esc(STAGES[k.s-1].t)}</div><h2 class="tkh">${esc(k.t)}</h2>
-      ${ws.length?`<div class="tchips">${ws.slice(0,40).map(x=>`<button class="chip" data-lk2="${esc(x.w.w)}">${V.termHtml(x.w)}</button>`).join("")}${ws.length>40?`<span class="small">+${ws.length-40} words</span>`:""}</div>`:k.rv===2?"<p class='small'>Mock exam simulating the A1 exam (Start Deutsch 1): Listening, Writing.</p>":""}
+      ${ws.length?`<div class="tchips">${ws.slice(0,40).map(x=>`<button class="chip" data-lk2="${esc(x.w.w)}">${V.termHtml(x.w)}</button>`).join("")}${ws.length>40?`<span class="small">+${ws.length-40} words</span>`:""}</div>`:k.rv===2?"<p class='small'>Mock exam simulating the A1 exam (Start Deutsch 1): Listening, Dictation.</p>":""}
       <div class="row"><button class="prim big2" data-t="start" data-n="${n}">${ks.done?"Redo the whole kit":firstTodo&&firstTodo!==steps[0]&&Object.keys(ks.steps).length?"Continue from "+STEP[firstTodo].t:"Start"} →</button></div></div>
     <div class="card"><div class="sgh" style="margin-top:0"><b>Steps</b><span class="small">tap to practise each step on its own</span></div>
       ${steps.map(s=>`<button class="tstrow" data-t="only" data-s="${s}" data-n="${n}"><span>${STEP[s].i} ${STEP[s].t}</span><span class="small">${stepCount(k,s)} questions · ${ks.best[s]!=null?(ks.best[s]>=0?"best "+ks.best[s]+"%":""):s==="on"&&!dueWords(n,1).length?"no words to review yet":"not started"}</span></button>`).join("")}</div>

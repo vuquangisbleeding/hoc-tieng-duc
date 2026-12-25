@@ -12,7 +12,6 @@ D|Kunde|Ja, bitte. Und Gurken. Sind die Tomaten frisch?|Yes, please. And cucumbe
 D|Verkäuferin|Ja, ganz frisch. Das macht fünf Euro.|Yes, very fresh. That comes to five euros.
 L|What does the customer buy first?|Einen Apfel und eine Birne.|Einen Kuchen.|Zwei Eier.
 L|Which vegetable is NOT mentioned in the dialogue?|Zwiebel.|Kartoffeln.|Gurken.
-W|Write a short list for the market: three fruits, two vegetables and one bread product. Use ein/eine and plural forms.|Ich brauche eine Banane, zwei Tomaten und ein Brot. Ich möchte auch Kartoffeln.|brauche, möchte, Brot, Kartoffeln
 G|pl
 G|art
 F|Ich esse gern ___. (apples, plural)|Äpfel|tr:I like eating apples.
@@ -52,7 +51,6 @@ D|Gast|Nein, danke. Ich habe Durst, aber ich nehme nur Wasser.|No, thank you. I 
 D|Kellner|Guten Appetit!|Enjoy your meal!
 L|What does the guest order to eat?|Ein Stück Kuchen.|Eine Suppe.|Eine Pizza.
 L|What does the guest drink?|Wasser.|Bier.|Wein.
-W|Write what you order in a café: one drink, one food item and one question about the menu (Speisekarte).|Ich möchte einen Tee und eine Brezel, bitte. Was ist heute auf der Speisekarte?|möchte, einen, eine, Speisekarte
 G|akk
 G|conj:trinken,essen,bestellen
 F|Ich trinke ___ Kaffee. (a)|einen|tr:I am having a coffee.
@@ -95,7 +93,6 @@ D|Kundin|Mit Karte, bitte.|By card, please.
 D|Kassierer|Vielen Dank! Einen schönen Tag noch!|Thank you very much! Have a nice day!
 L|How much does the shopping cost?|Einundzwanzig Euro.|Zweiundzwanzig Euro.|Dreiundzwanzig Euro.
 L|How does the customer pay?|Mit Karte.|Bar.|Mit Rückgeld.
-W|Write a receipt-style message: what you bought, how much it cost and how you paid (bar or Karte).|Ich habe ein Kilo Bananen und eine Packung Joghurt gekauft. Das macht zweiundzwanzig Euro. Ich habe bar bezahlt.|gekauft, Das macht, bar, Euro
 G|kein
 G|akk
 G|num:21-29

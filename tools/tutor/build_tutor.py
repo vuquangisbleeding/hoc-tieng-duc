@@ -145,7 +145,7 @@ for k in kits:
         if not k["X"][0]["d"]: warns.append(f"kit {k['n']}: kit ôn tập chưa có bài đọc")
         continue
     if not (6 <= len(k["w"]) <= 30): warns.append(f"kit {k['n']}: {len(k['w'])} từ")
-    for need in ("nt", "W"):
+    for need in ("nt",):
         if not k[need]: errors.append(f"kit {k['n']}: thiếu {need}")
     x = k["X"][0]
     if not x["d"]: errors.append(f"kit {k['n']}: thiếu hội thoại")
@@ -180,7 +180,7 @@ for wmsg in warns: print("cảnh báo:", wmsg)
 
 def compact(k):
     o = {"n": k["n"], "s": k["s"], "t": k["t"]}
-    for f in ("w", "nt", "P", "C", "S", "W", "G", "F"):
+    for f in ("w", "nt", "P", "C", "S", "G", "F"):
         if k[f]: o[f] = k[f]
     if k["rv"]: o["rv"] = k["rv"]
     xs = []

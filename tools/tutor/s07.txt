@@ -12,7 +12,6 @@ D|Tom|Ist deine Chefin nett?|Is your boss nice?
 D|Hanna|Ja, sehr. Sie arbeitet im Büro im ersten Stock.|Yes, very. She works in the office on the first floor.
 L|What is Hanna’s job?|Lehrerin.|Ingenieurin.|Programmiererin.
 L|Where does Hanna’s boss work?|Im Büro im ersten Stock.|In der Schule.|Im Krankenhaus.
-W|Write three sentences: your job (or the job you want), a colleague and where you work.|Ich bin Programmiererin von Beruf. Mein Kollege ist Koch. Ich arbeite im Büro.|Beruf, Kollege, Büro, arbeite
 G|art
 G|tf
 G|qa
@@ -56,7 +55,6 @@ D|Frau Weber|Mein Name ist Weber. Die E-Mail-Adresse ist weber@mail.de.|My name 
 D|Assistent|Vielen Dank. Mit freundlichen Grüßen, Ihr Team.|Thank you. Kind regards, your team.
 L|What is the subject of the email?|Kursanmeldung.|Termin.|Anhang.
 L|How does the email end?|Mit freundlichen Grüßen.|Liebe Grüße, Anna.|Alles Gute!
-W|Write a short formal email to a school: greet them, give your name and say you would like a course. End with Mit freundlichen Grüßen.|Sehr geehrte Damen und Herren, mein Name ist Lin. Ich möchte einen Deutschkurs. Mit freundlichen Grüßen, Lin|Sehr geehrte, Name, möchte, Mit freundlichen Grüßen
 G|conj:schreiben
 G|tf
 F|Ich ___ dir eine E-Mail. (send, first person)|sende|tr:I send you an email.
@@ -85,7 +83,6 @@ D|Lea|Schade! Gestern habe ich schon Kuchen gemacht.|What a pity! Yesterday I al
 D|Ali|Gut, ich habe meinem Bruder ein Geschenk gekauft. Er ist neunzehn geworden.|Good, I bought my brother a present. He turned nineteen.
 L|Why can’t Ali come?|Er muss arbeiten.|Er ist krank.|Er darf nicht schlafen.
 L|What did Lea do yesterday?|Sie hat Kuchen gemacht.|Sie ist gegangen.|Sie hat einen Bruder besucht.
-W|Write an invitation or reply with one modal verb (können, müssen, möchten) and one perfect-tense sentence with gemacht or gekauft.|Ich kann am Samstag kommen. Gestern habe ich einen Kuchen gemacht. Ich möchte ein Geschenk kaufen.|kann, möchte, gemacht, gekauft
 G|modal:können,müssen,dürfen,wollen,sollen,möchten
 G|pf:machen,gehen,schenken,bekommen,besuchen
 F|Ich ___ gut Deutsch sprechen. (can)|kann|tr:I can speak German well.

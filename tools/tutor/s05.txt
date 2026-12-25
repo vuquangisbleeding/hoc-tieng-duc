@@ -11,7 +11,6 @@ D|Nina|Oh, dann bin ich zu spät! Ich komme zehn vor zehn.|Oh, then I’m too la
 D|Paul|Kein Problem. Wir sind um Viertel nach zehn im Raum.|No problem. We are in the room at quarter past ten.
 L|What time does the course start?|Um zehn Uhr.|Um halb zehn.|Um Viertel vor zehn.
 L|What time does Nina arrive?|Zehn vor zehn.|Halb zehn.|Viertel nach zehn.
-W|Write a message to a friend: when you meet (give the time in words), and what part of the day it is.|Wir treffen uns um Viertel nach drei am Nachmittag. Bis dann!|treffen, Uhr, Viertel, Nachmittag
 G|time:full; time:halb; time:viertel
 G|num:1-12
 F|Es ist ___ Uhr. (half past nine)|halb zehn|tr:It is half past nine.
@@ -44,7 +43,6 @@ D|Mia|Am Samstag fahre ich mit dem Bus in die Stadt. Am Sonntag bleibe ich zu Ha
 D|Jonas|Gestern war ich schon im Park. Im Frühling ist es dort so schön!|Yesterday I was already in the park. It is so nice there in spring!
 L|What does Mia do on Sunday?|Sie bleibt zu Hause.|Sie fährt in die Stadt.|Sie geht in den Park.
 L|Which season does Jonas mention?|Frühling.|Winter.|Herbst.
-W|Write about your week: what day it is today, what you did yesterday and what you plan for tomorrow.|Heute ist Dienstag. Gestern war ich im Kino. Morgen fahre ich zu meiner Schwester.|heute, gestern, morgen, war
 G|seq:days
 G|tf
 G|date
@@ -86,7 +84,6 @@ D|Sara|Kommst du am Samstag mit einkaufen?|Are you coming shopping with me on Sa
 D|Jonas|Ja, ich komme mit! Ruf mich vorher an.|Yes, I’ll come along! Call me before.
 L|When does Jonas get up?|Um sieben Uhr.|Um neun Uhr.|Um sechs Uhr.
 L|What does Jonas do in the evening?|Er kocht und sieht fern.|Er arbeitet.|Er geht einkaufen.
-W|Write your daily routine in four sentences. Use at least two separable verbs and one time expression.|Ich stehe um sechs Uhr auf. Dann ziehe ich mich an. Am Abend räume ich die Wohnung auf. Ich rufe meine Mutter an.|aufstehe, anziehe, aufräume, anrufe
 G|sep:aufstehen,anziehen,anrufen,mitkommen,fernsehen,einkaufen
 G|conj:arbeiten,kochen
 G|qa
@@ -113,7 +110,6 @@ D|Mina|Ich lese ein Buch und sehe die Berge. Und du?|I read a book and look at t
 D|Ben|Ich wasche das Auto am Samstag und gebe meiner Schwester das Buch.|I wash the car on Saturday and give my sister the book.
 L|Where does Mina drive at the weekend?|Zum See.|Zur Arbeit.|Zur Schule.
 L|What does Ben do on Saturday?|Er wäscht das Auto.|Er liest ein Buch.|Er schläft lange.
-W|Write three sentences about your weekend with one verb from each group: schlafen/fahren, geben/nehmen, lesen/sehen.|Am Samstag schlafe ich lange. Ich fahre mit dem Zug. Ich lese ein Buch und gebe es meinem Bruder.|schlafe, fahre, lese, gebe
 G|conj:schlafen,fahren,waschen,geben,lesen,sehen,nehmen
 G|tf
 F|Du ___ am Wochenende lange. (sleep)|schläfst|tr:You sleep long at the weekend.
@@ -138,7 +134,6 @@ D|Lukas|Toll! Hast du Lust zu schwimmen?|Great! Do you feel like swimming?
 D|Anh|Nein, leider nicht. Ich fotografiere lieber. Wir treffen uns im Park.|No, unfortunately not. I prefer photographing. Let’s meet in the park.
 L|What does Anh like to do most?|Singen und tanzen.|Schwimmen.|Computerspiele spielen.
 L|Why doesn’t Anh want to swim?|Sie fotografiert lieber.|Sie hat keine Zeit.|Sie ist krank.
-W|Write three sentences about your hobbies using gern, a verb and one place or time.|Ich spiele gern Fußball am Samstag. Ich höre gern Musik zu Hause. Ich wandere gern im Sommer.|gern, spiele, höre, wandere
 G|pf:spielen,schwimmen,tanzen,singen
 G|conj:spielen,tanzen,schwimmen
 G|qa

@@ -11,7 +11,6 @@ D|Sprecherin|Am Sonntag scheint die Sonne wieder. Es sind 22 Grad.|On Sunday the
 D|Sprecherin|Achtung: Am Nachmittag kann es ein Gewitter geben.|Attention: in the afternoon there may be a thunderstorm.
 L|What is the weather like on Sunday?|Sonnig, 22 Grad.|Regnerisch, kalt.|Schneit es.
 L|What could happen in the afternoon?|Ein Gewitter.|Ein Regenbogen.|Schnee.
-W|Describe the weather today in two sentences: the weather and the temperature in degrees.|Heute ist es windig und kühl. Es sind zwölf Grad.|windig, kühl, Grad, Es ist
 G|tf
 G|match
 F|Heute ___ die Sonne. (is shining)|scheint|tr:The sun is shining today.
@@ -42,7 +41,6 @@ D|Clara|Ein Zelt ist billiger. Und ich möchte auch schnorcheln.|A tent is cheap
 D|Emil|Dann besichtigen wir die Küste und machen Urlaub in der Natur.|Then we’ll visit the coast and have a holiday in nature.
 L|Where does Clara want to go?|Ans Meer, im Süden.|Auf den Berg, im Norden.|Aufs Land, im Osten.
 L|What does Clara want to do?|Schnorcheln.|Skifahren.|Tauchen im See.
-W|Write three sentences about a holiday you would like: where (direction), what you would book, and one activity.|Ich möchte im Norden Urlaub machen. Ich buche ein Hotel am Meer. Ich möchte schwimmen und die Natur besichtigen.|Urlaub, buchen, Norden, besichtigen
 G|conj:reisen,buchen
 G|qa
 G|pf:reisen,buchen
@@ -79,7 +77,6 @@ D|Tom|Das stimmt nicht! Die Musik ist sehr gut.|That’s not true! The music is 
 D|Mia|Genau, die Musik ist toll. Aber der Film ist nicht einfach.|Exactly, the music is great. But the film is not easy.
 L|What does Tom think of his favourite film?|Er findet ihn spannend.|Er findet ihn langweilig.|Er findet ihn kompliziert.
 L|Does Mia agree with Tom at first?|Nein, sie findet Krimis langweilig.|Ja, sie findet Krimis spannend.|Ja, sie liebt Krimis.
-W|Write what your favourite food is and give one opinion, one agreement and one disagreement.|Mein Lieblingsessen ist Pho. Ich finde es sehr lecker. Das stimmt! Das ist nicht richtig.|Lieblingsessen, finde, stimmt, richtig
 G|conj:finden,denken,glauben
 G|akk
 G|qa

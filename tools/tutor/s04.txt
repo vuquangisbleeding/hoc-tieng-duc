@@ -12,7 +12,6 @@ D|Lena|Gibt es einen Balkon oder einen Garten?|Is there a balcony or a garden?
 D|Vermieter|Einen Balkon, ja. Der Garten ist im Erdgeschoss.|A balcony, yes. The garden is on the ground floor.
 L|On which floor is the living room?|Im ersten Stock.|Im Erdgeschoss.|Im Keller.
 L|What does the flat have?|Drei Zimmer, eine Küche und ein Badezimmer.|Zwei Zimmer und eine Garage.|Vier Zimmer und einen Dachboden.
-W|Describe your home: number of rooms, your favourite room and one thing you have there.|Meine Wohnung hat drei Zimmer. Mein Lieblingszimmer ist die Küche. Ich habe einen Balkon.|Wohnung, Zimmer, Küche, Balkon
 G|poss
 G|art
 F|Das ist ___ Küche. (our, feminine)|unsere|tr:This is our kitchen.
@@ -50,7 +49,6 @@ D|Lea|Die liegen unter dem Sofa im Wohnzimmer.|They are under the sofa in the li
 D|Max|Danke! Und das Waschbecken ist hinten im Bad, oder?|Thanks! And the washbasin is at the back of the bathroom, right?
 L|Where is the key?|Auf dem Tisch.|Im Schrank.|Unter dem Bett.
 L|Where are the carpets?|Unter dem Sofa.|Auf dem Stuhl.|Neben dem Herd.
-W|Describe where three things are in your room using auf, unter, neben and the dative articles.|Der Stuhl steht neben dem Bett. Die Lampe ist auf dem Tisch. Der Teppich liegt unter dem Sofa.|neben, auf, unter, dem, der
 G|dat:auf,unter,neben
 G|conj:stehen,liegen,stellen
 F|Die Lampe steht ___ Tisch. (on, dative)|auf dem|tr:The lamp is on the table.
@@ -95,7 +93,6 @@ D|Anna|Das stimmt. Und die Lampe? Gefällt dir die?|That’s true. And the lamp?
 D|Tom|Nein, die ist mir zu hässlich. Die blaue ist schöner.|No, that one is too ugly for me. The blue one is nicer.
 L|What colour is the sofa?|Grau.|Blau.|Braun.
 L|What does Tom think of the lamp?|Sie ist zu hässlich.|Sie ist gemütlich.|Sie ist billig.
-W|Write three opinions about your room using gefallen and two adjectives or colours.|Mir gefällt mein Zimmer sehr. Die Wand ist gelb. Das Bett ist klein, aber gemütlich.|gefällt, gelb, klein, gemütlich
 G|conj:gefallen,finden
 G|tf
 F|Das Sofa ___ mir. (I like it)|gefällt|tr:I like the sofa.
@@ -118,7 +115,6 @@ D|Paul|Nein, leider keinen Balkon. Dafür gibt es einen großen Garten.|No, unfo
 D|Julia|Gut! Wann ziehen wir um?|Good! When do we move?
 L|Does the flat have a balcony?|Nein, keinen Balkon.|Ja, einen großen Balkon.|Ja, zwei Balkone.
 L|Is the rent high?|Nein, nicht hoch.|Ja, sehr hoch.|Ja, leider.
-W|Write a short message to a friend about a flat: one thing that is not nice, one thing you have no, and one thing you rent.|Die Wohnung ist nicht schön. Sie hat keinen Garten. Ich miete eine Wohnung im Zentrum.|nicht, keinen, mieten, Wohnung
 G|kein
 G|akk
 G|tf
@@ -151,7 +147,6 @@ D|Sara|Ich fahre mit dem Bus. Die Haltestelle ist vor dem Haus.|I take the bus. 
 D|Ali|Schön! Und die Wohnung ist nicht weit von der Schule?|Nice! And the flat is not far from the school?
 L|How does Sara travel to work?|Mit dem Bus.|Mit dem Auto.|Zu Fuß.
 L|Who does Sara live with?|Mit einer Freundin.|Bei ihren Eltern.|Allein.
-W|Write two sentences: where you live (use bei or mit), and how you travel to school (use mit or zu).|Ich wohne bei meiner Schwester. Ich fahre mit dem Bus zur Schule.|wohne, bei, mit, dem, zur
 G|dat:mit,bei,aus,von,zu,nach
 G|match
 F|Ich wohne ___ meinen Eltern. (with, dative)|bei|tr:I live with my parents.
