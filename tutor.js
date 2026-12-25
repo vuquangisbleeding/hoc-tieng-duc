@@ -157,7 +157,7 @@ function genDrills(k,limit=8){
     if(type==="poss"){const P=[["mein","my"],["dein","your"],["unser","our"],["Ihr","your (formal)"],["sein","his"]];
       nounsFrom(x=>x.w.t==="n"&&!!x.w.a&&!x.w.w.includes(" "),4).forEach(x=>{const [p,vi]=pick(P),plOnly=/plural only/.test(x.w.pl||""),ok=plOnly||x.w.a==="die"?p+"e":p;
         out.push({type:"mc",q:`<p class="qlabel">Choose the correct form</p><div class="tsent">Das ${plOnly?"sind":"ist"} <span class="tgap">___</span> ${esc(x.w.w)}.</div><div class="small center">(${vi} · ${esc(x.w.m)})</div>`,layout:"g3",fixed:true,
-          opts:[p,p+"e",p+"en"].map(o=>({h:o,ok:o===ok})),w:x,after:`Das ${plOnly?"sind":"ist"} <b>${ok} ${esc(x.w.w)}</b>. ${ok.endsWith("e")?"Feminine / plural → add -e.":"Masculine / neuter → add nothing."}`})})}
+          opts:[p,p+"e",p+"en"].map(o=>({h:o,ok:o===ok})),w:x,tr:`${plOnly?"These are":"This is"} ${vi} ${x.w.m}.`,after:`Das ${plOnly?"sind":"ist"} <b>${ok} ${esc(x.w.w)}</b>. ${ok.endsWith("e")?"Feminine / plural → add -e.":"Masculine / neuter → add nothing."}`})})}
     if(type==="dat"){const preps=arg.split(",");
       nounsFrom(x=>x.w.t==="n"&&!!x.w.a&&!x.w.w.includes(" ")&&!/plural only/.test(x.w.pl||""),4).forEach(x=>{const p=pick(preps),ok=x.w.a==="die"?"der":"dem";
         out.push({type:"mc",q:`<p class="qlabel">Where? (Wo?) → Dativ</p><div class="tsent">${esc(p)} <span class="tgap">___</span> ${esc(x.w.w)}</div><div class="small center">(${esc(x.w.m)} – ${x.w.a})</div>`,layout:"g3",fixed:true,
@@ -235,7 +235,7 @@ function toTyped(it){
   else if(/Choose the correct gender|Which article\?/.test(it.q||"")){const qb=(it.q.match(/<div class="qbig[^"]*">([\s\S]*?)<\/div>/)||[])[1];if(qb){const bare=(it.w&&it.w.w&&it.w.w.w)||stripH(qb).replace(/^(der|die|das)\s+/i,"");sent="___ "+bare}}
   if(!sent)return it;
   let why;try{if(it.w&&it.w.w&&V.genderHint)why=V.genderHint(it.w.w)||undefined}catch(e){}
-  const cue=it.w&&it.w.w&&it.w.w.m?`${it.w.w.w} = ${it.w.w.m}`:"";
+  const cue=it.tr||(it.w&&it.w.w&&it.w.w.m?`${it.w.w.w} = ${it.w.w.m}`:"");
   return{type:"fill",sent,ans:[ans],hint:"",tr:cue,after:it.after,sayAfter:it.sayAfter,w:it.w,why};
 }
 function buildStep(k,st){return (buildStepRaw(k,st)||[]).map(toTyped)}
