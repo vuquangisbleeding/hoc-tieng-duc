@@ -22,6 +22,10 @@ F|Mein ___ ist sehr nett. (colleague, male)|Kollege|Kollegen||Kollegin
 F|Er arbeitet im ___. (office)|Büro|Büros||Büroe
 F|Die ___ hat einen Termin. (boss, female)|Chefin|Chef||Kollegin
 F|Meine Mutter ist ___. (doctor, female)|Ärztin|tr:My mother is a doctor.
+F|Ich finde, ___ Büro ist groß.|das|tr:I think the office is big.|der|die
+F|Ich finde, ___ Firma ist neu.|die|tr:I think the company is new.|der|das
+F|Ich finde, ___ Beruf ist interessant.|der|tr:I think the job is interesting.|die|das
+F|Ich finde, ___ Chef ist nett.|der|tr:I think the boss is nice.|die|das
 
 =30|Emails & letters|E-Mail; Betreff; Empfänger; Absender; Anhang; senden; löschen; schreiben; Termin; sehr geehrte Frau; sehr geehrter Herr; Mit freundlichen Grüßen; Viele Grüße; Liebe Grüße; liebe; Alles Gute!; Gruß
 N|<b>Formal</b>: <b>Sehr geehrte Frau Schmidt,</b> / <b>Sehr geehrter Herr Weber,</b> / <b>Sehr geehrte Damen und Herren,</b> (ladies and gentlemen). Close with <b>Mit freundlichen Grüßen</b> (kind regards).
@@ -43,6 +47,9 @@ F|___ Herr Müller, ich hoffe, es geht Ihnen gut. (formal)|Sehr geehrter|Liebe||
 F|Das ist im ___ (attachment in the email)|Anhang|Betreff||Empfänger
 F|Ich ___ die Nachricht. (delete)|lösche|löschst||löscht
 F|___ Anna, wie geht es dir? (dear)|Liebe|tr:Dear Anna, how are you?
+F|Ich finde, ___ E-Mail ist kurz.|die|tr:I think the email is short.|der|das
+F|Ich finde, ___ Anhang ist groß.|der|tr:I think the attachment is big.|die|das
+F|Ich finde, ___ Termin ist morgen.|der|tr:I think the appointment is tomorrow.|die|das
 
 =31|Modal verbs, the perfect tense & years|können; müssen; dürfen; wollen; sollen; möchten; mögen; wissen; kennen; machen; gehen; schenken; bekommen; besuchen; Geburtstag; geboren; gestorben
 N|<b>Modal verbs</b> (can, must, may, want, should, would like): the main verb goes to the <b>end</b> in an infinitive. <b>Ich kann gut Deutsch sprechen.</b> / <b>Du musst früh aufstehen.</b> / <b>Wir möchten einen Kaffee trinken.</b>
@@ -64,5 +71,6 @@ F|Wir ___ einen Kaffee trinken. (would like to)|möchten|möchtet||mögen
 F|Gestern ___ ich einen Kuchen ___. (made, perfect)|habe … gemacht|bin … gemacht||habe … machen
 F|Am Montag ___ er nach Berlin ___. (went, perfect)|ist … gegangen|hat … gegangen||ist … gehen
 F|Ich ___ gut tanzen. (can)|kann|tr:I can dance well.
+F|Ich finde, ___ Geburtstag ist schön.|der|tr:I think the birthday is nice.|die|das
 
 =32|Review · Unit 7|*

@@ -22,6 +22,10 @@ F|Hier sind zwei ___. (eggs)|Eier|Ei||Eies
 F|Kannst du ___ Kuchen holen? (a, masculine)|einen|ein||eine
 F|In der Küche ist ___ Apfel (der).|ein|tr:In the kitchen is an apple.
 F|Das ist ___ Brot. (das)|ein|tr:That is a loaf of bread.
+F|Ich finde, ___ Banane ist gelb.|die|tr:I think the banana is yellow.|der|das
+F|Ich finde, ___ Käse ist lecker.|der|tr:I think the cheese is tasty.|die|das
+F|Ich finde, ___ Ei ist klein.|das|tr:I think the egg is small.|der|die
+F|Ich finde, ___ Gemüse ist gesund.|das|tr:I think the vegetables are healthy.|der|die
 
 =10|Drinks & the café|Getränk; trinken; essen; Wasser; Kaffee; Tee; Milch; Saft; Bier; Wein; Cola; Mineralwasser; Orangensaft; Durst; Hunger; Restaurant; Café; Speisekarte; Kellner; Rechnung; Glas; Tasse; bestellen; Menü; Gäste; Getränke; Trinkgeld; Nachtisch; Speise; bereit; köstlich
 N|<b>Ordering</b>: <b>Ich habe Hunger / Durst</b> (I am hungry / thirsty). <b>Ich möchte … bitte</b> = I would like … please. <b>Ich nehme …</b> = I’ll take … . <b>Was trinkst du gern?</b> = What do you like to drink?
@@ -44,6 +48,10 @@ F|Sie möchte ___ Wasser. (a)|ein|einen||eine
 F|Wir essen ___ Brot.|kein|keinen||keine
 F|Ich habe ___ Durst. (I am not thirsty)|keinen|keine||kein
 F|Ich möchte ___ Tee. (der)|einen|tr:I would like a tea.
+F|Ich finde, ___ Milch ist kalt.|die|tr:I think the milk is cold.|der|das
+F|Ich finde, ___ Wasser ist gut.|das|tr:I think the water is good.|der|die
+F|Ich trinke gern ___ Wein.|den|tr:I like drinking wine. (accusative)|der|die
+F|Ich finde, ___ Rechnung ist teuer.|die|tr:I think the bill is expensive.|der|das
 
 =11|Shopping, prices & numbers up to 900|kaufen; einkaufen; Geschäft; Laden; Supermarkt; Bäckerei; Markt; Preis; kosten; Geld; Euro; Cent; bezahlen; Kasse; Kilo; Stück; Packung; brauchen; Bargeld; Kreditkarte; Rückgeld; Karte; einundzwanzig; zweiundzwanzig; dreiundzwanzig; vierundzwanzig; fünfundzwanzig; sechsundzwanzig; siebenundzwanzig; achtundzwanzig; neunundzwanzig; zweihundert; dreihundert; vierhundert; fünfhundert; sechshundert; siebenhundert; achthundert; neunhundert
 N|<b>Prices</b>: <b>Was kostet das?</b> / <b>Wie viel kostet …?</b> = How much does … cost? <b>Das macht …</b> = That comes to … . <b>Stimmt so</b> = keep the change. Numbers 21–99 are written as one word: <b>einundzwanzig</b> (21), <b>dreißig</b> (30), <b>neunzig</b> (90).
@@ -68,5 +76,9 @@ F|Wie viel ___ das Brot? (does it cost)|kostet|kosten||bezahlt
 F|Ich zahle ___ Karte. (with card)|mit der|mit dem||mit den
 F|Ich kaufe ___ Packung Milch. (die)|eine|tr:I am buying a pack of milk.
 F|Das kostet ___ Euro. (21)|einundzwanzig|tr:That costs 21 euros.
+F|Ich finde, ___ Preis ist hoch.|der|tr:I think the price is high.|die|das
+F|Ich finde, ___ Supermarkt ist groß.|der|tr:I think the supermarket is big.|die|das
+F|Ich finde, ___ Geschäft ist klein.|das|tr:I think the shop is small.|der|die
+F|Ich finde, ___ Kasse ist neu.|die|tr:I think the till is new.|der|das
 
 =12|Review · Unit 3|*

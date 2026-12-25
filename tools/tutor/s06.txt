@@ -20,6 +20,10 @@ F|Am Himmel ist ein ___. (rainbow)|Regenbogen|Regen||Gewitter
 F|Es ___ 25 ___. (it is 25 degrees)|ist … Grad|sind … Grad||hat … Grad
 F|Der Himmel ist ___. (cloudy)|wolkig|wolke||windig
 F|Heute ___ die Sonne. (shine)|scheint|tr:Today the sun is shining.
+F|Ich finde, ___ Sonne ist warm.|die|tr:I think the sun is warm.|der|das
+F|Ich finde, ___ Regen ist kalt.|der|tr:I think the rain is cold.|die|das
+F|Ich finde, ___ Wetter ist gut.|das|tr:I think the weather is good.|der|die
+F|Ich finde, ___ Himmel ist blau.|der|tr:I think the sky is blue.|die|das
 
 =26|Holidays & the four directions|Norden; Süden; Westen; Osten; Urlaub; reisen; Reise; buchen; Hotel; Meer; Strand; Berg; See; Küste; Zelt; Natur; besichtigen; tauchen; schnorcheln; Skifahren; Schlittschuhlaufen; Koffer
 N|<b>im Norden / im Süden / im Westen / im Osten</b> = in the north/south/west/east. Use <b>nach Süden</b> / <b>in den Süden</b> for direction. <b>der Norden</b>, <b>der Süden</b> are masculine.
@@ -43,6 +47,10 @@ F|Ich ___ ein Hotel. (book)|buche|buchst||buchen
 F|Wir ___ die Stadt. (visit)|besichtigen|besichtigt||besichtige
 F|Das Zelt steht am ___. (sea)|Meer|Meere||Meerer
 F|Wir fahren ___ Süden. (to the south)|in den|tr:We are travelling to the south.
+F|Ich finde, ___ Strand ist schön.|der|tr:I think the beach is nice.|die|das
+F|Ich finde, ___ Berg ist hoch.|der|tr:I think the mountain is high.|die|das
+F|Ich finde, ___ Meer ist blau.|das|tr:I think the sea is blue.|der|die
+F|Ich finde, ___ Reise ist lang.|die|tr:I think the trip is long.|der|das
 
 =27|Favourite things, opinions & agreeing|Lieblingsfilm; Lieblingsbuch; Lieblingsmusik; Lieblingslied; Lieblingsessen; Lieblingsgetränk; Lieblingsfarbe; finden; denken; glauben; kompliziert; einfach; schwer; leicht; interessant; spannend; langweilig; freundlich; nett; natürlich; genau; richtig; falsch; Unsinn; Quatsch
 N|<b>Wie findest du …?</b> = What do you think of …? <b>Ich finde ihn / sie / es … .</b> = I find him/her/it … . <b>Ich denke …</b> / <b>Ich glaube …</b> = I think … / I believe … .
@@ -67,5 +75,6 @@ F|Ich habe ___ Lieblingsessen. (my, neuter, accusative)|mein|meine||meinen
 F|Das stimmt ___. (not)|nicht|kein||keine
 F|Die Aufgabe ist ___ schwer. (too)|zu|nicht||genau
 F|Mein ___ ist Pho. (favourite food)|Lieblingsessen|tr:My favourite food is pho.
+F|Ich finde, ___ Quatsch ist doof.|der|tr:I think that nonsense is silly.|die|das
 
 =28|Review · Unit 6|*

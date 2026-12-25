@@ -21,6 +21,10 @@ F|Die Wohnung hat ___ Balkon. (a)|einen|ein||eine
 F|Das ___ ist im Erdgeschoss. (the living room, Wohnzimmer)|Wohnzimmer|Zimmer||Keller
 F|Der ___ ist im dritten Stock. (attic)|Dachboden|Keller||Garten
 F|Das ___ ist im ersten Stock. (das)|Wohnzimmer|tr:The living room is on the first floor.
+F|Ich finde, ___ Küche ist schön.|die|tr:I think the kitchen is nice.|der|das
+F|Ich finde, ___ Balkon ist groß.|der|tr:I think the balcony is big.|die|das
+F|Ich finde, ___ Garten ist grün.|der|tr:I think the garden is green.|die|das
+F|Ich finde, ___ Keller ist dunkel.|der|tr:I think the cellar is dark.|die|das
 
 =14|Furniture & where things are (dative)|Schrank; Sofa; Couch; Couchtisch; Tisch; Stuhl; Bett; Fernseher; Lampe; Teppich; Regal; Küchenschrank; Herd; Kühlschrank; Spüle; Waschmaschine; Dusche; Badewanne; Waschbecken; Spiegel; hinten; vorne; Möbel; Schlüssel
 N|<b>Wo ist …?</b> = Where is …? Answer with the <b>dative</b> after a location preposition: <b>Der Schlüssel ist auf dem Tisch.</b> / <b>Die Lampe hängt über dem Sofa.</b>
@@ -43,6 +47,10 @@ F|Der Stuhl steht ___ Schrank. (next to)|neben dem|neben den||neben das
 F|Ich lege den Schlüssel ___ Regal. (on, accusative — where to?)|auf das|auf dem||auf den
 F|Das Bad ist ___ Wohnzimmer. (behind)|hinter dem|hinter den||hinter das
 F|Der Teppich liegt ___ dem Sofa. (under)|unter|tr:The carpet lies under the sofa.
+F|Ich finde, ___ Sofa ist bequem.|das|tr:I think the sofa is comfortable.|der|die
+F|Ich finde, ___ Lampe ist hell.|die|tr:I think the lamp is bright.|der|das
+F|Ich finde, ___ Schrank ist groß.|der|tr:I think the cupboard is big.|die|das
+F|Ich finde, ___ Bett ist weich.|das|tr:I think the bed is soft.|der|die
 
 =15|Colours, furniture style & opinions|gefallen; schön; hässlich; billig; teuer; groß; klein; hell; dunkel; alt; neu; gemütlich; praktisch; lila; rot; blau; grün; gelb; schwarz; weiß; grau; braun; orange; rosa; Farbe
 N|<b>Wie gefällt dir …?</b> = How do you like …? <b>Es gefällt mir.</b> = I like it. <b>Gefällt mir sehr.</b> = I like it a lot. <b>Gefällt mir nicht.</b> = I don’t like it. <b>Gefällt mir überhaupt nicht.</b> = I don’t like it at all.
@@ -66,6 +74,7 @@ F|Die Wand ist ___. (blue)|blau|blaue||blauen
 F|Der Stuhl ist ___ und billig. (ugly)|hässlich|hässliche||hässlicher
 F|Das Bad ist ___ und hell. (new)|neu|neue||neuen
 F|Das Auto ist ___. (blue)|blau|tr:The car is blue.
+F|Ich finde, ___ Farbe ist schön.|die|tr:I think the colour is nice.|der|das
 
 =16|Nicht, kein & renting a flat|kein; nicht; Miete; mieten; Vermieter; umziehen; putzen; Tür; Fenster; Wand; Bild; Heizung; Aufzug
 N|<b>nicht</b> negates adjectives, verbs and whole sentences: <b>Die Küche ist nicht klein.</b> / <b>Das Auto ist nicht neu.</b> <b>kein / keine</b> negates a noun: <b>Ich habe keinen Balkon.</b> / <b>Sie hat keine Küche.</b>
@@ -89,6 +98,10 @@ F|Das Bad ist ___ dunkel. (not)|nicht|keinen||keine
 F|Wir mieten ___ Wohnung. (a)|eine|ein||einen
 F|Der Vermieter putzt ___ Fenster. (the)|die|den||das
 F|Die Wohnung ist ___ klein. (not)|nicht|tr:The flat is not small.
+F|Ich finde, ___ Tür ist offen.|die|tr:I think the door is open.|der|das
+F|Ich finde, ___ Fenster ist groß.|das|tr:I think the window is big.|der|die
+F|Ich finde, ___ Wand ist weiß.|die|tr:I think the wall is white.|der|das
+F|Ich finde, ___ Bild ist schön.|das|tr:I think the picture is nice.|der|die
 
 =17|Dative prepositions: mit, bei, aus, von, zu, nach|mit; bei; aus; von; zu@a1-gioi-tu; nach; in; an; auf; unter; neben; vor; hinter; zwischen
 N|<b>Dativ</b> (indirect object/after some prepositions). Some prepositions always take the dative: <b>mit</b> (with), <b>bei</b> (at), <b>aus</b> (from), <b>von</b> (from/of), <b>zu</b> (to), <b>nach</b> (to a town or country, without article). Example: <b>Ich wohne bei meinen Eltern.</b> / <b>Er kommt aus dem Keller.</b>

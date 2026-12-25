@@ -23,6 +23,9 @@ F|Das ist ___ Kind. (her, child — neuter)|ihr|ihre||seine
 G|poss
 G|art
 F|Das ist ___ Bruder. (her)|ihr|tr:This is her brother.
+F|Ich mag ___ Familie sehr.|die|tr:I like my family very much.|der|das
+F|Ich finde, ___ Freund ist nett.|der|tr:I think the friend is nice.|die|das
+F|Ich finde, ___ Baby ist süß.|das|tr:I think the baby is cute.|der|die
 
 =6|Married, numbers 13–20 & phone numbers|verheiratet; ledig; geschieden; Familienstand; Telefonnummer; Hausnummer; Postleitzahl; Stadt; Unterschrift; Adresse; wohnen; Wohnort; Datum; dreizehn; vierzehn; fünfzehn; sechzehn; siebzehn; achtzehn; neunzehn; zwanzig; sein@a1-dong-tu-1; haben@a1-dong-tu-1
 N|<b>Bist du verheiratet?</b> = Are you married? <b>Ich bin verheiratet / ledig / geschieden.</b> = I am married / single / divorced. <b>Ich habe einen Freund</b> = I have a boyfriend.
@@ -46,6 +49,9 @@ F|Wir ___ zwanzig Jahre alt. (we are)|sind|bin||seid
 F|Du ___ ledig. (you are)|bist|ist||seid
 F|Ihr ___ Kinder. (you have, plural)|habt|hat||haben
 F|Ich habe ___ Freund. (a)|einen|tr:I have a boyfriend.
+F|Ich finde, ___ Stadt ist groß.|die|tr:I think the city is big.|der|das
+F|Ich finde, ___ Datum ist heute.|das|tr:I think the date is today.|der|die
+F|Ich finde, ___ Familienstand ist wichtig.|der|tr:I think the marital status is important.|die|das
 
 =7|Languages, possessives & spelling|Französisch; Portugiesisch; Chinesisch; Spanisch; buchstabieren; lernen; verstehen; Wort; Satz; Frage; mein; dein; unser; Ihr; Haus
 N|<b>Languages</b>: <b>Ich spreche Französisch / Spanisch / Chinesisch.</b> Use a capital letter. <b>Ich spreche ein bisschen …</b> = I speak a little …. <b>Welche Sprachen sprichst du?</b> = Which languages do you speak?
@@ -66,5 +72,8 @@ F|Sind das ___ Eltern? (your, formal)|Ihre|Ihr||Ihren
 F|Das ist ___ Haus. (our, neuter)|unser|unsere||unseren
 F|Wir lernen ___ Sprache. (our)|unsere|unser||unseren
 G|pf:lernen,arbeiten,wohnen
+F|Ich finde, ___ Wort ist lang.|das|tr:I think the word is long.|der|die
+F|Ich finde, ___ Satz ist einfach.|der|tr:I think the sentence is simple.|die|das
+F|Ich finde, ___ Frage ist schwer.|die|tr:I think the question is hard.|der|das
 
 =8|Review · Unit 2|*
