@@ -18,7 +18,7 @@ W|Write four sentences about your family: who lives with you, one grandparent, o
 F|Das ist ___ Vater. (my, father)|mein|meine||dein
 F|Das ist ___ Mutter. (my, mother)|meine|mein||meiner
 F|Ich habe einen ___. (brother)|Bruder|Schwester||Mutter
-F|Das sind ___ Eltern. (our)|unsere|unser||unseres
+F|Das sind ___ Eltern. (our)|unsere|tr:These are our parents.|unser|unseres
 F|Das ist ___ Kind. (her, child — neuter)|ihr|ihre||seine
 G|poss
 G|art
