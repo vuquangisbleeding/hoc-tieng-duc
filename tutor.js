@@ -482,7 +482,10 @@ R.type=(it,box)=>{
   box.querySelector('[data-t="idk"]').onclick=()=>{inp.value="";submit(true)};
   const submit=(gaveUp)=>{if(it.answered)return;const v=inp.value;
     if(it.check){const ok=!gaveUp&&it.check(v);inp.classList.add(ok?"right":"wrong");answer(it,ok,(ok?"":`You wrote: <b>${esc(v||"(empty)")}</b><br>`)+(it.after||""),{say:it.sayAfter||(it.say&&it.say.text),override:!gaveUp});return}
-    if(it.w&&it.art){const r=V.check(v,it.w.w,!!it.w.w.a);inp.classList.add(r.ok?"right":"wrong");answer(it,r.ok,(r.ok?"":`Answer: <b>${V.termHtml(it.w.w)}</b>. `)+(r.msg||""),{say:V.term(it.w.w),override:!gaveUp&&!r.ok&&r.near});return}
+    if(it.w&&it.art){
+      // Number entries are stored as digits (16) with the German word in m (sechzehn): accept the German word.
+      const numW=/^[\d.,\s]+$/.test(it.w.w.w)&&!!it.w.w.m&&/^[A-Za-zÄÖÜäöüß]+$/.test(it.w.w.m);
+      const r=numW?{ok:v.trim().toLowerCase()===it.w.w.m.toLowerCase(),msg:"",near:false,_word:it.w.w.m}:V.check(v,it.w.w,!!it.w.w.a);inp.classList.add(r.ok?"right":"wrong");answer(it,r.ok,(r.ok?"":`Answer: <b>${r._word?esc(r._word):V.termHtml(it.w.w)}</b>. `)+(r.msg||""),{say:V.term(it.w.w),override:!gaveUp&&!r.ok&&r.near});return}
     const r=gaveUp?{v:"bad"}:cmp(v,it.ans),ok=r.v==="ok";inp.classList.add(ok?"right":"wrong");
     answer(it,ok,(ok?"":`You wrote: <b>${esc(v||"(empty)")}</b> ${cmpMsg(r)}<br>`)+(it.after||`Answer: <b>${esc(it.ans[0])}</b>`),{say:it.sayAfter,override:!gaveUp,info:false})};
   document.getElementById("tform").onsubmit=e=>{e.preventDefault();submit(false)}};
