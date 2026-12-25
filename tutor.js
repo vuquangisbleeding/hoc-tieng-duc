@@ -509,7 +509,9 @@ R.cloze=(it,box)=>{
   // If a possessive sits right before the bracketed noun (Mein [Onkel]), blank both the possessive and the noun.
   const POSS=/^(mein|meine|meinen|meinem|meiner|meins|dein|deine|deinen|deinem|deiner|sein|seine|seinen|seinem|seiner|ihr|ihre|ihren|ihrem|ihrer|unser|unsere|unseren|unserem|unserer|euer|eure|euren|eurem|eurer)$/i;
   if(parts.length===3){const pre=parts[0],idx=pre.search(/\S+\s*$/),tok=idx>=0?pre.slice(idx).trim():"";
-    if(tok&&POSS.test(tok)){parts=[pre.slice(0,idx),tok,pre.slice(idx+tok.length),parts[1],parts[2]]}}
+    if(tok&&POSS.test(tok)){parts=[pre.slice(0,idx),tok,pre.slice(idx+tok.length),parts[1],parts[2]]}
+    // Noun after an article (ein/einen/der…): the learner types the article together with the noun.
+    else if(tok&&/^(ein|eine|einen|einem|einer|eines|kein|keine|keinen|keinem|keiner|der|die|das|den|dem|des)$/i.test(tok)){parts=[pre.slice(0,idx),tok+" "+parts[1],parts[2]]}}
   const blanks=parts.filter((_,i)=>i%2);let b=0;
   box.innerHTML=`<p class="qlabel">Fill in the missing word</p><div class="cloze">${parts.map((p,i)=>i%2?`<input class="blank" data-b="${b++}" data-kbd="1" autocomplete="off" autocapitalize="off" spellcheck="false" style="width:${Math.max(5,p.length+2)}ch" aria-label="Blank">`:esc(p)).join("")}</div>
     <div class="small center">${esc(w.exv||"")}</div><div class="small center">Hint: <b>${esc(w.m)}</b>${w.t==="v"?" – remember to conjugate the verb":""}</div>
