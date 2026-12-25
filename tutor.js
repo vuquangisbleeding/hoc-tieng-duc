@@ -759,7 +759,19 @@ function finish(){
       ${allDone&&k.n===KITS.length?"<p><b>Congratulations! You have completed LỘ TRÌNH UDEMY, all 7 units of the A1 recap. 🇩🇪</b></p>":allDone?"<p class='small'>You have finished this kit.</p>":"<p class='small'>Some steps are not done — reopen the kit to continue.</p>"}</div>
     <div class="card">${rows}${fluRow}</div>${wrongHtml()}${videosHtml(k,"📺 Finished — listen more on this topic")}
     <div class="row">${nx?`<button class="prim" data-t="kit" data-n="${nx.n}">Kit ${nx.n}: ${esc(nx.t)} →</button>`:""}<button class="ibtn" data-t="home">Tutor page</button></div>`;
+  const stkN=streak();
+  const cheer=allDone?`<p class="small">🔥 Streak: <b>${stkN}</b> ${stkN===1?"day":"days"} in a row</p>`:"";
+  root.insertAdjacentHTML("beforeend",cheer?`<div class="card center">${cheer}</div>`:"");
+  if(allDone&&k.n!==KITS.length)celebrate(p!=null&&p>=90?"🏆":"🎉");
+  if(allDone&&p!=null&&p>=90)celebrate("⭐");
   RUN=null;window.scrollTo({top:0})}
+// Short emoji rain when a kit is finished; purely decorative, removed after ~2.5 s.
+function celebrate(icon){
+  try{SFX.ok()}catch(e){}
+  const layer=document.createElement("div");layer.className="confetti";layer.setAttribute("aria-hidden","true");
+  for(let i=0;i<18;i++){const e=document.createElement("span");e.textContent=i%3?icon:"🎊";
+    e.style.left=(Math.random()*100)+"%";e.style.animationDelay=(Math.random()*0.6)+"s";e.style.animationDuration=(1.6+Math.random()*0.8)+"s";layer.appendChild(e)}
+  document.body.appendChild(layer);setTimeout(()=>layer.remove(),2800)}
 function wrongHtml(){
   const ws=[...new Set(RUN.wrong.filter(it=>it.w).map(it=>it.w))];
   if(!ws.length)return RUN.wrong.length?`<div class="card"><p class="small">You got ${RUN.wrong.length} grammar / listening / reading items wrong. Redo the kit in a few days to remember better.</p></div>`:"";
