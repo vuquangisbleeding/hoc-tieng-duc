@@ -322,8 +322,8 @@ function buildStepRaw(k,st){
     if(k.rv!==2){const pickW=shuffle(ws).sort((a,b)=>(a.w.w.includes(" ")-b.w.w.includes(" "))).slice(0,k.rv?3:Math.min(3,ws.length));
       pickW.forEach(x=>items.push(typeWord(x)));
       const cl=shuffle(ws.filter(x=>x.w.ex&&/\[.+?\]/.test(x.w.ex))).sort((a,b)=>(b.w.t==="v")-(a.w.t==="v"))[0];if(cl&&!k.rv)items.push({type:"cloze",w:cl});
-      if(main){const cand=main.d.map(l=>l).filter(l=>{const n=l[1].split(/\s+/).length;return n>=4&&n<=9&&!/[–…„]/.test(l[1])});shuffle(cand).slice(0,2).forEach(l=>items.push({type:"order",l}))}}
-    (k.W||[]).forEach(w=>{const wi={type:"write",wq:w};items.push(wi);if(window.ParaApp&&R.para)items.push({type:"para",from:wi,text:w[1],label:"🎤 Read aloud the text you just wrote",saveTitle:`Kit ${k.n}: ${k.t}`})});return items}
+    }
+  return items}
   return items}
 
 /* ============ Bộ chạy bài ============ */
