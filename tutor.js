@@ -505,10 +505,10 @@ R.fill=(it,box)=>{
     answer(it,all,`Correct sentence: ${full}${msgs.length?"<br>"+msgs.join("<br>"):""}`,{say:((it.say&&it.say.text)||it.sent.split("___").map((p,i)=>p+(it.ans[i]||"")).join("")).replace(/\(.*?\)/g,""),override:msgs.some(m=>/Almost/.test(m))})}};
 R.cloze=(it,box)=>{
   const w=it.w.w;let parts=w.ex.split(/\[(.+?)\]/);
-  // If a possessive sits right before the bracketed noun (Mein [Onkel]), blank the possessive instead: the learner types mein / meine.
+  // If a possessive sits right before the bracketed noun (Mein [Onkel]), blank both the possessive and the noun.
   const POSS=/^(mein|meine|meinen|meinem|meiner|meins|dein|deine|deinen|deinem|deiner|sein|seine|seinen|seinem|seiner|ihr|ihre|ihren|ihrem|ihrer|unser|unsere|unseren|unserem|unserer|euer|eure|euren|eurem|eurer)$/i;
   if(parts.length===3){const pre=parts[0],idx=pre.search(/\S+\s*$/),tok=idx>=0?pre.slice(idx).trim():"";
-    if(tok&&POSS.test(tok)){parts=[pre.slice(0,idx),tok,pre.slice(idx+tok.length)+parts[1]+parts[2]]}}
+    if(tok&&POSS.test(tok)){parts=[pre.slice(0,idx),tok,pre.slice(idx+tok.length),parts[1],parts[2]]}}
   const blanks=parts.filter((_,i)=>i%2);let b=0;
   box.innerHTML=`<p class="qlabel">Fill in the missing word</p><div class="cloze">${parts.map((p,i)=>i%2?`<input class="blank" data-b="${b++}" data-kbd="1" autocomplete="off" autocapitalize="off" spellcheck="false" style="width:${Math.max(5,p.length+2)}ch" aria-label="Blank">`:esc(p)).join("")}</div>
     <div class="small center">${esc(w.exv||"")}</div><div class="small center">Hint: <b>${esc(w.m)}</b>${w.t==="v"?" – remember to conjugate the verb":""}</div>
