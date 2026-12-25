@@ -70,7 +70,6 @@ D|Yuki|Ich habe drei Kurse. Die Nummer ist zwölf!|I have three courses. The num
 L|Where does Mehmet come from?|Aus der Türkei.|Aus Deutschland.|Aus der Schweiz.
 L|Which languages does Yuki speak?|Englisch und ein bisschen Deutsch.|Deutsch und Französisch.|Nur Englisch.
 G|conj:kommen,sprechen,wohnen
-G|pf:machen
 F|Woher ___ du? (where from)|kommst|tr:Where are you from?
 F|Ich ___ aus Österreich.|komme|tr:I come from Austria.
 F|Sie ___ Deutsch. (she speaks)|spricht|tr:She speaks German.

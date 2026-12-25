@@ -97,7 +97,6 @@ F|Das ist ___ Tasche. (my, feminine)|meine|tr:This is my bag.
 F|Sind das ___ Eltern? (your, formal)|Ihre|tr:Are those your parents? (formal)
 F|Das ist ___ Haus. (our, neuter)|unser|tr:This is our house.
 F|Wir lernen ___ Sprache. (our)|unsere|tr:We are learning our language.
-G|pf:lernen,arbeiten,wohnen
 F|Ich finde, ___ Wort ist lang.|das|tr:I think the word is long.|der|die
 F|Ich finde, ___ Satz ist einfach.|der|tr:I think the sentence is simple.|die|das
 F|Ich finde, ___ Frage ist schwer.|die|tr:I think the question is hard.|der|das

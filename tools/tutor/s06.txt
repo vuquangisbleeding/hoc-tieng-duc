@@ -43,7 +43,6 @@ L|Where does Clara want to go?|Ans Meer, im Süden.|Auf den Berg, im Norden.|Auf
 L|What does Clara want to do?|Schnorcheln.|Skifahren.|Tauchen im See.
 G|conj:reisen,buchen
 G|qa
-G|pf:reisen,buchen
 F|Wir fahren im Sommer ___ Süden. (to the south)|in den|tr:In summer we travel to the south.
 F|Die Sonne geht im ___ auf. (east)|Osten|tr:The sun rises in the east.
 F|Ich ___ ein Hotel. (book)|buche|tr:I book a hotel.

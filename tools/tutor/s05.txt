@@ -134,7 +134,6 @@ D|Lukas|Toll! Hast du Lust zu schwimmen?|Great! Do you feel like swimming?
 D|Anh|Nein, leider nicht. Ich fotografiere lieber. Wir treffen uns im Park.|No, unfortunately not. I prefer photographing. Let’s meet in the park.
 L|What does Anh like to do most?|Singen und tanzen.|Schwimmen.|Computerspiele spielen.
 L|Why doesn’t Anh want to swim?|Sie fotografiert lieber.|Sie hat keine Zeit.|Sie ist krank.
-G|pf:spielen,schwimmen,tanzen,singen
 G|conj:spielen,tanzen,schwimmen
 G|qa
 F|Ich ___ gern Musik. (listen to)|höre|tr:I like listening to music.
