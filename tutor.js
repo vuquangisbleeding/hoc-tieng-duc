@@ -504,7 +504,8 @@ R.fill=(it,box)=>{
   document.getElementById("tform").onsubmit=e=>{e.preventDefault();if(it.answered)return;let all=true;const msgs=[];
     ins.forEach((inp,i)=>{const r=cmp(inp.value,[it.ans[i]]),ok=r.v==="ok";inp.classList.add(ok?"right":"wrong");if(!ok){all=false;const m=cmpMsg(r);if(m)msgs.push(m)}});
     const full=it.sent.split("___").map((p,i)=>p+(i<it.ans.length?`<b>${esc(it.ans[i])}</b>`:"")).join("");
-    answer(it,all,`Correct sentence: ${full}${msgs.length?"<br>"+msgs.join("<br>"):""}`,{override:true,say:((it.say&&it.say.text)||it.sent.split("___").map((p,i)=>p+(it.ans[i]||"")).join("")).replace(/\(.*?\)/g,""),override:msgs.some(m=>/Almost/.test(m))})}};
+    const right=all?"":`<div class="small">Correct answer: <b>${it.ans.map(esc).join(" / ")}</b></div>`;
+    answer(it,all,`${right}Correct sentence: ${full}${msgs.length?"<br>"+msgs.join("<br>"):""}`,{override:true,say:((it.say&&it.say.text)||it.sent.split("___").map((p,i)=>p+(it.ans[i]||"")).join("")).replace(/\(.*?\)/g,"")})}};
 R.cloze=(it,box)=>{
   const w=it.w.w;let parts=w.ex.split(/\[(.+?)\]/);
   // If a possessive sits right before the bracketed noun (Mein [Onkel]), blank both the possessive and the noun.
