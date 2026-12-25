@@ -232,7 +232,7 @@ function toTyped(it){
   const ans=stripH(ok.h);let sent=null;
   const ts=(it.q||"").match(/<div class="tsent">([\s\S]*?)<\/div>/);
   if(ts&&/tgap/.test(ts[1]))sent=stripH(ts[1]);
-  else if(/Choose the correct gender|Which article\?/.test(it.q||"")){const qb=(it.q.match(/<div class="qbig[^"]*">([\s\S]*?)<\/div>/)||[])[1];if(qb)sent="___ "+stripH(qb)}
+  else if(/Choose the correct gender|Which article\?/.test(it.q||"")){const qb=(it.q.match(/<div class="qbig[^"]*">([\s\S]*?)<\/div>/)||[])[1];if(qb){const bare=(it.w&&it.w.w&&it.w.w.w)||stripH(qb).replace(/^(der|die|das)\s+/i,"");sent="___ "+bare}}
   if(!sent)return it;
   let why;try{if(it.w&&it.w.w&&V.genderHint)why=V.genderHint(it.w.w)||undefined}catch(e){}
   return{type:"fill",sent,ans:[ans],hint:"",tr:"",after:it.after,sayAfter:it.sayAfter,w:it.w,why};
