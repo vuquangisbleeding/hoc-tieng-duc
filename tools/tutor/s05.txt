@@ -14,11 +14,11 @@ L|What time does Nina arrive?|Zehn vor zehn.|Halb zehn.|Viertel nach zehn.
 W|Write a message to a friend: when you meet (give the time in words), and what part of the day it is.|Wir treffen uns um Viertel nach drei am Nachmittag. Bis dann!|treffen, Uhr, Viertel, Nachmittag
 G|time:full; time:halb; time:viertel
 G|num:1-12
-F|Es ist ___ Uhr. (half past nine)|halb zehn|zehn halb||neun halb
-F|Wir treffen uns ___ acht Uhr. (at eight)|um|bis||von
-F|Ich arbeite ___ 9 bis 17 Uhr. (from … to)|von|um||bis
-F|Das Konzert beginnt ___ Abend. (in the evening)|am|in den||um
-F|Es ist ___ nach zwölf. (quarter past)|Viertel|Zeit||halb
+F|Es ist ___ Uhr. (half past nine)|halb zehn|tr:It is half past nine.
+F|Wir treffen uns ___ acht Uhr. (at eight)|um|tr:We meet at eight o'clock.
+F|Ich arbeite ___ 9 bis 17 Uhr. (from … to)|von|tr:I work from 9 to 5.
+F|Das Konzert beginnt ___ Abend. (in the evening)|am|tr:The concert starts in the evening.
+F|Es ist ___ nach zwölf. (quarter past)|Viertel|tr:It is quarter past twelve.
 F|Es ist ___ Uhr. (half past ten)|halb elf|tr:It is half past ten.
 F|Ich finde, ___ Stunde ist kurz.|die|tr:I think the hour is short.|der|das
 F|Ich finde, ___ Nachmittag ist schön.|der|tr:I think the afternoon is nice.|die|das
@@ -48,11 +48,11 @@ W|Write about your week: what day it is today, what you did yesterday and what y
 G|seq:days
 G|tf
 G|date
-F|___ ist Montag. (Today)|Heute|Gestern||Morgen
-F|Am ___ habe ich frei. (Sunday)|Sonntag|Sonntags||Montag
-F|Im ___ ist es kalt. (winter)|Winter|Sommer||Herbst
-F|___ war es warm. (Yesterday)|Gestern|Heute||Morgen
-F|Das ___ hat zwölf Monate. (year)|Jahr|Monat||Winter
+F|___ ist Montag. (Today)|Heute|tr:Today is Monday.
+F|Am ___ habe ich frei. (Sunday)|Sonntag|tr:I am free on Sunday.
+F|Im ___ ist es kalt. (winter)|Winter|tr:It is cold in winter.
+F|___ war es warm. (Yesterday)|Gestern|tr:It was warm yesterday.
+F|Das ___ hat zwölf Monate. (year)|Jahr|tr:The year has twelve months.
 F|Heute ist ___. (Saturday)|Samstag|tr:Today is Saturday.
 F|Ich finde, ___ Woche ist lang.|die|tr:I think the week is long.|der|das
 F|Ich finde, ___ Wochenende ist toll.|das|tr:I think the weekend is great.|der|die
@@ -90,11 +90,11 @@ W|Write your daily routine in four sentences. Use at least two separable verbs a
 G|sep:aufstehen,anziehen,anrufen,mitkommen,fernsehen,einkaufen
 G|conj:arbeiten,kochen
 G|qa
-F|Ich ___ um sieben Uhr ___. (get up: aufstehen)|stehe … auf|aufstehe … stehe||stehe … an
-F|Er ___ jeden Abend ___. (watches TV)|sieht … fern|fernsieht … sieht||fernsehen
-F|Wir ___ morgen ___. (go shopping)|kaufen … ein|einkaufen … kaufen||kaufe … ein
-F|Ich ___ meine Freundin ___. (call)|rufe … an|anrufe … rufe||anrufen … ruft
-F|Kommst du ___? (come along)|mit|an||auf
+F|Ich ___ um sieben Uhr ___. (get up: aufstehen)|stehe … auf|tr:I get up at seven o'clock.
+F|Er ___ jeden Abend ___. (watches TV)|sieht … fern|tr:He watches TV every evening.
+F|Wir ___ morgen ___. (go shopping)|kaufen … ein|tr:We go shopping tomorrow.
+F|Ich ___ meine Freundin ___. (call)|rufe … an|tr:I call my girlfriend.
+F|Kommst du ___? (come along)|mit|tr:Are you coming along?
 F|Ich ___ um sieben Uhr ___. (get up)|stehe … auf|tr:I get up at seven o’clock.
 F|Ich finde, ___ Arbeit ist anstrengend.|die|tr:I think work is tiring.|der|das
 F|Hier sind viele ___. (Arbeit)|Arbeiten|tr:work (plural)|Arbeit|Zähne
@@ -116,11 +116,11 @@ L|What does Ben do on Saturday?|Er wäscht das Auto.|Er liest ein Buch.|Er schl�
 W|Write three sentences about your weekend with one verb from each group: schlafen/fahren, geben/nehmen, lesen/sehen.|Am Samstag schlafe ich lange. Ich fahre mit dem Zug. Ich lese ein Buch und gebe es meinem Bruder.|schlafe, fahre, lese, gebe
 G|conj:schlafen,fahren,waschen,geben,lesen,sehen,nehmen
 G|tf
-F|Du ___ am Wochenende lange. (sleep)|schläfst|schlafe||schläft
-F|Er ___ das Buch. (reads)|liest|lesen||lest
-F|Sie ___ den Film im Kino. (watch)|sieht|sehen||seht
-F|Ich ___ das Auto. (wash)|wasche|wäscht||waschen
-F|Du ___ ein Brot. (take)|nimmst|nehmen||nimmt
+F|Du ___ am Wochenende lange. (sleep)|schläfst|tr:You sleep long at the weekend.
+F|Er ___ das Buch. (reads)|liest|tr:He reads the book.
+F|Sie ___ den Film im Kino. (watch)|sieht|tr:She watches the film at the cinema.
+F|Ich ___ das Auto. (wash)|wasche|tr:I wash the car.
+F|Du ___ ein Brot. (take)|nimmst|tr:You take a loaf of bread.
 F|Er ___ ein Buch. (read)|liest|tr:He reads a book.
 F|Ich finde, ___ Auto ist schnell.|das|tr:I think the car is fast.|der|die
 F|Hier sind viele ___. (Buch)|Bücher|tr:book (plural)|Buch|Autos
@@ -142,11 +142,11 @@ W|Write three sentences about your hobbies using gern, a verb and one place or t
 G|pf:spielen,schwimmen,tanzen,singen
 G|conj:spielen,tanzen,schwimmen
 G|qa
-F|Ich ___ gern Musik. (listen to)|höre|hört||hören
-F|Er ___ gern Fußball. (plays)|spielt|spielen||spiele
-F|Sie ___ gern im See. (swims)|schwimmt|schwimme||schwimmen
-F|Wir ___ eine Party. (throw)|feiern|feierst||feiert
-F|Ich ___ gern. (paint)|male|malt||malen
+F|Ich ___ gern Musik. (listen to)|höre|tr:I like listening to music.
+F|Er ___ gern Fußball. (plays)|spielt|tr:He likes playing football.
+F|Sie ___ gern im See. (swims)|schwimmt|tr:She likes swimming in the lake.
+F|Wir ___ eine Party. (throw)|feiern|tr:We throw a party.
+F|Ich ___ gern. (paint)|male|tr:I like painting.
 F|Ich ___ gern Fußball. (play)|spiele|tr:I like playing football.
 F|Ich finde, ___ Musik ist toll.|die|tr:I think the music is great.|der|das
 F|Ich finde, ___ Sport ist gesund.|der|tr:I think sport is healthy.|die|das

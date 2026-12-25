@@ -16,11 +16,11 @@ D|Lena|Tschüss, bis bald!|Bye, see you soon!
 L|What does Lena say when she leaves?|Tschüss, bis bald!|Guten Abend!|Es tut mir leid.
 L|How is Lena feeling?|Mir geht es gut, danke.|Sehr schlecht.|Wie bitte?
 W|Write a short greeting and goodbye to a neighbour you meet at 8 a.m. Include one thank-you and one question about how they are.|Guten Morgen, Frau Klein! Wie geht es Ihnen? Danke, mir geht es gut. Auf Wiedersehen!|Guten Morgen, Wie geht es, danke, Auf Wiedersehen
-F|___, Herr Müller! (good morning)|Guten Morgen|Guten … !|Guten Abend|Gute Nacht
-F|Wie ___ es dir? (How are you?)|geht|hat||ist
-F|___ Sie! (Thank you very much)|Vielen Dank|||Danke|Bitte
-F|Mir geht es ___, danke.|gut|||schlecht|Entschuldigung
-F|Ich sage ___ zum Abschied. (Say goodbye informally)|Tschüss|||Hallo|Danke
+F|___, Herr Müller! (good morning)|Guten Morgen|tr:Good morning, Mr Müller!
+F|Wie ___ es dir? (How are you?)|geht|tr:How are you?
+F|___ Sie! (Thank you very much)|Vielen Dank|tr:Thank you very much!
+F|Mir geht es ___, danke.|gut|tr:I am fine, thanks.
+F|Ich sage ___ zum Abschied. (Say goodbye informally)|Tschüss|tr:I say goodbye informally.
 
 =2|Names & who you are|Name; Vorname; Nachname; Familienname; heißen; Herr; Frau; Mann; ich; du; er; sie; es; wir; ihr; Sie; wer; was; wie; woher; wo
 N|<b>Wie heißt du?</b> (informal) and <b>Wie heißen Sie?</b> (formal) = What is your name? Answer: <b>Ich heiße …</b> or <b>Mein Name ist …</b>. Both mean the same.
@@ -37,11 +37,11 @@ L|What is the teacher’s name?|Herr Schmidt|Anna|Frau Weber
 L|How does Anna ask Tim his name?|Wie heißt du?|Wie heißen Sie?|Wer bist du?
 W|Introduce yourself: your first name (Vorname), your last name (Nachname) and what you ask a new classmate.|Ich heiße Maria. Mein Nachname ist Lang. Wie heißt du?|heiße, Vorname, Nachname, Wie heißt du
 G|conj:heißen
-F|Ich ___ Lena. (my name is)|heiße||heißt|heißen
-F|Wie ___ du? (informal: what is your name?)|heißt|heiße||heißen
-F|Er ___ Jonas. (he is called)|heißt|heiße||heißen
-F|Wie ___ Sie? (formal)|heißen|heißt||heiße
-F|___ ist das? (who is that?)|Wer|Wie||Was
+F|Ich ___ Lena. (my name is)|heiße|tr:My name is Lena.
+F|Wie ___ du? (informal: what is your name?)|heißt|tr:What is your name? (informal)
+F|Er ___ Jonas. (he is called)|heißt|tr:He is called Jonas.
+F|Wie ___ Sie? (formal)|heißen|tr:What is your name? (formal)
+F|___ ist das? (who is that?)|Wer|tr:Who is that?
 G|art
 G|qa
 F|Das ist ___ Tochter. (my)|meine|tr:This is my daughter.
@@ -74,11 +74,11 @@ L|Which languages does Yuki speak?|Englisch und ein bisschen Deutsch.|Deutsch un
 W|Write four lines about yourself: your name, where you come from, which languages you speak and one number from 1 to 12.|Ich heiße Ali. Ich komme aus Vietnam. Ich spreche Vietnamesisch und Englisch. Ich habe zwei Kinder.|komme, spreche, Ich heiße, aus
 G|conj:kommen,sprechen,wohnen
 G|pf:machen
-F|Woher ___ du? (where from)|kommst|kommt||kommen
-F|Ich ___ aus Österreich.|komme|kommst||kommt
-F|Sie ___ Deutsch. (she speaks)|spricht|sprechen||sprichst
-F|Er ___ aus der Schweiz. (he comes)|kommt|komme||kommen
-F|Wir ___ Englisch. (we speak)|sprechen|sprecht||spricht
+F|Woher ___ du? (where from)|kommst|tr:Where are you from?
+F|Ich ___ aus Österreich.|komme|tr:I come from Austria.
+F|Sie ___ Deutsch. (she speaks)|spricht|tr:She speaks German.
+F|Er ___ aus der Schweiz. (he comes)|kommt|tr:He comes from Switzerland.
+F|Wir ___ Englisch. (we speak)|sprechen|tr:We speak English.
 F|Ich komme aus ___ Schweiz. (the)|der|tr:I come from Switzerland.
 F|Ich finde, ___ Sprache ist schwer.|die|tr:I think the language is difficult.|der|das
 F|Das ist ___ Land meiner Mutter.|das|tr:That is my mother's country.|der|die

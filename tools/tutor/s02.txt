@@ -15,11 +15,11 @@ D|Sara|Ja, das ist meine Cousine Lisa.|Yes, that is my cousin Lisa.
 L|Where do Sara’s grandparents live?|In Wien.|Hier.|Bei Lisa.
 L|How many siblings does Sara have?|One brother and one sister.|Two brothers.|None.
 W|Write four sentences about your family: who lives with you, one grandparent, one sibling and one friend.|Meine Mutter heißt Anna. Ich habe einen Bruder. Mein Opa wohnt in Hanoi. Meine Freundin heißt Mai.|Mutter, Bruder, Opa, Freundin, mein, meine
-F|Das ist ___ Vater. (my, father)|mein|meine||dein
-F|Das ist ___ Mutter. (my, mother)|meine|mein||meiner
-F|Ich habe einen ___. (brother)|Bruder|Schwester||Mutter
+F|Das ist ___ Vater. (my, father)|mein|tr:This is my father.
+F|Das ist ___ Mutter. (my, mother)|meine|tr:This is my mother.
+F|Ich habe einen ___. (brother)|Bruder|tr:I have a brother.
 F|Das sind ___ Eltern. (our)|unsere|tr:These are our parents.|unser|unseres
-F|Das ist ___ Kind. (her, child — neuter)|ihr|ihre||seine
+F|Das ist ___ Kind. (her, child — neuter)|ihr|tr:This is her child.
 G|poss
 G|art
 F|Das ist ___ Bruder. (her)|ihr|tr:This is her brother.
@@ -64,11 +64,11 @@ L|What house number does she live at?|Zwanzig.|Dreizehn.|Neunzehn.
 W|Write a short form entry: your phone number (in words), your city, your house number and whether you are single or married.|Ich wohne in Berlin, Hausnummer dreizehn. Ich bin ledig. Meine Telefonnummer ist …|wohne, Hausnummer, ledig, verheiratet
 G|conj:sein,haben
 G|num:13-20
-F|Ich ___ verheiratet. (I am)|bin|ist||sind
-F|Er ___ einen Bruder. (he has)|hat|haben||habe
-F|Wir ___ zwanzig Jahre alt. (we are)|sind|bin||seid
-F|Du ___ ledig. (you are)|bist|ist||seid
-F|Ihr ___ Kinder. (you have, plural)|habt|hat||haben
+F|Ich ___ verheiratet. (I am)|bin|tr:I am married.
+F|Er ___ einen Bruder. (he has)|hat|tr:He has a brother.
+F|Wir ___ zwanzig Jahre alt. (we are)|sind|tr:We are twenty years old.
+F|Du ___ ledig. (you are)|bist|tr:You are single.
+F|Ihr ___ Kinder. (you have, plural)|habt|tr:You have children.
 F|Ich habe ___ Freund. (a)|einen|tr:I have a boyfriend.
 F|Ich finde, ___ Stadt ist groß.|die|tr:I think the city is big.|der|das
 F|Ich finde, ___ Datum ist heute.|das|tr:I think the date is today.|der|die
@@ -95,11 +95,11 @@ D|Jan|Ja: J – A – N.|Yes: J – A – N.
 L|Which language does Lin speak besides Chinese?|Französisch.|Spanisch.|Portugiesisch.
 L|Where is Jan’s teacher from?|Aus Madrid.|Aus Lissabon.|Aus Berlin.
 W|Write three sentences: which languages you speak, which one you are learning (lernen), and spell your first name.|Ich spreche Vietnamesisch und Englisch. Ich lerne Deutsch. Mein Name ist L-A-N.|lerne, spreche, buchstabiere, mein
-F|Das ist ___ Buch. (my, neuter)|mein|meine||meiner
-F|Das ist ___ Tasche. (my, feminine)|meine|mein||meinen
-F|Sind das ___ Eltern? (your, formal)|Ihre|Ihr||Ihren
-F|Das ist ___ Haus. (our, neuter)|unser|unsere||unseren
-F|Wir lernen ___ Sprache. (our)|unsere|unser||unseren
+F|Das ist ___ Buch. (my, neuter)|mein|tr:This is my book.
+F|Das ist ___ Tasche. (my, feminine)|meine|tr:This is my bag.
+F|Sind das ___ Eltern? (your, formal)|Ihre|tr:Are those your parents? (formal)
+F|Das ist ___ Haus. (our, neuter)|unser|tr:This is our house.
+F|Wir lernen ___ Sprache. (our)|unsere|tr:We are learning our language.
 G|pf:lernen,arbeiten,wohnen
 F|Ich finde, ___ Wort ist lang.|das|tr:I think the word is long.|der|die
 F|Ich finde, ___ Satz ist einfach.|der|tr:I think the sentence is simple.|die|das

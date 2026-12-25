@@ -15,11 +15,11 @@ L|What does the flat have?|Drei Zimmer, eine Küche und ein Badezimmer.|Zwei Zim
 W|Describe your home: number of rooms, your favourite room and one thing you have there.|Meine Wohnung hat drei Zimmer. Mein Lieblingszimmer ist die Küche. Ich habe einen Balkon.|Wohnung, Zimmer, Küche, Balkon
 G|poss
 G|art
-F|Das ist ___ Küche. (our, feminine)|unsere|unser||unseren
-F|Das ist ___ Badezimmer. (my, neuter)|mein|meine||meiner
-F|Die Wohnung hat ___ Balkon. (a)|einen|ein||eine
-F|Das ___ ist im Erdgeschoss. (the living room, Wohnzimmer)|Wohnzimmer|Zimmer||Keller
-F|Der ___ ist im dritten Stock. (attic)|Dachboden|Keller||Garten
+F|Das ist ___ Küche. (our, feminine)|unsere|tr:This is our kitchen.
+F|Das ist ___ Badezimmer. (my, neuter)|mein|tr:This is my bathroom.
+F|Die Wohnung hat ___ Balkon. (a)|einen|tr:The flat has a balcony.
+F|Das ___ ist im Erdgeschoss. (the living room, Wohnzimmer)|Wohnzimmer|tr:The living room is on the ground floor.
+F|Der ___ ist im dritten Stock. (attic)|Dachboden|tr:The attic is on the third floor.
 F|Das ___ ist im ersten Stock. (das)|Wohnzimmer|tr:The living room is on the first floor.
 F|Ich finde, ___ Küche ist schön.|die|tr:I think the kitchen is nice.|der|das
 F|Ich finde, ___ Balkon ist groß.|der|tr:I think the balcony is big.|die|das
@@ -53,11 +53,11 @@ L|Where are the carpets?|Unter dem Sofa.|Auf dem Stuhl.|Neben dem Herd.
 W|Describe where three things are in your room using auf, unter, neben and the dative articles.|Der Stuhl steht neben dem Bett. Die Lampe ist auf dem Tisch. Der Teppich liegt unter dem Sofa.|neben, auf, unter, dem, der
 G|dat:auf,unter,neben
 G|conj:stehen,liegen,stellen
-F|Die Lampe steht ___ Tisch. (on, dative)|auf dem|auf den||auf das
-F|Der Spiegel hängt ___ Waschbecken. (above)|über dem|über den||über das
-F|Der Stuhl steht ___ Schrank. (next to)|neben dem|neben den||neben das
-F|Ich lege den Schlüssel ___ Regal. (on, accusative — where to?)|auf das|auf dem||auf den
-F|Das Bad ist ___ Wohnzimmer. (behind)|hinter dem|hinter den||hinter das
+F|Die Lampe steht ___ Tisch. (on, dative)|auf dem|tr:The lamp is on the table.
+F|Der Spiegel hängt ___ Waschbecken. (above)|über dem|tr:The mirror hangs above the sink.
+F|Der Stuhl steht ___ Schrank. (next to)|neben dem|tr:The chair is next to the wardrobe.
+F|Ich lege den Schlüssel ___ Regal. (on, accusative — where to?)|auf das|tr:I put the key on the shelf.
+F|Das Bad ist ___ Wohnzimmer. (behind)|hinter dem|tr:The bathroom is behind the living room.
 F|Der Teppich liegt ___ dem Sofa. (under)|unter|tr:The carpet lies under the sofa.
 F|Ich finde, ___ Sofa ist bequem.|das|tr:I think the sofa is comfortable.|der|die
 F|Ich finde, ___ Lampe ist hell.|die|tr:I think the lamp is bright.|der|das
@@ -98,11 +98,11 @@ L|What does Tom think of the lamp?|Sie ist zu hässlich.|Sie ist gemütlich.|Sie
 W|Write three opinions about your room using gefallen and two adjectives or colours.|Mir gefällt mein Zimmer sehr. Die Wand ist gelb. Das Bett ist klein, aber gemütlich.|gefällt, gelb, klein, gemütlich
 G|conj:gefallen,finden
 G|tf
-F|Das Sofa ___ mir. (I like it)|gefällt|gefallen||gefällt nicht
-F|Wie ___ dir das Bild? (do you like)|gefällt|gefallen||gefällt es
-F|Die Wand ist ___. (blue)|blau|blaue||blauen
-F|Der Stuhl ist ___ und billig. (ugly)|hässlich|hässliche||hässlicher
-F|Das Bad ist ___ und hell. (new)|neu|neue||neuen
+F|Das Sofa ___ mir. (I like it)|gefällt|tr:I like the sofa.
+F|Wie ___ dir das Bild? (do you like)|gefällt|tr:How do you like the picture?
+F|Die Wand ist ___. (blue)|blau|tr:The wall is blue.
+F|Der Stuhl ist ___ und billig. (ugly)|hässlich|tr:The chair is ugly and cheap.
+F|Das Bad ist ___ und hell. (new)|neu|tr:The bathroom is new and bright.
 F|Das Auto ist ___. (blue)|blau|tr:The car is blue.
 F|Ich finde, ___ Farbe ist schön.|die|tr:I think the colour is nice.|der|das
 
@@ -122,11 +122,11 @@ W|Write a short message to a friend about a flat: one thing that is not nice, on
 G|kein
 G|akk
 G|tf
-F|Die Küche ist ___ groß. (not)|nicht|kein||keine
-F|Ich habe ___ Schlüssel. (no)|keinen|keine||kein
-F|Das Bad ist ___ dunkel. (not)|nicht|keinen||keine
-F|Wir mieten ___ Wohnung. (a)|eine|ein||einen
-F|Der Vermieter putzt ___ Fenster. (the)|die|den||das
+F|Die Küche ist ___ groß. (not)|nicht|tr:The kitchen is not big.
+F|Ich habe ___ Schlüssel. (no)|keinen|tr:I have no key.
+F|Das Bad ist ___ dunkel. (not)|nicht|tr:The bathroom is not dark.
+F|Wir mieten ___ Wohnung. (a)|eine|tr:We rent a flat.
+F|Der Vermieter putzt ___ Fenster. (the)|die|tr:The landlord cleans the windows.
 F|Die Wohnung ist ___ klein. (not)|nicht|tr:The flat is not small.
 F|Ich finde, ___ Tür ist offen.|die|tr:I think the door is open.|der|das
 F|Ich finde, ___ Fenster ist groß.|das|tr:I think the window is big.|der|die
@@ -154,11 +154,11 @@ L|Who does Sara live with?|Mit einer Freundin.|Bei ihren Eltern.|Allein.
 W|Write two sentences: where you live (use bei or mit), and how you travel to school (use mit or zu).|Ich wohne bei meiner Schwester. Ich fahre mit dem Bus zur Schule.|wohne, bei, mit, dem, zur
 G|dat:mit,bei,aus,von,zu,nach
 G|match
-F|Ich wohne ___ meinen Eltern. (with, dative)|bei|mit||von
-F|Er kommt ___ dem Zimmer. (from)|aus|bei||mit
-F|Sie fährt ___ dem Bus. (by)|mit|bei||zu
-F|Das Bild hängt ___ der Wand. (on, where)|an|auf dem||nach
-F|Ich fahre ___ Hanoi. (to a city, no article)|nach|zu||aus
+F|Ich wohne ___ meinen Eltern. (with, dative)|bei|tr:I live with my parents.
+F|Er kommt ___ dem Zimmer. (from)|aus|tr:He comes out of the room.
+F|Sie fährt ___ dem Bus. (by)|mit|tr:She travels by bus.
+F|Das Bild hängt ___ der Wand. (on, where)|an|tr:The picture hangs on the wall.
+F|Ich fahre ___ Hanoi. (to a city, no article)|nach|tr:I am going to Hanoi.
 F|Ich wohne ___ meiner Schwester. (with, at)|bei|tr:I live with my sister.
 
 =18|Review · Unit 4|*

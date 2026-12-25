@@ -14,11 +14,11 @@ L|What could happen in the afternoon?|Ein Gewitter.|Ein Regenbogen.|Schnee.
 W|Describe the weather today in two sentences: the weather and the temperature in degrees.|Heute ist es windig und kühl. Es sind zwölf Grad.|windig, kühl, Grad, Es ist
 G|tf
 G|match
-F|Heute ___ die Sonne. (is shining)|scheint|scheinen||schneit
-F|Im Winter ___ es oft. (it snows)|schneit|schneien||scheint
-F|Am Himmel ist ein ___. (rainbow)|Regenbogen|Regen||Gewitter
-F|Es ___ 25 ___. (it is 25 degrees)|ist … Grad|sind … Grad||hat … Grad
-F|Der Himmel ist ___. (cloudy)|wolkig|wolke||windig
+F|Heute ___ die Sonne. (is shining)|scheint|tr:The sun is shining today.
+F|Im Winter ___ es oft. (it snows)|schneit|tr:It often snows in winter.
+F|Am Himmel ist ein ___. (rainbow)|Regenbogen|tr:There is a rainbow in the sky.
+F|Es ___ 25 ___. (it is 25 degrees)|ist … Grad|tr:It is 25 degrees.
+F|Der Himmel ist ___. (cloudy)|wolkig|tr:The sky is cloudy.
 F|Heute ___ die Sonne. (shine)|scheint|tr:Today the sun is shining.
 F|Ich finde, ___ Sonne ist warm.|die|tr:I think the sun is warm.|der|das
 F|Ich finde, ___ Regen ist kalt.|der|tr:I think the rain is cold.|die|das
@@ -46,11 +46,11 @@ W|Write three sentences about a holiday you would like: where (direction), what 
 G|conj:reisen,buchen
 G|qa
 G|pf:reisen,buchen
-F|Wir fahren im Sommer ___ Süden. (to the south)|in den|im||nach dem
-F|Die Sonne geht im ___ auf. (east)|Osten|Westen||Norden
-F|Ich ___ ein Hotel. (book)|buche|buchst||buchen
-F|Wir ___ die Stadt. (visit)|besichtigen|besichtigt||besichtige
-F|Das Zelt steht am ___. (sea)|Meer|Meere||Meerer
+F|Wir fahren im Sommer ___ Süden. (to the south)|in den|tr:In summer we travel to the south.
+F|Die Sonne geht im ___ auf. (east)|Osten|tr:The sun rises in the east.
+F|Ich ___ ein Hotel. (book)|buche|tr:I book a hotel.
+F|Wir ___ die Stadt. (visit)|besichtigen|tr:We visit the city.
+F|Das Zelt steht am ___. (sea)|Meer|tr:The tent stands by the sea.
 F|Wir fahren ___ Süden. (to the south)|in den|tr:We are travelling to the south.
 F|Ich finde, ___ Strand ist schön.|der|tr:I think the beach is nice.|die|das
 F|Ich finde, ___ Berg ist hoch.|der|tr:I think the mountain is high.|die|das
@@ -83,11 +83,11 @@ W|Write what your favourite food is and give one opinion, one agreement and one 
 G|conj:finden,denken,glauben
 G|akk
 G|qa
-F|Ich ___ den Film sehr spannend. (find)|finde|findest||findet
-F|Das ist ___ Lieblingsfarbe. (my, feminine)|meine|mein||meinen
-F|Ich habe ___ Lieblingsessen. (my, neuter, accusative)|mein|meine||meinen
-F|Das stimmt ___. (not)|nicht|kein||keine
-F|Die Aufgabe ist ___ schwer. (too)|zu|nicht||genau
+F|Ich ___ den Film sehr spannend. (find)|finde|tr:I find the film very exciting.
+F|Das ist ___ Lieblingsfarbe. (my, feminine)|meine|tr:This is my favourite colour.
+F|Ich habe ___ Lieblingsessen. (my, neuter, accusative)|mein|tr:I have my favourite food.
+F|Das stimmt ___. (not)|nicht|tr:That is not right.
+F|Die Aufgabe ist ___ schwer. (too)|zu|tr:The task is too hard.
 F|Mein ___ ist Pho. (favourite food)|Lieblingsessen|tr:My favourite food is pho.
 F|Ich finde, ___ Quatsch ist doof.|der|tr:I think that nonsense is silly.|die|das
 F|Hier sind viele ___. (Lieblingsfilm)|Lieblingsfilme|tr:favourite film (plural)|Lieblingsfilm|Lieblingsbücher

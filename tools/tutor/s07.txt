@@ -16,11 +16,11 @@ W|Write three sentences: your job (or the job you want), a colleague and where y
 G|art
 G|tf
 G|qa
-F|Ich bin ___ von Beruf. (a teacher, male)|Lehrer|ein Lehrer||der Lehrer
-F|Sie ist ___. (doctor, female, no article)|Ärztin|eine Ärztin||die Ärztin
-F|Mein ___ ist sehr nett. (colleague, male)|Kollege|Kollegen||Kollegin
-F|Er arbeitet im ___. (office)|Büro|Büros||Büroe
-F|Die ___ hat einen Termin. (boss, female)|Chefin|Chef||Kollegin
+F|Ich bin ___ von Beruf. (a teacher, male)|Lehrer|tr:I am a teacher by profession.
+F|Sie ist ___. (doctor, female, no article)|Ärztin|tr:She is a doctor.
+F|Mein ___ ist sehr nett. (colleague, male)|Kollege|tr:My colleague is very nice.
+F|Er arbeitet im ___. (office)|Büro|tr:He works in the office.
+F|Die ___ hat einen Termin. (boss, female)|Chefin|tr:The boss has an appointment.
 F|Meine Mutter ist ___. (doctor, female)|Ärztin|tr:My mother is a doctor.
 F|Ich finde, ___ Büro ist groß.|das|tr:I think the office is big.|der|die
 F|Ich finde, ___ Firma ist neu.|die|tr:I think the company is new.|der|das
@@ -59,11 +59,11 @@ L|How does the email end?|Mit freundlichen Grüßen.|Liebe Grüße, Anna.|Alles 
 W|Write a short formal email to a school: greet them, give your name and say you would like a course. End with Mit freundlichen Grüßen.|Sehr geehrte Damen und Herren, mein Name ist Lin. Ich möchte einen Deutschkurs. Mit freundlichen Grüßen, Lin|Sehr geehrte, Name, möchte, Mit freundlichen Grüßen
 G|conj:schreiben
 G|tf
-F|Ich ___ dir eine E-Mail. (send, first person)|sende|sendest||senden
-F|___ Anna, wie geht es dir? (informal)|Liebe|Sehr geehrte||Lieber
-F|___ Herr Müller, ich hoffe, es geht Ihnen gut. (formal)|Sehr geehrter|Liebe||Lieber
-F|Das ist im ___ (attachment in the email)|Anhang|Betreff||Empfänger
-F|Ich ___ die Nachricht. (delete)|lösche|löschst||löscht
+F|Ich ___ dir eine E-Mail. (send, first person)|sende|tr:I send you an email.
+F|___ Anna, wie geht es dir? (informal)|Liebe|tr:Hello Anna, how are you?
+F|___ Herr Müller, ich hoffe, es geht Ihnen gut. (formal)|Sehr geehrter|tr:Dear Mr Müller, I hope you are well.
+F|Das ist im ___ (attachment in the email)|Anhang|tr:That is in the attachment.
+F|Ich ___ die Nachricht. (delete)|lösche|tr:I delete the message.
 F|___ Anna, wie geht es dir? (dear)|Liebe|tr:Dear Anna, how are you?
 F|Ich finde, ___ E-Mail ist kurz.|die|tr:I think the email is short.|der|das
 F|Ich finde, ___ Anhang ist groß.|der|tr:I think the attachment is big.|die|das
@@ -88,11 +88,11 @@ L|What did Lea do yesterday?|Sie hat Kuchen gemacht.|Sie ist gegangen.|Sie hat e
 W|Write an invitation or reply with one modal verb (können, müssen, möchten) and one perfect-tense sentence with gemacht or gekauft.|Ich kann am Samstag kommen. Gestern habe ich einen Kuchen gemacht. Ich möchte ein Geschenk kaufen.|kann, möchte, gemacht, gekauft
 G|modal:können,müssen,dürfen,wollen,sollen,möchten
 G|pf:machen,gehen,schenken,bekommen,besuchen
-F|Ich ___ gut Deutsch sprechen. (can)|kann|kannst||können
-F|Du ___ jetzt nach Hause. (must, du)|musst|muss||müssen
-F|Wir ___ einen Kaffee trinken. (would like to)|möchten|möchtet||mögen
-F|Gestern ___ ich einen Kuchen ___. (made, perfect)|habe … gemacht|bin … gemacht||habe … machen
-F|Am Montag ___ er nach Berlin ___. (went, perfect)|ist … gegangen|hat … gegangen||ist … gehen
+F|Ich ___ gut Deutsch sprechen. (can)|kann|tr:I can speak German well.
+F|Du ___ jetzt nach Hause. (must, du)|musst|tr:You must go home now.
+F|Wir ___ einen Kaffee trinken. (would like to)|möchten|tr:We would like to have a coffee.
+F|Gestern ___ ich einen Kuchen ___. (made, perfect)|habe … gemacht|tr:Yesterday I made a cake.
+F|Am Montag ___ er nach Berlin ___. (went, perfect)|ist … gegangen|tr:On Monday he went to Berlin.
 F|Ich ___ gut tanzen. (can)|kann|tr:I can dance well.
 F|Ich finde, ___ Geburtstag ist schön.|der|tr:I think the birthday is nice.|die|das
 

@@ -15,11 +15,11 @@ L|Which vegetable is NOT mentioned in the dialogue?|Zwiebel.|Kartoffeln.|Gurken.
 W|Write a short list for the market: three fruits, two vegetables and one bread product. Use ein/eine and plural forms.|Ich brauche eine Banane, zwei Tomaten und ein Brot. Ich möchte auch Kartoffeln.|brauche, möchte, Brot, Kartoffeln
 G|pl
 G|art
-F|Ich esse gern ___. (apples, plural)|Äpfel|Apfel||Apfeln
-F|Das ist ___ Banane. (a, feminine)|eine|ein||einen
-F|Brauchst du ___ Ei? (a, neuter)|ein|eine||einen
-F|Hier sind zwei ___. (eggs)|Eier|Ei||Eies
-F|Kannst du ___ Kuchen holen? (a, masculine)|einen|ein||eine
+F|Ich esse gern ___. (apples, plural)|Äpfel|tr:I like eating apples.
+F|Das ist ___ Banane. (a, feminine)|eine|tr:This is a banana.
+F|Brauchst du ___ Ei? (a, neuter)|ein|tr:Do you need an egg?
+F|Hier sind zwei ___. (eggs)|Eier|tr:Here are two eggs.
+F|Kannst du ___ Kuchen holen? (a, masculine)|einen|tr:Can you fetch a cake?
 F|In der Küche ist ___ Apfel (der).|ein|tr:In the kitchen is an apple.
 F|Das ist ___ Brot. (das)|ein|tr:That is a loaf of bread.
 F|Ich finde, ___ Banane ist gelb.|die|tr:I think the banana is yellow.|der|das
@@ -55,11 +55,11 @@ L|What does the guest drink?|Wasser.|Bier.|Wein.
 W|Write what you order in a café: one drink, one food item and one question about the menu (Speisekarte).|Ich möchte einen Tee und eine Brezel, bitte. Was ist heute auf der Speisekarte?|möchte, einen, eine, Speisekarte
 G|akk
 G|conj:trinken,essen,bestellen
-F|Ich trinke ___ Kaffee. (a)|einen|ein||eine
-F|Er bestellt ___ Suppe. (a)|eine|ein||einen
-F|Sie möchte ___ Wasser. (a)|ein|einen||eine
-F|Wir essen ___ Brot.|kein|keinen||keine
-F|Ich habe ___ Durst. (I am not thirsty)|keinen|keine||kein
+F|Ich trinke ___ Kaffee. (a)|einen|tr:I am having a coffee.
+F|Er bestellt ___ Suppe. (a)|eine|tr:He orders a soup.
+F|Sie möchte ___ Wasser. (a)|ein|tr:She would like a water.
+F|Wir essen ___ Brot.|kein|tr:We eat bread.
+F|Ich habe ___ Durst. (I am not thirsty)|keinen|tr:I am not thirsty.
 F|Ich möchte ___ Tee. (der)|einen|tr:I would like a tea.
 F|Ich finde, ___ Milch ist kalt.|die|tr:I think the milk is cold.|der|das
 F|Ich finde, ___ Wasser ist gut.|das|tr:I think the water is good.|der|die
@@ -99,11 +99,11 @@ W|Write a receipt-style message: what you bought, how much it cost and how you p
 G|kein
 G|akk
 G|num:21-29
-F|Das ist ___ Apfel. (not an apple)|kein|keine||keinen
-F|Ich brauche ___ Trauben. (no grapes)|keine|kein||keinen
-F|Der Kaffee kostet drei ___. (euros)|Euro|Euros||Cent
-F|Wie viel ___ das Brot? (does it cost)|kostet|kosten||bezahlt
-F|Ich zahle ___ Karte. (with card)|mit der|mit dem||mit den
+F|Das ist ___ Apfel. (not an apple)|kein|tr:This is not an apple.
+F|Ich brauche ___ Trauben. (no grapes)|keine|tr:I do not need grapes.
+F|Der Kaffee kostet drei ___. (euros)|Euro|tr:The coffee costs three euros.
+F|Wie viel ___ das Brot? (does it cost)|kostet|tr:How much does the bread cost?
+F|Ich zahle ___ Karte. (with card)|mit der|tr:I pay by card.
 F|Ich kaufe ___ Packung Milch. (die)|eine|tr:I am buying a pack of milk.
 F|Das kostet ___ Euro. (21)|einundzwanzig|tr:That costs 21 euros.
 F|Ich finde, ___ Preis ist hoch.|der|tr:I think the price is high.|die|das
