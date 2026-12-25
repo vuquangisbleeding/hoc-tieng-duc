@@ -235,7 +235,8 @@ function toTyped(it){
   else if(/Choose the correct gender|Which article\?/.test(it.q||"")){const qb=(it.q.match(/<div class="qbig[^"]*">([\s\S]*?)<\/div>/)||[])[1];if(qb){const bare=(it.w&&it.w.w&&it.w.w.w)||stripH(qb).replace(/^(der|die|das)\s+/i,"");sent="___ "+bare}}
   if(!sent)return it;
   let why;try{if(it.w&&it.w.w&&V.genderHint)why=V.genderHint(it.w.w)||undefined}catch(e){}
-  return{type:"fill",sent,ans:[ans],hint:"",tr:"",after:it.after,sayAfter:it.sayAfter,w:it.w,why};
+  const cue=it.w&&it.w.w&&it.w.w.m?`${it.w.w.w} = ${it.w.w.m}`:"";
+  return{type:"fill",sent,ans:[ans],hint:"",tr:cue,after:it.after,sayAfter:it.sayAfter,w:it.w,why};
 }
 function buildStep(k,st){return (buildStepRaw(k,st)||[]).map(toTyped)}
 function stepCount(k,st){try{return buildStep(k,st).filter(i=>i.type!=="intro"&&i.type!=="card").length}catch(e){return 0}}
@@ -430,7 +431,7 @@ function answer(it,good,fbHtml,opts={}){
     (good===false&&!opts.direct&&caText(it)&&!/Answer|Correct sentence|You just heard/.test(fbHtml||"")?`<div class="tfbtxt">Correct answer: <b>${esc(caText(it))}</b></div>`:"")+
     (it.why?`<div class="twhy">💡 ${it.why}</div>`:"")+
     (it.w&&opts.info!==false?V.infoBlock(it.w.w,{set:it.w.s}):"")+
-    (good===false&&opts.override?`<div class="row"><button class="ibtn mini" id="tover">I answered correctly (typo / scoring error)</button></div>`:"")+nextBtn();
+    (good===false&&opts.override?`<div class="row"><button class="ibtn mini" id="tover">I mistyped — count it as correct</button></div>`:"")+nextBtn();
   box.appendChild(fb);
   const ov=document.getElementById("tover");if(ov)ov.onclick=()=>{r.r++;RUN.wrong=RUN.wrong.filter(x=>x!==it);if(it.w)V.mark(it.w.s,it.w.w,true);ov.textContent="✓ Counted as correct";ov.disabled=true;fb.classList.remove("bad");fb.classList.add("good")};
   if(opts.say)setTimeout(()=>speak(opts.say),250);
@@ -489,7 +490,7 @@ R.type=(it,box)=>{
     if(it.check){const ok=!gaveUp&&it.check(v);inp.classList.add(ok?"right":"wrong");answer(it,ok,(ok?"":`You wrote: <b>${esc(v||"(empty)")}</b><br>`)+(it.after||""),{say:it.sayAfter||(it.say&&it.say.text),override:!gaveUp});return}
     if(it.w&&it.art){const r=V.check(v,it.w.w,!!it.w.w.a);inp.classList.add(r.ok?"right":"wrong");answer(it,r.ok,(r.ok?"":`Answer: <b>${V.termHtml(it.w.w)}</b>. `)+(r.msg||""),{say:V.term(it.w.w),override:!gaveUp&&!r.ok&&r.near});return}
     const r=gaveUp?{v:"bad"}:cmp(v,it.ans),ok=r.v==="ok";inp.classList.add(ok?"right":"wrong");
-    answer(it,ok,(ok?"":`You wrote: <b>${esc(v||"(empty)")}</b> ${cmpMsg(r)}<br>`)+(it.after||`Answer: <b>${esc(it.ans[0])}</b>`),{say:it.sayAfter,override:!gaveUp&&r.v==="near",info:false})};
+    answer(it,ok,(ok?"":`You wrote: <b>${esc(v||"(empty)")}</b> ${cmpMsg(r)}<br>`)+(it.after||`Answer: <b>${esc(it.ans[0])}</b>`),{say:it.sayAfter,override:!gaveUp,info:false})};
   document.getElementById("tform").onsubmit=e=>{e.preventDefault();submit(false)}};
 R.fill=(it,box)=>{
   let b=0;const html=esc(it.sent).replace(/___/g,()=>`<input class="blank" data-b="${b}" data-kbd="1" autocomplete="off" autocapitalize="off" spellcheck="false" style="width:${Math.max(5,(it.ans[b++]||"").length+2)}ch" aria-label="Blank">`);
@@ -502,7 +503,7 @@ R.fill=(it,box)=>{
   document.getElementById("tform").onsubmit=e=>{e.preventDefault();if(it.answered)return;let all=true;const msgs=[];
     ins.forEach((inp,i)=>{const r=cmp(inp.value,[it.ans[i]]),ok=r.v==="ok";inp.classList.add(ok?"right":"wrong");if(!ok){all=false;const m=cmpMsg(r);if(m)msgs.push(m)}});
     const full=it.sent.split("___").map((p,i)=>p+(i<it.ans.length?`<b>${esc(it.ans[i])}</b>`:"")).join("");
-    answer(it,all,`Correct sentence: ${full}${msgs.length?"<br>"+msgs.join("<br>"):""}`,{say:((it.say&&it.say.text)||it.sent.split("___").map((p,i)=>p+(it.ans[i]||"")).join("")).replace(/\(.*?\)/g,""),override:msgs.some(m=>/Almost/.test(m))})}};
+    answer(it,all,`Correct sentence: ${full}${msgs.length?"<br>"+msgs.join("<br>"):""}`,{override:true,say:((it.say&&it.say.text)||it.sent.split("___").map((p,i)=>p+(it.ans[i]||"")).join("")).replace(/\(.*?\)/g,""),override:msgs.some(m=>/Almost/.test(m))})}};
 R.cloze=(it,box)=>{
   const w=it.w.w;let parts=w.ex.split(/\[(.+?)\]/);
   // If a possessive sits right before the bracketed noun (Mein [Onkel]), blank both the possessive and the noun.
