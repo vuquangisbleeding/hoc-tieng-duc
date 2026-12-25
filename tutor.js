@@ -34,10 +34,10 @@ const SPK_VI={"Frau Schmidt":"teacher","Herr Weber":"landlady",Kellner:"waiter",
 const STEP={dict:{i:"✏️",t:"Dictation"},wrong:{i:"🔁",t:"Review mistakes"},c_in:{i:"🎬",t:"Opening"},c_kt:{i:"📒",t:"Mistake notebook"},c_lt:{i:"🏋️",t:"Practice"},c_nd:{i:"👂",t:"Listen – Read"},c_nv:{i:"🗣",t:"Speak – Write"},c_ck:{i:"✅",t:"Final check"},c_rt:{i:"📝",t:"Weekly test"},c_tn:{i:"🧩",t:"Words & grammar"},on:{i:"🔁",t:"Review"},tu:{i:"🆕",t:"New words"},ngu:{i:"🧩",t:"Grammar"},nghe:{i:"👂",t:"Listen"},noi:{i:"🗣",t:"Speak"},doc:{i:"📖",t:"Read"},viet:{i:"✍️",t:"Write"}};
 const SKILL=[["nghe","👂 Listen"],["dict","✏️ Dictation"],["tu","🆕 Vocabulary"],["ngu","🧩 Grammar"]];
 const stepsOf=k=>k.rv===2?["nghe","dict"]:k.rv===1?["tu","ngu","nghe","dict"]:["on","tu","ngu","nghe","dict"];
-// One-time: mark kits 1–5 as completed (all steps done), and move the current kit to 6.
-if(!store.get("deTutorMark1to5",false)){
-  KITS.slice(0,5).forEach(k=>{const ks=S.kits[k.n]=S.kits[k.n]||{steps:{},best:{}};stepsOf(k).forEach(st=>{if(ks.steps[st]==null)ks.steps[st]=100;ks.best[st]=Math.max(ks.best[st]??-1,ks.steps[st])});ks.done=ks.done||Date.now()});
-  S.cur=Math.max(S.cur||1,6);saveS();store.set("deTutorMark1to5",true)}
+// One-time: mark kits 1–6 as completed (all steps done), and move the current kit to 7.
+if(!store.get("deTutorMark1to6",false)){
+  KITS.slice(0,6).forEach(k=>{const ks=S.kits[k.n]=S.kits[k.n]||{steps:{},best:{}};stepsOf(k).forEach(st=>{if(ks.steps[st]==null)ks.steps[st]=100;ks.best[st]=Math.max(ks.best[st]??-1,ks.steps[st])});ks.done=ks.done||Date.now()});
+  S.cur=Math.max(S.cur||1,7);saveS();store.set("deTutorMark1to6",true)}
 
 /* ---------- Giọng đọc hội thoại (nam / nữ) ---------- */
 const GENDER={Felix:"m",Tom:"m",Lukas:"m","Herr Weber":"m",Kellner:"m",Mann:"m",Verkäufer:"m",Beamter:"m",Wolf:"m",Tourist:"m",
