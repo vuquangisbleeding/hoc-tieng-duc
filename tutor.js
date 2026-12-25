@@ -504,7 +504,12 @@ R.fill=(it,box)=>{
     const full=it.sent.split("___").map((p,i)=>p+(i<it.ans.length?`<b>${esc(it.ans[i])}</b>`:"")).join("");
     answer(it,all,`Correct sentence: ${full}${msgs.length?"<br>"+msgs.join("<br>"):""}`,{say:((it.say&&it.say.text)||it.sent.split("___").map((p,i)=>p+(it.ans[i]||"")).join("")).replace(/\(.*?\)/g,""),override:msgs.some(m=>/Almost/.test(m))})}};
 R.cloze=(it,box)=>{
-  const w=it.w.w,parts=w.ex.split(/\[(.+?)\]/),blanks=parts.filter((_,i)=>i%2);let b=0;
+  const w=it.w.w;let parts=w.ex.split(/\[(.+?)\]/);
+  // If a possessive sits right before the bracketed noun (Mein [Onkel]), blank the possessive instead: the learner types mein / meine.
+  const POSS=/^(mein|meine|meinen|meinem|meiner|meins|dein|deine|deinen|deinem|deiner|sein|seine|seinen|seinem|seiner|ihr|ihre|ihren|ihrem|ihrer|unser|unsere|unseren|unserem|unserer|euer|eure|euren|eurem|eurer)$/i;
+  if(parts.length===3){const pre=parts[0],idx=pre.search(/\S+\s*$/),tok=idx>=0?pre.slice(idx).trim():"";
+    if(tok&&POSS.test(tok)){parts=[pre.slice(0,idx),tok,pre.slice(idx+tok.length)+parts[1]+parts[2]]}}
+  const blanks=parts.filter((_,i)=>i%2);let b=0;
   box.innerHTML=`<p class="qlabel">Fill in the missing word</p><div class="cloze">${parts.map((p,i)=>i%2?`<input class="blank" data-b="${b++}" data-kbd="1" autocomplete="off" autocapitalize="off" spellcheck="false" style="width:${Math.max(5,p.length+2)}ch" aria-label="Blank">`:esc(p)).join("")}</div>
     <div class="small center">${esc(w.exv||"")}</div><div class="small center">Hint: <b>${esc(w.m)}</b>${w.t==="v"?" – remember to conjugate the verb":""}</div>
     <form id="tform">${kbdHtml}<div class="row"><button type="button" class="ibtn" data-t="hint">First letter</button><button class="prim">Check</button></div></form><div class="small center" id="thint"></div>`;
