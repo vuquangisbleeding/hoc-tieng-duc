@@ -31,9 +31,9 @@ const SPK_VI={"Frau Schmidt":"teacher","Herr Weber":"landlady",Kellner:"waiter",
   Beamter:"employee",Beamtin:"employee",Mitarbeiterin:"employee",Sprechstundenhilfe:"receptionist",Ärztin:"doctor",Rezeption:"receptionist",Ansage:"announcement",Anzeige:"advert",Prospekt:"leaflet",
   Aushang:"announcement",Schild:"sign",Einladung:"invitation",Postkarte:"postcard",SMS:"text message","E-Mail":"email",Speisekarte:"menu",Tourist:"tourist",Touristin:"tourist",
   Frau:"a woman",Mann:"a man",Rotkäppchen:"little girl",Wolf:"wolf",Telefon:"telephone",Mia:"colleague",Formular:"form"};
-const STEP={c_in:{i:"🎬",t:"Opening"},c_kt:{i:"📒",t:"Mistake notebook"},c_lt:{i:"🏋️",t:"Practice"},c_nd:{i:"👂",t:"Listen – Read"},c_nv:{i:"🗣",t:"Speak – Write"},c_ck:{i:"✅",t:"Final check"},c_rt:{i:"📝",t:"Weekly test"},c_tn:{i:"🧩",t:"Words & grammar"},on:{i:"🔁",t:"Review"},tu:{i:"🆕",t:"New words"},ngu:{i:"🧩",t:"Grammar"},nghe:{i:"👂",t:"Listen"},noi:{i:"🗣",t:"Speak"},doc:{i:"📖",t:"Read"},viet:{i:"✍️",t:"Write"}};
-const SKILL=[["nghe","👂 Listen"],["viet","✍️ Write"],["tu","🆕 Vocabulary"],["ngu","🧩 Grammar"]];
-const stepsOf=k=>k.rv===2?["nghe","viet"]:k.rv===1?["tu","ngu","nghe","viet"]:["on","tu","ngu","nghe","viet"];
+const STEP={dict:{i:"✏️",t:"Dictation"},wrong:{i:"🔁",t:"Review mistakes"},c_in:{i:"🎬",t:"Opening"},c_kt:{i:"📒",t:"Mistake notebook"},c_lt:{i:"🏋️",t:"Practice"},c_nd:{i:"👂",t:"Listen – Read"},c_nv:{i:"🗣",t:"Speak – Write"},c_ck:{i:"✅",t:"Final check"},c_rt:{i:"📝",t:"Weekly test"},c_tn:{i:"🧩",t:"Words & grammar"},on:{i:"🔁",t:"Review"},tu:{i:"🆕",t:"New words"},ngu:{i:"🧩",t:"Grammar"},nghe:{i:"👂",t:"Listen"},noi:{i:"🗣",t:"Speak"},doc:{i:"📖",t:"Read"},viet:{i:"✍️",t:"Write"}};
+const SKILL=[["nghe","👂 Listen"],["dict","✏️ Dictation"],["viet","✍️ Write"],["tu","🆕 Vocabulary"],["ngu","🧩 Grammar"]];
+const stepsOf=k=>k.rv===2?["nghe","viet"]:k.rv===1?["tu","ngu","nghe","dict","viet"]:["on","tu","ngu","nghe","dict","viet"];
 
 /* ---------- Giọng đọc hội thoại (nam / nữ) ---------- */
 const GENDER={Felix:"m",Tom:"m",Lukas:"m","Herr Weber":"m",Kellner:"m",Mann:"m",Verkäufer:"m",Beamter:"m",Wolf:"m",Tourist:"m",
@@ -234,11 +234,13 @@ function toTyped(it){
   if(ts&&/tgap/.test(ts[1]))sent=stripH(ts[1]);
   else if(/Choose the correct gender|Which article\?/.test(it.q||"")){const qb=(it.q.match(/<div class="qbig[^"]*">([\s\S]*?)<\/div>/)||[])[1];if(qb)sent="___ "+stripH(qb)}
   if(!sent)return it;
-  return{type:"fill",sent,ans:[ans],hint:"",tr:"",after:it.after,sayAfter:it.sayAfter,w:it.w};
+  let why;try{if(it.w&&it.w.w&&V.genderHint)why=V.genderHint(it.w.w)||undefined}catch(e){}
+  return{type:"fill",sent,ans:[ans],hint:"",tr:"",after:it.after,sayAfter:it.sayAfter,w:it.w,why};
 }
 function buildStep(k,st){return (buildStepRaw(k,st)||[]).map(toTyped)}
 function stepCount(k,st){try{return buildStep(k,st).filter(i=>i.type!=="intro"&&i.type!=="card").length}catch(e){return 0}}
 function buildStepRaw(k,st){
+  if(k.wrongs)return shuffle((S.wrong||[]).map(o=>({...o,answered:false})));
   if(RUN&&RUN.course)return RUN.course.build(st)||[];
   const ws=k.rv?(k.rv===1?shuffle(stageW(k.s)).slice(0,10):shuffle(allW()).slice(0,10)):kitW(k),pool=poolFor(k),X=textBlocks(k),main=X[0];
   const items=[];
@@ -260,6 +262,7 @@ function buildStepRaw(k,st){
     const genderDrill=(t)=>{if(nouns.length)items.push({type:"intro",html:`<div class="tintro"><div class="big">🏷️</div><p>${t}: <b>${nouns.length} nouns</b> from this kit. Say the article out loud before you tap.</p></div>`,btn:"Start"},...shuffle(nouns).map(genderQ))};
     todo.filter(x=>x.w.a).forEach(x=>items.push(genderQ(x)));
     genderDrill("Gender drill 1");
+    shuffle(ws.filter(x=>x.w.ex&&/\[.+?\]/.test(x.w.ex))).slice(0,k.rv?2:3).forEach(x=>items.push({type:"cloze",w:x}));
     items.push({type:"intro",html:`<div class="tintro"><div class="big">🔁</div><p>Repeat round: ${todo.length} words, each in a different question type.</p></div>`,btn:"Start repeat round"});
     items.push(...reviewItems(shuffle(todo),pool));genderDrill("Gender drill 2");return items}
   if(st==="ngu"){
@@ -276,6 +279,14 @@ function buildStepRaw(k,st){
     X.forEach((x,xi)=>(x.L||[]).forEach((q,qi)=>items.push({type:"listenq",x,q,first:qi===0,title:x.t})));
     if(!k.rv&&ws.length)items.push(dictWord(pick(ws)));
     if(k.rv!==2&&main){const cand=main.d.filter(l=>!isText(l[0])||k.rv).map(l=>l[1]).filter(t=>{const n=t.split(/\s+/).length;return n>=3&&n<=8&&!/[–…]/.test(t)});if(cand.length)items.push({type:"dict",text:pick(cand)})}
+  if(k.rv!==2&&main){   // nghe rồi điền từ bị che: câu trước của hội thoại làm ngữ cảnh
+    const ok=main.d.map((l,i)=>({l,prev:main.d[i-1]})).filter(o=>o.l[0]&&!isText(o.l[0])&&/^[^–…„]+$/.test(o.l[1])&&o.l[1].split(/\s+/).length>=4);
+    shuffle(ok).slice(0,k.rv?1:2).forEach(o=>{
+      const toks=o.l[1].split(/\s+/),cands=toks.map((t,j)=>({t,j})).filter(x=>x.j>0&&/^[A-Za-zÄÖÜäöüß]{4,}$/.test(x.t));
+      if(!cands.length)return;const c=pick(cands);
+      const sent=toks.map((t,j)=>j===c.j?"___":t).join(" ");
+      const ctx=o.prev&&o.prev[1]?`${o.prev[0]&&!isText(o.prev[0])?o.prev[0]+": ":""}${o.prev[1]}`:"";
+      items.push({type:"fill",sent,ans:[c.t],hint:ctx?`Partner says: ${ctx}`:"",tr:o.l[2]||"",say:{text:o.l[1]},sayAfter:o.l[1]})});}
     return items}
   if(st==="noi"){
     if(k.rv!==2){
@@ -302,11 +313,15 @@ function buildStepRaw(k,st){
       if(lines.length>=2){const l=pick(lines),others=shuffle(KITS.flatMap(kk=>(kk.X||[]).flatMap(x=>x.d)).filter(d=>d[2]!==l[2]&&d[1]!==l[1])).slice(0,2);
         items.push({type:"mc",q:`<p class="qlabel">Choose the correct translation</p><div class="tsent">${window.DictAPI?DictAPI.wrap(l[1]):esc(l[1])}</div>`,say:{text:l[1]},opts:shuffle([l,...others]).map(o=>({h:esc(o[2]),ok:o===l}))})}}
     return items}
+  if(st==="dict"){
+    if(k.rv!==2&&main){const L=shuffle(main.d.filter(l=>l[0]&&!isText(l[0])&&/^[^–…„]+$/.test(l[1])&&l[1].split(/\s+/).length>=3&&l[1].split(/\s+/).length<=12)).slice(0,k.rv?2:3);
+      L.forEach(l=>items.push({type:"type",q:`<p class="qlabel">Listen and type exactly what you hear</p>`,audio:true,say:{text:l[1]},ans:[l[1].replace(/[.!?]+$/,"").trim()],ph:"Type the sentence…",after:`<b>Meaning:</b> ${esc(l[2]||"")}`,sayAfter:l[1]}))}
+    return items}
   if(st==="viet"){
     if(k.rv!==2){const pickW=shuffle(ws).sort((a,b)=>(a.w.w.includes(" ")-b.w.w.includes(" "))).slice(0,k.rv?3:Math.min(3,ws.length));
       pickW.forEach(x=>items.push(typeWord(x)));
       const cl=shuffle(ws.filter(x=>x.w.ex&&/\[.+?\]/.test(x.w.ex))).sort((a,b)=>(b.w.t==="v")-(a.w.t==="v"))[0];if(cl&&!k.rv)items.push({type:"cloze",w:cl});
-      if(main){const cand=main.d.map(l=>l).filter(l=>{const n=l[1].split(/\s+/).length;return n>=4&&n<=9&&!/[–…„]/.test(l[1])});if(cand.length)items.push({type:"order",l:pick(cand)})}}
+      if(main){const cand=main.d.map(l=>l).filter(l=>{const n=l[1].split(/\s+/).length;return n>=4&&n<=9&&!/[–…„]/.test(l[1])});shuffle(cand).slice(0,2).forEach(l=>items.push({type:"order",l}))}}
     (k.W||[]).forEach(w=>{const wi={type:"write",wq:w};items.push(wi);if(window.ParaApp&&R.para)items.push({type:"para",from:wi,text:w[1],label:"🎤 Read aloud the text you just wrote",saveTitle:`Kit ${k.n}: ${k.t}`})});return items}
   return items}
 
@@ -387,10 +402,18 @@ document.addEventListener("keydown",e=>{if(e.key!=="Enter"||e.shiftKey||e.isComp
   const b=document.getElementById("tnext")||document.getElementById("tdone");if(b&&b.offsetParent){e.preventDefault();b.click()}});
 function bindNext(){const b=document.getElementById("tnext");if(b){b.onclick=nextItem;b.focus({preventScroll:true})}}
 /* ghi kết quả một câu */
+const wrongKey=it=>it.sent||(it.ans&&it.ans[0])||(it.w&&it.w.w&&it.w.w.w)||"";
+function wrongRemember(it){const key=wrongKey(it);if(!key)return;
+  const snap=JSON.parse(JSON.stringify({type:it.type,q:it.q,sent:it.sent,ans:it.ans,hint:it.hint,tr:it.tr,say:it.say,sayAfter:it.sayAfter,audio:it.audio,after:it.after,ph:it.ph,w:it.w,art:it.art,why:it.why,key}));
+  S.wrong=(S.wrong||[]).filter(o=>o.key!==key);S.wrong.unshift(snap);S.wrong=S.wrong.slice(0,80);saveS()}
+function wrongForget(it){const key=wrongKey(it);S.wrong=(S.wrong||[]).filter(o=>o.key!==key);saveS()}
+function startWrong(){const k={n:0,t:"Ôn câu sai",s:(KITS[(S.cur||1)-1]||KITS[0]).s,rv:0,wrongs:true};
+  RUN={k,steps:["wrong"],si:-1,res:{},wrong:[],only:true,title:"Ôn câu sai"};nextStep()}
 function answer(it,good,fbHtml,opts={}){
   if(it.answered)return;it.answered=true;
   if(good!=null&&RUN&&RUN.course&&RUN.course.onAnswer)RUN.course.onAnswer(it,!!good);
   const st=RUN.steps[RUN.si],r=RUN.res[st];
+  if(RUN.k&&RUN.k.wrongs){if(good)wrongForget(it)}else if(good===false&&(it.type==="fill"||it.type==="type"||it.type==="cloze"))wrongRemember(it);
   if(good&&it.w)seenMark(it.w,{ok:1});
   if(good!==null){r.n++;if(good)r.r++;if(it.w)V.mark(it.w.s,it.w.w,good);if(!good)RUN.wrong.push(it);window.SFX&&(good?SFX.ok():SFX.bad());
     try{(RUN.log[st]=RUN.log[st]||[]).push({good,q:qText(it),ua:opts.direct?strip(opts.toast||""):uaText(),ca:opts.direct?"":caText(it),why:it.why||""})}catch(e){}}
@@ -470,16 +493,16 @@ R.type=(it,box)=>{
   document.getElementById("tform").onsubmit=e=>{e.preventDefault();submit(false)}};
 R.fill=(it,box)=>{
   let b=0;const html=esc(it.sent).replace(/___/g,()=>`<input class="blank" data-b="${b}" data-kbd="1" autocomplete="off" autocapitalize="off" spellcheck="false" style="width:${Math.max(5,(it.ans[b++]||"").length+2)}ch" aria-label="Blank">`);
-  box.innerHTML=`<p class="qlabel">Fill in the gap</p><div class="cloze">${html}</div>${it.tr?`<div class="small center" style="opacity:.55;margin:4px 0">${esc(it.tr)}</div>`:""}${it.hint?`<div class="small center">${esc(it.hint)}</div>`:""}
+  box.innerHTML=`<p class="qlabel">Fill in the gap</p><div class="cloze">${html}</div>${it.say?audioBtns(it.say,true):""}${it.tr?`<div class="small center" style="opacity:.55;margin:4px 0">${esc(it.tr)}</div>`:""}${it.hint?`<div class="small center">${esc(it.hint)}</div>`:""}
     <form id="tform">${kbdHtml}<div class="row"><button type="button" class="ibtn" data-t="hint">Hint</button><button class="prim">Check</button></div></form><div class="small center" id="thint"></div>`;
-  bindKbd(box);const ins=[...box.querySelectorAll(".blank")];setTimeout(()=>ins[0]&&ins[0].focus({preventScroll:true}),60);
+  bindKbd(box);if(it.say){bindAudio(box,it.say);setTimeout(()=>speak(it.say.text),300)}const ins=[...box.querySelectorAll(".blank")];setTimeout(()=>ins[0]&&ins[0].focus({preventScroll:true}),60);
   ins.forEach(i=>i.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();document.getElementById("tform").requestSubmit()}});
   ins.forEach(i=>i.oninput=()=>autoCheck(ins,it.ans));
   box.querySelector('[data-t="hint"]').onclick=()=>{document.getElementById("thint").innerHTML="Starts with: "+it.ans.map(a=>`<b>${esc(a.slice(0,1))}…</b>`).join(", ")};
   document.getElementById("tform").onsubmit=e=>{e.preventDefault();if(it.answered)return;let all=true;const msgs=[];
     ins.forEach((inp,i)=>{const r=cmp(inp.value,[it.ans[i]]),ok=r.v==="ok";inp.classList.add(ok?"right":"wrong");if(!ok){all=false;const m=cmpMsg(r);if(m)msgs.push(m)}});
     const full=it.sent.split("___").map((p,i)=>p+(i<it.ans.length?`<b>${esc(it.ans[i])}</b>`:"")).join("");
-    answer(it,all,`Correct sentence: ${full}${msgs.length?"<br>"+msgs.join("<br>"):""}`,{say:(it.say||it.sent.split("___").map((p,i)=>p+(it.ans[i]||"")).join("")).replace(/\(.*?\)/g,""),override:msgs.some(m=>/Almost/.test(m))})}};
+    answer(it,all,`Correct sentence: ${full}${msgs.length?"<br>"+msgs.join("<br>"):""}`,{say:((it.say&&it.say.text)||it.sent.split("___").map((p,i)=>p+(it.ans[i]||"")).join("")).replace(/\(.*?\)/g,""),override:msgs.some(m=>/Almost/.test(m))})}};
 R.cloze=(it,box)=>{
   const w=it.w.w,parts=w.ex.split(/\[(.+?)\]/),blanks=parts.filter((_,i)=>i%2);let b=0;
   box.innerHTML=`<p class="qlabel">Fill in the missing word</p><div class="cloze">${parts.map((p,i)=>i%2?`<input class="blank" data-b="${b++}" data-kbd="1" autocomplete="off" autocapitalize="off" spellcheck="false" style="width:${Math.max(5,p.length+2)}ch" aria-label="Blank">`:esc(p)).join("")}</div>
@@ -719,6 +742,7 @@ function stepDone(){
 function finish(){
   stopPlay();if(RUN.course){const run=RUN;RUN=null;run.course.onFinish(run);window.scrollTo({top:0});return}
   const k=RUN.k;
+  if(k.wrongs){const left=(S.wrong||[]).length;RUN=null;root.innerHTML=`<div class="card center"><div class="big">🔁</div><p>Đã ôn xong. Còn <b>${left}</b> câu cần ôn lại.</p><div class="row"><button class="prim" data-t="home">Back to lessons</button></div></div>`;return}
   if(RUN.quick){const r=RUN.res.on;S.days[day()]=(S.days[day()]||0)+1;saveS();
     root.innerHTML=`<div class="card center"><div class="big">🔁</div><p>Quick review done: correct <b>${r.r}/${r.n}</b>.</p>${wrongHtml()}<div class="row"><button class="prim" data-t="home">Back to the Tutor page</button></div></div>`;RUN=null;window.scrollTo({top:0});return}
   const ks=S.kits[k.n]=S.kits[k.n]||{steps:{},best:{}};
@@ -746,7 +770,7 @@ function streak(){let n=0;const d=new Date();if(!S.days[day(d)])d.setDate(d.getD
 function skillAvg(){const acc={};for(const [s] of SKILL)acc[s]={sum:0,n:0};
   for(const n in S.kits){const b=S.kits[n].best||{};for(const st in b){const key=st==="on"?"tu":st;if(acc[key]&&b[st]>=0){acc[key].sum+=b[st];acc[key].n++}}}
   const o={};for(const s in acc)o[s]=acc[s].n?Math.round(acc[s].sum/acc[s].n):null;return o}
-const TIPS={nghe:"Listen to each dialogue twice: the first time for the gist, the second time tap 🐢 for slow listening. Then open “See the dialogue” and listen again while reading.",
+const TIPS={dict:"Listen to the sentence, then type exactly what you hear. Use 🐢 when a sentence is fast, and replay it before you check.",nghe:"Listen to each dialogue twice: the first time for the gist, the second time tap 🐢 for slow listening. Then open “See the dialogue” and listen again while reading.",
   noi:"Speak aloud every day: role-play the dialogue and record your answers. Use 🔊 to hear the model, then copy the intonation.",
   doc:"Read slowly and tap unknown words to look them up. Re-read the text without looking at the translation.",
   viet:"Type the ä ö ü ß marks in full and write nouns with their article. Copy the model answer once to get used to it.",
@@ -759,7 +783,7 @@ function home(){
   const P=V.getP(),due=allW().filter(x=>{const k=kitOfKey.get(x.s.id+"|"+x.w.w);const p=P[V.keyOf(x.s,x.w)];return k&&S.kits[k]&&p&&p.lv<3}).length;
   const open=home.open??cur.s;
   root.innerHTML=`<div class="vhero thero"><div><div class="big">${done}<small>/${KITS.length}</small></div><div class="small">kits done</div></div>
-      <div class="vhero-r"><span class="small">Next up · stage ${cur.s}</span><b>Kit ${cur.n}: ${esc(cur.t)}</b><button class="prim" data-t="go" data-n="${cur.n}">${S.kits[cur.n]?"Continue":"Start"} →</button></div></div>
+      <div class="vhero-r"><span class="small">Next up · stage ${cur.s}</span><b>Kit ${cur.n}: ${esc(cur.t)}</b><button class="prim" data-t="go" data-n="${cur.n}">${S.kits[cur.n]?"Continue":"Start"} →</button></div>${(S.wrong||[]).length?`<div class="row"><button class="ibtn" data-t="wrongs">🔁 Ôn lại ${S.wrong.length} câu đã sai</button></div>`:""}</div>
     <div class="card tcoach"><div class="sgh" style="margin-top:0"><b>👩‍🏫 Your tutor says</b><span class="small">${stk?`🔥 ${stk} day streak`:"Study one kit every day!"}</span></div>
       <p>${done?`You are at <b>stage ${cur.s}/${STAGES.length}: ${esc(st.t)}</b>. Goal of the stage: ${esc(st.g)}`:`Hello! <b>LỘ TRÌNH UDEMY</b> has <b>${KITS.length} kits</b> split into ${STAGES.length} stages, one for each unit of the A1 recap, so you absorb all of it. Each kit takes about 30–40 minutes and covers <b>listening and writing</b>.`}</p>
       ${weak&&known.length&&sk[weak]<85?`<p class="small">Skills to practise more: <b>${SKILL.find(s=>s[0]===weak)[1]} (${sk[weak]}%)</b>. ${TIPS[weak]}</p>`:""}
@@ -801,6 +825,7 @@ root.addEventListener("click",e=>{
   const a=t.dataset.t;if(!a)return;
   if(a==="exit"&&RUN&&RUN.course){const c=RUN.course;stopPlay();if(busyMic&&window.appScoreStop)appScoreStop();RUN=null;c.onExit();return}
   if(a==="exit"){const n=RUN&&!RUN.quick?RUN.k.n:null;stopPlay();if(busyMic&&window.appScoreStop)appScoreStop();RUN=null;n?kitPage(n):home();return}
+  if(a==="wrongs"){startWrong();return}
   if(a==="home"){home();return}
   if(a==="go"){const n=+t.dataset.n;S.kits[n]?resume(n):startKit(n);return}
   if(a==="kit"){kitPage(+t.dataset.n);return}

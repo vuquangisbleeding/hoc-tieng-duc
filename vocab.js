@@ -395,13 +395,21 @@ function srs(){
   const due=ws.filter(w=>{const e=db[keyOf(curSet,w)];return e&&e.d<=now}),fresh=ws.filter(w=>!db[keyOf(curSet,w)]);
   srsQ={list:shuffle(due).concat(shuffle(fresh)).slice(0,20),i:0,back:false,done:0};
   srsDraw()}
+// Every second card in a session asks you to type the German word in its example sentence.
+function srsTyped(w){return srsQ.i%2===1&&!!w.ex&&/\[.+?\]/.test(w.ex)}
+function srsTypedBox(w){const gap=w.ex.replace(/\[.+?\]/,"_____");
+  return `<p class="small">Type the missing word:</p><div class="tnote">${esc(gap)}</div><div class="row"><input id="sans" data-kbd="1" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="…"><button class="prim" type="button" data-act="srsCheck">Check</button></div><div id="sfb"></div>`}
+function srsCheck(){const w=srsQ.list[srsQ.i],inp=document.getElementById("sans");if(!inp)return;
+  const ok=fold(inp.value.trim())===fold((w.ex.match(/\[(.+?)\]/)||[])[1]||"");
+  document.getElementById("sfb").innerHTML=ok?`<p class="ok">✔ Correct.</p>`:`<p class="bad">✘ Answer: <b>${esc((w.ex.match(/\[(.+?)\]/)||[])[1]||"")}</b></p>`;
+  srsQ.back=true;setTimeout(srsDraw,ok?700:1400)}
 function srsDraw(){
   if(srsQ.i>=srsQ.list.length)return screen(`${topbar("Ôn lặp","set")}<div class="card center"><div class="big">🎉</div><p>Session done. Reviewed <b>${srsQ.done}</b> cards.</p><div class="row"><button class="prim" data-mode="srs">Next session</button><button class="ibtn" data-act="set">Back to sets</button></div></div>`);
   const w=srsQ.list[srsQ.i],e=srsAll()[keyOf(curSet,w)];
   const front=`<div class="fterm">${termHtml(w)}</div>${ipaOf(w)?`<div class="wipa">/${esc(ipaOf(w))}/</div>`:""}`;
   screen(`${topbar("Ôn lặp","set")}
     <div class="small center">${srsQ.i+1} / ${srsQ.list.length} · ${e?"due for review":"new word"}</div>
-    <div class="card center">${front}${srsQ.back?`<div class="face back">${infoBlock(w)}</div>`:`<p class="small">Say the meaning in your head, then show the answer.</p>`}</div>
+    <div class="card center">${front}${srsQ.back?`<div class="face back">${infoBlock(w)}</div>`:srsTyped(w)?srsTypedBox(w):`<p class="small">Say the meaning in your head, then show the answer.</p>`}</div>
     <div class="row">${srsQ.back?`<button class="ibtn" data-act="srsGrade" data-g="0">Again <small>(10 min)</small></button><button class="ibtn" data-act="srsGrade" data-g="1">Hard</button><button class="prim" data-act="srsGrade" data-g="2">Good</button><button class="ibtn" data-act="srsGrade" data-g="3">Easy</button>`:`<button class="prim" data-act="srsShow">Show answer</button>`}</div>`);
   if(!srsQ.back)speak(term(w))}
 function srsGrade(g){
@@ -612,6 +620,7 @@ root.addEventListener("click",e=>{
   else if(a==="wrCheck"){wrCheck()}
   else if(a==="wrNext"||a==="wrSkip"){wrNext()}
   else if(a==="srsShow"){srsQ.back=true;srsDraw()}
+  else if(a==="srsCheck"){srsCheck()}
   else if(a==="srsGrade"){srsGrade(+t.dataset.g)}
   else if(a==="cardsAgain"){fc={...fc,list:shuffle(fc.learning),i:0,flip:false,known:[],learning:[]};drawCard()}
   else if(a==="dir"){fc.dir=fc.dir==="de"?"vi":"de";fc.flip=false;drawCard()}
