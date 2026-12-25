@@ -127,11 +127,9 @@ function listenWord(x,pool){
 const typeWord=x=>({type:"type",q:`<p class="qlabel">Write in German${x.w.a?" (with der/die/das)":""}</p><div class="qbig vi">${esc(x.w.m)}</div>`,w:x,art:true});
 const dictWord=x=>({type:"type",q:`<p class="qlabel">Listen and write it${x.w.a?" (with der/die/das)":""}</p>`,w:x,art:true,audio:true,say:{text:V.term(x.w)}});
 function fillItem(f){
-  let [sent,ans,hint,...wrong]=f;let tr="";
+  let [sent,ans,hint]=f;let tr="";
   if(hint&&hint.startsWith("tr:")){tr=hint.slice(3).trim();hint=""}
   const trH=tr?`<div class="small center" style="opacity:.55;margin:4px 0">${esc(tr)}</div>`:"";
-  if(wrong.length)return{type:"mc",q:`<p class="qlabel">Choose the correct word for the gap</p><div class="tsent">${esc(sent).replace(/___/g,'<span class="tgap">___</span>')}</div>${trH}${hint?`<div class="small center">${esc(hint)}</div>`:""}`,
-    opts:shuffle([ans,...wrong]).map(o=>({h:esc(o),ok:o===ans})),after:`Answer: <b>${esc(sent.replace("___",ans))}</b>`,sayAfter:sent.replace("___",ans).replace(/\(.*?\)/g,"")};
   return{type:"fill",sent,ans:ans.split("…").map(s=>s.trim()),hint,tr}}
 function genDrills(k,limit=8){
   const out=[],ws=kitW(k),prior=priorW(k.n),stage=stageW(k.s);
@@ -226,8 +224,21 @@ function reviewItems(words,pool){return words.map((x,i)=>[()=>mcWord(x,pool,"de"
 function textBlocks(k){return(k.X||[]).filter(x=>x.d&&x.d.length)}
 function roleOf(lines){const sps=[...new Set(lines.map(l=>l[0]).filter(sp=>!isText(sp)))];if(!sps.length)return null;return sps.includes("Felix")?"Felix":(lines[1]&&!isText(lines[1][0])?lines[1][0]:sps[0])}
 /* Số câu hỏi của một bước (không tính thẻ từ và phần giới thiệu) */
+// Bài điền từ: mọi câu trắc nghiệm có chỗ trống (hoặc quiz giống từ) được đổi thành ô điền chữ
+const stripH=h=>String(h).replace(/<[^>]+>/g,"").replace(/\s+/g," ").trim();
+function toTyped(it){
+  if(!it||it.type!=="mc"||!it.opts)return it;
+  const ok=it.opts.find(o=>o.ok);if(!ok)return it;
+  const ans=stripH(ok.h);let sent=null;
+  const ts=(it.q||"").match(/<div class="tsent">([\s\S]*?)<\/div>/);
+  if(ts&&/tgap/.test(ts[1]))sent=stripH(ts[1]);
+  else if(/Choose the correct gender|Which article\?/.test(it.q||"")){const qb=(it.q.match(/<div class="qbig[^"]*">([\s\S]*?)<\/div>/)||[])[1];if(qb)sent="___ "+stripH(qb)}
+  if(!sent)return it;
+  return{type:"fill",sent,ans:[ans],hint:"",tr:"",after:it.after,sayAfter:it.sayAfter,w:it.w};
+}
+function buildStep(k,st){return (buildStepRaw(k,st)||[]).map(toTyped)}
 function stepCount(k,st){try{return buildStep(k,st).filter(i=>i.type!=="intro"&&i.type!=="card").length}catch(e){return 0}}
-function buildStep(k,st){
+function buildStepRaw(k,st){
   if(RUN&&RUN.course)return RUN.course.build(st)||[];
   const ws=k.rv?(k.rv===1?shuffle(stageW(k.s)).slice(0,10):shuffle(allW()).slice(0,10)):kitW(k),pool=poolFor(k),X=textBlocks(k),main=X[0];
   const items=[];
