@@ -847,7 +847,7 @@ root.addEventListener("click",e=>{
   const a=t.dataset.t;if(!a)return;
   if(a==="exit"&&RUN&&RUN.course){const c=RUN.course;stopPlay();if(busyMic&&window.appScoreStop)appScoreStop();RUN=null;c.onExit();return}
   if(a==="exit"){const n=RUN&&!RUN.quick?RUN.k.n:null;stopPlay();if(busyMic&&window.appScoreStop)appScoreStop();RUN=null;n?kitPage(n):home();return}
-  if(a==="mochi"){const seen=new Map();KITS.filter(k=>S.kits[k.n]&&S.kits[k.n].done).forEach(k=>kitW(k).forEach(x=>seen.set(x.w.w,x.w)));
+  if(a==="mochi"){const seen=new Map();KITS.filter(k=>S.kits[k.n]&&S.kits[k.n].done).forEach(k=>kitW(k).forEach(x=>seen.set(x.w.w,x)));
     if(!seen.size){alert("Finish a kit first, then the spaced review will have words.");return}
     V.startTutorSrs([...seen.values()]);return}
   if(a==="wrongs"){startWrong();return}

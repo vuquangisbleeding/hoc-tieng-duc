@@ -391,7 +391,7 @@ function wrNext(){wrQ.i++;wrDraw()}
 let srsQ=null;
 const srsAll=()=>store.get("deSrs",{});
 // Called from the tutor: run the Mochi-style spaced-repeat session on the tutor's words.
-function startTutorSrs(words){curSet={id:"tutor-review",title:"LỘ TRÌNH UDEMY · review",level:"A1",words};srs()}
+function startTutorSrs(items){curSet={id:"tutor-review",review:true,title:"LỘ TRÌNH UDEMY · review",level:"A1",words:items.map(x=>({...x.w,_k:x.s.id}))};srs()}
 function srs(){
   const now=Date.now(),db=srsAll(),ws=wordsOf(curSet);
   const due=ws.filter(w=>{const e=db[keyOf(curSet,w)];return e&&e.d<=now}),fresh=ws.filter(w=>!db[keyOf(curSet,w)]);
