@@ -398,8 +398,9 @@ function nextBtn(label="Next →"){return `<div class="row stickynext"><button c
 /* Enter (khi không gõ chữ) = bấm nút Tiếp đang hiện */
 document.addEventListener("keydown",e=>{if(e.key!=="Enter"||e.shiftKey||e.isComposing)return;const t=e.target;
   if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable||t.tagName==="BUTTON"))return;
+  if(Date.now()-(window._tAnsAt||0)<1500)return;   // the Enter that submitted the answer must not also skip it
   const b=document.getElementById("tnext")||document.getElementById("tdone");if(b&&b.offsetParent){e.preventDefault();b.click()}});
-function bindNext(){const b=document.getElementById("tnext");if(b){b.onclick=nextItem;b.focus({preventScroll:true})}}
+function bindNext(){const b=document.getElementById("tnext");if(b){b.onclick=nextItem}}
 /* ghi kết quả một câu */
 const wrongKey=it=>it.sent||(it.ans&&it.ans[0])||(it.w&&it.w.w&&it.w.w.w)||"";
 function wrongRemember(it){const key=wrongKey(it);if(!key)return;
@@ -409,7 +410,7 @@ function wrongForget(it){const key=wrongKey(it);S.wrong=(S.wrong||[]).filter(o=>
 function startWrong(){const k={n:0,t:"Ôn câu sai",s:(KITS[(S.cur||1)-1]||KITS[0]).s,rv:0,wrongs:true};
   RUN={k,steps:["wrong"],si:-1,res:{},wrong:[],only:true,title:"Ôn câu sai"};nextStep()}
 function answer(it,good,fbHtml,opts={}){
-  if(it.answered)return;it.answered=true;
+  if(it.answered)return;it.answered=true;window._tAnsAt=Date.now();
   if(good!=null&&RUN&&RUN.course&&RUN.course.onAnswer)RUN.course.onAnswer(it,!!good);
   const st=RUN.steps[RUN.si],r=RUN.res[st];
   if(RUN.k&&RUN.k.wrongs){if(good)wrongForget(it)}else if(good===false&&(it.type==="fill"||it.type==="type"||it.type==="cloze"))wrongRemember(it);
