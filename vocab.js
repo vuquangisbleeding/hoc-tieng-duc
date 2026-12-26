@@ -358,7 +358,7 @@ function setPage(i){
    <div class="modes">${MODES.filter(m=>!(m[0]==="gender"&&!hasN)&&!(m[0]==="cloze"&&!hasEx)).map(m=>`<button class="mode" data-mode="${m[0]}"><span class="mi">${m[1]}</span><b>${m[2]}</b><span class="small">${m[3]}</span></button>`).join("")}</div>
    <div class="card"><b>Word list</b>
     <div class="wlist">${s.words.map((w,j)=>{const p=P[keyOf(s,w)]||{};return `<div class="wl"><div class="wl-main"><div>${termHtml(w)} <span class="wl-ipa">${ipaOf(w)?"/"+esc(ipaOf(w))+"/":""}</span></div><div class="small">${esc(w.m)}${w.pl&&w.pl!=="—"&&w.pl[0]!=="("?" · "+esc(w.pl):""}</div></div>
-      ${p.say?`<span class="saybadge" title="Best try-reading score">🎤${p.say}</span>`:""}<span class="lvdot lv${Math.min(p.lv||0,3)}" title="Mastery level"></span><button class="spk" data-say="${esc(term(w))}">🔊</button><button class="star ${p.star?"on":""}" data-star="${j}" aria-label="Star">★</button></div>`}).join("")}</div>
+      ${p.say?`<span class="saybadge" title="Best try-reading score">🎤${p.say}</span>`:""}<span class="lvbadge lv${Math.min(p.lv||0,3)}" title="Level 1 = new · 4 = answered correctly most often">L${Math.min(p.lv||0,3)+1}</span><button class="spk" data-say="${esc(term(w))}">🔊</button><button class="star ${p.star?"on":""}" data-star="${j}" aria-label="Star">★</button></div>`}).join("")}</div>
     ${s.custom?`<div class="row"><button class="ibtn" data-act="delset">Delete this set</button></div>`:""}</div>`);
 }
 
