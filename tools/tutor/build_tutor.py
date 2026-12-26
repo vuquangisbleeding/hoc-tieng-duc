@@ -46,7 +46,7 @@ by_word = {}
 for s in A1:
     for w in s["words"]:
         by_word.setdefault(w["w"], []).append((s["id"], w))
-ALL_KEYS = [s["id"] + "|" + w["w"] for s in UDEMY for w in s["words"]]
+ALL_KEYS = [s["id"] + "|" + w["w"] for s in UDEMY for w in s["words"] if w.get("t") != "num"]
 TYPE_OF = {s["id"] + "|" + w["w"]: w for s in A1 for w in s["words"]}
 
 errors, warns = [], []
@@ -85,6 +85,7 @@ for i in range(1, len(STAGE_FILES) + 1):
                         w = tok; cand = by_word.get(w, [])
                     if not cand: err(fn, ln, f"không tìm thấy từ “{tok}” trong bộ A1")
                     elif len(cand) > 1: err(fn, ln, f"từ “{tok}” có ở nhiều bộ {[c[0] for c in cand]} – ghi rõ @id")
+                    elif cand[0][1].get("t") == "num": pass  # số đếm: đã ẩn khỏi lộ trình
                     else: kit["w"].append(cand[0][0] + "|" + w)
             kits.append(kit); continue
         if kit is None: err(fn, ln, "dòng nằm ngoài kit"); continue
