@@ -390,6 +390,8 @@ function wrNext(){wrQ.i++;wrDraw()}
 /* ---------- Ôn lặp ngắt quãng (kiểu Mochi): lật thẻ, chấm Again / Hard / Good / Easy ---------- */
 let srsQ=null;
 const srsAll=()=>store.get("deSrs",{});
+// Called from the tutor: run the Mochi-style spaced-repeat session on the tutor's words.
+function startTutorSrs(words){curSet={id:"tutor-review",title:"LỘ TRÌNH UDEMY · review",level:"A1",words};srs()}
 function srs(){
   const now=Date.now(),db=srsAll(),ws=wordsOf(curSet);
   const due=ws.filter(w=>{const e=db[keyOf(curSet,w)];return e&&e.d<=now}),fresh=ws.filter(w=>!db[keyOf(curSet,w)]);
@@ -638,7 +640,7 @@ const curQ=()=>activeQ;
 window.vocabHome=home;
 window.__vocabTest={parseSyl,notesBlock,verbNotes,genderTrick,stressNote};
 /* API cho tab Gia sư & Tra từ */
-window.VocabAPI={ipaOf,esc,shuffle,fold,lev,check,term,termHtml,artHtml,TYPE,keyOf,pr,save,mark,mastered,allSets,conjOf,whichForm,explainForm,
+window.VocabAPI={startTutorSrs,ipaOf,esc,shuffle,fold,lev,check,term,termHtml,artHtml,TYPE,keyOf,pr,save,mark,mastered,allSets,conjOf,whichForm,explainForm,
   infoBlock,infoClick,renderTry,kbd,PERS,genderHint,genderRule,getP:()=>P};
 home();
 })();

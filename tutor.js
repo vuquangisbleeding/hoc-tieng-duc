@@ -805,7 +805,7 @@ function home(){
   const P=V.getP(),due=allW().filter(x=>{const k=kitOfKey.get(x.s.id+"|"+x.w.w);const p=P[V.keyOf(x.s,x.w)];return k&&S.kits[k]&&p&&p.lv<3}).length;
   const open=home.open??cur.s;
   root.innerHTML=`<div class="vhero thero"><div><div class="big">${done}<small>/${KITS.length}</small></div><div class="small">kits done</div></div>
-      <div class="vhero-r"><span class="small">Next up · stage ${cur.s}</span><b>Kit ${cur.n}: ${esc(cur.t)}</b><button class="prim" data-t="go" data-n="${cur.n}">${S.kits[cur.n]?"Continue":"Start"} →</button></div>${(S.wrong||[]).length?`<div class="row"><button class="ibtn" data-t="wrongs">🔁 Ôn lại ${S.wrong.length} câu đã sai</button></div>`:""}</div>
+      <div class="vhero-r"><span class="small">Next up · stage ${cur.s}</span><b>Kit ${cur.n}: ${esc(cur.t)}</b><button class="prim" data-t="go" data-n="${cur.n}">${S.kits[cur.n]?"Continue":"Start"} →</button></div>${(S.wrong||[]).length?`<div class="row"><button class="ibtn" data-t="wrongs">🔁 Ôn lại ${S.wrong.length} câu đã sai</button></div>`:""}<div class="row"><button class="ibtn" data-t="mochi">🔁 Spaced review (Mochi-style)</button></div></div>
     <div class="card tcoach"><div class="sgh" style="margin-top:0"><b>👩‍🏫 Your tutor says</b><span class="small">${stk?`🔥 ${stk} day streak`:"Study one kit every day!"}</span></div>
       <p>${done?`You are at <b>stage ${cur.s}/${STAGES.length}: ${esc(st.t)}</b>. Goal of the stage: ${esc(st.g)}`:`Hello! <b>LỘ TRÌNH UDEMY</b> has <b>${KITS.length} kits</b> split into ${STAGES.length} stages, one for each unit of the A1 recap, so you absorb all of it. Each kit takes about 30–40 minutes and covers <b>listening and writing</b>.`}</p>
       ${weak&&known.length&&sk[weak]<85?`<p class="small">Skills to practise more: <b>${SKILL.find(s=>s[0]===weak)[1]} (${sk[weak]}%)</b>. ${TIPS[weak]}</p>`:""}
@@ -847,6 +847,9 @@ root.addEventListener("click",e=>{
   const a=t.dataset.t;if(!a)return;
   if(a==="exit"&&RUN&&RUN.course){const c=RUN.course;stopPlay();if(busyMic&&window.appScoreStop)appScoreStop();RUN=null;c.onExit();return}
   if(a==="exit"){const n=RUN&&!RUN.quick?RUN.k.n:null;stopPlay();if(busyMic&&window.appScoreStop)appScoreStop();RUN=null;n?kitPage(n):home();return}
+  if(a==="mochi"){const seen=new Map();KITS.filter(k=>S.kits[k.n]&&S.kits[k.n].done).forEach(k=>kitW(k).forEach(x=>seen.set(x.w.w,x.w)));
+    if(!seen.size){alert("Finish a kit first, then the spaced review will have words.");return}
+    V.startTutorSrs([...seen.values()]);return}
   if(a==="wrongs"){startWrong();return}
   if(a==="home"){home();return}
   if(a==="go"){const n=+t.dataset.n;S.kits[n]?resume(n):startKit(n);return}
